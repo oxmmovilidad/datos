@@ -18,10 +18,14 @@ import ftplib
 import os
 import ssl
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 WEB_DIR = ROOT / "web"
+SOCKET_TIMEOUT = 45
+MAX_CONNECT_ATTEMPTS = 4
+MAX_FILE_ATTEMPTS = 3
 
 
 class ReusedSessionFTP_TLS(ftplib.FTP_TLS):
@@ -36,6 +40,44 @@ class ReusedSessionFTP_TLS(ftplib.FTP_TLS):
                 session=self.sock.session,
             )
         return conn, size
+
+
+def safe_close(ftp) -> None:
+    if ftp is None:
+        return
+    try:
+        ftp.quit()
+    except Exception:
+        try:
+            ftp.close()
+        except Exception:
+            pass
+
+
+def connect_ftps(host: str, port: int, user: str, passwd: str) -> ReusedSessionFTP_TLS:
+    last_err = None
+    for attempt in range(1, MAX_CONNECT_ATTEMPTS + 1):
+        ftp = None
+        try:
+            ctx = ssl.create_default_context()
+            ftp = ReusedSessionFTP_TLS(context=ctx)
+            ftp.connect(host, port, timeout=SOCKET_TIMEOUT)
+            ftp.login(user, passwd)
+            ftp.prot_p()
+            ftp.set_pasv(True)
+            return ftp
+        except Exception as exc:
+            last_err = exc
+            safe_close(ftp)
+            wait_s = attempt * 4
+            print(
+                f"  [reintento conexión {attempt}/{MAX_CONNECT_ATTEMPTS}] "
+                f"{type(exc).__name__}: {exc} (esperando {wait_s}s)...",
+                flush=True,
+            )
+            if attempt < MAX_CONNECT_ATTEMPTS:
+                time.sleep(wait_s)
+    raise RuntimeError(f"No se pudo conectar por FTPS tras {MAX_CONNECT_ATTEMPTS} intentos: {last_err}") from last_err
 
 
 def ensure_remote_dir(ftp: ftplib.FTP_TLS, remote_dir: str) -> None:
@@ -78,31 +120,46 @@ def main() -> int:
         print(f"No hay archivos que subir en {scan_dir}.", file=sys.stderr)
         return 1
 
-    ctx = ssl.create_default_context()
-    ftp = ReusedSessionFTP_TLS(context=ctx)
-    ftp.connect(host, port, timeout=25)
-    ftp.login(user, passwd)
-    ftp.prot_p()
-    ftp.set_pasv(True)
-
+    ftp = connect_ftps(host, port, user, passwd)
     created_dirs = set()
     total_bytes = 0
-    for idx, local_path in enumerate(files, 1):
-        rel = local_path.relative_to(WEB_DIR)
-        remote_dir = remote_root if str(rel.parent) == "." else f"{remote_root}/{rel.parent.as_posix()}"
-        if remote_dir not in created_dirs:
-            ensure_remote_dir(ftp, remote_dir)
-            created_dirs.add(remote_dir)
-        else:
-            ftp.cwd(remote_dir)
-        size = local_path.stat().st_size
-        with local_path.open("rb") as fh:
-            ftp.storbinary(f"STOR {local_path.name}", fh)
-        total_bytes += size
-        print(f"  [{idx:02d}/{len(files)}] {rel.as_posix()} ({size:,} B)")
 
-    ftp.quit()
-    print(f"Despliegue FTPS completado: {len(files)} archivos ({total_bytes / 1024:.1f} KB) en {remote_root}.")
+    try:
+        for idx, local_path in enumerate(files, 1):
+            rel = local_path.relative_to(WEB_DIR)
+            remote_dir = remote_root if str(rel.parent) == "." else f"{remote_root}/{rel.parent.as_posix()}"
+            size = local_path.stat().st_size
+
+            for attempt in range(1, MAX_FILE_ATTEMPTS + 1):
+                try:
+                    if remote_dir not in created_dirs:
+                        ensure_remote_dir(ftp, remote_dir)
+                        created_dirs.add(remote_dir)
+                    else:
+                        ftp.cwd(remote_dir)
+                    with local_path.open("rb") as fh:
+                        ftp.storbinary(f"STOR {local_path.name}", fh)
+                    break
+                except Exception as exc:
+                    if attempt >= MAX_FILE_ATTEMPTS:
+                        raise
+                    wait_s = attempt * 3
+                    print(
+                        f"  [reintento archivo {rel.as_posix()} {attempt}/{MAX_FILE_ATTEMPTS}] "
+                        f"{type(exc).__name__}: {exc} (reconectando en {wait_s}s)...",
+                        flush=True,
+                    )
+                    safe_close(ftp)
+                    time.sleep(wait_s)
+                    ftp = connect_ftps(host, port, user, passwd)
+                    created_dirs.clear()
+
+            total_bytes += size
+            print(f"  [{idx:02d}/{len(files)}] {rel.as_posix()} ({size:,} B)", flush=True)
+    finally:
+        safe_close(ftp)
+
+    print(f"Despliegue FTPS completado: {len(files)} archivos ({total_bytes / 1024:.1f} KB) en {remote_root}.", flush=True)
     return 0
 
 

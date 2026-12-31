@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - "web/**"
+      - "pipeline/deploy_ftps.py"
+      - ".github/workflows/deploy-web.yml"
   workflow_dispatch:
 
 jobs:
