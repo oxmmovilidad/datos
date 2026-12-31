@@ -3305,3 +3305,31 @@ input:focus-visible {
 .vc-stat-card__value {
   white-space: nowrap;
 }
+
+
+/* Institutional support block in footer (Principado de Asturias · Agenda 2030) */
+.site-footer__support {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  padding: 20px 0 22px;
+  margin-bottom: 18px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.site-footer__support-text {
+  font-size: 0.84rem;
+  color: var(--oxm-muted);
+  line-height: 1.45;
+  max-width: 48ch;
+}
+
+.site-footer__support-logo {
+  height: 54px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
