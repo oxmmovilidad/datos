@@ -1,0 +1,233 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-31",
+  "city": "Gijón / Xixón",
+  "maintainer": "Observatorio Xixón por la Movilidad (OXM)",
+  "workflow": {
+    "github_workflow": ".github/workflows/update-data.yml",
+    "schedule_cron": "15 6 * * *",
+    "schedule_label": "Diario a las 06:15 UTC (07:15/08:15 hora local)",
+    "manual_trigger": "GitHub Actions → Update OXM Mobility Data → Run workflow (1 clic)",
+    "sync_script": "pipeline/sync_live.py",
+    "etl_script": "pipeline/build_data.py",
+    "status_file": "web/data/sync_status.json"
+  },
+  "tiers": [
+    {
+      "id": "realtime",
+      "label": "Tiempo real (en navegador)",
+      "frequency": "Cada 5–15 minutos",
+      "mode": "Consulta directa CORS desde el navegador con fallback silencioso offline",
+      "description": "Lecturas meteorológicas y de calidad del aire ciudadana actualizadas en vivo cada vez que se abre el dashboard, sin necesidad de servidor propio ni claves privadas."
+    },
+    {
+      "id": "frequent_auto",
+      "label": "Automático frecuente (GitHub Actions)",
+      "frequency": "Diario / Horario + 1 clic manual",
+      "mode": "Sincronización fail-safe en pipeline/sync_live.py + validación RGPD",
+      "description": "Fuentes vivas mantenidas por OXM y el Ayuntamiento. El equipo de OXM solo edita sus Google Sheets o el mapa de oxm.es; el flujo diario valida, anonimiza matrículas y regenera el dashboard automáticamente."
+    },
+    {
+      "id": "curated_periodic",
+      "label": "Periódico y curado (Semanal / Anual)",
+      "frequency": "Semanal · Por campaña · Anual",
+      "mode": "Snapshots Overpass, CSV/KML versionados en Git y memorias oficiales",
+      "description": "Cartografía base de OpenStreetMap, campañas de campo con radar Bushnell, estudio Caminar Gijón/Xixón 2026, Mapa Estratégico del Ruido 2022, semáforo editorial OXM y estadísticas DGT (serie consolidada 2023–2025 y cohorte 2024) / EMTUSA / GijónBici / Atlas 15 min."
+    }
+  ],
+  "realtime": [
+    {
+      "id": "sensor-community-gijon",
+      "name": "Sensor.Community — Calidad del aire ciudadana (Gijón)",
+      "provider": "Sensor.Community (red abierta de microsensores)",
+      "tier": "realtime",
+      "frequency": "Cada 5 min",
+      "method": "client_fetch",
+      "cors_open": true,
+      "endpoint": "https://data.sensor.community/airrohr/v1/filter/box=43.49,-5.74,43.56,-5.60",
+      "bbox": [43.49, -5.74, 43.56, -5.60],
+      "metrics": ["PM2.5 (µg/m³)", "PM10 (µg/m³)", "N.º sensores ciudadanos activos"],
+      "license": "DbCL 1.0 / Open Data",
+      "status": "activo",
+      "how_to_update": "Consulta en vivo directa desde el navegador al abrir el dashboard (timeout corto y fallback silencioso si offline)."
+    },
+    {
+      "id": "open-meteo-gijon",
+      "name": "Open-Meteo — Meteorología en tiempo real (Gijón)",
+      "provider": "Open-Meteo (ECMWF / AEMET)",
+      "tier": "realtime",
+      "frequency": "Tiempo real (15 min)",
+      "method": "client_fetch",
+      "cors_open": true,
+      "endpoint": "https://api.open-meteo.com/v1/forecast?latitude=43.5357&longitude=-5.6615&current=temperature_2m,wind_speed_10m,precipitation",
+      "coordinates": [43.5357, -5.6615],
+      "metrics": ["Temperatura (°C)", "Viento (km/h)", "Precipitación (mm)"],
+      "license": "CC BY 4.0",
+      "status": "activo",
+      "how_to_update": "Consulta en vivo directa desde el navegador sin API key para contextualizar lluvia, viento y movilidad activa."
+    }
+  ],
+  "frequent_auto": [
+    {
+      "id": "oxm-siniestros-sheets",
+      "name": "Google Sheets — Hemeroteca de Siniestros Viales OXM",
+      "provider": "Observatorio Xixón por la Movilidad (Google Sheets)",
+      "tier": "frequent_auto",
+      "frequency": "Diario (06:15 UTC) + 1 clic",
+      "method": "github_actions_sync",
+      "sheet_id": "1HlxAn2mQrbzdxhDZN3I7gCy6FGe_eBTovRWaRdCdo4w",
+      "endpoint": "https://docs.google.com/spreadsheets/d/1HlxAn2mQrbzdxhDZN3I7gCy6FGe_eBTovRWaRdCdo4w/export?format=csv",
+      "tabs": [
+        {
+          "year": 2023,
+          "gid": "0",
+          "raw_file": "data/raw/siniestros_tab_Gij_n_2023_0.csv",
+          "min_bytes": 10000
+        },
+        {
+          "year": 2024,
+          "gid": "961406300",
+          "raw_file": "data/raw/siniestros_tab_Gij_n_2024_961406300.csv",
+          "min_bytes": 15000
+        },
+        {
+          "year": 2025,
+          "gid": "994060818",
+          "raw_file": "data/raw/siniestros_tab_Gij_n_2025_994060818.csv",
+          "min_bytes": 10000
+        },
+        {
+          "year": 2026,
+          "gid": "631219921",
+          "raw_file": "data/raw/siniestros_tab_Gij_n_2026_631219921.csv",
+          "min_bytes": 15000
+        }
+      ],
+      "outputs": ["web/data/crashes.geojson", "web/data/dashboard_metrics.json"],
+      "license": "CC BY 4.0",
+      "status": "activo",
+      "how_to_update": "Añade filas en la hoja habitual de Google Sheets de OXM; la sincronización diaria o el botón 'Run workflow' en GitHub regenera los datos con validación automática."
+    },
+    {
+      "id": "oxm-abandonados-oum",
+      "name": "Open User Map — Vehículos Abandonados (oxm.es/abandonados/)",
+      "provider": "OXM (oxm.es + WordPress REST API)",
+      "tier": "frequent_auto",
+      "frequency": "Diario (06:15 UTC) + RGPD",
+      "method": "github_actions_sync",
+      "endpoint": "https://oxm.es/2025/05/19/abandonados/",
+      "api_endpoint": "https://oxm.es/wp-json/wp/v2/oum-location?per_page=100",
+      "raw_files": [
+        "data/raw/abandonados.html",
+        "data/raw/oum_locations.json"
+      ],
+      "outputs": ["web/data/abandoned.geojson"],
+      "rgpd_protected": true,
+      "license": "CC BY 4.0",
+      "status": "activo",
+      "how_to_update": "Al aprobar nuevos avisos ciudadanos en oxm.es/abandonados/, el pipeline los descarga, enmascara cualquier matrícula por RGPD y eleva las fotos a HTTPS."
+    },
+    {
+      "id": "gijon-air-asturaire",
+      "name": "Calidad del Aire Oficial — 6 Estaciones Fijas de Gijón / AsturAire",
+      "provider": "Ayuntamiento de Gijón (datos.gijon.es) / Red AsturAire",
+      "tier": "frequent_auto",
+      "frequency": "Horaria / Diaria vía GitHub Actions",
+      "method": "github_actions_sync",
+      "endpoint": "https://opendata.gijon.es/descargar.php?id=1&tipo=JSON",
+      "fallback_endpoint": "https://www.asturias.es/medioambiente/calidad-del-aire",
+      "raw_files": ["data/raw/air_quality_gijon.json"],
+      "outputs": ["web/data/osm_layers.geojson"],
+      "license": "Datos Abiertos Ayto. Gijón",
+      "status": "activo",
+      "how_to_update": "Descargado automáticamente por pipeline/sync_live.py en modo fail-safe; si el portal municipal no responde, se conservan las lecturas de referencia sin romper el despliegue."
+    }
+  ],
+  "curated_periodic": [
+    {
+      "id": "osm-overpass-gijon",
+      "name": "OpenStreetMap Overpass — Red Ciclista y Estaciones GijónBici",
+      "provider": "OpenStreetMap / Overpass API",
+      "tier": "curated_periodic",
+      "frequency": "Semanal",
+      "method": "overpass_snapshot",
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "raw_files": ["data/raw/osm_gijon.json"],
+      "outputs": ["web/data/osm_layers.geojson", "web/data/barrios_summary.json"],
+      "license": "ODbL 1.0",
+      "status": "activo",
+      "how_to_update": "Actualización semanal desde Overpass API para incorporar nuevos carriles bici y estaciones de bicicleta pública."
+    },
+    {
+      "id": "oxm-policies-editorial",
+      "name": "Peticiones, Semáforo PMUS y Radar de Transparencia OXM",
+      "provider": "Equipo editorial OXM (Google Sheet / YAML / Git)",
+      "tier": "curated_periodic",
+      "frequency": "Editorial (a demanda / mensual)",
+      "method": "editorial_git",
+      "endpoint": "https://oxm.es/",
+      "outputs": ["web/data/dashboard_metrics.json"],
+      "license": "CC BY 4.0",
+      "status": "activo",
+      "how_to_update": "Actualizar el registro de peticiones y metas en el repositorio o Google Sheet editorial y lanzar el workflow con 1 clic."
+    },
+    {
+      "id": "oxm-speed-bushnell",
+      "name": "Campañas de Velocidad con Pistola Radar Bushnell",
+      "provider": "OXM (KML / CSV versionado en Git)",
+      "tier": "curated_periodic",
+      "frequency": "Por campaña de campo",
+      "method": "kml_csv_git",
+      "endpoint": "https://www.google.com/maps/d/kml?mid=1sugs6qO-8gO-W0cR7g-yP9X4uQ8lZ2k&forcekml=1",
+      "raw_files": ["data/raw/velocidad_map.kml"],
+      "outputs": ["web/data/speed.geojson", "web/data/dashboard_metrics.json"],
+      "license": "CC BY-NC 2.5 ES / CC BY 4.0",
+      "status": "rescate_kml",
+      "how_to_update": "Subir el CSV/KML de cada nueva campaña de medición a data/raw/ (rescate activo desde KML ante HTTP 410 del Google Sheet original)."
+    },
+    {
+      "id": "institutional-annual-series",
+      "name": "DGT (Serie consolidada 2023–2025 y Cohorte 11 ciudades 2024), Memorias GijónBici/EMTUSA y Atlas 15 min",
+      "provider": "DGT (INE 33024 · Balance consolidado 2023–2025) · EMTUSA · Ayto. Gijón · OXM",
+      "tier": "curated_periodic",
+      "frequency": "Anual / Semestral",
+      "method": "curated_annual",
+      "endpoint": "https://www.dgt.es/menusecundario/dgt-en-cifras/",
+      "coverage": {
+        "dgt_consolidated_series": "2023–2025 (total municipio Gijón + contexto España vías urbanas y Asturias 2025)",
+        "dgt_peer_cohort": "2024 (vías urbanas, 10 ciudades espejo + Gijón; pendiente de microdatos desglosados 2025)"
+      },
+      "optional_raw_files": ["data/raw/dgt_2025_cohort.json"],
+      "outputs": ["web/data/dashboard_metrics.json", "web/data/barrios_summary.json"],
+      "license": "Datos Públicos / CC BY 4.0 (OXM)",
+      "status": "curado",
+      "how_to_update": "Serie consolidada municipal DGT actualizada hasta 2025 (549 → 588 → 676). Para actualizar la cohorte de 10 ciudades espejo sin tocar código, añade `data/raw/dgt_2025_cohort.json` y ejecuta `pipeline/build_data.py`."
+    },
+    {
+      "id": "oxm-caminar-2026",
+      "name": "Informe OXM «Caminar Gijón/Xixón — Los 5 ejes peatonales» (2026)",
+      "provider": "OXM (apoyo D.G. Agenda 2030 del Principado de Asturias)",
+      "tier": "curated_periodic",
+      "frequency": "Estudio monográfico (Ene–Dic 2026)",
+      "method": "curated_study",
+      "endpoint": "https://oxm.es/",
+      "outputs": ["web/data/dashboard_metrics.json"],
+      "license": "CC BY 4.0",
+      "status": "curado",
+      "how_to_update": "Encuesta ciudadana voluntaria (n=212) e inventario de 101 piezas de Instagram (74 propias, 27 colaborativas) integrados en pipeline/build_data.py."
+    },
+    {
+      "id": "gijon-mapa-ruido-2022",
+      "name": "Mapa Estratégico del Ruido de Gijón (2022)",
+      "provider": "Ayuntamiento de Gijón / SICA-MITECO",
+      "tier": "curated_periodic",
+      "frequency": "Quinquenal (Directiva 2002/49/CE)",
+      "method": "official_pdf_sica",
+      "endpoint": "https://www.gijon.es/es/publicaciones/mapa-del-ruido-2022",
+      "outputs": ["web/data/dashboard_metrics.json", "web/data/osm_layers.geojson"],
+      "license": "Datos Públicos / SICA-MITECO",
+      "status": "curado",
+      "how_to_update": "Memoria oficial del Ayuntamiento de Gijón y capas SICA Shapefile; actualización prevista en el siguiente ciclo quinquenal."
+    }
+  ]
+}

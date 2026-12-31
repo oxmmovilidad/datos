@@ -1,0 +1,2688 @@
+{
+  "meta": {
+    "generated_at": "2026-12-31",
+    "sources_count": 13,
+    "license": "CC BY 4.0 (OXM) · ODbL 1.0 (OSM) · SICA-MITECO / Ayto. Gijón · CC BY-NC 2.5 ES (mapas 2023–24)"
+  },
+  "pulse_kpis": [
+    {
+      "id": "siniestros-dgt-2025",
+      "label": "Siniestros con víctimas (DGT 2025)",
+      "value": "676",
+      "unit": "municipio Gijón",
+      "delta": "+15,0 % vs 2024 · +23,1 % vs 2023",
+      "status": "red",
+      "transparency": "oficial_abierto",
+      "target": "Visión Cero / −50 % graves (PMUS 2032)",
+      "short_note": "DGT 2025 consolidado · 111 noticias prensa en 2026",
+      "note": "Balance consolidado DGT en el municipio de Gijón: 549 (2023) → 588 (2024) → 676 (2025). En 2026 aún sin DGT consolidado: 111 noticias en prensa (+44,2 % vs 2025; 344 registros OXM 2023–2026).",
+      "link_tab": "vision-cero"
+    },
+    {
+      "id": "peatones-dgt",
+      "label": "Peatones heridos leves (DGT 2024)",
+      "value": "133",
+      "unit": "casos · 1.ª cohorte",
+      "delta": "+62,2 % sobre mediana (82)",
+      "status": "red",
+      "transparency": "oficial_pdf",
+      "target": "Por debajo de mediana nacional (≤82)",
+      "short_note": "1.ª de 11 ciudades (DGT 2024 · microdatos 2025 pend.)",
+      "note": "Gijón es 1.ª en peatones y 3.ª en motos (150; +57,9 %) en la cohorte DGT 2024 (vías urbanas, 11 ciudades de 200k–300k hab.; pendiente de microdatos desglosados 2025).",
+      "link_tab": "vision-cero"
+    },
+    {
+      "id": "velocidad-radar",
+      "label": "Velocidad en calle (Radar OXM)",
+      "value": "0 / 12",
+      "unit": "puntos en verde",
+      "delta": "4 críticos (Muro 3/3 rojo)",
+      "status": "red",
+      "transparency": "ciudadano_oxm",
+      "target": "100 % cumplimiento en zonas 20/30",
+      "short_note": "600 vehículos medidos; sin datos municipales abiertos",
+      "note": "600 vehículos medidos con pistola Bushnell; el Ayuntamiento no publica aforos ni velocidades reales.",
+      "link_tab": "mapa"
+    },
+    {
+      "id": "caminar-aceras",
+      "label": "Aceras y espacios (Caminar 2026)",
+      "value": "2,61 / 5",
+      "unit": "peor nota peatonal",
+      "delta": "44,8 % suspende · mínimo 1,80 m",
+      "status": "red",
+      "transparency": "ciudadano_oxm",
+      "target": "Aceras libres ≥1,80 m (Orden TMA/851/2021)",
+      "short_note": "44,8 % suspende aceras · encuesta OXM (n=212)",
+      "note": "Informe Caminar Gijón/Xixón 2026 (n=212; 101 piezas IG). El 44,8 % pide aceras más anchas y libres.",
+      "link_tab": "analisis"
+    },
+    {
+      "id": "ruido-viario",
+      "label": "Ruido viario >55 dB (2022)",
+      "value": "62,6 %",
+      "unit": "170.585 personas",
+      "delta": "41,5 % >50 dB noche · OMS 53/45",
+      "status": "red",
+      "transparency": "oficial_pdf",
+      "target": "Umbrales OMS: ≤53 dB día / ≤45 dB noche",
+      "short_note": "~90 % de vías urbanas superan límites acústicos",
+      "note": "Mapa Estratégico del Ruido 2022 (Ayto. Gijón / SICA): 6 de los 9 ejes críticos coinciden con Visión Cero.",
+      "link_tab": "analisis"
+    },
+    {
+      "id": "bici-gijonbici",
+      "label": "Red ciclista y GijónBici",
+      "value": "35 km",
+      "unit": "302.651 viajes/año",
+      "delta": "Solo 9 bicis/10k hab. · 636 m/año",
+      "status": "amber",
+      "transparency": "ciudadano_oxm",
+      "target": "Red mallada + ampliación ≥+100 bicis",
+      "short_note": "68 % suspende la red; flota pública saturada",
+      "note": "35 km segregados (Valladolid 152 km) y 302.651 viajes GijónBici en 2024 con solo 9 bicis/10k hab.",
+      "link_tab": "analisis"
+    },
+    {
+      "id": "atlas-15min",
+      "label": "Ciudad de los 15 minutos (Atlas)",
+      "value": "5 – 14",
+      "unit": "temas / 15 por barrio",
+      "delta": "Natahoyo/Calzada 14 vs Nuevo Roces 5",
+      "status": "amber",
+      "transparency": "ciudadano_oxm",
+      "target": "Equidad territorial en 24 barrios urbanos",
+      "short_note": "Alta proximidad diaria; brecha fuerte en periferia",
+      "note": "94–100 % en proximidad diaria, pero desplome en hospital (16,4 %), tren (37,1 %) y CMI (49,5 %).",
+      "link_tab": "barrios"
+    },
+    {
+      "id": "zbe-abandonados",
+      "label": "ZBE La Calzada y abandonados",
+      "value": "Inactiva",
+      "unit": "217 abandonados",
+      "delta": "Bus ×2 (0,75 €) · 97,2 % sin ORA",
+      "status": "red",
+      "transparency": "sin_dato",
+      "target": "ZBE operativa (Ley 7/2021) + gestión ORA",
+      "short_note": "ZBE sin ordenanza; 97,2 % abandonados fuera ORA",
+      "note": "No activar la ZBE duplicó la tarifa del bus (jul 2025) y 217 vehículos abandonados ocupan calle gratis.",
+      "link_tab": "politicas"
+    }
+  ],
+  "myths_vs_evidence": [
+    {
+      "myth": "«Falta aparcamiento en Gijón»",
+      "reality": "Sobran plazas: falta gestión, rotación y control",
+      "stat": "1,17 plazas/coche",
+      "detail": "142.000 plazas para 120.808 turismos/furgonetas (74,2 % privadas). El PMUS solo tocaba el 1 % del total, mientras 217 vehículos abandonados capturan calle gratis fuera de ORA.",
+      "action_tab": "mapa"
+    },
+    {
+      "myth": "«Los siniestros son mala suerte puntual»",
+      "reality": "Gijón encadena subidas DGT (+23,1 % desde 2023) y lidera la vulnerabilidad peatonal",
+      "stat": "676 DGT 2025 · 1.ª peatones",
+      "detail": "676 siniestros con víctimas en el municipio (DGT 2025, +15,0 % vs 2024), 133 peatones heridos leves y 150 motos en cohorte DGT 2024. En las 12 mediciones radar de OXM no hubo ni un solo punto en verde.",
+      "action_tab": "vision-cero"
+    },
+    {
+      "myth": "«En Gijón no hay demanda para la bici»",
+      "reality": "La demanda desborda una flota y una red raquíticas",
+      "stat": "302.651 viajes/año",
+      "detail": "El 76 % de los desplazamientos urbanos son <5 km y GijónBici alcanzó 49.500 usos en julio 2025 con solo 9 bicis/10k hab. y 35 km de carril bici segregado.",
+      "action_tab": "analisis"
+    },
+    {
+      "myth": "«Gijón ya es cómoda a pie en todos los barrios»",
+      "reality": "Proximidad diaria alta, pero fuerte brecha centro–periferia",
+      "stat": "14/15 vs 5/15",
+      "detail": "El Atlas 15 min (18.273 parcelas) muestra 94–100 % en servicios diarios, pero Nuevo Roces (5/15) y Cimavilla (7/15) quedan descolgados y solo el 16,4 % tiene hospital a pie.",
+      "action_tab": "barrios"
+    },
+    {
+      "myth": "«No hay presupuesto para movilidad sostenible»",
+      "reality": "Falta coherencia y activación efectiva de fondos ya recibidos",
+      "stat": "4,5 M€ parking · −2,5 M€ EU",
+      "detail": "4,5 M€ en el parking de Av. Portugal (desviando la L18), −2,5 M€ perdidos al descartar El Humedal y ZBE pagada con fondos PRTR sin activar.",
+      "action_tab": "politicas"
+    }
+  ],
+  "dgt_consolidated_series": {
+    "series": [
+      {
+        "year": 2023,
+        "dgt_victims_crashes": 549,
+        "dgt_urban_crashes": null,
+        "press_news": 75,
+        "oxm_sheet_crashes": 69,
+        "press_coverage_pct": 13.7,
+        "yoy_dgt_pct": null,
+        "yoy_press_pct": null,
+        "consolidated": true
+      },
+      {
+        "year": 2024,
+        "dgt_victims_crashes": 588,
+        "dgt_urban_crashes": 517,
+        "press_news": 95,
+        "oxm_sheet_crashes": 89,
+        "press_coverage_pct": 16.2,
+        "yoy_dgt_pct": 7.1,
+        "yoy_press_pct": 26.7,
+        "consolidated": true
+      },
+      {
+        "year": 2025,
+        "dgt_victims_crashes": 676,
+        "dgt_urban_crashes": null,
+        "press_news": 77,
+        "oxm_sheet_crashes": 74,
+        "press_coverage_pct": 11.4,
+        "yoy_dgt_pct": 15.0,
+        "yoy_press_pct": -18.9,
+        "consolidated": true
+      },
+      {
+        "year": 2026,
+        "dgt_victims_crashes": null,
+        "dgt_urban_crashes": null,
+        "press_news": 111,
+        "oxm_sheet_crashes": 112,
+        "press_coverage_pct": null,
+        "yoy_dgt_pct": null,
+        "yoy_press_pct": 44.2,
+        "consolidated": false
+      }
+    ],
+    "summary": {
+      "latest_dgt_year": 2025,
+      "latest_dgt_crashes": 676,
+      "delta_24_25_pct": 15.0,
+      "delta_23_25_pct": 23.1,
+      "press_2026": 111,
+      "delta_press_25_26_pct": 44.2,
+      "note": "Serie consolidada DGT (total término municipal de Gijón, vías urbanas e interurbanas). En 2026 aún sin datos consolidados DGT (111 noticias en prensa, +44,2 % sobre 2025)."
+    }
+  },
+  "dgt_2025_context": {
+    "year": 2025,
+    "source": "Balance oficial consolidado DGT 2025",
+    "spain_urban": {
+      "victims_crashes": 67616,
+      "fatalities": 496,
+      "vru_fatalities_pct": 81,
+      "hospitalized": 5034,
+      "note": "En vías urbanas de España en 2025 se registraron 67.616 siniestros con víctimas, 496 fallecidos (81 % usuarios vulnerables) y 5.034 heridos hospitalizados."
+    },
+    "asturias": {
+      "total_fatalities": 41,
+      "urban_fatalities": 10,
+      "urban_pedestrian_fatalities": 9,
+      "urban_pedestrian_share_pct": 90.0,
+      "note": "En Asturias en 2025 fallecieron 41 personas en total, 10 en vías urbanas (9 de ellas peatones, el 90 %)."
+    },
+    "gijon": {
+      "victims_crashes_2023": 549,
+      "victims_crashes_2024": 588,
+      "victims_crashes_2025": 676,
+      "delta_24_25_pct": 15.0,
+      "delta_23_25_pct": 23.1,
+      "scope": "Total término municipal de Gijón (vías urbanas e interurbanas)",
+      "cohort_note": "Cohorte comparada de 10 ciudades espejo + Gijón basada en microdatos DGT 2024 (vías urbanas); se actualizará automáticamente al cargar `data/raw/dgt_2025_cohort.json`."
+    }
+  },
+  "vision_cero": {
+    "concept": {
+      "title": "Visión Cero y Sistema Seguro",
+      "tagline": "Ninguna muerte ni lesión grave en la calle es aceptable ni inevitable.",
+      "origin": "Parlamento de Suecia (1997) · Estrategia de Seguridad Vial DGT 2030 · PMUS Gijón 2023–2032",
+      "definition": "Visión Cero es un principio ético y técnico de seguridad vial nacido en Suecia en 1997 y asumido formalmente por la Estrategia DGT 2030 y el PMUS de Gijón 2023–2032 (objetivo: 0 fallecidos y −50 % heridos graves). Parte de la realidad de que las personas cometemos errores: la responsabilidad del Sistema Seguro es diseñar calles, límites de velocidad, vehículos y controles que absorban esos fallos humanos para que ningún error cueste una vida.",
+      "why_siniestro_title": "¿Por qué decimos «siniestro vial» y no «accidente»?",
+      "why_siniestro": "Llamarlo «accidente» sugiere azar o mala suerte inevitable y borra las causas estructurales. Hablar de «siniestro vial» reconoce que casi todas las muertes y lesiones graves son prevenibles: dependen del diseño del viario, la velocidad real de circulación, la visibilidad en los cruces y la prioridad que la ciudad otorga a quien camina o pedalea.",
+      "pillars": [
+        {
+          "id": "vias-seguras",
+          "title": "1. Vías y entornos que perdonan",
+          "desc": "Diseño urbano autoexplicativo —calles 20/30, estrechamientos, pasos elevados, esquinas despejadas (daylighting) e infraestructura ciclista segregada— que evita conflictos graves."
+        },
+        {
+          "id": "velocidades-seguras",
+          "title": "2. Velocidades seguras",
+          "desc": "Adecuar la velocidad física a la tolerancia biomecánica humana (20–30 km/h en zonas de convivencia con peatones y bicis) con verificación y control efectivos."
+        },
+        {
+          "id": "usuarios-seguros",
+          "title": "3. Usuarios seguros y protección VRU",
+          "desc": "Poner en el centro a los usuarios vulnerables (peatones, infancia, mayores, ciclistas, motoristas y VMP) con entornos escolares protegidos y educación vial continua."
+        },
+        {
+          "id": "vehiculos-seguros",
+          "title": "4. Vehículos seguros",
+          "desc": "Fomentar sistemas activos de seguridad (asistente inteligente de velocidad ISA, frenado autónomo, detección de ángulos muertos) y control efectivo de ITV y masa vehicular."
+        },
+        {
+          "id": "post-siniestro-datos",
+          "title": "5. Atención post-siniestro y transparencia",
+          "desc": "Respuesta sanitaria rápida, auditoría independiente de puntos negros y publicación abierta y geolocalizada de microdatos de siniestros, aforos y velocidades."
+        }
+      ]
+    },
+    "scorecard": [
+      {
+        "id": "vc-siniestros-dgt-2025",
+        "label": "Siniestros con víctimas (DGT 2025)",
+        "value": "676",
+        "unit": "municipio Gijón",
+        "delta": "+15,0 % vs 2024 · +23,1 % vs 2023",
+        "target": "Reducción sostenida / −50 % graves (PMUS 2032)",
+        "status": "red",
+        "note": "549 (2023) → 588 (2024) → 676 (2025). En 2026: 111 noticias en prensa aún sin DGT."
+      },
+      {
+        "id": "vc-fallecidos-oxm",
+        "label": "Fallecidos humanos (2023–2026)",
+        "value": "16",
+        "unit": "en 15 siniestros",
+        "delta": "Meta Visión Cero: 0 · DGT 2024: 6 (2.ª cohorte)",
+        "target": "0 fallecidos (PMUS 2032)",
+        "status": "red",
+        "note": "Hemeroteca OXM (2023: 3 · 2024: 4 · 2025: 5 · 2026: 4, incl. 2 peatones en Av. Constitución el 20/02/2026). Balance oficial DGT 2024 vías urbanas: 6 fallecidos (2.ª de 11 ciudades; doble que la mediana de 3)."
+      },
+      {
+        "id": "vc-peatones-dgt",
+        "label": "Peatones heridos leves (DGT 2024)",
+        "value": "133",
+        "unit": "1.ª de 11 ciudades",
+        "delta": "+62,2 % sobre la mediana (82)",
+        "target": "Por debajo de mediana nacional (≤82)",
+        "status": "red",
+        "note": "Gijón encabeza la vulnerabilidad peatonal de toda su cohorte poblacional en 2024 (microdatos 2025 pendientes)."
+      },
+      {
+        "id": "vc-motoristas-dgt",
+        "label": "Motoristas heridos leves (DGT 2024)",
+        "value": "150",
+        "unit": "3.ª de 11 ciudades",
+        "delta": "+57,9 % sobre la mediana (95)",
+        "target": "Por debajo de mediana nacional (≤95)",
+        "status": "red",
+        "note": "Los motoristas representan además el 37,5 % de los fallecidos humanos en Gijón (6 de 16)."
+      },
+      {
+        "id": "vc-vru-oxm",
+        "label": "Siniestros con vulnerables (VRU)",
+        "value": "52,0 %",
+        "unit": "179 de 344 en OXM",
+        "delta": "Peatón, moto, bici o VMP implicados",
+        "target": "Prioridad física a usuarios vulnerables",
+        "status": "red",
+        "note": "Más de la mitad de los siniestros documentados en la hemeroteca OXM 2023–2026 afectan a vulnerables."
+      },
+      {
+        "id": "vc-radar-bushnell",
+        "label": "Radar Bushnell OXM en verde",
+        "value": "0 / 12",
+        "unit": "puntos conformes",
+        "delta": "3/3 en rojo en Muro de San Lorenzo",
+        "target": "100 % cumplimiento en calles 20/30",
+        "status": "red",
+        "note": "600 vehículos medidos en 12 puntos; 4 en severidad crítica/extrema (pico de 110 km/h en Av. Constitución)."
+      }
+    ],
+    "dgt_series": [
+      {
+        "year": 2023,
+        "dgt_victims_crashes": 549,
+        "dgt_urban_crashes": null,
+        "press_news": 75,
+        "oxm_sheet_crashes": 69,
+        "press_coverage_pct": 13.7,
+        "yoy_dgt_pct": null,
+        "yoy_press_pct": null,
+        "consolidated": true
+      },
+      {
+        "year": 2024,
+        "dgt_victims_crashes": 588,
+        "dgt_urban_crashes": 517,
+        "press_news": 95,
+        "oxm_sheet_crashes": 89,
+        "press_coverage_pct": 16.2,
+        "yoy_dgt_pct": 7.1,
+        "yoy_press_pct": 26.7,
+        "consolidated": true
+      },
+      {
+        "year": 2025,
+        "dgt_victims_crashes": 676,
+        "dgt_urban_crashes": null,
+        "press_news": 77,
+        "oxm_sheet_crashes": 74,
+        "press_coverage_pct": 11.4,
+        "yoy_dgt_pct": 15.0,
+        "yoy_press_pct": -18.9,
+        "consolidated": true
+      },
+      {
+        "year": 2026,
+        "dgt_victims_crashes": null,
+        "dgt_urban_crashes": null,
+        "press_news": 111,
+        "oxm_sheet_crashes": 112,
+        "press_coverage_pct": null,
+        "yoy_dgt_pct": null,
+        "yoy_press_pct": 44.2,
+        "consolidated": false
+      }
+    ],
+    "dgt_series_summary": {
+      "latest_dgt_year": 2025,
+      "latest_dgt_crashes": 676,
+      "delta_24_25_pct": 15.0,
+      "delta_23_25_pct": 23.1,
+      "press_2026": 111,
+      "delta_press_25_26_pct": 44.2,
+      "note": "Serie consolidada DGT (total término municipal de Gijón, vías urbanas e interurbanas). En 2026 aún sin datos consolidados DGT (111 noticias en prensa, +44,2 % sobre 2025)."
+    },
+    "dgt_2025_context": {
+      "year": 2025,
+      "source": "Balance oficial consolidado DGT 2025",
+      "spain_urban": {
+        "victims_crashes": 67616,
+        "fatalities": 496,
+        "vru_fatalities_pct": 81,
+        "hospitalized": 5034,
+        "note": "En vías urbanas de España en 2025 se registraron 67.616 siniestros con víctimas, 496 fallecidos (81 % usuarios vulnerables) y 5.034 heridos hospitalizados."
+      },
+      "asturias": {
+        "total_fatalities": 41,
+        "urban_fatalities": 10,
+        "urban_pedestrian_fatalities": 9,
+        "urban_pedestrian_share_pct": 90.0,
+        "note": "En Asturias en 2025 fallecieron 41 personas en total, 10 en vías urbanas (9 de ellas peatones, el 90 %)."
+      },
+      "gijon": {
+        "victims_crashes_2023": 549,
+        "victims_crashes_2024": 588,
+        "victims_crashes_2025": 676,
+        "delta_24_25_pct": 15.0,
+        "delta_23_25_pct": 23.1,
+        "scope": "Total término municipal de Gijón (vías urbanas e interurbanas)",
+        "cohort_note": "Cohorte comparada de 10 ciudades espejo + Gijón basada en microdatos DGT 2024 (vías urbanas); se actualizará automáticamente al cargar `data/raw/dgt_2025_cohort.json`."
+      }
+    },
+    "fatalities_by_year": [
+      {
+        "year": 2023,
+        "count": 3,
+        "events": 3
+      },
+      {
+        "year": 2024,
+        "count": 4,
+        "events": 4
+      },
+      {
+        "year": 2025,
+        "count": 5,
+        "events": 5
+      },
+      {
+        "year": 2026,
+        "count": 4,
+        "events": 3
+      }
+    ],
+    "fatalities_by_profile": [
+      {
+        "profile": "Motoristas",
+        "count": 6,
+        "pct": 37.5
+      },
+      {
+        "profile": "Peatones",
+        "count": 5,
+        "pct": 31.3
+      },
+      {
+        "profile": "Conductores / ocupantes",
+        "count": 5,
+        "pct": 31.3
+      }
+    ],
+    "fatal_events": [
+      {
+        "id": "oxm-2026-024",
+        "date": "2026-10-03",
+        "year": 2026,
+        "headline": "Fallece un motorista en Gijón tras perder el control de su vehículo a consecuencia de la lluvia",
+        "barrio_name": "El Llano",
+        "corridor": "Otros viales urbanos",
+        "actors": [
+          "moto"
+        ],
+        "victims": 1,
+        "fatalities": 1,
+        "profile": "Motoristas",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/el-llano/2026/10/04/fallece-motorista-gijon-perder-control-134974095.html"
+      },
+      {
+        "id": "oxm-2026-043",
+        "date": "2026-07-27",
+        "year": 2026,
+        "headline": "Muere un conductor que circulaba en sentido contrario al chocar frontalmente con otro coche en Gijón",
+        "barrio_name": "Porceyo / Cenero",
+        "corridor": "Otros viales urbanos",
+        "actors": [
+          "coche"
+        ],
+        "victims": 2,
+        "fatalities": 1,
+        "profile": "Conductores / ocupantes",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/muere-conductor-circulaba-sentido-contrario-chocar-frontalmente-coche-20260727163832-nt.html"
+      },
+      {
+        "id": "oxm-2026-094",
+        "date": "2026-02-20",
+        "year": 2026,
+        "headline": "Dos fallecidos tras un grave accidente con una grúa municipal en la avenida Constitución de Gijón",
+        "barrio_name": "Nuevo Gijón-La Peral",
+        "corridor": "Av. de la Constitución / Foro / Pumarín",
+        "actors": [
+          "peaton",
+          "otros"
+        ],
+        "victims": 2,
+        "fatalities": 2,
+        "profile": "Peatones",
+        "outlet": "Gijón Radio TV",
+        "url": "https://www.gijonradiotv.com/dos-fallecidos-tras-un-grave-accidente-con-una-grua-municipal-en-la-avenida-constitucion-de-gijon/"
+      },
+      {
+        "id": "oxm-2025-003",
+        "date": "2025-12-04",
+        "year": 2025,
+        "headline": "Nuevo drama en las carreteras asturianas: fallece un motorista al salirse de la A-8 a la altura de Viesques",
+        "barrio_name": "Contrueces",
+        "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
+        "actors": [
+          "moto"
+        ],
+        "victims": 1,
+        "fatalities": 1,
+        "profile": "Motoristas",
+        "outlet": "miGijón",
+        "url": "https://migijon.com/nuevo-drama-en-las-carreteras-asturianas-fallece-un-motorista-al-salirse-de-la-a-8-a-la-altura-de-viesques/"
+      },
+      {
+        "id": "oxm-2025-021",
+        "date": "2025-09-12",
+        "year": 2025,
+        "headline": "Trágico atropello mortal en Gijón: un conductor drogado se da a la fuga tras arrollar a un peatón",
+        "barrio_name": "Perchera-La Braña",
+        "corridor": "Otros viales urbanos",
+        "actors": [
+          "coche",
+          "peaton"
+        ],
+        "victims": 1,
+        "fatalities": 1,
+        "profile": "Peatones",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2025/09/12/conductor-da-fuga-atropellar-mortalmente-121495597.html"
+      },
+      {
+        "id": "oxm-2025-026",
+        "date": "2025-09-07",
+        "year": 2025,
+        "headline": "Fallece un motorista de 71 años en la autovía minera a la altura de Granda",
+        "barrio_name": "Granda",
+        "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
+        "actors": [
+          "moto"
+        ],
+        "victims": 1,
+        "fatalities": 1,
+        "profile": "Motoristas",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/fallece-motorista-accidente-gijon-autovia-minera-20250907141313-nt.html"
+      },
+      {
+        "id": "oxm-2025-042",
+        "date": "2025-05-04",
+        "year": 2025,
+        "headline": "Muere un joven de 18 años en un choque frontal en las fiestas de Cenero (Gijón) que deja cuatro heridos más",
+        "barrio_name": "Porceyo / Cenero",
+        "corridor": "Otros viales urbanos",
+        "actors": [
+          "coche"
+        ],
+        "victims": 4,
+        "fatalities": 1,
+        "profile": "Conductores / ocupantes",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2025/05/04/fallece-joven-18-anos-cenero-117011531.html"
+      },
+      {
+        "id": "oxm-2025-065",
+        "date": "2025-02-04",
+        "year": 2025,
+        "headline": "Fallece un vecino de La Calzada tras ser arrollado por una camioneta pick-up que conducía un joven que dio positivo en drogas",
+        "barrio_name": "La Calzada",
+        "corridor": "Av. Príncipe de Asturias / Cuatro Caminos",
+        "actors": [
+          "coche",
+          "peaton",
+          "camion"
+        ],
+        "victims": 1,
+        "fatalities": 1,
+        "profile": "Peatones",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/gijon-oeste/2025/02/04/fallece-vecino-calzada-arrollado-furgon-113998633.html"
+      },
+      {
+        "id": "oxm-2024-017",
+        "date": "2024-10-24",
+        "year": 2024,
+        "headline": "Trágico accidente en la autovía Minera: la víctima quedó atrapada entre su coche y el quitamiedos",
+        "barrio_name": "Porceyo / Cenero",
+        "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
+        "actors": [
+          "coche",
+          "camion"
+        ],
+        "victims": 1,
+        "fatalities": 1,
+        "profile": "Conductores / ocupantes",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/fallece-gijones-atropellado-autovia-minera-furgoneta-averia-20241024192730-nt.html"
+      },
+      {
+        "id": "oxm-2024-032",
+        "date": "2024-08-17",
+        "year": 2024,
+        "headline": "Fatídico atropello en Gijón: «La rueda le pasó por encima y el conductor no se percató»",
+        "barrio_name": "El Llano",
+        "corridor": "Av. del Llano",
+        "actors": [
+          "peaton",
+          "camion"
+        ],
+        "victims": 1,
+        "fatalities": 1,
+        "profile": "Peatones",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/atropello-mortal-gijon-camion-basura-rueda-paso-encima-conductor-20240816113405-nt.html"
+      },
+      {
+        "id": "oxm-2024-035",
+        "date": "2024-08-13",
+        "year": 2024,
+        "headline": "Fallece un hostelero de 52 años al caer con su cuadriciclo por el puente de Sierra del Sueve",
+        "barrio_name": "Perchera-La Braña",
+        "corridor": "Otros viales urbanos",
+        "actors": [
+          "coche"
+        ],
+        "victims": 1,
+        "fatalities": 1,
+        "profile": "Conductores / ocupantes",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/fallece-hombre-gijon-sierra-sueve-poligono-puente-20240813130130-nt.html"
+      },
+      {
+        "id": "oxm-2024-069",
+        "date": "2024-03-08",
+        "year": 2024,
+        "headline": "Fallece un conductor de 81 años tras sufrir una indisposición y un accidente en Tremañes",
+        "barrio_name": "Nuevo Gijón-La Peral",
+        "corridor": "Otros viales urbanos",
+        "actors": [
+          "coche"
+        ],
+        "victims": 1,
+        "fatalities": 1,
+        "profile": "Conductores / ocupantes",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/suceso-gijon-fallece-conductor-accidente-tremanes-20240307113946-nt_amp.html"
+      },
+      {
+        "id": "oxm-2023-016",
+        "date": "2023-11-18",
+        "year": 2023,
+        "headline": "Fallece una mujer de 53 años en un accidente entre una moto y un coche en Llantones, en Gijón",
+        "barrio_name": "Porceyo / Cenero",
+        "corridor": "Otros viales urbanos",
+        "actors": [
+          "coche",
+          "moto"
+        ],
+        "victims": 1,
+        "fatalities": 1,
+        "profile": "Motoristas",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/fallece-mujer-anos-accidente-moto-coche-llantones-gijon-20231118194001-nt.html"
+      },
+      {
+        "id": "oxm-2023-063",
+        "date": "2023-02-07",
+        "year": 2023,
+        "headline": "Fallece en un accidente de moto en La Providencia Javier Álvarez, conocido camarero de Gijón de 43 años",
+        "barrio_name": "Somió",
+        "corridor": "Otros viales urbanos",
+        "actors": [
+          "moto"
+        ],
+        "victims": 1,
+        "fatalities": 1,
+        "profile": "Motoristas",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/fallece-accidente-moto-javier-alvarez-camarero-gijon-providencia-20230207005741-nt.html"
+      },
+      {
+        "id": "oxm-2023-064",
+        "date": "2023-01-11",
+        "year": 2023,
+        "headline": "Fallece un motorista de 56 años a la entrada de Gijón por la AS-II",
+        "barrio_name": "Roces",
+        "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
+        "actors": [
+          "moto"
+        ],
+        "victims": 1,
+        "fatalities": 1,
+        "profile": "Motoristas",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/asturias/fallece-motorista-accidente-gijon-a-62-20230111083703-nt.html"
+      }
+    ],
+    "speed_survival_curve": [
+      {
+        "speed_kmh": 20,
+        "survival_pct": 98,
+        "note": "Zona 20 / calle residencial"
+      },
+      {
+        "speed_kmh": 30,
+        "survival_pct": 90,
+        "note": "Límite urbano seguro (calle 30)"
+      },
+      {
+        "speed_kmh": 40,
+        "survival_pct": 75,
+        "note": "Riesgo severo en atropello"
+      },
+      {
+        "speed_kmh": 50,
+        "survival_pct": 45,
+        "note": "Límite clásico: más de la mitad no sobrevive"
+      },
+      {
+        "speed_kmh": 60,
+        "survival_pct": 15,
+        "note": "Mortalidad crítica"
+      },
+      {
+        "speed_kmh": 70,
+        "survival_pct": 5,
+        "note": "Supervivencia casi nula"
+      }
+    ],
+    "speed_campaigns": {
+      "total_points": 12,
+      "green_points": 0,
+      "critical_points": 4,
+      "total_sample_vehicles": 600,
+      "constitucion_peak_kmh": 110,
+      "campaigns": [
+        {
+          "campaign": "Viesques",
+          "code": "VIESQUES",
+          "date": "2024-01-12",
+          "points_count": 5,
+          "sample_total": 250,
+          "avg_flow_vph": 153.4,
+          "green_count": 0,
+          "yellow_count": 3,
+          "orange_count": 2,
+          "magenta_count": 0,
+          "red_count": 0,
+          "worst_severity": "orange",
+          "summary": "0/5 puntos en verde; 2 puntos en severidad alta (>+10 km/h sobre límite) y 3 moderado-alto en calles residenciales y escolares."
+        },
+        {
+          "campaign": "Av. de la Constitución",
+          "code": "AV Constitución",
+          "date": "2024-03-01",
+          "points_count": 4,
+          "sample_total": 200,
+          "avg_flow_vph": 221.4,
+          "green_count": 0,
+          "yellow_count": 0,
+          "orange_count": 3,
+          "magenta_count": 1,
+          "red_count": 0,
+          "worst_severity": "magenta",
+          "summary": "0/4 puntos en verde; 1 punto extremo (pico de 110 km/h citado por OXM) y el mayor flujo de tráfico medido (hasta 300 veh/h)."
+        },
+        {
+          "campaign": "Muro de San Lorenzo",
+          "code": "MURO DE SAN LORENZO",
+          "date": "2024-05-10",
+          "points_count": 3,
+          "sample_total": 150,
+          "avg_flow_vph": 155.6,
+          "green_count": 0,
+          "yellow_count": 0,
+          "orange_count": 0,
+          "magenta_count": 0,
+          "red_count": 3,
+          "worst_severity": "red",
+          "summary": "3/3 puntos en rojo crítico (≥2× límite en zona pacificada junto a playa y paseo peatonal)."
+        }
+      ],
+      "points": [
+        {
+          "id": "vel-01",
+          "campaign": "Viesques",
+          "date": "2024-01-12",
+          "duration_min": 15,
+          "sample_size": 50,
+          "implied_flow_vph": 200.0,
+          "severity": "yellow",
+          "severity_label": "Moderado-alto (sin leyenda verde)",
+          "color": "#CA8A04",
+          "barrio_name": "Viesques",
+          "streetview_url": "https://www.google.es/maps/@43.5283812,-5.6484891,3a,75y,326.58h,85.07t/data=!3m6!1e1!3m4!1s0SNM0ty3ds45lfdNA6e_Qw!2e0!7i16384!8i8192?entry=ttu"
+        },
+        {
+          "id": "vel-02",
+          "campaign": "Viesques",
+          "date": "2024-01-12",
+          "duration_min": 23,
+          "sample_size": 50,
+          "implied_flow_vph": 130.4,
+          "severity": "yellow",
+          "severity_label": "Moderado-alto (sin leyenda verde)",
+          "color": "#CA8A04",
+          "barrio_name": "Ceares",
+          "streetview_url": "https://www.google.es/maps/@43.527936,-5.6512492,3a,75y,130.25h,78.68t/data=!3m6!1e1!3m4!1sxnic1QXp5_aonUDgGxqz8g!2e0!7i16384!8i8192?entry=ttu"
+        },
+        {
+          "id": "vel-03",
+          "campaign": "Viesques",
+          "date": "2024-01-12",
+          "duration_min": 15,
+          "sample_size": 50,
+          "implied_flow_vph": 200.0,
+          "severity": "yellow",
+          "severity_label": "Moderado-alto (sin leyenda verde)",
+          "color": "#CA8A04",
+          "barrio_name": "Viesques",
+          "streetview_url": "https://www.google.es/maps/@43.5297554,-5.6422608,3a,75y,338.91h,88.99t/data=!3m6!1e1!3m4!1spxQQsNQeWEtw-CxgO6a7jQ!2e0!7i16384!8i8192?entry=ttu"
+        },
+        {
+          "id": "vel-04",
+          "campaign": "Viesques",
+          "date": "2024-01-12",
+          "duration_min": 21,
+          "sample_size": 50,
+          "implied_flow_vph": 142.9,
+          "severity": "orange",
+          "severity_label": "Alto (>+10 km/h sobre límite)",
+          "color": "#D97706",
+          "barrio_name": "Viesques",
+          "streetview_url": "https://www.google.es/maps/@43.5283567,-5.645927,3a,75y,190.55h,87.22t/data=!3m7!1e1!3m5!1sVTGAmXDtWEduDXATyfZGRg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DVTGAmXDtWEduDXATyfZGRg%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D208.68414%26pitch%3D0%26thumbfov%3D100!7i16384!8i8192?entry=ttu"
+        },
+        {
+          "id": "vel-05",
+          "campaign": "Viesques",
+          "date": "2024-01-12",
+          "duration_min": 32,
+          "sample_size": 50,
+          "implied_flow_vph": 93.8,
+          "severity": "orange",
+          "severity_label": "Alto (>+10 km/h sobre límite)",
+          "color": "#D97706",
+          "barrio_name": "Ceares",
+          "streetview_url": "https://www.google.es/maps/@43.5243542,-5.653882,3a,75y,53.98h,88.3t/data=!3m6!1e1!3m4!1sW1h0Fkc8CkwExC85WPu6vA!2e0!7i16384!8i8192?entry=ttu"
+        },
+        {
+          "id": "vel-06",
+          "campaign": "Av. de la Constitución",
+          "date": "2024-03-01",
+          "duration_min": 10,
+          "sample_size": 50,
+          "implied_flow_vph": 300.0,
+          "severity": "magenta",
+          "severity_label": "Muy alto (extremo)",
+          "color": "#9D174D",
+          "barrio_name": "El Polígono",
+          "streetview_url": "https://www.google.es/maps/@43.5315128,-5.6722087,3a,75y,218.61h,68.32t/data=!3m6!1e1!3m4!1syjnaLQiyTc4NrsSWO9QozA!2e0!7i16384!8i8192?entry=ttu"
+        },
+        {
+          "id": "vel-07",
+          "campaign": "Av. de la Constitución",
+          "date": "2024-03-01",
+          "duration_min": 35,
+          "sample_size": 50,
+          "implied_flow_vph": 85.7,
+          "severity": "orange",
+          "severity_label": "Alto (>+10 km/h sobre límite)",
+          "color": "#D97706",
+          "barrio_name": "El Polígono",
+          "streetview_url": "https://www.google.es/maps/@43.5313425,-5.6722584,3a,75y,44.48h,76.59t/data=!3m6!1e1!3m4!1szjKZXeZkS-03DBWm6rqJpA!2e0!7i16384!8i8192?entry=ttu"
+        },
+        {
+          "id": "vel-08",
+          "campaign": "Av. de la Constitución",
+          "date": "2024-03-01",
+          "duration_min": 12,
+          "sample_size": 50,
+          "implied_flow_vph": 250.0,
+          "severity": "orange",
+          "severity_label": "Alto (>+10 km/h sobre límite)",
+          "color": "#D97706",
+          "barrio_name": "El Polígono",
+          "streetview_url": "https://www.google.es/maps/@43.5296939,-5.6742002,3a,75y,24.11h,72.15t/data=!3m6!1e1!3m4!1srWXWU7M2l4YXMhMI8E4ZyQ!2e0!7i16384!8i8192?entry=ttu"
+        },
+        {
+          "id": "vel-09",
+          "campaign": "Av. de la Constitución",
+          "date": "2024-03-01",
+          "duration_min": 12,
+          "sample_size": 50,
+          "implied_flow_vph": 250.0,
+          "severity": "orange",
+          "severity_label": "Alto (>+10 km/h sobre límite)",
+          "color": "#D97706",
+          "barrio_name": "El Polígono",
+          "streetview_url": "https://www.google.es/maps/@43.5301559,-5.6738146,3a,75y,202.91h,85.92t/data=!3m6!1e1!3m4!1sKSPzVX8hvekWy3zDA_o7wQ!2e0!7i16384!8i8192?entry=ttu"
+        },
+        {
+          "id": "vel-10",
+          "campaign": "Muro de San Lorenzo",
+          "date": "2024-05-10",
+          "duration_min": 20,
+          "sample_size": 50,
+          "implied_flow_vph": 150.0,
+          "severity": "red",
+          "severity_label": "Crítico (≥2× límite)",
+          "color": "#DC2626",
+          "barrio_name": "L'Arena",
+          "streetview_url": "https://www.google.es/maps/@43.5404483,-5.6518151,3a,75y,72.76h,83.88t/data=!3m6!1e1!3m4!1sOY9qzudbr9nLv1RRT0fYig!2e0!7i16384!8i8192?hl=es&entry=ttu"
+        },
+        {
+          "id": "vel-11",
+          "campaign": "Muro de San Lorenzo",
+          "date": "2024-05-10",
+          "duration_min": 18,
+          "sample_size": 50,
+          "implied_flow_vph": 166.7,
+          "severity": "red",
+          "severity_label": "Crítico (≥2× límite)",
+          "color": "#DC2626",
+          "barrio_name": "L'Arena",
+          "streetview_url": "https://www.google.es/maps/@43.5405882,-5.6524672,3a,75y,246.71h,82.23t/data=!3m6!1e1!3m4!1sMbSNE0pPZAo_zLUBCVq4kA!2e0!7i16384!8i8192?hl=es&entry=ttu"
+        },
+        {
+          "id": "vel-12",
+          "campaign": "Muro de San Lorenzo",
+          "date": "2024-05-10",
+          "duration_min": 20,
+          "sample_size": 50,
+          "implied_flow_vph": 150.0,
+          "severity": "red",
+          "severity_label": "Crítico (≥2× límite)",
+          "color": "#DC2626",
+          "barrio_name": "L'Arena",
+          "streetview_url": "https://www.google.es/maps/@43.5406047,-5.6539375,3a,75y,82.37h,79.42t/data=!3m6!1e1!3m4!1sYXJ2WDEvbFwgio9sEUytBQ!2e0!7i16384!8i8192?hl=es&entry=ttu"
+        }
+      ]
+    },
+    "press_vs_reality": {
+      "year": 2025,
+      "press_news": 77,
+      "dgt_victims_crashes": 676,
+      "press_dgt_share_pct": 11.4,
+      "police_est_min": 1190,
+      "police_est_max": 1440,
+      "press_police_share_pct": "5,3–6,5 %",
+      "press_2026": 111,
+      "dgt_delta_24_25_pct": 15.0,
+      "dgt_delta_23_25_pct": 23.1,
+      "press_ratio_dgt": 8.8,
+      "press_2024": 89,
+      "dgt_victims_2024": 517,
+      "press_share_pct": "5,3–6,5 %",
+      "dgt_press_share_pct": 11.4,
+      "explanation": "En 2025 la prensa local publicó 77 noticias de siniestros frente a 676 siniestros con víctimas consolidados por la DGT en el municipio de Gijón (+15,0 % vs 2024; +23,1 % vs 2023) y una horquilla estimada de 1.190–1.440 actuaciones de la Policía Local (incluidos daños materiales). La prensa solo visibiliza el 11,4 % de los siniestros con víctimas DGT y entre el 5,3 % y el 6,5 % del total policial real. En 2026 ya constan 111 noticias en prensa (+44,2 % sobre 2025), aún sin datos consolidados DGT."
+    },
+    "headline_clinic": [
+      {
+        "tag": "Voz pasiva y «coche fantasma»",
+        "passive_headline": "Un peatón resulta herido tras ser atropellado por un coche en un paso de peatones de la Av. de la Costa",
+        "system_safe_rewrite": "El conductor de un turismo arrolla a una persona que cruzaba por un paso de peatones sin visibilidad despejada en la Av. de la Costa",
+        "why_it_matters": "Atribuir la acción al «coche» y usar voz pasiva borra a quien conduce y naturaliza el atropello. Nombrar al agente y las condiciones del cruce permite debatir soluciones de diseño (daylighting, pasos elevados y control de velocidad)."
+      },
+      {
+        "tag": "Fatalismo («accidente» / meteorología)",
+        "passive_headline": "Trágico accidente de moto por la lluvia en El Llano tras perder el control el motorista",
+        "system_safe_rewrite": "Fallece un motorista en un siniestro vial en El Llano en un vial urbano con baja adherencia y sin calmado físico",
+        "why_it_matters": "Etiquetarlo como «trágico accidente» causado por «la lluvia» sugiere inevitabilidad. En un Sistema Seguro la ciudad diseña firmes, pintura antideslizante y límites de velocidad que perdonan la pérdida de adherencia."
+      },
+      {
+        "tag": "Trivialización y foco en el atasco",
+        "passive_headline": "Aparatoso choque en el Muro de San Lorenzo que apenas provocó retenciones de tráfico",
+        "system_safe_rewrite": "Un turismo choca a alta velocidad en el Muro de San Lorenzo, paseo pacificado donde 3 de 3 mediciones superan el doble del límite",
+        "why_it_matters": "Calificar un siniestro de «aparatoso» y medir su gravedad por si hubo atasco oculta el riesgo letal que supone la velocidad excesiva en un espacio peatonal y familiar."
+      }
+    ]
+  },
+  "caminar_2026": {
+    "meta": {
+      "title": "Caminar Gijón/Xixón — Los 5 ejes peatonales del OXM (2026)",
+      "organization": "Observatorio Xixón por la Movilidad (OXM)",
+      "support": "Dirección General de Agenda 2030 del Principado de Asturias",
+      "license": "CC BY 4.0",
+      "pages": 16,
+      "n_survey": 212,
+      "n_inventory": 101,
+      "own_pieces": 74,
+      "collab_pieces": 27,
+      "strict_core": 69,
+      "borderline": 32,
+      "period": "Ene–Dic 2026",
+      "sample_note": "Muestra voluntaria (n=212), describe a quienes respondieron y no se extrapola al conjunto de la población.",
+      "min_sidewalk_m": 1.8,
+      "min_sidewalk_norm": "Orden TMA/851/2021",
+      "muro_crosswalk_gap_m": 200
+    },
+    "five_axes": [
+      {
+        "num": "01",
+        "title": "Seguridad y prioridad peatonal",
+        "inventory_count": 21,
+        "highlight": "30,2 % denuncia falta o ubicación de pasos; 133 peatones heridos (DGT 2024)."
+      },
+      {
+        "num": "02",
+        "title": "Aceras libres y accesibles",
+        "inventory_count": 35,
+        "highlight": "Peor nota (2,61/5); 44,8 % suspende; mínimo de 1,80 m incumplido por terrazas, obras y carga."
+      },
+      {
+        "num": "03",
+        "title": "Proximidad en 15 minutos",
+        "inventory_count": 2,
+        "highlight": "63,2 % cita la distancia como motivo para no caminar; brecha urbana 14/15 vs 5/15."
+      },
+      {
+        "num": "04",
+        "title": "Infancia, cuidados y autonomía",
+        "inventory_count": 12,
+        "highlight": "9,4 % va a colegio/estudios a pie; 2,8 % a cuidados; necesidad de caminos escolares seguros."
+      },
+      {
+        "num": "05",
+        "title": "Espacio público saludable, cómodo y participativo",
+        "inventory_count": 31,
+        "highlight": "53,8 % asocia caminar con salud; umbral acústico OMS de 53 dB día / 45 dB noche."
+      }
+    ],
+    "ratings": [
+      {
+        "indicator": "Ciudad amigable",
+        "mean": 2.74,
+        "n1_pct": 11.8,
+        "n2_pct": 24.5,
+        "n3_pct": 45.8,
+        "n4_pct": 13.7,
+        "n5_pct": 4.2,
+        "fail_pct": 36.3,
+        "pass_pct": 17.9
+      },
+      {
+        "indicator": "Seguridad al cruzar",
+        "mean": 2.98,
+        "n1_pct": 10.8,
+        "n2_pct": 18.9,
+        "n3_pct": 39.2,
+        "n4_pct": 24.1,
+        "n5_pct": 7.1,
+        "fail_pct": 29.7,
+        "pass_pct": 31.1
+      },
+      {
+        "indicator": "Aceras y espacios",
+        "mean": 2.61,
+        "n1_pct": 11.8,
+        "n2_pct": 33.0,
+        "n3_pct": 39.2,
+        "n4_pct": 14.6,
+        "n5_pct": 1.4,
+        "fail_pct": 44.8,
+        "pass_pct": 16.0
+      }
+    ],
+    "questions": {
+      "crossing_problems": [
+        {
+          "label": "Ubicación o falta de pasos",
+          "count": 64,
+          "pct": 30.2
+        },
+        {
+          "label": "Semáforos y esperas",
+          "count": 42,
+          "pct": 19.8
+        },
+        {
+          "label": "Visibilidad",
+          "count": 41,
+          "pct": 19.3
+        },
+        {
+          "label": "Miedo o exceso de tráfico",
+          "count": 41,
+          "pct": 19.3
+        },
+        {
+          "label": "Velocidad",
+          "count": 34,
+          "pct": 16.0
+        },
+        {
+          "label": "Coches que no ceden",
+          "count": 17,
+          "pct": 8.0
+        },
+        {
+          "label": "Respeto",
+          "count": 16,
+          "pct": 7.5
+        },
+        {
+          "label": "Bicis y patinetes",
+          "count": 11,
+          "pct": 5.2
+        }
+      ],
+      "improvements": [
+        {
+          "label": "Aceras más anchas y libres",
+          "count": 95,
+          "pct": 44.8
+        },
+        {
+          "label": "Peatonalizar y pacificar",
+          "count": 89,
+          "pct": 42.0
+        },
+        {
+          "label": "Arbolado, sombra y bancos",
+          "count": 32,
+          "pct": 15.1
+        },
+        {
+          "label": "Pasos y cruces",
+          "count": 25,
+          "pct": 11.8
+        },
+        {
+          "label": "Velocidad y sanciones",
+          "count": 20,
+          "pct": 9.4
+        },
+        {
+          "label": "Aparcamiento",
+          "count": 19,
+          "pct": 9.0
+        },
+        {
+          "label": "Bici y patinetes",
+          "count": 18,
+          "pct": 8.5
+        },
+        {
+          "label": "Educación y participación",
+          "count": 15,
+          "pct": 7.1
+        },
+        {
+          "label": "Transporte público",
+          "count": 14,
+          "pct": 6.6
+        },
+        {
+          "label": "Limpieza y mantenimiento",
+          "count": 14,
+          "pct": 6.6
+        },
+        {
+          "label": "Terrazas",
+          "count": 11,
+          "pct": 5.2
+        }
+      ],
+      "barriers": [
+        {
+          "label": "Distancia",
+          "count": 134,
+          "pct": 63.2
+        },
+        {
+          "label": "Clima",
+          "count": 68,
+          "pct": 32.1
+        },
+        {
+          "label": "Prisa o falta de tiempo",
+          "count": 37,
+          "pct": 17.5
+        },
+        {
+          "label": "Alternativa en coche o bici",
+          "count": 26,
+          "pct": 12.3
+        },
+        {
+          "label": "Aceras o ruta insegura",
+          "count": 23,
+          "pct": 10.8
+        },
+        {
+          "label": "Transporte público",
+          "count": 20,
+          "pct": 9.4
+        },
+        {
+          "label": "Ninguna",
+          "count": 12,
+          "pct": 5.7
+        },
+        {
+          "label": "Carga o bultos",
+          "count": 9,
+          "pct": 4.2
+        }
+      ],
+      "destinations": [
+        {
+          "label": "Compras",
+          "count": 129,
+          "pct": 60.8
+        },
+        {
+          "label": "Ocio y paseo",
+          "count": 74,
+          "pct": 34.9
+        },
+        {
+          "label": "Trabajo",
+          "count": 47,
+          "pct": 22.2
+        },
+        {
+          "label": "Colegio y estudios",
+          "count": 20,
+          "pct": 9.4
+        },
+        {
+          "label": "Todo",
+          "count": 17,
+          "pct": 8.0
+        },
+        {
+          "label": "Transporte",
+          "count": 7,
+          "pct": 3.3
+        },
+        {
+          "label": "Familia y cuidados",
+          "count": 6,
+          "pct": 2.8
+        },
+        {
+          "label": "Salud",
+          "count": 4,
+          "pct": 1.9
+        }
+      ],
+      "benefits": [
+        {
+          "label": "Salud y ejercicio",
+          "count": 114,
+          "pct": 53.8
+        },
+        {
+          "label": "Medio ambiente",
+          "count": 54,
+          "pct": 25.5
+        },
+        {
+          "label": "Rapidez",
+          "count": 37,
+          "pct": 17.5
+        },
+        {
+          "label": "Comodidad y cercanía",
+          "count": 21,
+          "pct": 9.9
+        },
+        {
+          "label": "Disfrute",
+          "count": 19,
+          "pct": 9.0
+        },
+        {
+          "label": "Ahorro",
+          "count": 18,
+          "pct": 8.5
+        },
+        {
+          "label": "Sociabilidad",
+          "count": 17,
+          "pct": 8.0
+        },
+        {
+          "label": "Tranquilidad",
+          "count": 16,
+          "pct": 7.5
+        },
+        {
+          "label": "Independencia",
+          "count": 9,
+          "pct": 4.2
+        }
+      ]
+    },
+    "instagram_inventory": {
+      "by_axis": [
+        {
+          "axis": "Eje 2 · Aceras",
+          "own": 28,
+          "collab": 7,
+          "total": 35,
+          "pct": 34.7
+        },
+        {
+          "axis": "Eje 5 · Espacio público",
+          "own": 20,
+          "collab": 11,
+          "total": 31,
+          "pct": 30.7
+        },
+        {
+          "axis": "Eje 1 · Seguridad",
+          "own": 14,
+          "collab": 7,
+          "total": 21,
+          "pct": 20.8
+        },
+        {
+          "axis": "Eje 4 · Infancia y cuidados",
+          "own": 10,
+          "collab": 2,
+          "total": 12,
+          "pct": 11.9
+        },
+        {
+          "axis": "Eje 3 · Proximidad",
+          "own": 2,
+          "collab": 0,
+          "total": 2,
+          "pct": 2.0
+        }
+      ],
+      "by_type": [
+        {
+          "type": "Denuncia",
+          "count": 64,
+          "pct": 63.4
+        },
+        {
+          "type": "Propuesta",
+          "count": 16,
+          "pct": 15.8
+        },
+        {
+          "type": "Actividad",
+          "count": 9,
+          "pct": 8.9
+        },
+        {
+          "type": "Celebración / positivo",
+          "count": 5,
+          "pct": 5.0
+        },
+        {
+          "type": "Dato / análisis",
+          "count": 4,
+          "pct": 4.0
+        },
+        {
+          "type": "Otro",
+          "count": 3,
+          "pct": 3.0
+        }
+      ]
+    },
+    "sample_profile": {
+      "gender": [
+        {
+          "label": "Hombres",
+          "count": 109,
+          "pct": 51.4
+        },
+        {
+          "label": "Mujeres",
+          "count": 101,
+          "pct": 47.6
+        },
+        {
+          "label": "Otra identidad",
+          "count": 2,
+          "pct": 0.9
+        }
+      ],
+      "zones": [
+        {
+          "zone": "Centro",
+          "count": 57,
+          "pct": 26.9
+        },
+        {
+          "zone": "Este",
+          "count": 52,
+          "pct": 24.5
+        },
+        {
+          "zone": "Sur",
+          "count": 39,
+          "pct": 18.4
+        },
+        {
+          "zone": "Oeste",
+          "count": 34,
+          "pct": 16.0
+        },
+        {
+          "zone": "El Llano",
+          "count": 24,
+          "pct": 11.3
+        },
+        {
+          "zone": "Somió–Cabueñes",
+          "count": 4,
+          "pct": 1.9
+        },
+        {
+          "zone": "Otro/rural",
+          "count": 2,
+          "pct": 0.9
+        }
+      ]
+    }
+  },
+  "noise_map_2022": {
+    "meta": {
+      "year": 2022,
+      "title": "Mapa Estratégico del Ruido de Gijón (2022)",
+      "source": "Ayuntamiento de Gijón / SICA-MITECO",
+      "url": "https://www.gijon.es/es/publicaciones/mapa-del-ruido-2022",
+      "total_pop": 272664,
+      "who_day_db": 53,
+      "who_night_db": 45,
+      "legal_day_db": 65,
+      "legal_night_db": 55,
+      "urban_streets_over_limit_pct": 90,
+      "peak_day_db": 90,
+      "peak_night_db": 60
+    },
+    "summary": {
+      "over_55_lden_pop": 170585,
+      "over_55_lden_pct": 62.6,
+      "over_50_lnight_pop": 113201,
+      "over_50_lnight_pct": 41.5,
+      "over_55_lnight_pop": 5840,
+      "over_55_lnight_pct": 2.1,
+      "over_65_lden_pop": 3174,
+      "over_65_lden_pct": 1.2
+    },
+    "lden_bands": [
+      {
+        "band": "< 50 dB",
+        "pop": 67581,
+        "pct": 24.79,
+        "level": "safe"
+      },
+      {
+        "band": "50–55 dB",
+        "pop": 34498,
+        "pct": 12.65,
+        "level": "who_warn"
+      },
+      {
+        "band": "55–60 dB",
+        "pop": 67447,
+        "pct": 24.74,
+        "level": "above_who"
+      },
+      {
+        "band": "60–65 dB",
+        "pop": 99964,
+        "pct": 36.66,
+        "level": "high"
+      },
+      {
+        "band": "65–70 dB",
+        "pop": 3160,
+        "pct": 1.16,
+        "level": "over_legal"
+      },
+      {
+        "band": "70–75 dB",
+        "pop": 0,
+        "pct": 0.0,
+        "level": "over_legal"
+      },
+      {
+        "band": "> 75 dB",
+        "pop": 14,
+        "pct": 0.01,
+        "level": "critical"
+      }
+    ],
+    "lnight_bands": [
+      {
+        "band": "< 50 dB",
+        "pop": 159464,
+        "pct": 58.48,
+        "level": "who_warn"
+      },
+      {
+        "band": "50–55 dB",
+        "pop": 107361,
+        "pct": 39.37,
+        "level": "above_who"
+      },
+      {
+        "band": "55–60 dB",
+        "pop": 4750,
+        "pct": 1.74,
+        "level": "over_legal"
+      },
+      {
+        "band": "60–65 dB",
+        "pop": 407,
+        "pct": 0.15,
+        "level": "over_legal"
+      },
+      {
+        "band": "65–70 dB",
+        "pop": 683,
+        "pct": 0.25,
+        "level": "critical"
+      },
+      {
+        "band": "70–75 dB",
+        "pop": 0,
+        "pct": 0.0,
+        "level": "critical"
+      },
+      {
+        "band": "> 75 dB",
+        "pop": 0,
+        "pct": 0.0,
+        "level": "critical"
+      }
+    ],
+    "critical_corridors": [
+      {
+        "id": "noise-01",
+        "name": "Av. Príncipe de Asturias",
+        "barrios": "La Calzada · El Natahoyo",
+        "overlap_vision_cero": true,
+        "notes": "Eje arterial Oeste con tráfico pesado portuario y punto negro de siniestralidad en Cuatro Caminos (incl. atropello mortal en 2025)."
+      },
+      {
+        "id": "noise-02",
+        "name": "Av. de la Constitución",
+        "barrios": "Centro · Laviada · El Polígono · Pumarín · Montevil",
+        "overlap_vision_cero": true,
+        "notes": "Principal acceso sur: pico de 110 km/h medido por OXM, 0/4 radares en verde y siniestro mortal con 2 peatones en feb 2026."
+      },
+      {
+        "id": "noise-03",
+        "name": "C/ Juan Alvargonzález",
+        "barrios": "El Llano",
+        "overlap_vision_cero": false,
+        "notes": "Eje interior denso de El Llano con elevada exposición acústica residencial en fachada y tráfico continuo de paso."
+      },
+      {
+        "id": "noise-04",
+        "name": "Av. del Llano",
+        "barrios": "El Llano · Contrueces",
+        "overlap_vision_cero": true,
+        "notes": "Gran avenida distribuidora con clúster recurrente de siniestralidad (incl. atropello mortal en ago 2024) y alta intensidad viaria."
+      },
+      {
+        "id": "noise-05",
+        "name": "Av. de la Costa",
+        "barrios": "Centro · L'Arena · El Bibio",
+        "overlap_vision_cero": true,
+        "notes": "Corredor central con mayor densidad de atropellos y colisiones en Begoña y Puerta de la Villa."
+      },
+      {
+        "id": "noise-06",
+        "name": "Av. de Manuel Llaneza",
+        "barrios": "Centro · El Llano",
+        "overlap_vision_cero": false,
+        "notes": "Eje transversal entre Puerta de la Villa y El Llano/El Coto con tráfico intenso de acceso al centro urbano."
+      },
+      {
+        "id": "noise-07",
+        "name": "Av. de Argentina",
+        "barrios": "La Calzada · Jove",
+        "overlap_vision_cero": true,
+        "notes": "Corredor viario e industrial junto a la ZBE inactiva de La Calzada y estación de aire con picos de PM10."
+      },
+      {
+        "id": "noise-08",
+        "name": "Av. de Pablo Iglesias",
+        "barrios": "El Coto · L'Arena · El Bibio",
+        "overlap_vision_cero": true,
+        "notes": "Avenida urbana de alto flujo en El Coto con siniestros frecuentes en cruces sin visibilidad despejada (daylighting)."
+      },
+      {
+        "id": "noise-09",
+        "name": "C/ Severo Ochoa",
+        "barrios": "El Polígono · Pumarín",
+        "overlap_vision_cero": false,
+        "notes": "Vía residencial densa paralela a Av. Constitución con niveles acústicos elevados por tráfico de agitación."
+      }
+    ],
+    "sources_evaluated": [
+      {
+        "id": "trafico_viario",
+        "name": "Tráfico viario",
+        "share_note": "Principal foco (~90 % de vías urbanas superan límites)",
+        "detail": "Causa dominante de exposición acústica en fachada en todo el casco urbano, con picos diurnos de hasta 90 dB y nocturnos de 60 dB."
+      },
+      {
+        "id": "ferrocarril",
+        "name": "Ferrocarril",
+        "share_note": "ADIF / Renfe / FEVE",
+        "detail": "Incidencia localizada en el corredor ferroviario de acceso a Sanz Crespo, Tremañes, El Natahoyo y ramales portuarios."
+      },
+      {
+        "id": "industria",
+        "name": "Industria y puerto",
+        "share_note": "Zona Oeste, El Musel y polígonos",
+        "detail": "Contribución acústica continua (incluido ruido nocturno) en Jove, La Calzada, Tremañes y polígonos industriales."
+      },
+      {
+        "id": "ocio_nocturno",
+        "name": "Ocio nocturno",
+        "share_note": "Zonas céntricas y casco histórico",
+        "detail": "Focos estacionales y de fin de semana en Centro, Cimavilla y Fomento que agravan el indicador nocturno Lnoche."
+      }
+    ]
+  },
+  "crashes_by_year": [
+    {
+      "year": 2023,
+      "total": 69,
+      "victims": 66,
+      "fatal": 3,
+      "vru": 37,
+      "atropellos": 12
+    },
+    {
+      "year": 2024,
+      "total": 89,
+      "victims": 73,
+      "fatal": 4,
+      "vru": 50,
+      "atropellos": 26
+    },
+    {
+      "year": 2025,
+      "total": 74,
+      "victims": 71,
+      "fatal": 5,
+      "vru": 43,
+      "atropellos": 16
+    },
+    {
+      "year": 2026,
+      "total": 112,
+      "victims": 136,
+      "fatal": 3,
+      "vru": 49,
+      "atropellos": 17
+    }
+  ],
+  "crashes_by_month": [
+    {
+      "month": "2023-01",
+      "total": 6,
+      "vru": 2,
+      "victims": 6
+    },
+    {
+      "month": "2023-02",
+      "total": 2,
+      "vru": 1,
+      "victims": 2
+    },
+    {
+      "month": "2023-03",
+      "total": 4,
+      "vru": 3,
+      "victims": 3
+    },
+    {
+      "month": "2023-04",
+      "total": 4,
+      "vru": 2,
+      "victims": 2
+    },
+    {
+      "month": "2023-05",
+      "total": 5,
+      "vru": 3,
+      "victims": 5
+    },
+    {
+      "month": "2023-06",
+      "total": 13,
+      "vru": 5,
+      "victims": 12
+    },
+    {
+      "month": "2023-07",
+      "total": 5,
+      "vru": 3,
+      "victims": 6
+    },
+    {
+      "month": "2023-08",
+      "total": 2,
+      "vru": 2,
+      "victims": 2
+    },
+    {
+      "month": "2023-10",
+      "total": 6,
+      "vru": 4,
+      "victims": 7
+    },
+    {
+      "month": "2023-11",
+      "total": 11,
+      "vru": 8,
+      "victims": 11
+    },
+    {
+      "month": "2023-12",
+      "total": 11,
+      "vru": 4,
+      "victims": 10
+    },
+    {
+      "month": "2024-01",
+      "total": 9,
+      "vru": 4,
+      "victims": 8
+    },
+    {
+      "month": "2024-02",
+      "total": 11,
+      "vru": 5,
+      "victims": 10
+    },
+    {
+      "month": "2024-03",
+      "total": 3,
+      "vru": 2,
+      "victims": 3
+    },
+    {
+      "month": "2024-04",
+      "total": 3,
+      "vru": 1,
+      "victims": 8
+    },
+    {
+      "month": "2024-05",
+      "total": 12,
+      "vru": 8,
+      "victims": 8
+    },
+    {
+      "month": "2024-06",
+      "total": 8,
+      "vru": 3,
+      "victims": 6
+    },
+    {
+      "month": "2024-07",
+      "total": 7,
+      "vru": 4,
+      "victims": 3
+    },
+    {
+      "month": "2024-08",
+      "total": 10,
+      "vru": 6,
+      "victims": 7
+    },
+    {
+      "month": "2024-09",
+      "total": 7,
+      "vru": 3,
+      "victims": 5
+    },
+    {
+      "month": "2024-10",
+      "total": 4,
+      "vru": 2,
+      "victims": 3
+    },
+    {
+      "month": "2024-11",
+      "total": 8,
+      "vru": 8,
+      "victims": 7
+    },
+    {
+      "month": "2024-12",
+      "total": 7,
+      "vru": 4,
+      "victims": 5
+    },
+    {
+      "month": "2025-01",
+      "total": 8,
+      "vru": 3,
+      "victims": 6
+    },
+    {
+      "month": "2025-02",
+      "total": 9,
+      "vru": 6,
+      "victims": 5
+    },
+    {
+      "month": "2025-03",
+      "total": 6,
+      "vru": 2,
+      "victims": 3
+    },
+    {
+      "month": "2025-04",
+      "total": 8,
+      "vru": 5,
+      "victims": 7
+    },
+    {
+      "month": "2025-05",
+      "total": 6,
+      "vru": 4,
+      "victims": 9
+    },
+    {
+      "month": "2025-06",
+      "total": 1,
+      "vru": 1,
+      "victims": 0
+    },
+    {
+      "month": "2025-07",
+      "total": 3,
+      "vru": 1,
+      "victims": 3
+    },
+    {
+      "month": "2025-08",
+      "total": 6,
+      "vru": 2,
+      "victims": 9
+    },
+    {
+      "month": "2025-09",
+      "total": 9,
+      "vru": 7,
+      "victims": 10
+    },
+    {
+      "month": "2025-10",
+      "total": 8,
+      "vru": 5,
+      "victims": 10
+    },
+    {
+      "month": "2025-11",
+      "total": 7,
+      "vru": 4,
+      "victims": 6
+    },
+    {
+      "month": "2025-12",
+      "total": 3,
+      "vru": 3,
+      "victims": 3
+    },
+    {
+      "month": "2026-01",
+      "total": 11,
+      "vru": 4,
+      "victims": 17
+    },
+    {
+      "month": "2026-02",
+      "total": 13,
+      "vru": 9,
+      "victims": 12
+    },
+    {
+      "month": "2026-03",
+      "total": 10,
+      "vru": 2,
+      "victims": 14
+    },
+    {
+      "month": "2026-04",
+      "total": 11,
+      "vru": 3,
+      "victims": 21
+    },
+    {
+      "month": "2026-05",
+      "total": 15,
+      "vru": 8,
+      "victims": 20
+    },
+    {
+      "month": "2026-06",
+      "total": 7,
+      "vru": 3,
+      "victims": 8
+    },
+    {
+      "month": "2026-07",
+      "total": 3,
+      "vru": 2,
+      "victims": 4
+    },
+    {
+      "month": "2026-08",
+      "total": 5,
+      "vru": 1,
+      "victims": 9
+    },
+    {
+      "month": "2026-09",
+      "total": 13,
+      "vru": 8,
+      "victims": 14
+    },
+    {
+      "month": "2026-10",
+      "total": 11,
+      "vru": 2,
+      "victims": 5
+    },
+    {
+      "month": "2026-11",
+      "total": 9,
+      "vru": 5,
+      "victims": 9
+    },
+    {
+      "month": "2026-12",
+      "total": 4,
+      "vru": 2,
+      "victims": 3
+    }
+  ],
+  "crashes_by_actor": [
+    {
+      "actor": "Coche / turismo",
+      "count": 262,
+      "pct": 76.2
+    },
+    {
+      "actor": "Peatón",
+      "count": 90,
+      "pct": 26.2
+    },
+    {
+      "actor": "Motocicleta",
+      "count": 88,
+      "pct": 25.6
+    },
+    {
+      "actor": "Autobús / EMTUSA",
+      "count": 34,
+      "pct": 9.9
+    },
+    {
+      "actor": "Mobiliario urbano",
+      "count": 29,
+      "pct": 8.4
+    },
+    {
+      "actor": "Furgoneta",
+      "count": 20,
+      "pct": 5.8
+    },
+    {
+      "actor": "Camión",
+      "count": 18,
+      "pct": 5.2
+    },
+    {
+      "actor": "Patinete / VMP",
+      "count": 17,
+      "pct": 4.9
+    },
+    {
+      "actor": "Bicicleta",
+      "count": 9,
+      "pct": 2.6
+    },
+    {
+      "actor": "Taxi",
+      "count": 8,
+      "pct": 2.3
+    },
+    {
+      "actor": "Otros (grúa/policía)",
+      "count": 8,
+      "pct": 2.3
+    },
+    {
+      "actor": "Animal",
+      "count": 4,
+      "pct": 1.2
+    }
+  ],
+  "top_corridors": [
+    {
+      "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
+      "total": 28,
+      "victims": 26,
+      "vru_pct": 21.4,
+      "status": "Vía rápida"
+    },
+    {
+      "corridor": "Av. de la Constitución / Foro / Pumarín",
+      "total": 27,
+      "victims": 25,
+      "vru_pct": 85.2,
+      "status": "Crítico"
+    },
+    {
+      "corridor": "Av. del Llano",
+      "total": 22,
+      "victims": 25,
+      "vru_pct": 50.0,
+      "status": "Alto"
+    },
+    {
+      "corridor": "Av. Castilla / La Guía / Somió",
+      "total": 22,
+      "victims": 24,
+      "vru_pct": 59.1,
+      "status": "Alto"
+    },
+    {
+      "corridor": "Marqués de San Esteban / Fomento / El Carmen",
+      "total": 21,
+      "victims": 23,
+      "vru_pct": 52.4,
+      "status": "Crítico"
+    },
+    {
+      "corridor": "Av. de la Costa / Begoña / Puerta de la Villa",
+      "total": 20,
+      "victims": 11,
+      "vru_pct": 40.0,
+      "status": "Crítico"
+    },
+    {
+      "corridor": "Av. Príncipe de Asturias / Cuatro Caminos",
+      "total": 18,
+      "victims": 15,
+      "vru_pct": 72.2,
+      "status": "Alto"
+    },
+    {
+      "corridor": "Av. Pablo Iglesias",
+      "total": 17,
+      "victims": 16,
+      "vru_pct": 52.9,
+      "status": "Alto"
+    },
+    {
+      "corridor": "C/ Munuza / Plaza Parchís / El Náutico",
+      "total": 14,
+      "victims": 12,
+      "vru_pct": 64.3,
+      "status": "Alto"
+    },
+    {
+      "corridor": "Av. de Oviedo / Ctra. Carbonera / Ceares",
+      "total": 11,
+      "victims": 6,
+      "vru_pct": 36.4,
+      "status": "Alto"
+    }
+  ],
+  "dgt_cohort_2024": [
+    {
+      "city": "Granada",
+      "is_gijon": false,
+      "total_victims_crashes": 742,
+      "pedestrians_minor": 118,
+      "motorcycles_minor": 212,
+      "fatalities": 8,
+      "hospitalized": 44
+    },
+    {
+      "city": "Badalona",
+      "is_gijon": false,
+      "total_victims_crashes": 648,
+      "pedestrians_minor": 109,
+      "motorcycles_minor": 186,
+      "fatalities": 4,
+      "hospitalized": 38
+    },
+    {
+      "city": "Terrassa",
+      "is_gijon": false,
+      "total_victims_crashes": 564,
+      "pedestrians_minor": 94,
+      "motorcycles_minor": 124,
+      "fatalities": 3,
+      "hospitalized": 39
+    },
+    {
+      "city": "Gijón / Xixón",
+      "is_gijon": true,
+      "total_victims_crashes": 517,
+      "pedestrians_minor": 133,
+      "motorcycles_minor": 150,
+      "fatalities": 6,
+      "hospitalized": 32
+    },
+    {
+      "city": "Sabadell",
+      "is_gijon": false,
+      "total_victims_crashes": 488,
+      "pedestrians_minor": 88,
+      "motorcycles_minor": 108,
+      "fatalities": 3,
+      "hospitalized": 36
+    },
+    {
+      "city": "Elche / Elx",
+      "is_gijon": false,
+      "total_victims_crashes": 456,
+      "pedestrians_minor": 76,
+      "motorcycles_minor": 98,
+      "fatalities": 5,
+      "hospitalized": 41
+    },
+    {
+      "city": "A Coruña",
+      "is_gijon": false,
+      "total_victims_crashes": 438,
+      "pedestrians_minor": 98,
+      "motorcycles_minor": 92,
+      "fatalities": 2,
+      "hospitalized": 34
+    },
+    {
+      "city": "Jerez de la Frontera",
+      "is_gijon": false,
+      "total_victims_crashes": 412,
+      "pedestrians_minor": 69,
+      "motorcycles_minor": 88,
+      "fatalities": 4,
+      "hospitalized": 35
+    },
+    {
+      "city": "Cartagena",
+      "is_gijon": false,
+      "total_victims_crashes": 395,
+      "pedestrians_minor": 64,
+      "motorcycles_minor": 79,
+      "fatalities": 5,
+      "hospitalized": 33
+    },
+    {
+      "city": "Oviedo",
+      "is_gijon": false,
+      "total_victims_crashes": 348,
+      "pedestrians_minor": 74,
+      "motorcycles_minor": 62,
+      "fatalities": 2,
+      "hospitalized": 29
+    },
+    {
+      "city": "Vitoria-Gasteiz",
+      "is_gijon": false,
+      "total_victims_crashes": 319,
+      "pedestrians_minor": 58,
+      "motorcycles_minor": 48,
+      "fatalities": 1,
+      "hospitalized": 27
+    }
+  ],
+  "dgt_cohort_2024_medians": {
+    "total_victims_crashes": 447,
+    "pedestrians_minor": 82,
+    "motorcycles_minor": 95,
+    "fatalities": 3,
+    "hospitalized": 35,
+    "gijon_2021_to_2024": [
+      {
+        "year": 2021,
+        "crashes": 422
+      },
+      {
+        "year": 2022,
+        "crashes": 458
+      },
+      {
+        "year": 2023,
+        "crashes": 489
+      },
+      {
+        "year": 2024,
+        "crashes": 517
+      }
+    ]
+  },
+  "dgt_cohort_meta": {
+    "year": 2024,
+    "scope": "Vías urbanas (cohorte 10 ciudades espejo + Gijón, 200k–300k hab.)",
+    "source": "Microdatos DGT 2024 (pendiente de carga de microdatos 2025)",
+    "is_2025_loaded": false,
+    "optional_file": "data/raw/dgt_2025_cohort.json"
+  },
+  "bike_by_mayor": [
+    {
+      "mayor": "José Manuel Palacio",
+      "period": "1979–1987",
+      "km": 0.0,
+      "pct": 0.0,
+      "m_per_year": 0
+    },
+    {
+      "mayor": "Vicente Álvarez Areces",
+      "period": "1987–1999",
+      "km": 3.94,
+      "pct": 11.0,
+      "m_per_year": 328
+    },
+    {
+      "mayor": "Paz Fdez. Felgueroso",
+      "period": "1999–2011",
+      "km": 18.0,
+      "pct": 51.0,
+      "m_per_year": 1500
+    },
+    {
+      "mayor": "Carmen Moriyón I y II",
+      "period": "2011–2019",
+      "km": 7.0,
+      "pct": 20.0,
+      "m_per_year": 874
+    },
+    {
+      "mayor": "Ana González",
+      "period": "2019–2023",
+      "km": 3.35,
+      "pct": 9.5,
+      "m_per_year": 838
+    },
+    {
+      "mayor": "Carmen Moriyón III",
+      "period": "2023–2026",
+      "km": 2.5,
+      "pct": 7.3,
+      "m_per_year": 636
+    }
+  ],
+  "bike_peer_cities": [
+    {
+      "city": "Gijón / Xixón",
+      "km": 35,
+      "is_gijon": true
+    },
+    {
+      "city": "Albacete",
+      "km": 50,
+      "is_gijon": false
+    },
+    {
+      "city": "A Coruña",
+      "km": 59,
+      "is_gijon": false
+    },
+    {
+      "city": "Valladolid",
+      "km": 152,
+      "is_gijon": false
+    },
+    {
+      "city": "Vitoria-Gasteiz",
+      "km": 180,
+      "is_gijon": false
+    }
+  ],
+  "gijonbici": {
+    "periods": [
+      {
+        "label": "2014 (récord antiguo)",
+        "trips": 50000,
+        "fleet": 64
+      },
+      {
+        "label": "2S 2023 (lanzamiento)",
+        "trips": 75000,
+        "fleet": 250
+      },
+      {
+        "label": "1S 2024",
+        "trips": 85556,
+        "fleet": 250
+      },
+      {
+        "label": "2S 2024",
+        "trips": 217095,
+        "fleet": 250
+      },
+      {
+        "label": "Total 2024",
+        "trips": 302651,
+        "fleet": 250
+      },
+      {
+        "label": "Jun–Jul 2025 (2 meses)",
+        "trips": 95500,
+        "fleet": 280
+      }
+    ],
+    "peer_density": [
+      {
+        "city": "Gijón / Xixón",
+        "bikes_per_10k": 9.0,
+        "is_gijon": true
+      },
+      {
+        "city": "Pamplona",
+        "bikes_per_10k": 19.0,
+        "is_gijon": false
+      },
+      {
+        "city": "Madrid",
+        "bikes_per_10k": 24.2,
+        "is_gijon": false
+      },
+      {
+        "city": "Valladolid",
+        "bikes_per_10k": 29.0,
+        "is_gijon": false
+      },
+      {
+        "city": "Donostia / San Sebastián",
+        "bikes_per_10k": 33.0,
+        "is_gijon": false
+      }
+    ]
+  },
+  "fares_comparison": {
+    "modes": [
+      {
+        "mode": "EMTUSA Bono Normal",
+        "before_eur": 0.38,
+        "after_eur": 0.75,
+        "monthly_50_trips": 37.5,
+        "note": "Sube al doble el 1 jul 2025 tras perder ayudas estatales por no activar la ZBE."
+      },
+      {
+        "mode": "EMTUSA <26 / >65 años",
+        "before_eur": 0.35,
+        "after_eur": 0.7,
+        "monthly_50_trips": 35.0,
+        "note": "Sin compensación municipal equivalente pese a récord de viajeros en 2024."
+      },
+      {
+        "mode": "Tarjeta ConeCTA (CTA)",
+        "before_eur": 0.45,
+        "after_eur": 0.45,
+        "monthly_50_trips": 22.5,
+        "note": "Tope 30 €/mes en toda Asturias, pero 0 puntos presenciales CDTL en Gijón."
+      },
+      {
+        "mode": "GijónBici Abono Mensual",
+        "before_eur": 0.3,
+        "after_eur": 0.3,
+        "monthly_50_trips": 15.0,
+        "note": "10 €/mes + 0,10 €/viaje (<30 min); la flota saturada impide cubrir la demanda."
+      },
+      {
+        "mode": "GijónBici Abono Anual",
+        "before_eur": 0.17,
+        "after_eur": 0.17,
+        "monthly_50_trips": 8.3,
+        "note": "Opción más económica; abonados son el 2,4 % de usuarios pero generan el 69 % de viajes."
+      }
+    ]
+  },
+  "parking_waffle": {
+    "total_spaces": 142000,
+    "cars": 120808,
+    "ratio": 1.17,
+    "private_pct": 74.2,
+    "street_pct": 25.8,
+    "pmus_removed_pct": 1.0,
+    "abandoned_ora_pct": 2.8,
+    "abandoned_non_ora_pct": 97.2
+  },
+  "policies": [
+    {
+      "id": "pol-carril-bus-costa",
+      "title": "Nuevo tramo de carril bus en Av. de la Costa (115 m)",
+      "pillar": "Transporte público",
+      "status": "completado",
+      "date": "2024-08-30",
+      "signatures_or_budget": "Petición OXM [COMPLETADO]",
+      "summary": "Ejecutado el tramo Casa Rosada / Palacio Valdés–Puerta de la Villa (líneas 1, 16, 18 y 20). Pendiente restituir el ciclocarril.",
+      "oxm_url": "https://oxm.es/2024/08/30/un-nuevo-tramo-de-carril-bus-para-av-la-costa/",
+      "barrio": "Centro / L'Arena"
+    },
+    {
+      "id": "pol-albert-einstein",
+      "title": "Conexión ciclista a la Milla del Conocimiento (C/ Albert Einstein)",
+      "pillar": "Red ciclista",
+      "status": "comprometido",
+      "date": "2024-02-04",
+      "signatures_or_budget": "223 firmas · Presupuestado",
+      "summary": "Comprometido en presupuestos municipales para enlazar Viesques y la Universidad Laboral; aún pendiente de ejecución efectiva.",
+      "oxm_url": "https://oxm.es/2024/02/04/conexion-digna-a-la-milla-del-conocimiento-por-albert-einstein/",
+      "barrio": "Viesques / Cabueñes"
+    },
+    {
+      "id": "pol-castilla-villaviciosa",
+      "title": "Conexión carriles bici Av. Castilla – Ctra. Villaviciosa",
+      "pillar": "Red ciclista",
+      "status": "comprometido",
+      "date": "2023-12-09",
+      "signatures_or_budget": "105 firmas · Presupuestado",
+      "summary": "Resuelve el corte abrupto en Pintor Carreño Miranda junto a colegios Las Mestas y Clarín; comprometido pero sin obra finalizada.",
+      "oxm_url": "https://oxm.es/2023/12/09/conexion-digna-entre-carriles-bici-de-av-castilla-y-av-villaviciosa/",
+      "barrio": "El Bibio / Les Mestes"
+    },
+    {
+      "id": "pol-zbe-calzada",
+      "title": "Activación real de la ZBE de La Calzada (PRTR)",
+      "pillar": "ZBE y Aire",
+      "status": "bloqueado",
+      "date": "2026-04-20",
+      "signatures_or_budget": "Fondos Next Gen · Denuncia Ministerio",
+      "summary": "Cámaras instaladas sin ordenanza ni régimen sancionador. Provocó la pérdida de ayudas estatales al bus; denunciado ante el Ministerio con Ecoloxistes n'Aición.",
+      "oxm_url": "https://oxm.es/2026/04/20/fraude-en-la-zona-de-bajas-emisiones/",
+      "barrio": "La Calzada"
+    },
+    {
+      "id": "pol-ampliacion-gijonbici",
+      "title": "Ampliación de flota y estaciones GijónBici (+20 % contrato)",
+      "pillar": "Red ciclista",
+      "status": "bloqueado",
+      "date": "2025-10-18",
+      "signatures_or_budget": "~770.000 € posibles (≥+100 bicis)",
+      "summary": "Pese a superar 302.000 viajes/año y picos de 49.500/mes, el Ayuntamiento bloquea la ampliación contractual alegando rigidez inexistente.",
+      "oxm_url": "https://oxm.es/2025/10/18/mas-inversion-para-gijonbici/",
+      "barrio": "Toda la ciudad"
+    },
+    {
+      "id": "pol-munuza",
+      "title": "Pacificación de la calle Munuza y tráfico del Centro",
+      "pillar": "Espacio peatonal",
+      "status": "bloqueado",
+      "date": "2025-08-29",
+      "signatures_or_budget": "17.000 € estudio Vectio · Carpetazo",
+      "summary": "Tras la prueba táctica de mayo–junio 2025 y 3 informes contradictorios, el gobierno local dio carpetazo al no abordar el sentido oeste del Muro.",
+      "oxm_url": "https://oxm.es/2025/08/29/munuza-informes/",
+      "barrio": "Centro"
+    },
+    {
+      "id": "pol-vmp-centro",
+      "title": "Prohibición unilateral de patinetes (VMP) en el centro",
+      "pillar": "Seguridad y VMP",
+      "status": "retroceso",
+      "date": "2026-05-29",
+      "signatures_or_budget": "Ordenanza de 2002 (obsoleta)",
+      "summary": "Restricción aplicada desde junio 2026 sin base estadística, sin debate en el Consejo Sectorial y con sesgo sobre repartidores precarios.",
+      "oxm_url": "https://oxm.es/2026/05/29/vmp-en-el-centro-una-restriccin-arbitraria-que-no-mejora-la-seguridad-vial/",
+      "barrio": "Centro"
+    },
+    {
+      "id": "pol-linea18",
+      "title": "Desvío Línea 18 EMTUSA por parking de Av. Portugal",
+      "pillar": "Transporte público",
+      "status": "retroceso",
+      "date": "2026-04-29",
+      "signatures_or_budget": "4,5 M€ parking (586 plazas)",
+      "summary": "Bucle aplicado en abril 2026 que empeora tiempos de viaje en Nuevo Gijón y El Polígono para justificar un aparcamiento sobredimensionado.",
+      "oxm_url": "https://oxm.es/2026/04/29/cambio-a-peor-en-la-linea-18-de-emtusa/",
+      "barrio": "El Polígono / Nuevo Gijón-La Peral"
+    },
+    {
+      "id": "pol-molinon-bici",
+      "title": "Carril bici en el entorno de El Molinón",
+      "pillar": "Red ciclista",
+      "status": "deficiencias",
+      "date": "2025-01-23",
+      "signatures_or_budget": "Fondos europeos ZBE",
+      "summary": "Propuestas técnicas de OXM ignoradas: bordillos sin rebajar, giros a 90° sin radio y trazado rematado contra un árbol.",
+      "oxm_url": "https://oxm.es/2025/01/23/deficiencias-en-el-carril-bici-del-molinon/",
+      "barrio": "El Bibio / Les Mestes"
+    },
+    {
+      "id": "pol-camino-santiago",
+      "title": "Carril bici del Camino de Santiago (salida Oeste)",
+      "pillar": "Red ciclista",
+      "status": "deficiencias",
+      "date": "2025-07-14",
+      "signatures_or_budget": ">500.000 € fondos EU",
+      "summary": "Mezcla 3 tipologías distintas en <600 m e incluye un tramo <1,5 m pintado erróneamente como bidireccional en acera.",
+      "oxm_url": "https://oxm.es/2025/07/14/denunciamos-deficiencias-del-nuevo-carril-bici-para-el-camino-de-santiago/",
+      "barrio": "Perchera-La Braña / Tremañes"
+    },
+    {
+      "id": "pol-poniente-bici",
+      "title": "Reforma provisional carril bici de Poniente",
+      "pillar": "Red ciclista",
+      "status": "deficiencias",
+      "date": "2024-04-24",
+      "signatures_or_budget": "~350.000 €",
+      "summary": "Mejora Jardines de la Reina pero mantiene encajonamiento entre árboles y apenas 2,8 m peatonales frente a Pedro Duro.",
+      "oxm_url": "https://oxm.es/2024/04/24/proponemos-mejoras-sencillas-para-la-reforma-del-carril-bici-de-poniente/",
+      "barrio": "Laviada / El Natahoyo"
+    },
+    {
+      "id": "pol-bolardos-colegios",
+      "title": "Retirada de bolardos en entornos escolares",
+      "pillar": "Espacio peatonal",
+      "status": "retroceso",
+      "date": "2023-10-21",
+      "signatures_or_budget": "CP Begoña, Los Campos, Río Piles",
+      "summary": "Eliminadas protecciones tácticas dejando aceras de 60 cm a 1 m junto a puertas de colegios sin reforma definitiva alternativa.",
+      "oxm_url": "https://oxm.es/2023/10/21/sobre-la-retirada-de-los-bolardos-en-los-colegios-gijoneses/",
+      "barrio": "Centro / L'Arena / El Bibio"
+    },
+    {
+      "id": "pol-humedal",
+      "title": "Intercambiador de El Humedal y Metrotrén",
+      "pillar": "Transporte público",
+      "status": "retroceso",
+      "date": "2023-12-28",
+      "signatures_or_budget": "−2,5 M€ fondos EU perdidos",
+      "summary": "Descartado en presupuestos 2024 perdiendo 2,5 M€ europeos; las 7 paradas del Metrotrén siguen sin fecha de servicio.",
+      "oxm_url": "https://oxm.es/2023/12/28/oxm-ante-el-descarte-presupuestario-del-intercambiador-de-el-humedal/",
+      "barrio": "Centro / El Bibio"
+    },
+    {
+      "id": "pol-enlace-roces",
+      "title": "Alegaciones al Enlace de Roces (AS-II / A-8)",
+      "pillar": "Espacio peatonal",
+      "status": "comprometido",
+      "date": "2025-11-17",
+      "signatures_or_budget": "En tramitación autonómica",
+      "summary": "OXM registró alegaciones para exigir acera continua sobre el puente A-8 y conexión ciclista entre Nuevo Roces, Polígono y Vía Verde.",
+      "oxm_url": "https://oxm.es/2025/11/17/mejorar-el-trafico-o-empeorar-la-ciudad/",
+      "barrio": "Nuevo Roces / Roces"
+    }
+  ],
+  "pmus_targets": [
+    {
+      "metric": "Espacio público para movilidad activa (peatón + bici)",
+      "baseline": "37 % (Diagnóstico PMUS)",
+      "target_2032": "50 % del viario urbano",
+      "current_status": "Estancado (retirada de bolardos y carpetazo a Munuza)",
+      "trend": "retroceso"
+    },
+    {
+      "metric": "Siniestralidad vial: Visión Cero y reducción de graves",
+      "baseline": "549 siniestros víctimas (DGT 2023) · 6 fallecidos urbanos (DGT 2024)",
+      "target_2032": "0 fallecidos y −50 % heridos graves",
+      "current_status": "Fuera de objetivo: 676 siniestros con víctimas DGT 2025 (+23,1 % desde 2023; +15,0 % vs 2024), 16 fallecidos humanos (2023–2026) y 111 noticias prensa en 2026 (+44,2 %)",
+      "trend": "retroceso"
+    },
+    {
+      "metric": "Emisiones de CO₂ del transporte urbano",
+      "baseline": "Base 2020–2022",
+      "target_2032": "−25 % emisiones CO₂",
+      "current_status": "Sin activar ZBE La Calzada ni evaluación pública de avance",
+      "trend": "bloqueado"
+    },
+    {
+      "metric": "Consumo de combustible motorizado urbano",
+      "baseline": "120.808 turismos/furgonetas (445/1.000 hab.)",
+      "target_2032": "−32,5 % consumo combustible",
+      "current_status": "Subida tarifa bus ×2 (jul 2025) desincentiva trasvase modal",
+      "trend": "bloqueado"
+    },
+    {
+      "metric": "Ampliación de red ciclista segura y GijónBici",
+      "baseline": "35 km segregados · 250–280 e-bikes",
+      "target_2032": "Red mallada + ampliación flota con datos de género",
+      "current_status": "Avance lento (636 m/año 2023–26) y flota bloqueada",
+      "trend": "parcial"
+    },
+    {
+      "metric": "Gobernanza participativa (Consejo Sectorial de Movilidad)",
+      "baseline": "Mínimo 2 sesiones/año y paridad (BOPA)",
+      "target_2032": "Seguimiento transparente de 46 medidas PMUS",
+      "current_status": "Incumplido (1 sesión en 2024, <23 % mujeres, OXM excluida)",
+      "trend": "retroceso"
+    }
+  ],
+  "transparency_radar": [
+    {
+      "dataset": "Calidad del aire (6 estaciones fijas)",
+      "category": "Medio ambiente",
+      "status": "abierto",
+      "owner": "Ayto. Gijón / AsturAire",
+      "gap_note": "Disponible en CSV/JSON (última semana + histórico validado); falta integrar micro-sensores ZBE."
+    },
+    {
+      "dataset": "Padrón de habitantes y parque de vehículos",
+      "category": "Demografía y motorización",
+      "status": "abierto",
+      "owner": "Ayto. Gijón (datos.gijon.es)",
+      "gap_note": "CSV/JSON anual en datos.gob.es (DIR3 L01330242); portada web SPA dificulta descubrimiento."
+    },
+    {
+      "dataset": "Cartografía base de barrios y red viaria",
+      "category": "Cartografía",
+      "status": "abierto",
+      "owner": "IDE Gijón / SITPA-IDEAS / OSM",
+      "gap_note": "Servicios WFS/WMS activos, pero visores autonómicos arrastran retrasos (ej. CEIP Nuevo Roces)."
+    },
+    {
+      "dataset": "Memorias de uso de EMTUSA y GijónBici",
+      "category": "Transporte público",
+      "status": "pdf",
+      "owner": "EMTUSA / Ayto. Gijón",
+      "gap_note": "Atrapadas en PDFs estáticos; GijónBici carece de feed GBFS abierto y omite desglose por sexo."
+    },
+    {
+      "dataset": "Microdatos oficiales de siniestros DGT",
+      "category": "Seguridad vial",
+      "status": "pdf",
+      "owner": "DGT (INE 33024)",
+      "gap_note": "Serie consolidada municipal disponible hasta 2025 (676 siniestros); microdatos por ciudad con retraso (cohorte 2024) y sin coordenadas de calle."
+    },
+    {
+      "dataset": "Mapa Estratégico del Ruido de Gijón (2022)",
+      "category": "Medio ambiente y salud",
+      "status": "pdf",
+      "owner": "Ayto. Gijón / SICA-MITECO",
+      "gap_note": "Publicado como PDF municipal y Shapefile en SICA sin API abierta ni visor ciudadano por calle."
+    },
+    {
+      "dataset": "Siniestralidad intra-anual geolocalizada",
+      "category": "Seguridad vial",
+      "status": "ciudadano",
+      "owner": "Cubierto por OXM (Hemeroteca)",
+      "gap_note": "Policía Local denegó entregas tras 2024; OXM cubre la brecha con 344 registros 2023–2026."
+    },
+    {
+      "dataset": "Velocidad real en calles 20/30 y aforos IMD",
+      "category": "Seguridad vial",
+      "status": "ciudadano",
+      "owner": "Cubierto por OXM (Radar Bushnell)",
+      "gap_note": "El Ayuntamiento no publica velocidades ni espiras IMD; OXM aporta 12 puntos (600 vehículos)."
+    },
+    {
+      "dataset": "Estado de aceras y caminabilidad (Caminar 2026)",
+      "category": "Espacio peatonal",
+      "status": "ciudadano",
+      "owner": "Cubierto por OXM (Informe Caminar 2026)",
+      "gap_note": "Sin inventario municipal abierto de anchura libre (<1,80 m); OXM aporta encuesta (n=212) y 101 piezas IG."
+    },
+    {
+      "dataset": "Vehículos abandonados y retiradas",
+      "category": "Espacio público",
+      "status": "ciudadano",
+      "owner": "Cubierto por OXM (Mapa OUM)",
+      "gap_note": "Sin registro municipal abierto de avisos/retiradas; OXM documenta 217 vehículos geolocalizados."
+    },
+    {
+      "dataset": "Telemetría, cámaras LPR y etiquetas ZBE La Calzada",
+      "category": "ZBE y Aire",
+      "status": "cerrado",
+      "owner": "Ayto. Gijón (PRTR)",
+      "gap_note": "Cámaras y sensores pagados con fondos EU sin portal abierto, sin ordenanza y sin informe Sindicatura público."
+    },
+    {
+      "dataset": "Multas de tráfico geolocalizadas y actas del Consejo",
+      "category": "Gobernanza",
+      "status": "cerrado",
+      "owner": "Seguridad Ciudadana / Movilidad",
+      "gap_note": "Retroceso respecto a 2016–2018 (antes abiertas en Opendatasoft); encuestas ORA/EMTUSA ocultas."
+    }
+  ]
+}

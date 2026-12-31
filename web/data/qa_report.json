@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-31",
+  "crashes_raw": 348,
+  "crashes_valid": 344,
+  "crashes_geocoded": 343,
+  "fixes_applied": [
+    "Unificadas cabeceras heterogéneas (Coords vs Coordenadas) y descartadas 3 filas vacías/resumen (incl. suma rota 2024: 57 en hoja vs 73 real).",
+    "Corregidas 4 fechas corruptas o de año incorrecto usando pestaña/URL (ej. 27/12/0202 → 2023-12-27 y 'Poner en mapa' → 2025-07-12).",
+    "Deduplicado 1 registro duplicado en 2026 (furgoneta contra muro de El Corte Inglés, r20–r21) y normalizados 99 vocabularios libres de vehículos.",
+    "Separados 2 incidentes con fauna/animales (jabalí 2023 y perro 2025) para preservar exactitud en mortalidad humana (15 siniestros / 16 fallecidos).",
+    "Saneadas 2 URLs malformadas (esquema https:// faltante o titular pegado en Enlace).",
+    "Cruzados 217 vehículos de oum_locations.json con var oum_all_locations (abandonados.html) para rescatar 100 % de coordenadas y galerías.",
+    "Enmascaradas por RGPD matrículas en 32 vehículos (0 matrículas en claro verificadas en salida).",
+    "Convertidas 212 URLs de fotografías de http:// a https:// para eliminar contenido mixto.",
+    "Rescatados los 12 puntos de radar Bushnell (600 vehículos muestreados) desde velocidad_map.kml con flujo implícito y Street View."
+  ],
+  "warnings": [
+    "36 filas presentan contradicción Victimas=0 con Estado='heridos' (reclasificadas según evidencia del titular).",
+    "1 siniestro sin coordenadas en CSV (2025 r17) incluido en series temporales pero excluido del mapa puntual.",
+    "El Google My Maps de siniestros (siniestros_map.kml) está congelado en 2025 (0/113 registros de 2026); el dashboard usa directamente el Google Sheet validado.",
+    "43 vehículos (19.8 %) siguen marcados como [Pendiente de confirmación visual].",
+    "Detectados 2 duplicados por matrícula idéntica y 31 pares de marcadores a <15 m (posibles reenvíos ciudadanos sin cierre de retirada).",
+    "El Google Sheet asociado al estudio de velocidad (1-kJvlig...) devolvió HTTP 410 Gone: microdatos V50/V85 pendientes de recuperación desde respaldo local."
+  ],
+  "abandoned_total": 217,
+  "plates_redacted": 32,
+  "http_photos_upgraded": 212,
+  "speed_points_rescued": 12
+}

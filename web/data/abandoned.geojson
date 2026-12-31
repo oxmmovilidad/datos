@@ -1,0 +1,5823 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.658046,
+          43.532057
+        ]
+      },
+      "properties": {
+        "id": "oum-4045",
+        "date": "2026-12-30",
+        "year": 2026,
+        "title": "AUDI A6 RANCHERA NEGRO [MATRÍCULA OCULTA]",
+        "description": "Abandonado desde hace cuatro o cinco meses por lo menos",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6b1cb29b2458d.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6b1cb29b24631.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.69353,
+          43.539985
+        ]
+      },
+      "properties": {
+        "id": "oum-4041",
+        "date": "2026-12-11",
+        "year": 2026,
+        "title": "Opel Corsa Rojo",
+        "description": "Lleva muchos meses abandonado",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6b180772631c6.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66993,
+          43.529241
+        ]
+      },
+      "properties": {
+        "id": "oum-3992",
+        "date": "2026-11-06",
+        "year": 2026,
+        "title": "Furgoneta Opel Combo blanca",
+        "description": "Se trata de una furgoneta Opel Combo de color blanco, matrícula [MATRÍCULA OCULTA] con la ITV caducada desde 2020 y el capó podrido de óxido, además de la suciedad y mal estado general del vehículo. · Según street view, lleva ahí desde 2024.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674189,
+          43.529449
+        ]
+      },
+      "properties": {
+        "id": "oum-3989",
+        "date": "2026-11-06",
+        "year": 2026,
+        "title": "Mercedes color verde matrícula Navarra",
+        "description": "Mercedes verde · Matricula [MATRÍCULA OCULTA] · Lleva meses sin moverse · No tiene ITV · Muy deteriorado ya",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6ae5fe509421e.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673815,
+          43.52975
+        ]
+      },
+      "properties": {
+        "id": "oum-3986",
+        "date": "2026-11-06",
+        "year": 2026,
+        "title": "AUTOCARAVANA [MATRÍCULA OCULTA]",
+        "description": "Abandonada desde hace meses · Ya crecen ramas a su alrededor. · ITV caducada · Matricula [MATRÍCULA OCULTA]",
+        "vehicle_type": "autocaravana",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6ae5fdd1480c0.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.698089,
+          43.529689
+        ]
+      },
+      "properties": {
+        "id": "oum-3983",
+        "date": "2026-10-30",
+        "year": 2026,
+        "title": "Opel corsa color rojo, desgastado sin ITV en vigor, evidente estado de abandono y deterioro.",
+        "description": "Opel corsa color rojo, desgastado sin ITV en vigor, lleva mas de 5 meses sin moverse, evidente estado de abandono y deterioro.",
+        "vehicle_type": "coche",
+        "barrio_id": "tremanes",
+        "barrio_name": "Tremañes",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6ae23fffde831.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6ae23fffde8a9.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.68101,
+          43.525243
+        ]
+      },
+      "properties": {
+        "id": "oum-3836",
+        "date": "2026-10-05",
+        "year": 2026,
+        "title": "Kia Carnival azul oscuro. Matrícula: [MATRÍCULA OCULTA]",
+        "description": "Coche abandonado desde enero de 2026 a la altura del portal 19 de la calle Peña Santa de Enol. ITV caducada desde diciembre de 2025.",
+        "vehicle_type": "coche",
+        "barrio_id": "nuevo-gijon",
+        "barrio_name": "Nuevo Gijón-La Peral",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a9435c547298.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a9435c5472fd.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.686756,
+          43.526453
+        ]
+      },
+      "properties": {
+        "id": "oum-3842",
+        "date": "2026-10-05",
+        "year": 2026,
+        "title": "Ford Transit blanca abandonada",
+        "description": "Lleva abandonada, con una rueda pinchada y sin matrículas desde diciembre de 2025. Le pusieron la pegatina roja en febrero, alguien se la arrancó a los pocos días y ahi sigue abandonada",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "nuevo-gijon",
+        "barrio_name": "Nuevo Gijón-La Peral",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a991fc376af7.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653693,
+          43.534973
+        ]
+      },
+      "properties": {
+        "id": "oum-3845",
+        "date": "2026-10-05",
+        "year": 2026,
+        "title": "Nissan Terrano blanco",
+        "description": "Este vehículo lleva varios meses en la misma ubicación y con claros síntomas de estar abandonado.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a9ea6c03fa56.jpeg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a9ea6c03facf.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653702,
+          43.534965
+        ]
+      },
+      "properties": {
+        "id": "oum-3848",
+        "date": "2026-10-05",
+        "year": 2026,
+        "title": "Mercedes antiguo color gris",
+        "description": "Este coche está al lado de otro que acabo de mandar, ambos a la altura de Cienfuegos 56. Este Mercedes lleva también varios meses en el mismo sitio, y con claros síntomas de estar abandonado.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a9ea75f65fbf.jpeg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a9ea75f6605e.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.668377,
+          43.520276
+        ]
+      },
+      "properties": {
+        "id": "oum-3851",
+        "date": "2026-10-05",
+        "year": 2026,
+        "title": "coche abandonado rio nalon 35",
+        "description": "Este coche en Río Nalón a la altura del portal 33 35, · Está acumulando verdín y hojas",
+        "vehicle_type": "coche",
+        "barrio_id": "contrueces",
+        "barrio_name": "Contrueces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6aac2fa543fd4.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665186,
+          43.524688
+        ]
+      },
+      "properties": {
+        "id": "oum-3854",
+        "date": "2026-10-05",
+        "year": 2026,
+        "title": "[MATRÍCULA OCULTA] VW GOLF GRIS",
+        "description": "Frente número 3",
+        "vehicle_type": "coche",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6ab6157a1b3c9.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665086,
+          43.524616
+        ]
+      },
+      "properties": {
+        "id": "oum-3857",
+        "date": "2026-10-05",
+        "year": 2026,
+        "title": "Peugeot 307 [MATRÍCULA OCULTA]",
+        "description": "Delante del número 5 calle san gabriel",
+        "vehicle_type": "coche",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6ab6162a8b138.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664877,
+          43.524445
+        ]
+      },
+      "properties": {
+        "id": "oum-3860",
+        "date": "2026-10-05",
+        "year": 2026,
+        "title": "Renault 5 [MATRÍCULA OCULTA]",
+        "description": "Delante de san Gabriel 8",
+        "vehicle_type": "coche",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6ab616b14a80d.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665456,
+          43.524198
+        ]
+      },
+      "properties": {
+        "id": "oum-3863",
+        "date": "2026-10-05",
+        "year": 2026,
+        "title": "Nissan parthfinder [MATRÍCULA OCULTA]",
+        "description": "Aparcado delante de calle San Juan 19",
+        "vehicle_type": "coche",
+        "barrio_id": "contrueces",
+        "barrio_name": "Contrueces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6ab617c3b4666.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670013,
+          43.525676
+        ]
+      },
+      "properties": {
+        "id": "oum-3866",
+        "date": "2026-10-05",
+        "year": 2026,
+        "title": "Hyundai Matrix",
+        "description": "Abandonado, 1 año y medio sin moverse",
+        "vehicle_type": "coche",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6ab9260b3dbf9.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.681085,
+          43.52508
+        ]
+      },
+      "properties": {
+        "id": "oum-3833",
+        "date": "2026-10-05",
+        "year": 2026,
+        "title": "Peugeot 206 rojo. Matrícula: [MATRÍCULA OCULTA].",
+        "description": "Coche abandonado a la altura del portal 21 de la calle Peña Santa de Enol. ITV caducada desde agosto de 2024, lleva muchísimo tiempo (aproximadamente un año y medio o dos) ahí aparcado.",
+        "vehicle_type": "coche",
+        "barrio_id": "nuevo-gijon",
+        "barrio_name": "Nuevo Gijón-La Peral",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a94341551673.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a94341551954.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.701011,
+          43.536773
+        ]
+      },
+      "properties": {
+        "id": "oum-3773",
+        "date": "2026-08-18",
+        "year": 2026,
+        "title": "Vehículo sin itv, meses aparcado en el mismo sitio",
+        "description": "Mercedes aparcado desde hace varios meses",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a83fb8b846d5.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.684895,
+          43.537921
+        ]
+      },
+      "properties": {
+        "id": "oum-3767",
+        "date": "2026-08-18",
+        "year": 2026,
+        "title": "Alfa romeo rojo",
+        "description": "Más de 2 años abandonado , solo hay q verlo",
+        "vehicle_type": "coche",
+        "barrio_id": "moreda",
+        "barrio_name": "Moreda",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a7f3e13dbf86.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.700982,
+          43.536739
+        ]
+      },
+      "properties": {
+        "id": "oum-3788",
+        "date": "2026-08-18",
+        "year": 2026,
+        "title": "Mercedes aparcado desde hace varios meses",
+        "description": "Mercedes aparcado desde hace varios meses",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a83fcd00510c.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.686908,
+          43.538565
+        ]
+      },
+      "properties": {
+        "id": "oum-3791",
+        "date": "2026-08-18",
+        "year": 2026,
+        "title": "Vehículo abandonado",
+        "description": "Citroen Picasso azul matrícula [MATRÍCULA OCULTA]",
+        "vehicle_type": "coche",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a843ac831fc3.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.680355,
+          43.539521
+        ]
+      },
+      "properties": {
+        "id": "oum-3794",
+        "date": "2026-08-18",
+        "year": 2026,
+        "title": "Lleva meses sin moverse lleno de suciedad",
+        "description": "Peugeot 206 azul, matrícula [MATRÍCULA OCULTA]",
+        "vehicle_type": "coche",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a843c01d2478.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.686441,
+          43.526186
+        ]
+      },
+      "properties": {
+        "id": "oum-3764",
+        "date": "2026-08-18",
+        "year": 2026,
+        "title": "Vw passat ranchera azul",
+        "description": "Lleva desde marzo de 2026 sin moverse de ahi",
+        "vehicle_type": "coche",
+        "barrio_id": "nuevo-gijon",
+        "barrio_name": "Nuevo Gijón-La Peral",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a726b5bb02b2.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.684913,
+          43.537899
+        ]
+      },
+      "properties": {
+        "id": "oum-3754",
+        "date": "2026-07-28",
+        "year": 2026,
+        "title": "Alfa romeo rojo (Pendiente de confirmación visual)",
+        "description": "Lleva al menos 2 años",
+        "vehicle_type": "coche",
+        "barrio_id": "moreda",
+        "barrio_name": "Moreda",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653395,
+          43.539774
+        ]
+      },
+      "properties": {
+        "id": "oum-3751",
+        "date": "2026-07-16",
+        "year": 2026,
+        "title": "Opel Azul matrícula [MATRÍCULA OCULTA]",
+        "description": "Lleva ahí sin moverse desde, al menos, el mes de mayo de 2026. Le pagan la ORA pero tiene la ITV caducada y claros signos de desuso, con varias ruedas pinchadas.",
+        "vehicle_type": "coche",
+        "barrio_id": "la-arena",
+        "barrio_name": "L'Arena",
+        "in_ora": true,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a57aaa7dc839.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673662,
+          43.532041
+        ]
+      },
+      "properties": {
+        "id": "oum-3720",
+        "date": "2026-07-10",
+        "year": 2026,
+        "title": "Citroen C4 negro [MATRÍCULA OCULTA]",
+        "description": "Vehículo estacionado en Puerto Ventana 19 · Citroen C4 color negro · ITV caducada",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a40d1e304cd8.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a40d1e304e48.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648639,
+          43.52785
+        ]
+      },
+      "properties": {
+        "id": "oum-3717",
+        "date": "2026-07-10",
+        "year": 2026,
+        "title": "Opel Astra Abandonado más de un año",
+        "description": "Opel Astra Matrícula [MATRÍCULA OCULTA] abandonado hace más de un año sin itv desde 2024",
+        "vehicle_type": "coche",
+        "barrio_id": "viesques",
+        "barrio_name": "Viesques",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a3e66daba1b5.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673734,
+          43.531972
+        ]
+      },
+      "properties": {
+        "id": "oum-3723",
+        "date": "2026-07-10",
+        "year": 2026,
+        "title": "Mercedes clase S - Mat. [MATRÍCULA OCULTA]",
+        "description": "Mercedes Benz clase S color azul marino · Matricula [MATRÍCULA OCULTA] · Lleva años abandonado frente a portal Puerto de ventana 21 · ITV caducada",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67361,
+          43.532319
+        ]
+      },
+      "properties": {
+        "id": "oum-3725",
+        "date": "2026-07-10",
+        "year": 2026,
+        "title": "Citroen Xsara Verde matricula [MATRÍCULA OCULTA]",
+        "description": "Citroen Xsara color verde abandonado desde hace años. · Tiene las matrícula delantera doblada e ITV caducada · Matricula [MATRÍCULA OCULTA]",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673033,
+          43.530467
+        ]
+      },
+      "properties": {
+        "id": "oum-3727",
+        "date": "2026-07-10",
+        "year": 2026,
+        "title": "Mercedes color dorado Mat: [MATRÍCULA OCULTA]",
+        "description": "Mercedes estacionado en linea · Sin ITV · Rueda trasera pinchada · Matricula de San Sebastián",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670304,
+          43.527681
+        ]
+      },
+      "properties": {
+        "id": "oum-3729",
+        "date": "2026-07-10",
+        "year": 2026,
+        "title": "Furgoneta Opel Blanca [MATRÍCULA OCULTA]",
+        "description": "Frotal totalmente corroido, ITV año2020",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a415075e0de5.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.668556,
+          43.527829
+        ]
+      },
+      "properties": {
+        "id": "oum-3732",
+        "date": "2026-07-10",
+        "year": 2026,
+        "title": "Peugeot Gris [MATRÍCULA OCULTA]",
+        "description": "ITV año 2024",
+        "vehicle_type": "coche",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a415109a65c9.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66192,
+          43.528329
+        ]
+      },
+      "properties": {
+        "id": "oum-3735",
+        "date": "2026-07-10",
+        "year": 2026,
+        "title": "Citroen con matrícula [MATRÍCULA OCULTA] color gris",
+        "description": "Citroen con matrícula [MATRÍCULA OCULTA] abandonado desde hace aproximadamente 1 año",
+        "vehicle_type": "coche",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a4a02436febf.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662607,
+          43.531441
+        ]
+      },
+      "properties": {
+        "id": "oum-3746",
+        "date": "2026-07-10",
+        "year": 2026,
+        "title": "Moto abandonada",
+        "description": "Moto abandonada más de 3 años desde el primer avistamiento",
+        "vehicle_type": "moto",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a4acfc1753bd.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670575,
+          43.524993
+        ]
+      },
+      "properties": {
+        "id": "oum-3709",
+        "date": "2026-07-10",
+        "year": 2026,
+        "title": "BMW coupé Rojo",
+        "description": "ITV del 2023, lleva mesas estacionado en el mismo sitio.",
+        "vehicle_type": "coche",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a3bdc4fa2508.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a3bdc4fa2508.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662992,
+          43.530291
+        ]
+      },
+      "properties": {
+        "id": "oum-3706",
+        "date": "2026-06-24",
+        "year": 2026,
+        "title": "Coche Rojo abandonado",
+        "description": "Se puede ver aquí: https://www.google.com/maps/place/C.+R%C3%ADo+de+Oro,+Gij%C3%B3n,+33209+Gij%C3%B3n,+Asturias/@43.5303895,-5.6629361,3a,75y,251.41h,77.74t/data=!3m7!1e1!3m5!1sGiVcoq2gx0NFqsCUElfJ8A!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D12.25783096813052%26panoid%3DGiVcoq2gx0NFqsCUElfJ8A%26yaw%3D251.40805976015795!7i16384!8i8192!4m6!3m5!1s0xd367c8c4437ef8d:0x8ed50c83d57ce04c!8m2!3d43.5302241!4d-5.6630049!16s%2Fg%2F11x9t5g7m?entry=ttu&g_ep=EgoyMDI2MDYyMS4wIKXMDSoASAFQAw%3D%3D",
+        "vehicle_type": "coche",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a3b9f35b3a66.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.672517,
+          43.530814
+        ]
+      },
+      "properties": {
+        "id": "oum-3701",
+        "date": "2026-06-21",
+        "year": 2026,
+        "title": "Coche abandonado.",
+        "description": "Parece siniestrado.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a3851679fa34.jpeg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a3851679faa7.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.702011,
+          43.54661
+        ]
+      },
+      "properties": {
+        "id": "oum-3697",
+        "date": "2026-06-21",
+        "year": 2026,
+        "title": "Coche abandonado",
+        "description": "Coche abandonado, o al menos aparcado sin moverse desde febrero en c/camino viejo del musel 1, justo detrás del edificio de Gijon Impulsa.",
+        "vehicle_type": "coche",
+        "barrio_id": "jove",
+        "barrio_name": "Jove",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a384fc79a0da.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.685642,
+          43.516957
+        ]
+      },
+      "properties": {
+        "id": "oum-3691",
+        "date": "2026-06-21",
+        "year": 2026,
+        "title": "Audi A6 [Pendiente de confirmación visual]",
+        "description": "Estacionado en la calle matilde de la torre n12. Con la itv caducada del 2023.",
+        "vehicle_type": "coche",
+        "barrio_id": "roces",
+        "barrio_name": "Roces",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.672304,
+          43.522234
+        ]
+      },
+      "properties": {
+        "id": "oum-3693",
+        "date": "2026-06-21",
+        "year": 2026,
+        "title": "Audi A4 ranchera gris",
+        "description": "Este coche lleva más de 1 año abandonado frente al instituto Montevil. Tiene pilotos traseros rotos, trastos personales en su interior, telas de araña y más de una abolladura importante",
+        "vehicle_type": "coche",
+        "barrio_id": "montevil",
+        "barrio_name": "Montevil",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a36f8b620d93.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666266,
+          43.511251
+        ]
+      },
+      "properties": {
+        "id": "oum-3688",
+        "date": "2026-06-21",
+        "year": 2026,
+        "title": "Furgoneta Volkswagen blanca, con algo de musgo y telas de araña.",
+        "description": "Hará cosa de un año se murió el señor que vivía en ella.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "nuevo-roces",
+        "barrio_name": "Nuevo Roces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a35a947c9c0b.jpeg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a35a947c9cac.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.676943,
+          43.52809
+        ]
+      },
+      "properties": {
+        "id": "oum-3678",
+        "date": "2026-06-19",
+        "year": 2026,
+        "title": "Peugeot azul",
+        "description": "Peugeot azul. Itv caducada 2023",
+        "vehicle_type": "coche",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a2932507a624.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.70358,
+          43.53253
+        ]
+      },
+      "properties": {
+        "id": "oum-3684",
+        "date": "2026-06-19",
+        "year": 2026,
+        "title": "Peugeot partner blanca",
+        "description": "Roñoso, con la itv caducada",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "tremanes",
+        "barrio_name": "Tremañes",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a32bbca1ddfc.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a32bbca1de5e.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.676817,
+          43.528028
+        ]
+      },
+      "properties": {
+        "id": "oum-3681",
+        "date": "2026-06-19",
+        "year": 2026,
+        "title": "Furgoneta Renault roja",
+        "description": "Lleva más de un año ahí. No tiene Itv , tiene matrícula de polonia",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a29329eaeca3.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.695261,
+          43.535513
+        ]
+      },
+      "properties": {
+        "id": "oum-3638",
+        "date": "2026-05-22",
+        "year": 2026,
+        "title": "Mercedes en la misma calle",
+        "description": "Pues de repente aparecen tres mercedes con una apariencia general de abandono. Motivo? No sé, que casualidad. Están en la Avenida aJose Manuel Palacio, en el tramo detrás del centro comercial. Ninguno con pegatina de ITV",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a10a82337344.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a10a823373ab.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67546,
+          43.532123
+        ]
+      },
+      "properties": {
+        "id": "oum-3623",
+        "date": "2026-05-15",
+        "year": 2026,
+        "title": "Chevrolet negro",
+        "description": "Chevrolet negro última itv 2024",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a05bc15c1cb0.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.677246,
+          43.52827
+        ]
+      },
+      "properties": {
+        "id": "oum-3626",
+        "date": "2026-05-15",
+        "year": 2026,
+        "title": "Peugeot gris",
+        "description": "Itv caducada de 2023",
+        "vehicle_type": "coche",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a05d0cbe6fe5.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.698466,
+          43.539656
+        ]
+      },
+      "properties": {
+        "id": "oum-3621",
+        "date": "2026-05-15",
+        "year": 2026,
+        "title": "Moto repsol [Pendiente confirmación visual]",
+        "description": "Lleva ahí parada desde hace más de año y medio.",
+        "vehicle_type": "moto",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.692997,
+          43.536883
+        ]
+      },
+      "properties": {
+        "id": "oum-3608",
+        "date": "2026-05-10",
+        "year": 2026,
+        "title": "Ford Focus en muy mal estado sin itv",
+        "description": "Vehículo Ford Focus sin itv, muy mal estado",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69f519df346fd.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670059,
+          43.537369
+        ]
+      },
+      "properties": {
+        "id": "oum-3611",
+        "date": "2026-05-10",
+        "year": 2026,
+        "title": "Renault Gris",
+        "description": "Coche Renault abandonado, sin pegatina en línea azul",
+        "vehicle_type": "coche",
+        "barrio_id": "laviada",
+        "barrio_name": "Laviada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69f821c7611d3.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.677335,
+          43.533622
+        ]
+      },
+      "properties": {
+        "id": "oum-3614",
+        "date": "2026-05-10",
+        "year": 2026,
+        "title": "Opel Astra azul marino",
+        "description": "Ruedas pinchadas, abandonado de hace meses",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69fce7076f4a2.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69fce7076f525.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.701191,
+          43.536892
+        ]
+      },
+      "properties": {
+        "id": "oum-3617",
+        "date": "2026-05-10",
+        "year": 2026,
+        "title": "Mercedes sin ITV y largo periodo sin moverse",
+        "description": "Otro Mercedes mas abandonado en el entorno de la calle Maestro Amado Moran, son coches que no se moverán en mucho tiempo. Antes estaban aparcados en el Lidl.",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6a009fcce0579.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.685077,
+          43.51761
+        ]
+      },
+      "properties": {
+        "id": "oum-3605",
+        "date": "2026-04-30",
+        "year": 2026,
+        "title": "Peugeot Negro año 2003",
+        "description": "El vehículo lleva al menos dos años estacionado en el mismo lugar.",
+        "vehicle_type": "coche",
+        "barrio_id": "roces",
+        "barrio_name": "Roces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69f2faf4ac1f1.jpeg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69f2faf4ac2ed.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.695574,
+          43.537217
+        ]
+      },
+      "properties": {
+        "id": "oum-3595",
+        "date": "2026-04-29",
+        "year": 2026,
+        "title": "Mercedes gris",
+        "description": "No tiene ITV",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69f1b9bbd673d.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.677297,
+          43.528296
+        ]
+      },
+      "properties": {
+        "id": "oum-3562",
+        "date": "2026-04-28",
+        "year": 2026,
+        "title": "Peugeot gris",
+        "description": "Peugeot gris con ITV caducada de 2022",
+        "vehicle_type": "coche",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69eb530c9847d.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670093,
+          43.53738
+        ]
+      },
+      "properties": {
+        "id": "oum-3568",
+        "date": "2026-04-28",
+        "year": 2026,
+        "title": "Coche Renault",
+        "description": "Coche Renault abandonado. Sin pegatinas ni nada",
+        "vehicle_type": "coche",
+        "barrio_id": "laviada",
+        "barrio_name": "Laviada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69ecbc961ea8e.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.669707,
+          43.537176
+        ]
+      },
+      "properties": {
+        "id": "oum-3574",
+        "date": "2026-04-28",
+        "year": 2026,
+        "title": "Moto",
+        "description": "Moto abandonada, lleva meses",
+        "vehicle_type": "moto",
+        "barrio_id": "laviada",
+        "barrio_name": "Laviada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69ed827c67fa9.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69ed827c68012.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.694748,
+          43.537318
+        ]
+      },
+      "properties": {
+        "id": "oum-3577",
+        "date": "2026-04-28",
+        "year": 2026,
+        "title": "Citroën Xara azul oscuro",
+        "description": "Lleva varios meses, no tiene ITV",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69f07a1226f16.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.694511,
+          43.537312
+        ]
+      },
+      "properties": {
+        "id": "oum-3580",
+        "date": "2026-04-28",
+        "year": 2026,
+        "title": "Seat Córdoba gris",
+        "description": "Mucho tiempo sin moverse, no tiene ITV",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69f08da5a4e3d.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.695392,
+          43.537231
+        ]
+      },
+      "properties": {
+        "id": "oum-3583",
+        "date": "2026-04-28",
+        "year": 2026,
+        "title": "Opel omega marrón",
+        "description": "Muy mal estado, no tiene ITV",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69f08fd0a260e.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648129,
+          43.531433
+        ]
+      },
+      "properties": {
+        "id": "oum-3591",
+        "date": "2026-04-28",
+        "year": 2026,
+        "title": "Renault laguna gris",
+        "description": "Coche abandonado más de 3 meses ahí aparcado y con verde creciendole",
+        "vehicle_type": "coche",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69f0912c2a418.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.678858,
+          43.520514
+        ]
+      },
+      "properties": {
+        "id": "oum-3521",
+        "date": "2026-04-20",
+        "year": 2026,
+        "title": "[MATRÍCULA OCULTA] FURGONETA TRANSIT",
+        "description": "Abandono más de 1 año",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "montevil",
+        "barrio_name": "Montevil",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69de056177992.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69de0561779ee.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.642965,
+          43.531397
+        ]
+      },
+      "properties": {
+        "id": "oum-3517",
+        "date": "2026-04-20",
+        "year": 2026,
+        "title": "Caravana [Pendiente de confirmación visual]",
+        "description": "Es una caravana lleva un par de meses aparcada/abandonada",
+        "vehicle_type": "autocaravana",
+        "barrio_id": "las-mestas",
+        "barrio_name": "Les Mestes",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66541,
+          43.523376
+        ]
+      },
+      "properties": {
+        "id": "oum-3510",
+        "date": "2026-04-13",
+        "year": 2026,
+        "title": "Toyota Auris negro",
+        "description": "Lleva casi dos años nel mismu sitiu. Cagau y pinchau que da ascu velu",
+        "vehicle_type": "coche",
+        "barrio_id": "contrueces",
+        "barrio_name": "Contrueces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69dbef940fe44.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.667926,
+          43.520518
+        ]
+      },
+      "properties": {
+        "id": "oum-3513",
+        "date": "2026-04-13",
+        "year": 2026,
+        "title": "Moto abandonada, con verdín y sucia. Lleva en el mismo sitio al menos un año, ya que de vez desde Google Maps de julio de 2025",
+        "description": "Moto abandonada, sucia y con verdín. Lleva en el mismo lugar al menos un año",
+        "vehicle_type": "moto",
+        "barrio_id": "contrueces",
+        "barrio_name": "Contrueces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69dbf56977457.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69dbf5697752d.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670345,
+          43.527107
+        ]
+      },
+      "properties": {
+        "id": "oum-3478",
+        "date": "2026-04-12",
+        "year": 2026,
+        "title": "Opel Zafira negro [Pendiente de confirmar]",
+        "description": "Extremadura esquina Andalucía",
+        "vehicle_type": "coche",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.683905,
+          43.539651
+        ]
+      },
+      "properties": {
+        "id": "oum-3480",
+        "date": "2026-04-12",
+        "year": 2026,
+        "title": "Moto honda cbr gris [Pendiente de confirmar]",
+        "description": "Moto que lleva estacionada más de un año y medio, policía avisada, y ahí sigue, la usan incluso para candar un patinete eléctrico.",
+        "vehicle_type": "moto",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67367,
+          43.532477
+        ]
+      },
+      "properties": {
+        "id": "oum-3482",
+        "date": "2026-04-12",
+        "year": 2026,
+        "title": "Chrysler Voyager hecho polvo",
+        "description": "Ruedas deshinchadas, suciedad, suciedad interior destrozado, ITV sin vigor…",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69d427aa0d8e1.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.749552,
+          43.52076
+        ]
+      },
+      "properties": {
+        "id": "oum-3485",
+        "date": "2026-04-12",
+        "year": 2026,
+        "title": "Volkswagen Transporter T4 Roja",
+        "description": "Lleva unos 2 años aproximadamente abandonada",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "verina",
+        "barrio_name": "Veriña / Serín",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69d46d9301ee1.jpeg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69d46d9301f70.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.687109,
+          43.538867
+        ]
+      },
+      "properties": {
+        "id": "oum-3488",
+        "date": "2026-04-12",
+        "year": 2026,
+        "title": "Camioneta Toyota hilux",
+        "description": "Lleva más de un año sin moverse, el vehículo está oxidado y abandonado",
+        "vehicle_type": "camion",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66548,
+          43.531782
+        ]
+      },
+      "properties": {
+        "id": "oum-3490",
+        "date": "2026-04-12",
+        "year": 2026,
+        "title": "Vehículo que se le incendio la centralita",
+        "description": "...",
+        "vehicle_type": "coche",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69d4a1e611a0f.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.696491,
+          43.539784
+        ]
+      },
+      "properties": {
+        "id": "oum-3493",
+        "date": "2026-04-12",
+        "year": 2026,
+        "title": "3 o 4 Mercedes más bien clásicos.",
+        "description": "Son 3 o 4 mercedes, me consta que son de la misma persona, alguno incluso tiene humedad por dentro del tiempo que llevan parados. Incluso usa el aparcamiento de minusválidos para dejaros, cuando él no es minusválido.",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/2026/04/Captura-de-pantalla-2026-04-12-a-las-16.14.35-1024x651.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674269,
+          43.493182
+        ]
+      },
+      "properties": {
+        "id": "oum-3495",
+        "date": "2026-04-12",
+        "year": 2026,
+        "title": "Fiat Bravo original negro",
+        "description": "Vehículo incendiado y abandonado margen carretera minera,hace años que es visible,originalmente era negro",
+        "vehicle_type": "coche",
+        "barrio_id": "granda",
+        "barrio_name": "Granda",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.646263,
+          43.53637
+        ]
+      },
+      "properties": {
+        "id": "oum-3497",
+        "date": "2026-04-12",
+        "year": 2026,
+        "title": "Citroen Sara abandonado",
+        "description": "Hay un xSara que lleva desde noviembre con las ruedas pinchadas y aquí no es que sobre el aparcamiento",
+        "vehicle_type": "coche",
+        "barrio_id": "el-bibio",
+        "barrio_name": "El Bibio",
+        "in_ora": true,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.668082,
+          43.526423
+        ]
+      },
+      "properties": {
+        "id": "oum-3499",
+        "date": "2026-04-12",
+        "year": 2026,
+        "title": "Opel Corsa Blanco. Lleva meses en el mismo sitio.",
+        "description": "Opel corsa blanco matrícula [MATRÍCULA OCULTA]. · Lleva meses aparcado en el mismo lugar.",
+        "vehicle_type": "coche",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69d8d693c1df5.jpeg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69d8d693c1e4a.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666601,
+          43.524583
+        ]
+      },
+      "properties": {
+        "id": "oum-3502",
+        "date": "2026-04-12",
+        "year": 2026,
+        "title": "Moto",
+        "description": "Lleva ahí aparcada desde la pandemia, está al lado de los contenedores de reciclado",
+        "vehicle_type": "moto",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.685037,
+          43.517592
+        ]
+      },
+      "properties": {
+        "id": "oum-3476",
+        "date": "2026-04-06",
+        "year": 2026,
+        "title": "Peugeout del año 2003",
+        "description": "El vehículo lleva muchos meses en la vía pública ocupando plazas de aparcamiento. Se puede ver en el google maps de junio de 2025 que ya estaba ahí aparcado.",
+        "vehicle_type": "coche",
+        "barrio_id": "roces",
+        "barrio_name": "Roces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.649689,
+          43.534215
+        ]
+      },
+      "properties": {
+        "id": "oum-3469",
+        "date": "2026-04-05",
+        "year": 2026,
+        "title": "Opel Astra H GTC, azul eléctrico",
+        "description": "Lleva por lo menos un año aparcado en el mismo sitio. Muestra leves señales de abandono (verdín, suciedad...).",
+        "vehicle_type": "coche",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69cd0fba2b975.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69cd0fba2b9ef.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.657978,
+          43.535596
+        ]
+      },
+      "properties": {
+        "id": "oum-3472",
+        "date": "2026-04-05",
+        "year": 2026,
+        "title": "Peugeot 207 gris claro",
+        "description": "En muy mal estado. Muestra señales evidentes de abandono. Lleva meses aparcado en el mismo lugar.",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69ce9cb09c096.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69ce9cb09c0fb.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.691977,
+          43.540055
+        ]
+      },
+      "properties": {
+        "id": "oum-3466",
+        "date": "2026-03-29",
+        "year": 2026,
+        "title": "Citroen Xsara gris claro",
+        "description": "ITV caducada en 2025. Sucio y lleno de trastos. Muestra señales de abandono.",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c82c8e0dcff.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.650353,
+          43.53259
+        ]
+      },
+      "properties": {
+        "id": "oum-3448",
+        "date": "2026-03-28",
+        "year": 2026,
+        "title": "Volvo S40 gris claro",
+        "description": "ITV caducada en 2025. Muy sucio y con algunas ruedas desinfladas.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c6f36b2f77c.png",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c6f36b2f7de.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.652981,
+          43.532808
+        ]
+      },
+      "properties": {
+        "id": "oum-3451",
+        "date": "2026-03-28",
+        "year": 2026,
+        "title": "Peugeot 206, azul oscuro",
+        "description": "ITV caducada en 2024. Muestra signos de abandono (muy sucio y con telarañas).",
+        "vehicle_type": "coche",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c6f622a7f19.png",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c6f622a7f74.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653378,
+          43.53281
+        ]
+      },
+      "properties": {
+        "id": "oum-3454",
+        "date": "2026-03-28",
+        "year": 2026,
+        "title": "Opel Zafira verde oscuro",
+        "description": "ITV caducada en 2023. Muy sucio, con telarañas y verdín.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c6f7e5d7a5d.png",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c6f7e5d7ad9.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.651483,
+          43.533283
+        ]
+      },
+      "properties": {
+        "id": "oum-3457",
+        "date": "2026-03-28",
+        "year": 2026,
+        "title": "Fiat Bravo gris claro",
+        "description": "ITV caducada en 2021. Muy sucio y con algunas ruedas desinfladas.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c6f985371e2.png",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c6f98537242.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.658474,
+          43.533265
+        ]
+      },
+      "properties": {
+        "id": "oum-3460",
+        "date": "2026-03-28",
+        "year": 2026,
+        "title": "Peugeot 206 azul oscuro",
+        "description": "ITV caducada en 2025. Muy sucio y con telarañas. Lleva más de un año aparcado en el mismo en el mismo sitio.",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c6fb3e8362e.png",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c6fb3e83691.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.658011,
+          43.533471
+        ]
+      },
+      "properties": {
+        "id": "oum-3463",
+        "date": "2026-03-28",
+        "year": 2026,
+        "title": "Seat Ibiza gris",
+        "description": "ITV caducada en 2025. Muy sucio y con leves señales de abandono.",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c6fc648fa10.png",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69c6fc648fa76.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.667301,
+          43.526855
+        ]
+      },
+      "properties": {
+        "id": "oum-3443",
+        "date": "2026-03-06",
+        "year": 2026,
+        "title": "Volkswagen negro [Pendiente de revisión]",
+        "description": "Lleva aparcado meses con al menos las dos ruedas delanteras pinchadas.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.672202,
+          43.527058
+        ]
+      },
+      "properties": {
+        "id": "oum-3427",
+        "date": "2026-02-10",
+        "year": 2026,
+        "title": "Coche rojo y coche gris",
+        "description": "Dos vehículos mal aparcados, ocupando 3 plazas, los cuales su dueño sólo usa para guardar el sitio para su furgoneta. Mueve 1 un metro hacia atrás y ya tiene parking privado. Los coches están en malas condiciones.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.649784,
+          43.538135
+        ]
+      },
+      "properties": {
+        "id": "oum-3429",
+        "date": "2026-02-10",
+        "year": 2026,
+        "title": "Ciclomotor negro",
+        "description": "Desde el verano en el mismo sitio, lleno de telarañas",
+        "vehicle_type": "moto",
+        "barrio_id": "la-arena",
+        "barrio_name": "L'Arena",
+        "in_ora": true,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6985845f60663.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.667443,
+          43.52194
+        ]
+      },
+      "properties": {
+        "id": "oum-3328",
+        "date": "2025-12-11",
+        "year": 2025,
+        "title": "Daewoo Kalos negro. Abandonado desde hace más de 1 año",
+        "description": "https://maps.app.goo.gl/TY53GnE6WXCk2SXk9",
+        "vehicle_type": "coche",
+        "barrio_id": "contrueces",
+        "barrio_name": "Contrueces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69393364752e2.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6939336475348.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.671316,
+          43.519902
+        ]
+      },
+      "properties": {
+        "id": "oum-3331",
+        "date": "2025-12-11",
+        "year": 2025,
+        "title": "Suzuki Baleno rojo. Abandonado hace más de 1 año",
+        "description": "https://maps.app.goo.gl/b15EXimyNPnfSTtg8",
+        "vehicle_type": "coche",
+        "barrio_id": "montevil",
+        "barrio_name": "Montevil",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6939352e74866.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6939352e748d0.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675255,
+          43.534338
+        ]
+      },
+      "properties": {
+        "id": "oum-3282",
+        "date": "2025-11-11",
+        "year": 2025,
+        "title": "Opel Astra negro",
+        "description": "Opel Astra negro abandonado, ITV caducada de 2022",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6911fc50f0b55.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6911fc50f0ba9.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675298,
+          43.534433
+        ]
+      },
+      "properties": {
+        "id": "oum-3285",
+        "date": "2025-11-11",
+        "year": 2025,
+        "title": "Citroen C2 Rojo - Abandonado",
+        "description": "Citroen C2 Rojo, ITV caducada desde 2020, meses sin moverse. Claros signos de abandono",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6911fcf2a80fd.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6911fcf2a8176.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670201,
+          43.528353
+        ]
+      },
+      "properties": {
+        "id": "oum-3259",
+        "date": "2025-11-05",
+        "year": 2025,
+        "title": "Furgoneta blanca ITV 2020",
+        "description": "Capó roto y oxidado · ITV 2020",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675562,
+          43.531072
+        ]
+      },
+      "properties": {
+        "id": "oum-3256",
+        "date": "2025-11-05",
+        "year": 2025,
+        "title": "Ssanyong Musso verde con insignias de Mercedes",
+        "description": "Abandonado previamente en la calle Leopoldo Alas (ver ubicacion “todoterreno mercede verde”) ahora nos “honra” con su presencia en el Polígono. Igual de deteriorado e igual de caducada la ITV",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68fa835b4cc96.jpeg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68fa835b4cda9.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663458,
+          43.534907
+        ]
+      },
+      "properties": {
+        "id": "oum-3261",
+        "date": "2025-11-05",
+        "year": 2025,
+        "title": "Citroën C3 negro calle argandona 10",
+        "description": "Coche Citroën C3 negro en calle la Argandona 10, , lleva aparcado desde principios de septiembre 2025. Está tapando un poco de un vado. · Hubo ppr 3 veces señales de carga y descarga por mudanza pero finalmente los de mudanzas no han llamado a la policía, que era la esperanza de los vecinos.",
+        "vehicle_type": "coche",
+        "barrio_id": "laviada",
+        "barrio_name": "Laviada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69039b6273e65.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/69039b6273ebf.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.69592,
+          43.529663
+        ]
+      },
+      "properties": {
+        "id": "oum-3233",
+        "date": "2025-10-05",
+        "year": 2025,
+        "title": "Peugot 208 gris",
+        "description": "Vehículo Peugot 208 , gris, rueda trasera pinchada. Desde por lo menos 3 meses.",
+        "vehicle_type": "coche",
+        "barrio_id": "tremanes",
+        "barrio_name": "Tremañes",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68deb69f533db.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673653,
+          43.532447
+        ]
+      },
+      "properties": {
+        "id": "oum-3200",
+        "date": "2025-09-07",
+        "year": 2025,
+        "title": "Seat Ibiza gris",
+        "description": "Seat Ibiza Gris [MATRÍCULA OCULTA]",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68b5ad4d96b0b.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674943,
+          43.531176
+        ]
+      },
+      "properties": {
+        "id": "oum-3134",
+        "date": "2025-08-28",
+        "year": 2025,
+        "title": "Renault Kangoo",
+        "description": "Meses (si no años ya) aparcada ahi, acumulando suciedad, itv caducada.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68b07e042e6fa.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.654882,
+          43.53112
+        ]
+      },
+      "properties": {
+        "id": "oum-3128",
+        "date": "2025-08-27",
+        "year": 2025,
+        "title": "Alfa Romeo",
+        "description": "ITV caducada. Síntomas de abandono y matricula rota.",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68af2a8b1959a.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675216,
+          43.53121
+        ]
+      },
+      "properties": {
+        "id": "oum-3121",
+        "date": "2025-08-27",
+        "year": 2025,
+        "title": "Ssangyong Rodius negro",
+        "description": "meses abandonado, ruedas deshinchadas.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68add8fcc2ee0.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.681691,
+          43.517447
+        ]
+      },
+      "properties": {
+        "id": "oum-3116",
+        "date": "2025-08-24",
+        "year": 2025,
+        "title": "Tata azul abandonado.",
+        "description": "Tata azul abandonado. Lleva ahí desde el 22, se puede comprobar en Google Maps con la opción de cambiar fecha. Suciedad,plantas creciendo del coche,ruedas deshinchadas totalmente,telarañas, y suelo marcado. Le han robado un tapacubos y el logo trasero.",
+        "vehicle_type": "coche",
+        "barrio_id": "roces",
+        "barrio_name": "Roces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68aadb101d726.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68aadb101d77c.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.685905,
+          43.537522
+        ]
+      },
+      "properties": {
+        "id": "oum-3113",
+        "date": "2025-08-22",
+        "year": 2025,
+        "title": "Dacia gris, ITV 2025 pero signos de abandono",
+        "description": "Un Dacia gris con ITV 2025 pero con muchos signos de abandono, incluso musco en el parabrisas y telarañas en varios puntos, además de óxido",
+        "vehicle_type": "coche",
+        "barrio_id": "moreda",
+        "barrio_name": "Moreda",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a8dd9f958bb.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a8dd9f95925.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.63869,
+          43.535494
+        ]
+      },
+      "properties": {
+        "id": "oum-3099",
+        "date": "2025-08-22",
+        "year": 2025,
+        "title": "Opel azul abandonado",
+        "description": "Opel azul abandonado, ruedas delanteras pinchadas, sin matrícula trasera, ITV 23,fotos de Google Maps.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-bibio",
+        "barrio_name": "El Bibio",
+        "in_ora": true,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a4490309988.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a44903099d4.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.679132,
+          43.521846
+        ]
+      },
+      "properties": {
+        "id": "oum-3104",
+        "date": "2025-08-22",
+        "year": 2025,
+        "title": "Ford Focus abandonado",
+        "description": "Ford Focus 1.6 abandonado desde hace años. ITV 23 , suciedad, algo de óxido, telarañas, suelo marcado, ruedas un poco deshinchadas, y mal estado general.",
+        "vehicle_type": "coche",
+        "barrio_id": "montevil",
+        "barrio_name": "Montevil",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a498fded3d9.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a498fded42a.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.659668,
+          43.534938
+        ]
+      },
+      "properties": {
+        "id": "oum-3107",
+        "date": "2025-08-22",
+        "year": 2025,
+        "title": "Hyundai Coupé Rojo (Pendiente de confirmación visual)",
+        "description": "Vehículo lleva meses, incluso algun año, sin moverse, puede carecer de ITV. · [MATRÍCULA OCULTA]",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": true,
+        "plate_redacted": true,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674363,
+          43.522309
+        ]
+      },
+      "properties": {
+        "id": "oum-3109",
+        "date": "2025-08-22",
+        "year": 2025,
+        "title": "Nissan Almera abandonado",
+        "description": "Nissan Almera abandonado, lo acabo de encontrar pero esta abandonado le falta un retrovisor ruedas pinchadas y muchísima suciedad.itv 24.",
+        "vehicle_type": "coche",
+        "barrio_id": "montevil",
+        "barrio_name": "Montevil",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a6f3629031a.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a6f36290403.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.679626,
+          43.533995
+        ]
+      },
+      "properties": {
+        "id": "oum-2934",
+        "date": "2025-08-17",
+        "year": 2025,
+        "title": "Citroën C15",
+        "description": "Citroën C15 abandonada, usada de trastero, está abierta y lleva muchísimo ahí parada.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a0de6610d4a.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a0de6610dbc.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.679293,
+          43.534184
+        ]
+      },
+      "properties": {
+        "id": "oum-2937",
+        "date": "2025-08-17",
+        "year": 2025,
+        "title": "Audi A4 abandonado",
+        "description": "Audi A4 abandonado, le falta un intermitente.itv caducada, mucha suciedad y ruedas deshinchadas.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a0e091e9ea8.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a0e091e9f12.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.676123,
+          43.526957
+        ]
+      },
+      "properties": {
+        "id": "oum-2940",
+        "date": "2025-08-17",
+        "year": 2025,
+        "title": "Seat Ibiza y Renault Clio abandonados",
+        "description": "Ambos coches abandonados uno detrás del otro. Ambos ITV caducada, telarañas y marcas de abandono, añadiendo desinchando ruedas.",
+        "vehicle_type": "coche",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a0e232268c3.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a0e2322692d.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.634345,
+          43.530508
+        ]
+      },
+      "properties": {
+        "id": "oum-2943",
+        "date": "2025-08-17",
+        "year": 2025,
+        "title": "Ford Focus abandonado",
+        "description": "Ford Focus azul abandonado, le han salido hasta helechos, ITV por ahora, al día,pero ruedas un poco deshinchadas,mal estado general, y a simple vista puede pasar desapercibido, pero es cuando te paras a ver cuándo te das cuenta.( En la rueda delantera izquierda se ve una planta, sale en las fotos)",
+        "vehicle_type": "coche",
+        "barrio_id": "las-mestas",
+        "barrio_name": "Les Mestes",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a19c7e0bfd3.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a19c7e0c04f.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.685362,
+          43.54066
+        ]
+      },
+      "properties": {
+        "id": "oum-2946",
+        "date": "2025-08-17",
+        "year": 2025,
+        "title": "Coche rojo",
+        "description": "[MATRÍCULA OCULTA], meses con señales claras de abandono",
+        "vehicle_type": "coche",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a19d2378e9d.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.659558,
+          43.508351
+        ]
+      },
+      "properties": {
+        "id": "oum-2949",
+        "date": "2025-08-17",
+        "year": 2025,
+        "title": "Autobús abandonado",
+        "description": "Autobús abandonado, matrícula de otro país, pendiente de confirmación, lleva meses sin moverse. ( Fotos de hace 3 meses de Google Maps pq las que hice las perdí .",
+        "vehicle_type": "camion",
+        "barrio_id": "granda",
+        "barrio_name": "Granda",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a1eee0e010d.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a1eee0e01c3.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.680221,
+          43.517554
+        ]
+      },
+      "properties": {
+        "id": "oum-2871",
+        "date": "2025-08-16",
+        "year": 2025,
+        "title": "Hyundai Abandonado",
+        "description": "Tenía fotos echas por mi pero las borré sin querer, así que las hice con Google Maps. · Lleva bastante tiempo ahí parado y se le están desinchando las ruedas, y marcando el suelo.",
+        "vehicle_type": "coche",
+        "barrio_id": "roces",
+        "barrio_name": "Roces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a06648e7dcd.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a06648e7e19.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.634345,
+          43.529569
+        ]
+      },
+      "properties": {
+        "id": "oum-2874",
+        "date": "2025-08-16",
+        "year": 2025,
+        "title": "Kia Rio Gris Abandonado",
+        "description": "Kia Rio abandonado desde hace meses. ITV caducada, limpiaparabrisas rotos. Las ruedas de están empezando a desinchar, a simple vista no lo parece, pero si te fijas te das cuenta. La ubicación es aproximada, pero está en esa recta.",
+        "vehicle_type": "coche",
+        "barrio_id": "las-mestas",
+        "barrio_name": "Les Mestes",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a06f424aae4.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a06f424ab35.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.678945,
+          43.516114
+        ]
+      },
+      "properties": {
+        "id": "oum-2877",
+        "date": "2025-08-16",
+        "year": 2025,
+        "title": "Peugeot abandonada",
+        "description": "Furgoneta Peugeot Boxer abandonada. ITV 23, tiene suciedad, oxido y telarañas.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "roces",
+        "barrio_name": "Roces",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a08bc54ac3f.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a08bc54ac8f.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.679417,
+          43.539492
+        ]
+      },
+      "properties": {
+        "id": "oum-2880",
+        "date": "2025-08-16",
+        "year": 2025,
+        "title": "Peugeot 206 abandonado",
+        "description": "It caducada, suciedad y telarañas por todas partes. Tiene un golpe el la aleta izquierda.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a08cd7551ac.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68a08cd755257.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66946,
+          43.517128
+        ]
+      },
+      "properties": {
+        "id": "oum-2769",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Opel Astra abandonado",
+        "description": "Opel Astra abandonado desde el año pasado.",
+        "vehicle_type": "coche",
+        "barrio_id": "contrueces",
+        "barrio_name": "Contrueces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fb6a527017.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fb6a527062.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.668119,
+          43.516692
+        ]
+      },
+      "properties": {
+        "id": "oum-2773",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Mercedes abandonado",
+        "description": "Mercedes con la radio que ha sido intento de robo, ya que está medio sacada, y tiene la ventanilla bajada a medias. ITV 22. Ruedas deshinchadas",
+        "vehicle_type": "coche",
+        "barrio_id": "contrueces",
+        "barrio_name": "Contrueces",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fb73ad5d91.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fb73ad5dd9.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.676649,
+          43.539292
+        ]
+      },
+      "properties": {
+        "id": "oum-2756",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Fiat punto abandonado",
+        "description": "Fíat punto naranja abandonado desde hace meses, rueda trasera pinchada, ITV caducada desde 2023",
+        "vehicle_type": "coche",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fb36c991aa.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fb36c991f3.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673746,
+          43.507991
+        ]
+      },
+      "properties": {
+        "id": "oum-2759",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Yamaha abandonada",
+        "description": "Moto Yamaha negra abandonada desde hace meses, ITV caducada desde el 24.",
+        "vehicle_type": "moto",
+        "barrio_id": "nuevo-roces",
+        "barrio_name": "Nuevo Roces",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fb422b4b42.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fb422b4b91.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67652,
+          43.539175
+        ]
+      },
+      "properties": {
+        "id": "oum-2762",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Volkswagen Polo abandonado",
+        "description": "Este VW polo está abandonado en frente del Fiat punto naranja tmb abandonado. · Ruedas deshinchadas ITV caducada y telarañas. Tenía papelitos de compra de coches pero ya no.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fb4a05f424.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fb4a05f471.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.682501,
+          43.516255
+        ]
+      },
+      "properties": {
+        "id": "oum-2765",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Kia Picanto abandonado",
+        "description": "Kia Picanto blanco abandonado, muy sucio ,suelo marcado y ahí parado desde el 23, ITV caducada desde el 24.",
+        "vehicle_type": "coche",
+        "barrio_id": "roces",
+        "barrio_name": "Roces",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fb54989ed7.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fb54989f3e.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67586,
+          43.539413
+        ]
+      },
+      "properties": {
+        "id": "oum-2750",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Saab 900SE V6 Abandonado",
+        "description": "Este poco común v6 de Suecia saab abandonado con ITV bien pero el coche abandonado, más de tres meses ahí,radio robada.",
+        "vehicle_type": "coche",
+        "barrio_id": "laviada",
+        "barrio_name": "Laviada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fad4e13a9f.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673881,
+          43.531975
+        ]
+      },
+      "properties": {
+        "id": "oum-2704",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Fiat Dobló",
+        "description": "Esta furgoneta lleva ya meses parada sin moverse.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68956cb8d8ae1.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.680173,
+          43.539486
+        ]
+      },
+      "properties": {
+        "id": "oum-2707",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "motocicleta (Pendiente de confirmación visual)",
+        "description": "motocicleta [MATRÍCULA OCULTA]",
+        "vehicle_type": "moto",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": true,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.685328,
+          43.540711
+        ]
+      },
+      "properties": {
+        "id": "oum-2709",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Kia cerrato rojo (Pendiente de confirmación visual)",
+        "description": "Kia cerrato rojo [MATRÍCULA OCULTA]",
+        "vehicle_type": "coche",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": true,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.693969,
+          43.536996
+        ]
+      },
+      "properties": {
+        "id": "oum-2711",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Hyundai coupe",
+        "description": "Vehículo que lleva más de un año abandonado. ITV caducada de enero 2024, ruedas delanteras pinchadas. Justo enfrente de la entrada al Carrefour.",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6896def06043b.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6896def060488.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.694015,
+          43.537366
+        ]
+      },
+      "properties": {
+        "id": "oum-2714",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Mercedes granate",
+        "description": "Este vehículo mercedes, no tiene pegatina de ITV. Lo llevo viendo desde la primavera pasada, nunca se ha movido.",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6896dfdde7dc0.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.683487,
+          43.539778
+        ]
+      },
+      "properties": {
+        "id": "oum-2717",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Furgoneta gris (Pendiente de confirmación visual)",
+        "description": "Sin matrículas y con la ITV caducada",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.671517,
+          43.518374
+        ]
+      },
+      "properties": {
+        "id": "oum-2719",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Renault Clio Gris",
+        "description": "Renault Clio gris. Lleva aparcado un año exacto sin moverse. Además tiene un golpe en el lateral izquierdo del coche",
+        "vehicle_type": "coche",
+        "barrio_id": "montevil",
+        "barrio_name": "Montevil",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689737fd0219f.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67718,
+          43.533437
+        ]
+      },
+      "properties": {
+        "id": "oum-2722",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Citroen Picasso gris (Pendiente de confirmación visual)",
+        "description": "Vehículo con las 4 ruedas pinchadas.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665158,
+          43.533604
+        ]
+      },
+      "properties": {
+        "id": "oum-2724",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Furgoneta blanca grande (Pendiente de confirmación visual)",
+        "description": "Furgoneta blanca de reformas, abandonada desde abril",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "laviada",
+        "barrio_name": "Laviada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674817,
+          43.529887
+        ]
+      },
+      "properties": {
+        "id": "oum-2726",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Citroen Xsara (Pendiente de confirmación visual)",
+        "description": "Entre concesionario Yamaha y biblioteca pública. Color granate. [MATRÍCULA OCULTA]",
+        "vehicle_type": "moto",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": true,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6668,
+          43.510787
+        ]
+      },
+      "properties": {
+        "id": "oum-2728",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Ford Transit",
+        "description": "Furgoneta Ford Transit de albañilería abandonada desde hace más de tres meses. ITV 23.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "nuevo-roces",
+        "barrio_name": "Nuevo Roces",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689f6e9dd4796.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689f6e9dd47e0.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666354,
+          43.511065
+        ]
+      },
+      "properties": {
+        "id": "oum-2731",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Ford Transit",
+        "description": "Ford Transit de albañilería abandonado desde hace más de 3 meses, ITV 23 . Mal estado, mucha suciedad, le robaron los tapones del aire y muchas telarañas.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "nuevo-roces",
+        "barrio_name": "Nuevo Roces",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fa2972e0d6.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fa2972e11d.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.672185,
+          43.508612
+        ]
+      },
+      "properties": {
+        "id": "oum-2734",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Mercedes Vito Abandonada",
+        "description": "Mercedes Vito Abandonada desde más de 4 meses, ITV 23, tiene varios golpes y oxido, el suelo se está empezando a marcar.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "nuevo-roces",
+        "barrio_name": "Nuevo Roces",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fa32b8961a.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fa32b896c2.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.671992,
+          43.508534
+        ]
+      },
+      "properties": {
+        "id": "oum-2737",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Mercedes C290 Turbodiésel abandonado",
+        "description": "Este precioso mercedes está con mucho moho en el interior, guantera abierta y los papeles tirados, musgo, telarañas,verdín, acumulándose desde hace meses, ITV 22",
+        "vehicle_type": "coche",
+        "barrio_id": "nuevo-roces",
+        "barrio_name": "Nuevo Roces",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fa4a98ce4d.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fa4a98cea3.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.676654,
+          43.539272
+        ]
+      },
+      "properties": {
+        "id": "oum-2740",
+        "date": "2025-08-15",
+        "year": 2025,
+        "title": "Mercedes Abandonado",
+        "description": "Lleva ahí mucho tiempo, ITV 21, aunque es curioso porque tiene una botella de agua llena en el posavasos, como si hubiese parado un rato pero nunca volvió a arrancar..",
+        "vehicle_type": "coche",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fa9749ef0d.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/689fa9749ef72.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.611885,
+          43.522689
+        ]
+      },
+      "properties": {
+        "id": "oum-2683",
+        "date": "2025-08-05",
+        "year": 2025,
+        "title": "BMW Negro",
+        "description": "BMW negro. ITV caducada. Meses sin movimiento.",
+        "vehicle_type": "coche",
+        "barrio_id": "cabuenes",
+        "barrio_name": "Cabueñes",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.642059,
+          43.523077
+        ]
+      },
+      "properties": {
+        "id": "oum-2685",
+        "date": "2025-08-05",
+        "year": 2025,
+        "title": "Peugeot 307sw negro",
+        "description": "Lleva meses sin moverse e incluso entra un poco en el paso de cebra",
+        "vehicle_type": "coche",
+        "barrio_id": "viesques",
+        "barrio_name": "Viesques",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/688cc65840cc0.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/688cc65840d0b.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.652366,
+          43.513138
+        ]
+      },
+      "properties": {
+        "id": "oum-2688",
+        "date": "2025-08-05",
+        "year": 2025,
+        "title": "Citroen C4",
+        "description": "Desde el año pasado aquí ,ya fue multado y le pusieron la pegatina roja para su retirada y aquí sigue",
+        "vehicle_type": "coche",
+        "barrio_id": "castiello",
+        "barrio_name": "Castiello de Bernueces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6891df29d28f0.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6891df29d296b.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653023,
+          43.532893
+        ]
+      },
+      "properties": {
+        "id": "oum-2674",
+        "date": "2025-07-29",
+        "year": 2025,
+        "title": "Vehículo con ITV caducada hace años",
+        "description": "En mal estado, con verdin",
+        "vehicle_type": "coche",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6888cab78fcc6.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65465,
+          43.534834
+        ]
+      },
+      "properties": {
+        "id": "oum-2677",
+        "date": "2025-07-29",
+        "year": 2025,
+        "title": "Camion mercedes",
+        "description": "Camion mudanzas arpeve. Lleva ahí años",
+        "vehicle_type": "camion",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6888f3e6d97da.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.677614,
+          43.528576
+        ]
+      },
+      "properties": {
+        "id": "oum-2668",
+        "date": "2025-07-29",
+        "year": 2025,
+        "title": "Kia negro monovolumen",
+        "description": "Lleva meses, ruedas desinchadas",
+        "vehicle_type": "coche",
+        "barrio_id": "perchera-la-brana",
+        "barrio_name": "Perchera-La Braña",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/688898b63e032.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/688898b63e0d6.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661966,
+          43.533487
+        ]
+      },
+      "properties": {
+        "id": "oum-2535",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Moto scooter aparcada en la acera (Pendiente de confirmación visual)",
+        "description": "Lleva 1 año sin moverse, esta desgastándose poco a poco y llena de telas de araña.",
+        "vehicle_type": "moto",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.705882,
+          43.535912
+        ]
+      },
+      "properties": {
+        "id": "oum-2537",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Renault abandonado desde más de un año",
+        "description": "Ya le falta una placa de matrícula y está inconducible por suciedad",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68862e565c5df.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.632344,
+          43.541467
+        ]
+      },
+      "properties": {
+        "id": "oum-2540",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Opel astra granate (Pendiente de confirmación visual)",
+        "description": "Opel granate lleva más de un mes abandonado. Se ve claramente con las ruedas desinfladas",
+        "vehicle_type": "coche",
+        "barrio_id": "la-guia",
+        "barrio_name": "La Guía",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.652557,
+          43.531323
+        ]
+      },
+      "properties": {
+        "id": "oum-2542",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Jaguar verde (Pendiente de confirmación visual)",
+        "description": "El coche lleva alrededor de 3 meses estacionado y no se ha visto a nadie venir a moverlo o limpiarlo",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.685447,
+          43.523404
+        ]
+      },
+      "properties": {
+        "id": "oum-2544",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Seat ibiza rojo antiguo (Pendiente de confirmación visual)",
+        "description": "Naranjo de bulnes,45",
+        "vehicle_type": "coche",
+        "barrio_id": "santa-barbara",
+        "barrio_name": "Santa Bárbara",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.692661,
+          43.50685
+        ]
+      },
+      "properties": {
+        "id": "oum-2546",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Varios chatarra talleres (Pendiente de confirmación visual",
+        "description": "En todo el poligono hay coches de talleres que no mueven desde hace meses, también algún camión y autocaravanas",
+        "vehicle_type": "autocaravana",
+        "barrio_id": "roces",
+        "barrio_name": "Roces",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.685409,
+          43.523376
+        ]
+      },
+      "properties": {
+        "id": "oum-2548",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Coche azul pequeño estilo i10 con pegatina de amante de galgos (Pendiente de confirmación visual)",
+        "description": "Naranjo de bulnes,45",
+        "vehicle_type": "coche",
+        "barrio_id": "santa-barbara",
+        "barrio_name": "Santa Bárbara",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653962,
+          43.529317
+        ]
+      },
+      "properties": {
+        "id": "oum-2550",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Furgón grande blanco (Pendiente de confirmación visual)",
+        "description": "Furgón grande blanco, en dos años no lo vi moverse",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.667422,
+          43.530528
+        ]
+      },
+      "properties": {
+        "id": "oum-2554",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Peugeot 306 Break color gris (Pendiente de confirmación visual)",
+        "description": "Tiene la ITV caducada desde 2023, lleva un año estacionado ahi. Su dueño se encarga de limpiar de vez en cuando para que no parezca abandonado pero no lo mueve nunca.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.680538,
+          43.528217
+        ]
+      },
+      "properties": {
+        "id": "oum-2556",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Moto azul en el parking de motos (Pendiente de confirmación visual)",
+        "description": "ITV del 2020 caducada, ruedas deshinchadas y gastadas , con telarañas.",
+        "vehicle_type": "moto",
+        "barrio_id": "nuevo-gijon",
+        "barrio_name": "Nuevo Gijón-La Peral",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.667414,
+          43.530569
+        ]
+      },
+      "properties": {
+        "id": "oum-2558",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Citroen Xsara gris (Pendiente de confirmación visual)",
+        "description": "Abandonado hace meses. De vez en cuando sale su dueño a limpiarlo pero jamás lo mueve. Esta a continuación del 306 que también está abandonado",
+        "vehicle_type": "coche",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675603,
+          43.531136
+        ]
+      },
+      "properties": {
+        "id": "oum-2560",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Pick up Tata TL color azul",
+        "description": "Meses abandonada y en mal estado",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/688660e0ece39.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/688660e0ece39.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675388,
+          43.531317
+        ]
+      },
+      "properties": {
+        "id": "oum-2563",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Nissan Primera color gris",
+        "description": "Al menos dos años abandonado, publicado en el facebook de la aavv del polígono, usado de trastero y a veces duerme alguien dentro.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/688661bfa225e.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.693914,
+          43.53883
+        ]
+      },
+      "properties": {
+        "id": "oum-2573",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "BMW en calle Colombia",
+        "description": "Este coche lleva más de un añito abandonado, con evidentes signos de deterioro, rueda pinchada, ir del 2023. Se encuentra anexo a un taller especialista en BMW que lleva el mismo tiempo cerrado, por lo que debe tener relación con el taller. Tuvo la pegatina roja de la Policía pero la arrancaron",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68867f0123729.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68867f0123779.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.690648,
+          43.537474
+        ]
+      },
+      "properties": {
+        "id": "oum-2566",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Ford Focus (Pendiente de confirmación visual)",
+        "description": "Lleva mínimo 3 años sin moverse",
+        "vehicle_type": "coche",
+        "barrio_id": "moreda",
+        "barrio_name": "Moreda",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664426,
+          43.531772
+        ]
+      },
+      "properties": {
+        "id": "oum-2568",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Citroen Xsara color verde",
+        "description": "Abandonado años y con suciedad y dejadez evidente",
+        "vehicle_type": "coche",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68867bae03cb7.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.693914,
+          43.53883
+        ]
+      },
+      "properties": {
+        "id": "oum-2571",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "BMW en calle Colombia",
+        "description": "Este coche lleva más de un añito abandonado, con evidentes signos de deterioro, rueda pinchada, ir del 2023. Se encuentra anexo a un taller especialista en BMW que lleva el mismo tiempo cerrado, por lo que debe tener relación con el taller. Tuvo la pegatina roja de la Policía pero la arrancaron",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68867f00dad2e.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68867f00dad80.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.692975,
+          43.541892
+        ]
+      },
+      "properties": {
+        "id": "oum-2583",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Ford transit (Pendiente de confirmación visual)",
+        "description": "Ford tránsito abandonada, lleva mucho tiempo parada",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.669409,
+          43.528671
+        ]
+      },
+      "properties": {
+        "id": "oum-2585",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Pegeot blanco (Pendiente de confirmación visual)",
+        "description": "Lleva mas de un año",
+        "vehicle_type": "coche",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673733,
+          43.52701
+        ]
+      },
+      "properties": {
+        "id": "oum-2587",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Mercedes negro (Pendiente de confirmación visual)",
+        "description": "Lleva mas de dos años.",
+        "vehicle_type": "coche",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/688734bf9f539.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.657991,
+          43.52988
+        ]
+      },
+      "properties": {
+        "id": "oum-2590",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Volvo XC60 gris con rueda pinchada hace meses (Pendiente de confirmación visual)",
+        "description": "Volvo XC60 gris con rueda pinchada hace meses.",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.668754,
+          43.528589
+        ]
+      },
+      "properties": {
+        "id": "oum-2592",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Furgoneta citroen (Pendiente de confirmación visual)",
+        "description": "Lleva meses abandonada [MATRÍCULA OCULTA]",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": true,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.657149,
+          43.530457
+        ]
+      },
+      "properties": {
+        "id": "oum-2594",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Nissan quasqai blanco con rueda pinchada hace meses (Pendiente de confirmación visual)",
+        "description": "Junto a los contenedores de basura delante del bar los pericones",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675339,
+          43.52626
+        ]
+      },
+      "properties": {
+        "id": "oum-2596",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Furgoneta Citroen Berlingo",
+        "description": "Mas de un año",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6887369a647e9.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.668564,
+          43.532507
+        ]
+      },
+      "properties": {
+        "id": "oum-2599",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Nissan frontera granate con baca (Pendiente de confirmación visual)",
+        "description": "Junto al vado del ÍES Fernández Vallin, lleva años ahí aparcado.",
+        "vehicle_type": "coche",
+        "barrio_id": "laviada",
+        "barrio_name": "Laviada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65466,
+          43.534796
+        ]
+      },
+      "properties": {
+        "id": "oum-2601",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Furgon de mudanzas ARPEVE (Pendiente de confirmación visual)",
+        "description": "Furgon de empresa ARPEVE abandonado desde hace años",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67902,
+          43.527476
+        ]
+      },
+      "properties": {
+        "id": "oum-2603",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Kia negro monovolumen",
+        "description": "Lleva meses aparcado, ruedas desinfladas",
+        "vehicle_type": "coche",
+        "barrio_id": "nuevo-gijon",
+        "barrio_name": "Nuevo Gijón-La Peral",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68877f9b69089.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68877f9b6910d.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.678838,
+          43.527649
+        ]
+      },
+      "properties": {
+        "id": "oum-2606",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Chevrolet cruze negro",
+        "description": "Chevrolet cruze meses aparcado, ruedas desinchadas.",
+        "vehicle_type": "coche",
+        "barrio_id": "nuevo-gijon",
+        "barrio_name": "Nuevo Gijón-La Peral",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/688780882a684.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67857,
+          43.527734
+        ]
+      },
+      "properties": {
+        "id": "oum-2609",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Ford Focus gris",
+        "description": "Lleva tiempo aparcado, de noche aparca otro particular delante de él, se utiliza para tener sitio para otro vehículo.",
+        "vehicle_type": "coche",
+        "barrio_id": "nuevo-gijon",
+        "barrio_name": "Nuevo Gijón-La Peral",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/688781f4ab62a.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.705701,
+          43.543317
+        ]
+      },
+      "properties": {
+        "id": "oum-2612",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Seat Ibiza Blanco abandonado (Pendiente de confirmación visual)",
+        "description": "[MATRÍCULA OCULTA] Seat Ibiza Blanco abandonado desde hace varios meses.",
+        "vehicle_type": "coche",
+        "barrio_id": "jove",
+        "barrio_name": "Jove",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": true,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.636327,
+          43.534645
+        ]
+      },
+      "properties": {
+        "id": "oum-2614",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Renault Mégane II negro.",
+        "description": "Claramente abandonado. Suciedad y verdín. ITV caducada.",
+        "vehicle_type": "coche",
+        "barrio_id": "las-mestas",
+        "barrio_name": "Les Mestes",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6887a22ef3de0.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.636377,
+          43.534518
+        ]
+      },
+      "properties": {
+        "id": "oum-2617",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "BMW Serie 5 gris.",
+        "description": "Claros síntomas de abandono. Suciedad, verdín.",
+        "vehicle_type": "coche",
+        "barrio_id": "las-mestas",
+        "barrio_name": "Les Mestes",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6887a2a4c8324.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.680082,
+          43.527864
+        ]
+      },
+      "properties": {
+        "id": "oum-2620",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Alfa romeo 156 gris (Pendiente de confirmación visual)",
+        "description": "Vehículo aparentemente abandonado. Sin ITV vigente. Lleva mínimo 2 meses estacionado en Torrecerredo 22.",
+        "vehicle_type": "coche",
+        "barrio_id": "nuevo-gijon",
+        "barrio_name": "Nuevo Gijón-La Peral",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663091,
+          43.534293
+        ]
+      },
+      "properties": {
+        "id": "oum-2532",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Coche mercedes azul marino Matrícula [MATRÍCULA OCULTA]",
+        "description": "Coche en calle la argandona 8, entre número 8 y 10, lleva al menos 1 mes sin moverse. Ya le han arrancado el símbolo del Mercedes que llevan encima del capó Matrícula [MATRÍCULA OCULTA]",
+        "vehicle_type": "coche",
+        "barrio_id": "laviada",
+        "barrio_name": "Laviada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": true,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/688622a7b1ce7.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/688622a7b1d40.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653273,
+          43.530426
+        ]
+      },
+      "properties": {
+        "id": "oum-2579",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "SUZUKI VITARA BLANCO (Pendiente de confirmación visual)",
+        "description": "Lleva siglos aparcado con las ruedas pinchadas y lleno de suciedad de estar debajo de los árboles.",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68af29c1011f4.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.671571,
+          43.518314
+        ]
+      },
+      "properties": {
+        "id": "oum-2530",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Renault Clio gris (Pendiente de confirmación visual)",
+        "description": "Renault Clio gris. Lleva aparcado un año exacto sin moverse. Ruedas casi desinfladas y un golpe en el lateral izquierdo del coche.",
+        "vehicle_type": "coche",
+        "barrio_id": "montevil",
+        "barrio_name": "Montevil",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.698149,
+          43.535748
+        ]
+      },
+      "properties": {
+        "id": "oum-2528",
+        "date": "2025-07-28",
+        "year": 2025,
+        "title": "Volvo rodeado de maleza, años sin moverse y con pegatina ayto. (Pendiente de confirmación visual)",
+        "description": "Aparcamiento pegado al complejo deportivo de la calzada",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665292,
+          43.533385
+        ]
+      },
+      "properties": {
+        "id": "oum-2525",
+        "date": "2025-07-22",
+        "year": 2025,
+        "title": "Coche rojo abandonado en zona blanca (Pendiente de confirmación visual)",
+        "description": "Coche rojo abandonado",
+        "vehicle_type": "coche",
+        "barrio_id": "laviada",
+        "barrio_name": "Laviada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.659753,
+          43.534218
+        ]
+      },
+      "properties": {
+        "id": "oum-2522",
+        "date": "2025-07-21",
+        "year": 2025,
+        "title": "vehículo de la marca Link @ Co, azul oscuro (Pendiente de confirmación visual)",
+        "description": "Lleva un año o año y medio, al menos, abandonado, sin moverse y cada vez en peor estado.",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.686117,
+          43.522061
+        ]
+      },
+      "properties": {
+        "id": "oum-2513",
+        "date": "2025-07-20",
+        "year": 2025,
+        "title": "Opel que parece abandonado",
+        "description": "Parece que lleva parado mucho tiempo",
+        "vehicle_type": "coche",
+        "barrio_id": "santa-barbara",
+        "barrio_name": "Santa Bárbara",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/687c2171a167d.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663723,
+          43.531141
+        ]
+      },
+      "properties": {
+        "id": "oum-2516",
+        "date": "2025-07-20",
+        "year": 2025,
+        "title": "Kia parado mucho tiempo",
+        "description": "Aparentemente lleva mucho tiempo parado, tiene la ITV caducada y además Moho, de la humedad",
+        "vehicle_type": "coche",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/687c227e99980.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.652637,
+          43.533912
+        ]
+      },
+      "properties": {
+        "id": "oum-2490",
+        "date": "2025-07-14",
+        "year": 2025,
+        "title": "Citroen abandonado",
+        "description": "ITV caducada y pinta de estar abandonado",
+        "vehicle_type": "coche",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6874a55fa4980.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.654979,
+          43.535266
+        ]
+      },
+      "properties": {
+        "id": "oum-2482",
+        "date": "2025-07-03",
+        "year": 2025,
+        "title": "Vehículo Mercedes gris (Pendiente de confirmación visual)",
+        "description": "Vehículo de gama alta abandonado desde hace varios meses con la ITV caducada. Tiene la tarjeta de residente de Avilés.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.659013,
+          43.534453
+        ]
+      },
+      "properties": {
+        "id": "oum-2484",
+        "date": "2025-07-03",
+        "year": 2025,
+        "title": "SUV sin retrovisor (Pendiente de confirmación visual)",
+        "description": "SUV con retrovisor destrozado y etiqueta de aviso de retirada",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67733,
+          43.533603
+        ]
+      },
+      "properties": {
+        "id": "oum-2479",
+        "date": "2025-07-02",
+        "year": 2025,
+        "title": "Volkswagen Golf gris (Pendiente de verificar)",
+        "description": "Aparcado en Puerto de Cerredo. Signos visibles de abandono",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674571,
+          43.538954
+        ]
+      },
+      "properties": {
+        "id": "oum-2476",
+        "date": "2025-06-29",
+        "year": 2025,
+        "title": "Coche blanco golpeado con ITV caducada",
+        "description": "Coche blanco con varios golpes, bastante sucio y con la ITV caducada en 2024",
+        "vehicle_type": "coche",
+        "barrio_id": "laviada",
+        "barrio_name": "Laviada",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68616b24ec343.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68616b24ec38f.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.682429,
+          43.537545
+        ]
+      },
+      "properties": {
+        "id": "oum-2470",
+        "date": "2025-06-29",
+        "year": 2025,
+        "title": "Coche negro con limpiaparabrisas oxidados e ITV caducada",
+        "description": "Coche negro con ITV caducada en 2024 y limpiaparabrisas claramente oxidado e incluso con restos de publicidad en el mismo casi solidificado.",
+        "vehicle_type": "coche",
+        "barrio_id": "moreda",
+        "barrio_name": "Moreda",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68616a7cd5c85.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68616a7cd5cf1.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.698155,
+          43.535682
+        ]
+      },
+      "properties": {
+        "id": "oum-2466",
+        "date": "2025-06-26",
+        "year": 2025,
+        "title": "Coche viejo en pésimo estado (Pendiente de confirmación visual)",
+        "description": "Vehículo claramente abandonado por su pésimo estadoY",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.677335,
+          43.533622
+        ]
+      },
+      "properties": {
+        "id": "oum-2459",
+        "date": "2025-06-24",
+        "year": 2025,
+        "title": "Coche abandonado Puerto Cerredo (Pendiente de confirmación visual)",
+        "description": "Aparcado en parking de c/ Puerto Cerredo.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.68567,
+          43.537505
+        ]
+      },
+      "properties": {
+        "id": "oum-2456",
+        "date": "2025-06-18",
+        "year": 2025,
+        "title": "Honda azul con telarañas",
+        "description": "Vehículo azul con ITV que caduca en 2025 pero con corrosión incluso en el retrovisor y telarañas en los limpiaparabrisas.",
+        "vehicle_type": "coche",
+        "barrio_id": "moreda",
+        "barrio_name": "Moreda",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6852ea99f2a4f.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6852ea99f2a93.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.682284,
+          43.539866
+        ]
+      },
+      "properties": {
+        "id": "oum-2453",
+        "date": "2025-06-18",
+        "year": 2025,
+        "title": "Seat negro golpeado y con ITV caducada",
+        "description": "Vehículo con ITV caducada de 2024 que está golpeado y acumulando cada vez más polvo",
+        "vehicle_type": "coche",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6852ea3f32151.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6852ea3f321e8.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.681444,
+          43.528735
+        ]
+      },
+      "properties": {
+        "id": "oum-2444",
+        "date": "2025-06-17",
+        "year": 2025,
+        "title": "Coche Peugeot verde",
+        "description": "Lleva cerca de dos años",
+        "vehicle_type": "coche",
+        "barrio_id": "perchera-la-brana",
+        "barrio_name": "Perchera-La Braña",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/685117fd53e47.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.681168,
+          43.528592
+        ]
+      },
+      "properties": {
+        "id": "oum-2447",
+        "date": "2025-06-17",
+        "year": 2025,
+        "title": "Moto azul",
+        "description": "Abandonada también y con su pegatina roja correspondiente también,.",
+        "vehicle_type": "moto",
+        "barrio_id": "perchera-la-brana",
+        "barrio_name": "Perchera-La Braña",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/685118887da43.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.679415,
+          43.533995
+        ]
+      },
+      "properties": {
+        "id": "oum-2439",
+        "date": "2025-06-17",
+        "year": 2025,
+        "title": "Audi A4 (Pendiente de confirmación visual)",
+        "description": "Vehículo abandonado",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.677211,
+          43.53333
+        ]
+      },
+      "properties": {
+        "id": "oum-2435",
+        "date": "2025-06-17",
+        "year": 2025,
+        "title": "Xsara Picasso (Pendiente de confirmación)",
+        "description": "Vehículo abandonado Xsara Picasso",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": true,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6579,
+          43.530967
+        ]
+      },
+      "properties": {
+        "id": "oum-2400",
+        "date": "2025-06-11",
+        "year": 2025,
+        "title": "Vehículo de empresa",
+        "description": "Vehículo de empresa (ascensores Ati) con fuerte golpe en el parachoques delantero · Lleva meses ( tal vez un año) con partes cortantes y que pueden dañar a alguna persona que pase al lado",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6848854103a07.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6848854103a48.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.669777,
+          43.530364
+        ]
+      },
+      "properties": {
+        "id": "oum-2407",
+        "date": "2025-06-11",
+        "year": 2025,
+        "title": "Furgoneta azul abandonada.",
+        "description": "Furgoneta azul abandonada. Se usa como trastero.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68496f3b1092a.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670335,
+          43.530453
+        ]
+      },
+      "properties": {
+        "id": "oum-2410",
+        "date": "2025-06-11",
+        "year": 2025,
+        "title": "Vehículo abandonado",
+        "description": "Lleva meses parado, acumula restos de resina del árbol que tiene al lado.",
+        "vehicle_type": "coche",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68496f942d5cb.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.697882,
+          43.540039
+        ]
+      },
+      "properties": {
+        "id": "oum-2403",
+        "date": "2025-06-11",
+        "year": 2025,
+        "title": "Megane verde claro,mercedes ranchera verde,Fiat 500 blanco (Pendiente de verificar)",
+        "description": "Llevan más de 6 meses aparcados y abandonados con lo difícil que es aparcar",
+        "vehicle_type": "coche",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664961,
+          43.539005
+        ]
+      },
+      "properties": {
+        "id": "oum-2380",
+        "date": "2025-06-10",
+        "year": 2025,
+        "title": "Moto (Pendiente de verificar)",
+        "description": "Moto abandonada, tiene pegatina de la policía desde hace meses pero ahi sigue",
+        "vehicle_type": "moto",
+        "barrio_id": "centro",
+        "barrio_name": "Centro",
+        "in_ora": true,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": []
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.682802,
+          43.535855
+        ]
+      },
+      "properties": {
+        "id": "oum-2377",
+        "date": "2025-06-10",
+        "year": 2025,
+        "title": "Coche abandonado en Moreda",
+        "description": "Se está empezando a oxidar, le falta ya alguna luna sustituída por plásticos y va cubierta de restos de los arboles. Los discos de freno ya están oxidados. Su última ITV es de 2021",
+        "vehicle_type": "coche",
+        "barrio_id": "moreda",
+        "barrio_name": "Moreda",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6847f4d691444.jpg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6847f4d691486.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.647734,
+          43.527329
+        ]
+      },
+      "properties": {
+        "id": "oum-2369",
+        "date": "2025-06-09",
+        "year": 2025,
+        "title": "SEAT Leon abandonado",
+        "description": "No tiene ITV pasada y parece abandonado",
+        "vehicle_type": "coche",
+        "barrio_id": "viesques",
+        "barrio_name": "Viesques",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6846853ca5c2c.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.651817,
+          43.529851
+        ]
+      },
+      "properties": {
+        "id": "oum-2372",
+        "date": "2025-06-09",
+        "year": 2025,
+        "title": "Parece abandonado",
+        "description": "Renault Megane o Space, lleva meses ahí aparcado y ya tiene las ruedas casi deshinchadas y plantas.",
+        "vehicle_type": "coche",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6846a61a93697.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.647058,
+          43.529676
+        ]
+      },
+      "properties": {
+        "id": "oum-2366",
+        "date": "2025-06-06",
+        "year": 2025,
+        "title": "Furgón Abandonado",
+        "description": "Este furgón lleva por lo menos tres años abandonado.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "viesques",
+        "barrio_name": "Viesques",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6842892bb173c.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.657187,
+          43.535518
+        ]
+      },
+      "properties": {
+        "id": "oum-2361",
+        "date": "2025-06-05",
+        "year": 2025,
+        "title": "Furgoneta Amarilla abandonada",
+        "description": "Hay una furgoneta amarilla que lleva medio año aparcada en el mismo lugar y ocupando espacio y medio.",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "la-arena",
+        "barrio_name": "L'Arena",
+        "in_ora": true,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/68420b58a47df.png"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.636351,
+          43.534837
+        ]
+      },
+      "properties": {
+        "id": "oum-2357",
+        "date": "2025-05-21",
+        "year": 2025,
+        "title": "Coche Azul abandonado",
+        "description": "Coche abandonado con ruedas deshinchadas. Lleva tiempo ahí, años.",
+        "vehicle_type": "coche",
+        "barrio_id": "las-mestas",
+        "barrio_name": "Les Mestes",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/682de160697f3.jpeg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/682de16069867.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.635782,
+          43.534699
+        ]
+      },
+      "properties": {
+        "id": "oum-2354",
+        "date": "2025-05-21",
+        "year": 2025,
+        "title": "Autocaravana abandonada",
+        "description": "Está con las ruedas traseras deshinchadas y con trastos guardados debajo",
+        "vehicle_type": "autocaravana",
+        "barrio_id": "las-mestas",
+        "barrio_name": "Les Mestes",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/682de01f1b37a.jpeg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/682de01f1b3df.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.635871,
+          43.534841
+        ]
+      },
+      "properties": {
+        "id": "oum-2348",
+        "date": "2025-05-20",
+        "year": 2025,
+        "title": "Furgoneta roja mercedes",
+        "description": "Esta junto a un Renault 4, también abandonado",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "las-mestas",
+        "barrio_name": "Les Mestes",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/682cf49431268.jpeg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/682cf494312d3.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.636273,
+          43.534845
+        ]
+      },
+      "properties": {
+        "id": "oum-2351",
+        "date": "2025-05-20",
+        "year": 2025,
+        "title": "Citroën Xara abandonado",
+        "description": "Tiene ruedas desinchadas y no parece funcionar",
+        "vehicle_type": "coche",
+        "barrio_id": "las-mestas",
+        "barrio_name": "Les Mestes",
+        "in_ora": false,
+        "itv_expired": false,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/682cf58678c72.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.647182,
+          43.529124
+        ]
+      },
+      "properties": {
+        "id": "oum-2340",
+        "date": "2025-05-20",
+        "year": 2025,
+        "title": "VW Golf abandonado",
+        "description": "VW golf abandonado desde hace tiempo. Tiene la ITV caducada",
+        "vehicle_type": "coche",
+        "barrio_id": "viesques",
+        "barrio_name": "Viesques",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/682bb1faaf62e.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.647219,
+          43.528272
+        ]
+      },
+      "properties": {
+        "id": "oum-2343",
+        "date": "2025-05-20",
+        "year": 2025,
+        "title": "Furgoneta Abandonada",
+        "description": "Tiene rueda desinflada y síntomas de que está abandonada. Tampoco tiene ITV al dia",
+        "vehicle_type": "furgoneta",
+        "barrio_id": "viesques",
+        "barrio_name": "Viesques",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/682c1c4be41f0.jpeg",
+          "https://oxm.es/wp-content/uploads/oum-useruploads/682c1c4be4269.jpeg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.635887,
+          43.534847
+        ]
+      },
+      "properties": {
+        "id": "oum-2330",
+        "date": "2025-05-19",
+        "year": 2025,
+        "title": "Renault 4 abandonado",
+        "description": "Tiene pinta de llevar años ahí. Por supuesto, no parece tener ITV, ni capacidad para circular.",
+        "vehicle_type": "coche",
+        "barrio_id": "las-mestas",
+        "barrio_name": "Les Mestes",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/682ba7f0da291.jpg"
+        ]
+      }
+    }
+  ]
+}

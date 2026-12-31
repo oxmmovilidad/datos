@@ -1,0 +1,73 @@
+name: Update OXM Mobility Data (Daily Fail-Safe ETL)
+
+on:
+  schedule:
+    # Todos los días a las 06:15 UTC (07:15/08:15 hora local Gijón)
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Solo validar fuentes sin escribir cambios ni desplegar"
+        required: false
+        default: false
+        type: boolean
+      force_deploy:
+        description: "Forzar subida FTPS a datos.oxm.es aunque no cambien los datos"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Sync live OXM sources, build ETL & verify RGPD + Vision Cero
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 pipeline/sync_live.py --dry-run
+          else
+            python3 pipeline/sync_live.py
+          fi
+
+      - name: Commit and push updated data if real changes exist
+        id: commit_data
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "oxm-data-bot"
+          git config user.email "bot@oxm.es"
+          DATA_CHANGED=$(git status --porcelain web/data/ data/raw/ | grep -v 'web/data/sync_status.json' || true)
+          if [ -z "$DATA_CHANGED" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Sin cambios reales en los datasets; se omite commit automático."
+            git checkout -- web/data/sync_status.json 2>/dev/null || true
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git add web/data/
+            git commit -m "chore(data): actualización diaria automática $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Deploy updated data to datos.oxm.es via FTPS (if Secrets configured)
+        if: ${{ !inputs.dry_run && (steps.commit_data.outputs.changed == 'true' || inputs.force_deploy) }}
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASS: ${{ secrets.FTP_PASS }}
+          FTP_REMOTE_DIR: ${{ secrets.FTP_REMOTE_DIR }}
+        run: |
+          if [ -z "$FTP_USER" ] || [ -z "$FTP_PASS" ]; then
+            echo "Secrets FTP_USER/FTP_PASS no configurados todavía; se omite despliegue FTPS."
+            exit 0
+          fi
+          python3 pipeline/deploy_ftps.py --data-only

@@ -1,0 +1,26 @@
+# OXM Dashboard (datos.oxm.es) — Apache MIME types, gzip & caching
+# Note: HTTPS is terminated by Dinahosting's front-end proxy; do NOT force
+# %{HTTPS} !=on redirects here or it causes a proxy 301 loop and blocks ACME.
+Options -Indexes
+
+<IfModule mod_mime.c>
+  AddType application/geo+json .geojson
+  AddType application/json .json
+  AddType font/woff2 .woff2
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json application/geo+json image/svg+xml
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(json|geojson)$">
+    Header set Cache-Control "public, max-age=300"
+  </FilesMatch>
+  <FilesMatch "\.(woff2|png|jpg|jpeg|svg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
+</IfModule>

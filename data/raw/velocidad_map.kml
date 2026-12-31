@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Estudio de velocidad en las calles de Xixón 2024</name>
+    <description/>
+    <Style id="icon-1619-C2185B-normal">
+      <IconStyle>
+        <color>ff5b18c2</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1619-C2185B-highlight">
+      <IconStyle>
+        <color>ff5b18c2</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1619-C2185B">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1619-C2185B-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1619-C2185B-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1619-E65100-normal">
+      <IconStyle>
+        <color>ff0051e6</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1619-E65100-highlight">
+      <IconStyle>
+        <color>ff0051e6</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1619-E65100">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1619-E65100-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1619-E65100-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1619-FF5252-normal">
+      <IconStyle>
+        <color>ff5252ff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1619-FF5252-highlight">
+      <IconStyle>
+        <color>ff5252ff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1619-FF5252">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1619-FF5252-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1619-FF5252-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1619-FFD600-normal">
+      <IconStyle>
+        <color>ff00d6ff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1619-FFD600-highlight">
+      <IconStyle>
+        <color>ff00d6ff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1619-FFD600">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1619-FFD600-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1619-FFD600-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>VIESQUES 12/01/2024</name>
+      <Placemark>
+        <name>Tiempo 15m / Muestra 50
+</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiYR5RI3nqUG_GbpxIdmYUNAFqu-AHEyyLaVO52NwGj1UAsGife11E2SrwGErc-OZa7L7odfpGgOMl_VoDJs_pChjRMAbyjfmxLYhJB3z4OyS9wgIYblaXu4xRsJWPzOZohkKpDbqlO3QqQEBiDHuB-oeakgaUgjQMmgsn2X04RB0RBFsEqq2gXbGid4dQltVDQVTmak5X4oSHrvDgC5Ra-jI54aEz12j9TOb0XVThtLaUhlKF5h-v3FPY?fife=s16383" height="200" width="auto" /><br><br>Ubicación: https://www.google.es/maps/@43.5283812,-5.6484891,3a,75y,326.58h,85.07t/data=!3m6!1e1!3m4!1s0SNM0ty3ds45lfdNA6e_Qw!2e0!7i16384!8i8192?entry=ttu]]></description>
+        <styleUrl>#icon-1619-FFD600</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiYR5RI3nqUG_GbpxIdmYUNAFqu-AHEyyLaVO52NwGj1UAsGife11E2SrwGErc-OZa7L7odfpGgOMl_VoDJs_pChjRMAbyjfmxLYhJB3z4OyS9wgIYblaXu4xRsJWPzOZohkKpDbqlO3QqQEBiDHuB-oeakgaUgjQMmgsn2X04RB0RBFsEqq2gXbGid4dQltVDQVTmak5X4oSHrvDgC5Ra-jI54aEz12j9TOb0XVThtLaUhlKF5h-v3FPY?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -5.6485015,43.5284006,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tiempo 23m /  Muestra 50
+</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjwkJ5rHunlbmpwUVrY-Z3WGp_hqa0MIKNA1qI5-guAJrop5CLzSu75fADwEwxeBDXaWo_sW8AqLxBpeH21ayrVqhOUlC9N-PRrMUEC4xOIWsxb69UWYW1TcsSBBw2Hg8JHlOf0S6XURYF2NDnlXpWHtS-na3nOpo4Qm_zsx-RKwjV2QT9G3bgwp34qxPZuUkuI1FvDQiN9SjlNEo6DSnWQTC2Uz8i3vdFJj8xIb3s2xzSwUVeLWUBRcOI?fife=s16383" height="200" width="auto" /><br><br>Ubicación: https://www.google.es/maps/@43.527936,-5.6512492,3a,75y,130.25h,78.68t/data=!3m6!1e1!3m4!1sxnic1QXp5_aonUDgGxqz8g!2e0!7i16384!8i8192?entry=ttu]]></description>
+        <styleUrl>#icon-1619-FFD600</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjwkJ5rHunlbmpwUVrY-Z3WGp_hqa0MIKNA1qI5-guAJrop5CLzSu75fADwEwxeBDXaWo_sW8AqLxBpeH21ayrVqhOUlC9N-PRrMUEC4xOIWsxb69UWYW1TcsSBBw2Hg8JHlOf0S6XURYF2NDnlXpWHtS-na3nOpo4Qm_zsx-RKwjV2QT9G3bgwp34qxPZuUkuI1FvDQiN9SjlNEo6DSnWQTC2Uz8i3vdFJj8xIb3s2xzSwUVeLWUBRcOI?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -5.6511392,43.5278272,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tiempo 15m / Muestra 50
+</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhREjlFx8XGObNBKvHSMErkhoTDpigw2YuAm4g29Gg7wekemjM98EIjncs4HOL9Ec7BPH0s6aq7FZiPipc-rJw0H28Pwosz6LPeRlf82_p4grBKCpj1qG5_rYvbfvVWpLdi758zXl4oSdNOX5kIJbl1dobEZqQ9Lccgg7wNkS0DZkPaIqO-4xSBG2Eio0sknsG2PS6ARB00fMPFp0H3EgU-O6hGw6Bd4rDmqgAklD_ncs_gDo81KoY70Oo?fife=s16383" height="200" width="auto" /><br><br>Ubicación: https://www.google.es/maps/@43.5297554,-5.6422608,3a,75y,338.91h,88.99t/data=!3m6!1e1!3m4!1spxQQsNQeWEtw-CxgO6a7jQ!2e0!7i16384!8i8192?entry=ttu]]></description>
+        <styleUrl>#icon-1619-FFD600</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhREjlFx8XGObNBKvHSMErkhoTDpigw2YuAm4g29Gg7wekemjM98EIjncs4HOL9Ec7BPH0s6aq7FZiPipc-rJw0H28Pwosz6LPeRlf82_p4grBKCpj1qG5_rYvbfvVWpLdi758zXl4oSdNOX5kIJbl1dobEZqQ9Lccgg7wNkS0DZkPaIqO-4xSBG2Eio0sknsG2PS6ARB00fMPFp0H3EgU-O6hGw6Bd4rDmqgAklD_ncs_gDo81KoY70Oo?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -5.6422453,43.5298098,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tiempo: 21m / Muestra 50
+</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjG4FWLHZpBb5eMF7CFnxdmoUwcBixporJEPYN1Nvo5EMA4FAAd0PpLwdnHKeXfSMOh_myl4qUtFyYPL-0bevxf4u-3RJaPmWXC8tOIj0gaHBgfrw543tJ2YmG-I_R5s4-7kGVV2lk3szNEYvDexnaJmTPIrnlWhZwxlLHXR8chBiJmlc-XoPwuv1dkaigM6dvFmYhgMd0fXEkf7sUC6k9YLRv5adk_ZR68njVSLWeWtxoY2eE_6JV2Y4Y?fife=s16383" height="200" width="auto" /><br><br>Ubicación: https://www.google.es/maps/@43.5283567,-5.645927,3a,75y,190.55h,87.22t/data=!3m7!1e1!3m5!1sVTGAmXDtWEduDXATyfZGRg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fpanoid%3DVTGAmXDtWEduDXATyfZGRg%26cb_client%3Dmaps_sv.tactile.gps%26w%3D203%26h%3D100%26yaw%3D208.68414%26pitch%3D0%26thumbfov%3D100!7i16384!8i8192?entry=ttu]]></description>
+        <styleUrl>#icon-1619-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjG4FWLHZpBb5eMF7CFnxdmoUwcBixporJEPYN1Nvo5EMA4FAAd0PpLwdnHKeXfSMOh_myl4qUtFyYPL-0bevxf4u-3RJaPmWXC8tOIj0gaHBgfrw543tJ2YmG-I_R5s4-7kGVV2lk3szNEYvDexnaJmTPIrnlWhZwxlLHXR8chBiJmlc-XoPwuv1dkaigM6dvFmYhgMd0fXEkf7sUC6k9YLRv5adk_ZR68njVSLWeWtxoY2eE_6JV2Y4Y?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -5.6459553,43.5283105,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tiempo: 32m / Muestra 50
+</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgVZvvTx2ZnCyLB_VsIg5JctTDnvzNgLIk_VTz96qN0DilKSDZttuuU2UngKvF9L8FDxMiuZB6SwQ5GGcEiPsJXoNfrQJ1E5o21bDrSAgfaPPqw3teAbNWwm9NwAi3LZLmCm63CQ4kfu_ZP46iA5MXL3axS-NrYs3lwwr-VD-voagUleqljZ9q2Mu7-ITji6JJGBgimY4cHqm9msvoAtcAZIaJXXjf6WS_cxMY810I8OneOwT2VXq8-26E?fife=s16383" height="200" width="auto" /><br><br>https://www.google.es/maps/@43.5243542,-5.653882,3a,75y,53.98h,88.3t/data=!3m6!1e1!3m4!1sW1h0Fkc8CkwExC85WPu6vA!2e0!7i16384!8i8192?entry=ttu]]></description>
+        <styleUrl>#icon-1619-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgVZvvTx2ZnCyLB_VsIg5JctTDnvzNgLIk_VTz96qN0DilKSDZttuuU2UngKvF9L8FDxMiuZB6SwQ5GGcEiPsJXoNfrQJ1E5o21bDrSAgfaPPqw3teAbNWwm9NwAi3LZLmCm63CQ4kfu_ZP46iA5MXL3axS-NrYs3lwwr-VD-voagUleqljZ9q2Mu7-ITji6JJGBgimY4cHqm9msvoAtcAZIaJXXjf6WS_cxMY810I8OneOwT2VXq8-26E?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -5.6535058,43.5244216,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>AV Constitución</name>
+      <Placemark>
+        <name>Tiempo 10m / Muestra 50
+</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjVoAArBpGz-pOgCG99QS0Wb0RUkgdizDB90AE6ShyPEYYPdKluSf57LQaauyXXrRzJCY-gDiF-uxKvEQHEdvuBjcdwloQiOAO89MUVPLO-gJMrSYHOiFgdlPtNO5yDG3KTuK8VdaEMG9rRSuyMbL5QFOSBFuMmUsALJ2rb-PKdCyq9lFulsbx4GikC8NCKeIv46E-MVBHlGzJ3zo4vORKKmLFrCz3GrfS_mpgl6BBr26N5YrRH8qJ93kU?fife=s16383" height="200" width="auto" /><br><br>https://www.google.es/maps/@43.5315128,-5.6722087,3a,75y,218.61h,68.32t/data=!3m6!1e1!3m4!1syjnaLQiyTc4NrsSWO9QozA!2e0!7i16384!8i8192?entry=ttu]]></description>
+        <styleUrl>#icon-1619-C2185B</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjVoAArBpGz-pOgCG99QS0Wb0RUkgdizDB90AE6ShyPEYYPdKluSf57LQaauyXXrRzJCY-gDiF-uxKvEQHEdvuBjcdwloQiOAO89MUVPLO-gJMrSYHOiFgdlPtNO5yDG3KTuK8VdaEMG9rRSuyMbL5QFOSBFuMmUsALJ2rb-PKdCyq9lFulsbx4GikC8NCKeIv46E-MVBHlGzJ3zo4vORKKmLFrCz3GrfS_mpgl6BBr26N5YrRH8qJ93kU?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -5.6722286,43.5315579,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tiempo 35m / Muestra 50
+</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhlVqDQxsgV8gohryuyh46Y6gTK1qXRB12C4KbrXlWXAi8pGgHz_1xDJKedpfX-hhU4xM4aRdMjy58Klr94BYEO4y-VADpGSJ-4LS_x7f74JshJRJo3w0Oy_znU1l685AEoM3LT6XRAefh3La6Z8EEgnhPwsgJF5ftnXRRIutQBOatg28xVH-f8depIpjvr5B56ssPRn-U0BkB-iVGL3cPVS_WRy-kLFZKZlVRxUUYnmdRSmiNaQG2A8wo?fife=s16383" height="200" width="auto" /><br><br>https://www.google.es/maps/@43.5313425,-5.6722584,3a,75y,44.48h,76.59t/data=!3m6!1e1!3m4!1szjKZXeZkS-03DBWm6rqJpA!2e0!7i16384!8i8192?entry=ttu]]></description>
+        <styleUrl>#icon-1619-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhlVqDQxsgV8gohryuyh46Y6gTK1qXRB12C4KbrXlWXAi8pGgHz_1xDJKedpfX-hhU4xM4aRdMjy58Klr94BYEO4y-VADpGSJ-4LS_x7f74JshJRJo3w0Oy_znU1l685AEoM3LT6XRAefh3La6Z8EEgnhPwsgJF5ftnXRRIutQBOatg28xVH-f8depIpjvr5B56ssPRn-U0BkB-iVGL3cPVS_WRy-kLFZKZlVRxUUYnmdRSmiNaQG2A8wo?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -5.6723601,43.5312195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tiempo 12m / Muestra 50
+</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjdJDo3SI1dvZQL5V1jgqmcEooR2HafXOpryEONsdxJZjoBMIKEwMnS0IFdOwNBWaoiK3bPbeyiILwQuepJF3tm0SkzJJc8HAO9btOqZctWZW2ss9ov5J7mu7aY_cMIDmF9a31mVucI_DxCtGo4EdTiWhOJkUKG-DeqvQ1KfMGRAUrwrkF9K5hGAVSoUA8M_Yx7pZ-WJzvFRVCbSG5AavpJmu6mtyNagAfafEVmGqf21gOSC-qUPnkW89w?fife=s16383" height="200" width="auto" /><br><br>https://www.google.es/maps/@43.5296939,-5.6742002,3a,75y,24.11h,72.15t/data=!3m6!1e1!3m4!1srWXWU7M2l4YXMhMI8E4ZyQ!2e0!7i16384!8i8192?entry=ttu]]></description>
+        <styleUrl>#icon-1619-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjdJDo3SI1dvZQL5V1jgqmcEooR2HafXOpryEONsdxJZjoBMIKEwMnS0IFdOwNBWaoiK3bPbeyiILwQuepJF3tm0SkzJJc8HAO9btOqZctWZW2ss9ov5J7mu7aY_cMIDmF9a31mVucI_DxCtGo4EdTiWhOJkUKG-DeqvQ1KfMGRAUrwrkF9K5hGAVSoUA8M_Yx7pZ-WJzvFRVCbSG5AavpJmu6mtyNagAfafEVmGqf21gOSC-qUPnkW89w?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -5.6735155,43.530189,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tiempo 12m / Muestra 50
+</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZji3AvqsLsaXOSbuZiy0KfNqy_qF5LKddTs-JumqjXPcjJ5nm1DOL7FO5edgo3pjo-FLwWM-PzVmuM35Guou3UaSJpW-7-K3ch_9IO5rw2iPdE9O1K-QDPSB0GI1JidIvhqmOM_6_bQo1gevXcWM7CoJ7Yp6toxjikgNHDdH2tXmYMkd6z4ni7N_LR3k7Mu27BHp82oBjSAOc0k4LDrPSL8byi_6B4L_jX6qg1d-buFJyAtuNoToi34nQw?fife=s16383" height="200" width="auto" /><br><br>https://www.google.es/maps/@43.5301559,-5.6738146,3a,75y,202.91h,85.92t/data=!3m6!1e1!3m4!1sKSPzVX8hvekWy3zDA_o7wQ!2e0!7i16384!8i8192?entry=ttu]]></description>
+        <styleUrl>#icon-1619-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZji3AvqsLsaXOSbuZiy0KfNqy_qF5LKddTs-JumqjXPcjJ5nm1DOL7FO5edgo3pjo-FLwWM-PzVmuM35Guou3UaSJpW-7-K3ch_9IO5rw2iPdE9O1K-QDPSB0GI1JidIvhqmOM_6_bQo1gevXcWM7CoJ7Yp6toxjikgNHDdH2tXmYMkd6z4ni7N_LR3k7Mu27BHp82oBjSAOc0k4LDrPSL8byi_6B4L_jX6qg1d-buFJyAtuNoToi34nQw?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -5.67393,43.530227,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>MURO DE SAN LORENZO 10/05/2024</name>
+      <Placemark>
+        <name>Tiempo 20m / Muestra 50
+</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjDXTnCjo5M2aktFbLgPcgk3sN-9Ma_wyLpTdGW4yFR1Sm5MEKCxRWLlo0nU-OnxDrUdcoFouPnP0s6TCT-JSFnrSujL09VPYkj6inWd5avYP8cVWh0vJlZPqUyTbF_5GHDNI52mHiVvdd7efQSUgkskRwFnncwoaK_cAU5mAScWem4YTY6HX07tPEJy7avOxKKlYUGJKy0Be54BwMSfrBwNePaS7d6aG_i7T3mKBJAQFRZc3F2jbrPu9Q?fife=s16383" height="200" width="auto" /><br><br>Ubicación: <br>https://www.google.es/maps/@43.5404483,-5.6518151,3a,75y,72.76h,83.88t/data=!3m6!1e1!3m4!1sOY9qzudbr9nLv1RRT0fYig!2e0!7i16384!8i8192?hl=es&entry=ttu]]></description>
+        <styleUrl>#icon-1619-FF5252</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjDXTnCjo5M2aktFbLgPcgk3sN-9Ma_wyLpTdGW4yFR1Sm5MEKCxRWLlo0nU-OnxDrUdcoFouPnP0s6TCT-JSFnrSujL09VPYkj6inWd5avYP8cVWh0vJlZPqUyTbF_5GHDNI52mHiVvdd7efQSUgkskRwFnncwoaK_cAU5mAScWem4YTY6HX07tPEJy7avOxKKlYUGJKy0Be54BwMSfrBwNePaS7d6aG_i7T3mKBJAQFRZc3F2jbrPu9Q?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -5.6488536,43.5402409,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tiempo 18m / Muestra 50
+</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiaQLwWOFz6HrC6vqsNa-eaVYEnk2uO1oNylRIl_l_I4-fI9vIbZoz9VyqbJfajHKLsK8nkYC-KZdHd3WF2yorPnLd3IBnCYSqb0nlyt8rWMUGbxe1pq8NT071lTawdeWTK1H9oZ1q5UYb9oFUEImSAjUqX_eOIeCchb7VFV8PTRpq3MjDzp600LursZ5kIRZfp3JzDutcTCvcFOGnq7YP0UGQHVq_hCsJ1UoE_TTzbalVSirsJL19tXFY?fife=s16383" height="200" width="auto" /><br><br>Ubicación: <br>https://www.google.es/maps/@43.5405882,-5.6524672,3a,75y,246.71h,82.23t/data=!3m6!1e1!3m4!1sMbSNE0pPZAo_zLUBCVq4kA!2e0!7i16384!8i8192?hl=es&entry=ttu]]></description>
+        <styleUrl>#icon-1619-FF5252</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiaQLwWOFz6HrC6vqsNa-eaVYEnk2uO1oNylRIl_l_I4-fI9vIbZoz9VyqbJfajHKLsK8nkYC-KZdHd3WF2yorPnLd3IBnCYSqb0nlyt8rWMUGbxe1pq8NT071lTawdeWTK1H9oZ1q5UYb9oFUEImSAjUqX_eOIeCchb7VFV8PTRpq3MjDzp600LursZ5kIRZfp3JzDutcTCvcFOGnq7YP0UGQHVq_hCsJ1UoE_TTzbalVSirsJL19tXFY?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -5.6499372,43.540412,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tiempo 20m / Muestra 50
+</name>
+        <description><![CDATA[<img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg6UM5NSjsIAdkB04-WLUorqD-tRvTZh8VkT8htNLQXbh_VQixRGX3IEnVbBWSJVFidGhxE9kgaNrIN2SuGB4xC4gE2xZXV4CAgZS4E0OL54_9rGwuhCWThaggLrmLuyh9RIEvLSLPLUA6lKTQBAIRoK7vZkpi7iiINY_rLB5DTD4dnhcUAFVZAQR_UEtdiQUivycH8lpfTQPbV0LSBlD4B34UwfkkWYjISVuvc9aOHaHCMilQBmeHdNNM?fife=s16383" height="200" width="auto" /><br><br>Ubicación: https://www.google.es/maps/@43.5406047,-5.6539375,3a,75y,82.37h,79.42t/data=!3m6!1e1!3m4!1sYXJ2WDEvbFwgio9sEUytBQ!2e0!7i16384!8i8192?hl=es&entry=ttu]]></description>
+        <styleUrl>#icon-1619-FF5252</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg6UM5NSjsIAdkB04-WLUorqD-tRvTZh8VkT8htNLQXbh_VQixRGX3IEnVbBWSJVFidGhxE9kgaNrIN2SuGB4xC4gE2xZXV4CAgZS4E0OL54_9rGwuhCWThaggLrmLuyh9RIEvLSLPLUA6lKTQBAIRoK7vZkpi7iiINY_rLB5DTD4dnhcUAFVZAQR_UEtdiQUivycH8lpfTQPbV0LSBlD4B34UwfkkWYjISVuvc9aOHaHCMilQBmeHdNNM?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -5.6519433,43.5404505,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

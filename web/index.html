@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OXM · Movilidad en Gijón / Xixón</title>
+  <meta name="description" content="Observatorio Xixón Movilidad (OXM) — Visión Cero, siniestralidad, bicicleta, ciudad de 15 minutos, espacio público y políticas en Gijón / Xixón." />
+  <link rel="icon" href="./assets/img/oxm-icon.jpg" type="image/jpeg" />
+  <link rel="stylesheet" href="./vendor/maplibre-gl.css" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <!-- Single Minimalist Sticky Header -->
+  <header class="site-header" role="banner">
+    <div class="container site-header__inner">
+      <a href="#pulso" class="brand" aria-label="OXM — Ir a Pulso de Xixón">
+        <img src="./assets/img/oxm-logo.png" alt="OXM" class="brand__logo" width="96" height="37" />
+        <span class="brand__motto">Porque cómo nos movemos es cultural</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Secciones principales" role="tablist">
+        <button class="nav-tab is-active" role="tab" aria-selected="true" data-tab="pulso" id="tab-pulso" aria-controls="view-pulso">Pulso</button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="vision-cero" id="tab-vision-cero" aria-controls="view-vision-cero">Visión Cero</button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="mapa" id="tab-mapa" aria-controls="view-mapa">Mapa</button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="analisis" id="tab-analisis" aria-controls="view-analisis">Análisis</button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="barrios" id="tab-barrios" aria-controls="view-barrios">Barrios</button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="politicas" id="tab-politicas" aria-controls="view-politicas">Políticas</button>
+      </nav>
+
+      <a href="https://oxm.es/" target="_blank" rel="noopener noreferrer" class="header-ext-link mono">oxm.es ↗</a>
+    </div>
+  </header>
+
+  <!-- Global data error banner -->
+  <div id="data-error-banner" class="error-banner" role="alert" hidden>
+    <div class="container error-banner__inner">
+      <strong>No se pudieron cargar los datos.</strong>
+      <span id="data-error-detail">Sirve el proyecto por HTTP local (<code>python3 -m http.server</code>).</span>
+    </div>
+  </div>
+
+  <!-- Loading indicator -->
+  <div id="global-loader" class="global-loader" aria-live="polite">
+    <div class="global-loader__box">
+      <span class="oxm-star oxm-star--spin" aria-hidden="true">✴︎</span>
+      <span class="mono">Cargando datos…</span>
+    </div>
+  </div>
+
+  <main id="main-content" class="site-main">
+
+    <!-- =================================================================
+         VISTA 01: PULSO
+         ================================================================= -->
+    <section id="view-pulso" class="view-section is-active" role="tabpanel" aria-labelledby="tab-pulso">
+
+      <!-- Single Contained Lime Hero Card -->
+      <div class="hero-wrap">
+        <div class="container">
+          <div class="hero-card">
+            <div class="hero-card__copy">
+              <h1 class="hero-title">Cómo nos movemos en Xixón.</h1>
+              <p class="hero-subtitle">Datos ciudadanos y oficiales sobre seguridad vial, caminar, bicicleta, ruido y políticas en Gijón/Xixón.</p>
+              <div class="hero-actions">
+                <button class="btn btn--black" data-goto-tab="vision-cero">Visión Cero →</button>
+                <button class="btn btn--white" data-goto-tab="mapa">Abrir mapa</button>
+              </div>
+            </div>
+
+            <div class="hero-finder" aria-label="Buscador rápido de barrios">
+              <h2 class="hero-finder__title">¿Cómo está tu barrio?</h2>
+              <form id="home-barrio-form" class="barrio-search-form" autocomplete="off">
+                <label for="home-barrio-select" class="sr-only">Selecciona un barrio de Gijón</label>
+                <select id="home-barrio-select" class="select-input">
+                  <option value="">Elige uno de los 24 barrios…</option>
+                </select>
+                <button type="submit" class="btn btn--black">Ver</button>
+              </form>
+              <div id="home-quick-barrios" class="quick-barrios__list"></div>
+            </div>
+          </div>
+
+          <!-- Inline Live Telemetry Row (zero colored stripe) -->
+          <div class="live-inline" id="pulso-live-band" aria-live="polite">
+            <div class="live-inline__label mono">
+              <span class="live-dot live-dot--muted" id="pulso-live-dot" aria-hidden="true"></span>
+              <span>En directo · Gijón</span>
+            </div>
+            <div class="live-pulse-metrics mono" id="pulso-live-metrics">
+              <span class="live-chip"><span class="live-chip__k">Clima</span> <span class="live-chip__v">…</span></span>
+              <span class="live-chip"><span class="live-chip__k">Aire</span> <span class="live-chip__v">…</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 KPIs -->
+      <div class="section-block section-block--tight">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Pulso de la ciudad</h2>
+            <div class="legend-inline mono" aria-label="Origen del dato">
+              <span class="tbadge tbadge--abierto"><span class="tbadge__dot"></span>Oficial</span>
+              <span class="tbadge tbadge--pdf"><span class="tbadge__dot"></span>PDF</span>
+              <span class="tbadge tbadge--ciudadano"><span class="tbadge__dot"></span>OXM</span>
+              <span class="tbadge tbadge--cerrado"><span class="tbadge__dot"></span>Sin dato</span>
+            </div>
+          </div>
+
+          <div id="pulse-kpi-grid" class="kpi-grid" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <!-- Visual Preview: Live Map + 2 Featured Charts -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Mapa y tendencias</h2>
+            <button class="btn btn--outline-black btn--sm" data-goto-tab="mapa">Mapa completo ↗</button>
+          </div>
+
+          <div class="home-visual-grid">
+            <article class="card card--flush home-map-card">
+              <div class="card__head">
+                <h3 class="card__title">Gijón en capas</h3>
+                <div class="pill-group pill-group--compact" id="preview-map-presets" role="group" aria-label="Vista rápida del mapa">
+                  <button class="pill is-active" data-preview-preset="seguridad">Seguridad</button>
+                  <button class="pill" data-preview-preset="atlas15">Atlas 15m</button>
+                  <button class="pill" data-preview-preset="bici">Bici</button>
+                  <button class="pill" data-preview-preset="abandonados">Abandonados</button>
+                </div>
+              </div>
+              <div class="home-map-wrap">
+                <div id="home-map-canvas" class="map-canvas map-canvas--preview" aria-label="Vista previa del mapa de Gijón"></div>
+                <div class="home-map-overlay">
+                  <span id="preview-map-caption" class="mono">Siniestros + radar + bici</span>
+                  <button class="btn btn--lime btn--xs" data-goto-tab="mapa">Ampliar →</button>
+                </div>
+              </div>
+            </article>
+
+            <div class="home-charts-stack">
+              <article class="card">
+                <div class="card__head">
+                  <div class="card__title-group">
+                    <h3 class="card__title">Siniestros DGT (2023–2025) y prensa (2023–2026)</h3>
+                    <p class="card__subtitle">DGT +23,1 % (549 → 676) · Prensa 2026: 111 noticias (+44,2 %).</p>
+                  </div>
+                  <button class="btn-link mono" data-goto-tab="vision-cero">Visión Cero →</button>
+                </div>
+                <div id="chart-home-crashes" class="chart-box chart-box--sm"></div>
+              </article>
+
+              <article class="card">
+                <div class="card__head">
+                  <h3 class="card__title">Brecha Atlas 15 minutos</h3>
+                  <button class="btn-link mono" data-goto-tab="barrios">24 barrios →</button>
+                </div>
+                <div id="chart-home-atlas" class="chart-box chart-box--sm"></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Myths vs Evidence -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Qué falta y qué no en Gijón</h2>
+          </div>
+          <div id="myths-grid" class="myths-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VISTA 02: VISIÓN CERO
+         ================================================================= -->
+    <section id="view-vision-cero" class="view-section" role="tabpanel" aria-labelledby="tab-vision-cero" hidden>
+      <div class="page-bar">
+        <div class="container page-bar__inner">
+          <h1 class="page-title">Visión Cero</h1>
+          <button class="btn btn--black btn--sm" data-goto-tab="mapa" data-goto-param="seguridad">Ver puntos negros en el mapa →</button>
+        </div>
+      </div>
+
+      <!-- 1. Concepto + 5 Pilares -->
+      <div class="section-block section-block--tight">
+        <div class="container">
+          <div id="vc-concept-block" class="vc-concept-card"></div>
+          <div id="vc-pillars-grid" class="vc-pillars-grid" style="margin-top:18px"></div>
+        </div>
+      </div>
+
+      <!-- 2. Marcador Visión Cero -->
+      <div class="section-block section-block--tight">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Gijón frente a 0 fallecidos</h2>
+          </div>
+          <div id="vc-scorecard-grid" class="vc-scorecard-grid"></div>
+        </div>
+      </div>
+
+      <!-- 2B. Serie consolidada DGT 2023-2025 + Prensa 2023-2026 -->
+      <div class="section-block section-block--tight">
+        <div class="container">
+          <article class="card chart-card">
+            <div class="card__head">
+              <div class="card__title-group">
+                <h2 class="card__title">Prensa y siniestralidad consolidada en Gijón (DGT 2023–2025 · Prensa 2023–2026)</h2>
+                <p class="card__subtitle">Siniestros con víctimas DGT en el municipio (549 → 588 → 676, +23,1 %) frente a noticias en prensa. En 2026: 111 noticias aún sin DGT consolidado.</p>
+              </div>
+              <div class="card__tools">
+                <button class="btn-export mono" data-export-png="vc-dgt-series">[PNG]</button>
+                <button class="btn-export mono" data-export-csv="vc-dgt-series">[CSV]</button>
+              </div>
+            </div>
+            <div id="chart-vc-dgt-series" class="chart-box chart-box--lg"></div>
+            <div id="vc-dgt-2025-callouts" class="oxm-callout-grid oxm-callout-grid--2"></div>
+            <div class="card__foot mono">DGT serie consolidada municipal 2023–2025 · Hemeroteca prensa OXM 2023–2026</div>
+          </article>
+        </div>
+      </div>
+
+      <!-- 3. Curva Velocidad vs Supervivencia -->
+      <div class="section-block section-block--tight">
+        <div class="container">
+          <article class="card chart-card">
+            <div class="card__head">
+              <div class="card__title-group">
+                <h2 class="card__title">Velocidad vs supervivencia peatonal</h2>
+                <p class="card__subtitle">A 50 km/h el riesgo de morir en un atropello se multiplica por cinco frente a 30 km/h.</p>
+              </div>
+              <div class="card__tools">
+                <button class="btn-export mono" data-export-png="vc-survival">[PNG]</button>
+                <button class="btn-export mono" data-export-csv="vc-survival">[CSV]</button>
+              </div>
+            </div>
+            <div id="chart-vc-survival" class="chart-box chart-box--lg"></div>
+            <div class="vc-speed-callouts" id="vc-speed-callouts"></div>
+            <div class="card__foot mono">OMS / DGT · Contraste con 12 mediciones radar Bushnell OXM</div>
+          </article>
+        </div>
+      </div>
+
+      <!-- 4. Fallecidos (2023-2026) -->
+      <div class="section-block section-block--tight">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">16 fallecidos humanos (2023–2026)</h2>
+          </div>
+
+          <div class="vc-split-grid">
+            <article class="card chart-card">
+              <div class="card__head">
+                <h3 class="card__title">Por perfil de usuario</h3>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="vc-profiles">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="vc-profiles">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-vc-profiles" class="chart-box chart-box--md"></div>
+              <div id="vc-years-strip" class="fares-notes-strip"></div>
+              <div class="card__foot mono">Hemeroteca OXM 2023–2026</div>
+            </article>
+
+            <article class="card card--flush">
+              <div class="card__head">
+                <h3 class="card__title">Registro cronológico</h3>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-csv="vc-fatal-events">[CSV]</button>
+                </div>
+              </div>
+              <div class="vc-fatal-table-wrap">
+                <table class="swiss-table" aria-label="Registro de siniestros mortales humanos">
+                  <thead>
+                    <tr>
+                      <th>Fecha</th>
+                      <th>Zona</th>
+                      <th>Actores</th>
+                      <th>Noticia</th>
+                    </tr>
+                  </thead>
+                  <tbody id="vc-fatal-tbody"></tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. DGT 2024 + 12 Puntos Radar + Ambulatorio -->
+      <div class="section-block">
+        <div class="container analysis-stack">
+          <article class="card chart-card">
+            <div class="card__head">
+              <div class="card__title-group">
+                <h2 class="card__title">Gijón frente a 10 ciudades espejo · DGT 2024 (vías urbanas)</h2>
+                <p class="card__subtitle">Gijón frente a la mediana de 10 ciudades españolas comparables (200k–300k hab.) en vías urbanas.</p>
+              </div>
+              <div class="card__tools">
+                <div class="pill-group pill-group--compact" id="vc-dgt-metric-selector" role="group" aria-label="Indicador DGT">
+                  <button class="pill is-active" data-vc-dgt-metric="pedestrians_minor">Peatones</button>
+                  <button class="pill" data-vc-dgt-metric="motorcycles_minor">Motos</button>
+                  <button class="pill" data-vc-dgt-metric="fatalities">Fallecidos</button>
+                  <button class="pill" data-vc-dgt-metric="total_victims_crashes">Total</button>
+                </div>
+                <button class="btn-export mono" data-export-png="vc-dgt">[PNG]</button>
+                <button class="btn-export mono" data-export-csv="vc-dgt">[CSV]</button>
+              </div>
+            </div>
+            <div id="chart-vc-dgt" class="chart-box chart-box--lg"></div>
+            <div class="card__foot mono">DGT 2024 (vías urbanas · 200k–300k hab.) · En 2025 ya está integrado el total municipal de Gijón (676); el desglose comparado por 10 ciudades se actualizará al incorporar microdatos DGT 2025.</div>
+          </article>
+
+          <article class="card card--flush">
+            <div class="card__head">
+              <h2 class="card__title">12 puntos radar Bushnell (600 vehículos · 0 en verde)</h2>
+              <div class="card__tools">
+                <button class="btn-export mono" data-export-csv="vc-speed-points">[CSV]</button>
+                <button class="btn btn--black btn--xs" data-goto-tab="mapa" data-goto-param="seguridad">Mapa →</button>
+              </div>
+            </div>
+            <div style="overflow-x:auto">
+              <table class="swiss-table" aria-label="12 puntos radar Bushnell">
+                <thead>
+                  <tr>
+                    <th>Punto</th>
+                    <th>Campaña / Barrio</th>
+                    <th>Fecha</th>
+                    <th>Muestra</th>
+                    <th>Flujo</th>
+                    <th>Nivel</th>
+                    <th>Vista</th>
+                  </tr>
+                </thead>
+                <tbody id="vc-speed-tbody"></tbody>
+              </table>
+            </div>
+          </article>
+
+          <div>
+            <div class="section-head">
+              <h2 class="section-title">Infrarregistro y Ambulatorio de Titulares</h2>
+            </div>
+            <div id="vc-underreporting-funnel" class="vc-funnel-grid"></div>
+            <div id="vc-headline-clinic" class="vc-clinic-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VISTA 03: MAPA MULTICAPA
+         ================================================================= -->
+    <section id="view-mapa" class="view-section" role="tabpanel" aria-labelledby="tab-mapa" hidden>
+      <div class="map-toolbar">
+        <div class="container map-toolbar__inner">
+          <div class="map-presets" id="map-presets" role="group" aria-label="Presets del mapa">
+            <button class="pill pill--preset is-active" data-preset="seguridad">
+              <span class="pill__dot" style="background:#DC2626"></span>Seguridad y Velocidad
+            </button>
+            <button class="pill pill--preset" data-preset="atlas15">
+              <span class="pill__dot" style="background:#345C00"></span>Ciudad 15 Minutos
+            </button>
+            <button class="pill pill--preset" data-preset="bici">
+              <span class="pill__dot" style="background:#0F766E"></span>Bici y GijónBici
+            </button>
+            <button class="pill pill--preset" data-preset="abandonados">
+              <span class="pill__dot" style="background:#D97706"></span>Abandonados y ORA
+            </button>
+            <button class="pill pill--preset" data-preset="zbe">
+              <span class="pill__dot" style="background:#BE123C"></span>ZBE, Aire y Ruido
+            </button>
+          </div>
+
+          <div class="map-filters">
+            <div class="filter-group" id="map-crash-filters">
+              <select id="map-year-filter" class="select-input select-input--sm" aria-label="Filtrar por año">
+                <option value="all">2023–2026</option>
+                <option value="2026">2026</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+              </select>
+              <label class="checkbox-pill">
+                <input type="checkbox" id="map-vru-only" />
+                <span>Solo vulnerables</span>
+              </label>
+            </div>
+
+            <div class="map-toolbar__right">
+              <button class="btn btn--outline-black btn--xs" id="btn-toggle-layers" aria-expanded="false" aria-controls="map-layers-popover">Capas ▾</button>
+              <button class="btn btn--outline-black btn--xs" id="btn-reset-map">Centrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-workspace">
+        <div id="main-map-canvas" class="map-canvas map-canvas--full" aria-label="Mapa interactivo de Gijón"></div>
+
+        <div id="map-layers-popover" class="map-popover" hidden>
+          <div class="map-popover__head">
+            <span class="mono">CAPAS</span>
+            <button type="button" class="icon-close" id="btn-close-layers" aria-label="Cerrar capas">✕</button>
+          </div>
+          <div id="map-layer-toggles" class="layer-toggle-list"></div>
+        </div>
+
+        <aside class="map-legend" aria-label="Leyenda del mapa">
+          <div class="map-legend__head">
+            <span id="map-legend-title" class="mono">SEGURIDAD Y VELOCIDAD</span>
+            <span id="map-feature-count" class="mono map-legend__count">—</span>
+          </div>
+          <div id="map-legend-body" class="map-legend__body"></div>
+          <div class="map-legend__foot mono">
+            <span id="map-basemap-status">OpenStreetMap + OXM</span>
+          </div>
+        </aside>
+
+        <aside id="map-drawer" class="map-drawer" aria-label="Detalle del elemento" hidden>
+          <div class="map-drawer__head">
+            <span id="drawer-kicker" class="mono drawer-kicker">DETALLE</span>
+            <button type="button" class="icon-close" id="btn-close-drawer" aria-label="Cerrar detalle">✕</button>
+          </div>
+          <div id="drawer-content" class="map-drawer__body"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VISTA 04: ANÁLISIS Y GRÁFICAS
+         ================================================================= -->
+    <section id="view-analisis" class="view-section" role="tabpanel" aria-labelledby="tab-analisis" hidden>
+      <div class="page-bar">
+        <div class="container page-bar__inner">
+          <h1 class="page-title">Análisis</h1>
+          <div class="pill-group" id="analysis-topic-filters" role="group" aria-label="Filtrar por tema">
+            <button class="pill is-active" data-topic="all">Todos</button>
+            <button class="pill" data-topic="seguridad">Seguridad</button>
+            <button class="pill" data-topic="caminar">Caminar (2026)</button>
+            <button class="pill" data-topic="ruido">Ruido (2022)</button>
+            <button class="pill" data-topic="bici">Bicicleta</button>
+            <button class="pill" data-topic="atlas">Atlas 15m</button>
+            <button class="pill" data-topic="espacio">Aparcamiento</button>
+            <button class="pill" data-topic="tarifas">Transporte</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-block section-block--tight">
+        <div class="container analysis-stack">
+
+          <article class="card chart-card" data-topic-block="seguridad">
+            <div class="card__head">
+              <div class="card__title-group">
+                <h2 class="card__title">Prensa y siniestralidad consolidada DGT (2023–2026)</h2>
+                <p class="card__subtitle">Siniestros con víctimas DGT en el municipio de Gijón (549 → 588 → 676, +23,1 %) frente a noticias en prensa (75 → 95 → 77 → 111). En 2026 aún sin balance DGT consolidado.</p>
+              </div>
+              <div class="card__tools">
+                <button class="btn-export mono" data-export-png="dgt-consolidated">[PNG]</button>
+                <button class="btn-export mono" data-export-csv="dgt-consolidated">[CSV]</button>
+              </div>
+            </div>
+            <div id="chart-dgt-consolidated" class="chart-box chart-box--lg"></div>
+            <div class="card__foot mono">DGT serie consolidada municipal 2023–2025 · Hemeroteca prensa OXM 2023–2026</div>
+          </article>
+
+          <div class="analysis-grid analysis-grid--2" data-topic-block="seguridad">
+            <article class="card chart-card">
+              <div class="card__head">
+                <h2 class="card__title">Siniestros, víctimas y vulnerables (2023–2026)</h2>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="crashes-year">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="crashes-year">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-crashes-year" class="chart-box chart-box--md"></div>
+              <div class="card__foot mono">Hemeroteca OXM 2023–2026</div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card__head">
+                <h2 class="card__title">Top 10 ejes viarios con más siniestros</h2>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="top-corridors">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="top-corridors">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-top-corridors" class="chart-box chart-box--md"></div>
+              <div class="card__foot mono">OXM · Geocodificación por corredor</div>
+            </article>
+          </div>
+
+          <article class="card chart-card" data-topic-block="seguridad">
+            <div class="card__head">
+              <div class="card__title-group">
+                <h2 class="card__title">Comparativa DGT 2024 (vías urbanas) · 10 ciudades espejo</h2>
+                <p class="card__subtitle">Gijón frente a la mediana de 10 ciudades españolas comparables (200k–300k hab.) en vías urbanas.</p>
+              </div>
+              <div class="card__tools">
+                <div class="pill-group pill-group--compact" id="dgt-metric-selector" role="group" aria-label="Indicador DGT">
+                  <button class="pill is-active" data-dgt-metric="pedestrians_minor">Peatones</button>
+                  <button class="pill" data-dgt-metric="motorcycles_minor">Motos</button>
+                  <button class="pill" data-dgt-metric="total_victims_crashes">Total</button>
+                  <button class="pill" data-dgt-metric="hospitalized">Hospitalizados</button>
+                </div>
+                <button class="btn-export mono" data-export-png="dgt-cohort">[PNG]</button>
+                <button class="btn-export mono" data-export-csv="dgt-cohort">[CSV]</button>
+              </div>
+            </div>
+            <div id="chart-dgt-cohort" class="chart-box chart-box--lg"></div>
+            <div class="card__foot mono">DGT 2024 (vías urbanas) · En 2025 ya está integrado el total municipal de Gijón (676); el desglose comparado por 10 ciudades se actualizará al incorporar microdatos DGT 2025.</div>
+          </article>
+
+          <!-- BLOQUE CAMINAR GIJÓN/XIXÓN (2026) -->
+          <div class="analysis-topic-section" data-topic-block="caminar">
+            <div id="caminar-callouts" class="oxm-callout-grid"></div>
+
+            <article class="card chart-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h2 class="card__title">Encuesta Caminar Gijón/Xixón 2026 · Valoraciones y respuestas (n=212)</h2>
+                  <p class="card__subtitle">212 respuestas ciudadanas (muestra voluntaria, no extrapolable) y 101 piezas de Instagram en 2026.</p>
+                </div>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="caminar-survey">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="caminar-survey">[CSV]</button>
+                </div>
+              </div>
+              <div id="caminar-ratings-strip" class="caminar-ratings-grid"></div>
+              <div class="caminar-selector-bar">
+                <span class="caminar-selector-bar__label mono">Pregunta de respuesta múltiple</span>
+                <div class="pill-group pill-group--compact" id="caminar-question-selector" role="group" aria-label="Pregunta encuesta peatonal">
+                  <button class="pill is-active" data-caminar-q="crossing_problems">Qué falla al cruzar</button>
+                  <button class="pill" data-caminar-q="improvements">Qué cambiarías</button>
+                  <button class="pill" data-caminar-q="barriers">Por qué no se camina</button>
+                  <button class="pill" data-caminar-q="destinations">Destinos a pie</button>
+                  <button class="pill" data-caminar-q="benefits">Ventajas de caminar</button>
+                </div>
+              </div>
+              <div id="chart-caminar-survey" class="chart-box chart-box--lg"></div>
+              <div class="card__foot mono">Informe OXM «Caminar Gijón/Xixón — Los 5 ejes peatonales» (2026) · CC BY 4.0</div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h2 class="card__title">Inventario peatonal Instagram 2026 (101 piezas)</h2>
+                </div>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="caminar-inventory">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="caminar-inventory">[CSV]</button>
+                </div>
+              </div>
+              <div class="caminar-inventory-grid">
+                <div id="chart-caminar-inventory" class="chart-box chart-box--md"></div>
+                <div id="caminar-type-breakdown" class="caminar-type-panel"></div>
+              </div>
+              <div class="card__foot mono">OXM 2026 · 74 piezas propias + 27 colaborativas en los 5 ejes peatonales</div>
+            </article>
+          </div>
+
+          <!-- BLOQUE MAPA DEL RUIDO (2022) -->
+          <div class="analysis-topic-section" data-topic-block="ruido">
+            <div id="ruido-callouts" class="oxm-callout-grid"></div>
+
+            <article class="card chart-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h2 class="card__title">Mapa del Ruido 2022 vs OMS · Población expuesta por banda de dB</h2>
+                  <p class="card__subtitle">Población expuesta a tráfico viario en fachada frente a los umbrales OMS (53 dB día / 45 dB noche).</p>
+                </div>
+                <div class="card__tools">
+                  <div class="pill-group pill-group--compact" id="ruido-period-selector" role="group" aria-label="Indicador acústico">
+                    <button class="pill is-active" data-ruido-period="lden">Día-tarde-noche (Lden)</button>
+                    <button class="pill" data-ruido-period="lnight">Nocturno (Lnoche)</button>
+                  </div>
+                  <button class="btn-export mono" data-export-png="ruido-bands">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="ruido-bands">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-ruido-bands" class="chart-box chart-box--lg"></div>
+              <div id="ruido-sources-strip" class="ruido-sources-strip"></div>
+              <div class="card__foot mono">Mapa Estratégico del Ruido de Gijón 2022 (Ayto. Gijón / SICA-MITECO) · Umbrales OMS 2018</div>
+            </article>
+
+            <article class="card card--flush">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h2 class="card__title">9 ejes más ruidosos de Gijón y su cruce con Visión Cero</h2>
+                </div>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-csv="ruido-corridors">[CSV]</button>
+                  <button class="btn btn--black btn--xs" data-goto-tab="mapa" data-goto-param="zbe">Ver en el mapa →</button>
+                  <a href="https://www.gijon.es/es/publicaciones/mapa-del-ruido-2022" target="_blank" rel="noopener noreferrer" class="btn btn--outline-black btn--xs">Publicación oficial ↗</a>
+                </div>
+              </div>
+              <div style="overflow-x:auto">
+                <table class="swiss-table" aria-label="9 ejes más ruidosos de Gijón">
+                  <thead>
+                    <tr>
+                      <th>Eje viario</th>
+                      <th>Barrios</th>
+                      <th>Cruce Visión Cero</th>
+                      <th>Diagnóstico acústico</th>
+                    </tr>
+                  </thead>
+                  <tbody id="ruido-corridors-tbody"></tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+
+          <div class="analysis-grid analysis-grid--2" data-topic-block="bici">
+            <article class="card chart-card">
+              <div class="card__head">
+                <h2 class="card__title">Carriles bici por alcaldía (1988–2026)</h2>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="bike-mayor">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="bike-mayor">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-bike-mayor" class="chart-box chart-box--md"></div>
+              <div class="card__foot mono">Inventario histórico OXM</div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card__head">
+                <h2 class="card__title">Red ciclista frente a ciudades espejo</h2>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="bike-peers">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="bike-peers">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-bike-peers" class="chart-box chart-box--md"></div>
+              <div class="card__foot mono">Red de Ciudades por la Bicicleta / OXM</div>
+            </article>
+          </div>
+
+          <div class="analysis-grid analysis-grid--2" data-topic-block="bici">
+            <article class="card chart-card">
+              <div class="card__head">
+                <h2 class="card__title">GijónBici: demanda vs flota estancada</h2>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="gijonbici-demand">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="gijonbici-demand">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-gijonbici-demand" class="chart-box chart-box--md"></div>
+              <div class="card__foot mono">Memorias GijónBici / OXM</div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card__head">
+                <h2 class="card__title">Bicicletas públicas por 10.000 hab.</h2>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="gijonbici-peers">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="gijonbici-peers">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-gijonbici-peers" class="chart-box chart-box--md"></div>
+              <div class="card__foot mono">Sistemas públicos españoles · OXM</div>
+            </article>
+          </div>
+
+          <article class="card chart-card" data-topic-block="atlas">
+            <div class="card__head">
+              <div class="card__title-group">
+                <h2 class="card__title">Atlas 15 minutos · 24 barrios × 15 servicios</h2>
+                <p class="card__subtitle">Cobertura cotidiana sobre 11.191 parcelas en 24 barrios urbanos. Pulsa cualquier barrio para abrir su ficha.</p>
+              </div>
+              <div class="card__tools">
+                <div class="pill-group pill-group--compact" id="atlas-view-toggle" role="group" aria-label="Vista Atlas">
+                  <button class="pill is-active" data-atlas-mode="table">Tabla</button>
+                  <button class="pill" data-atlas-mode="heatmap">Heatmap</button>
+                </div>
+                <button class="btn-export mono" data-export-png="atlas-heatmap">[PNG]</button>
+                <button class="btn-export mono" data-export-csv="atlas-matrix">[CSV]</button>
+              </div>
+            </div>
+            <div id="atlas-matrix-table-wrap" class="atlas-table-wrap"></div>
+            <div id="chart-atlas-heatmap" class="chart-box chart-box--xl" hidden></div>
+            <div class="card__foot mono">Atlas 15 Minutos OXM · Clic en barrio para abrir ficha</div>
+          </article>
+
+          <div class="analysis-grid analysis-grid--2" data-topic-block="espacio">
+            <article class="card chart-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h2 class="card__title">142.000 plazas de aparcamiento (Waffle 10×10)</h2>
+                  <p class="card__subtitle">Cada cuadro es el 1 % de las plazas totales (1,17/coche); el PMUS solo proponía retirar el 1 %.</p>
+                </div>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="parking-waffle">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="parking-waffle">[CSV]</button>
+                </div>
+              </div>
+              <div id="parking-waffle-container" class="waffle-layout"></div>
+              <div class="card__foot mono">Diagnóstico PMUS 2023–2032</div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card__head">
+                <h2 class="card__title" id="ora-border-title">Abandonados: efecto frontera ORA</h2>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="ora-border">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="ora-border">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-ora-border" class="chart-box chart-box--md"></div>
+              <div class="card__foot mono">Mapa ciudadano OUM · RGPD anonimizado</div>
+            </article>
+          </div>
+
+          <article class="card chart-card" data-topic-block="tarifas">
+            <div class="card__head">
+              <div class="card__title-group">
+                <h2 class="card__title">Tarifas EMTUSA (antes vs después), ConeCTA y GijónBici</h2>
+                <p class="card__subtitle">Impacto en el bolsillo tras perder las bonificaciones estatales al no activar la ZBE.</p>
+              </div>
+              <div class="card__tools">
+                <button class="btn-export mono" data-export-png="fares-comparison">[PNG]</button>
+                <button class="btn-export mono" data-export-csv="fares-comparison">[CSV]</button>
+              </div>
+            </div>
+            <div id="chart-fares-comparison" class="chart-box chart-box--md"></div>
+            <div id="fares-notes-strip" class="fares-notes-strip"></div>
+            <div class="card__foot mono">EMTUSA · CTA ConeCTA · GijónBici</div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VISTA 05: FICHAS DE BARRIO
+         ================================================================= -->
+    <section id="view-barrios" class="view-section" role="tabpanel" aria-labelledby="tab-barrios" hidden>
+      <div class="page-bar">
+        <div class="container page-bar__inner">
+          <h1 class="page-title">24 barrios urbanos</h1>
+        </div>
+      </div>
+
+      <div class="section-block section-block--tight">
+        <div class="container barrios-layout">
+          <aside class="barrios-sidebar" aria-label="Selector de barrios">
+            <div class="barrios-sidebar__controls">
+              <label for="barrio-search-input" class="sr-only">Buscar barrio</label>
+              <input type="search" id="barrio-search-input" class="text-input" placeholder="Buscar barrio…" />
+              <div class="barrios-sort">
+                <label for="barrio-sort-select" class="mono">Orden:</label>
+                <select id="barrio-sort-select" class="select-input select-input--sm">
+                  <option value="score-desc">Atlas 15m (↓)</option>
+                  <option value="score-asc">Atlas 15m (↑)</option>
+                  <option value="crashes-desc">Más siniestros</option>
+                  <option value="abandoned-desc">Más abandonados</option>
+                  <option value="name-asc">A–Z</option>
+                </select>
+              </div>
+            </div>
+            <div id="barrios-list" class="barrios-list" role="listbox" aria-label="Lista de barrios"></div>
+          </aside>
+
+          <div id="barrio-dossier" class="barrio-dossier" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VISTA 06: POLÍTICAS Y DATOS
+         ================================================================= -->
+    <section id="view-politicas" class="view-section" role="tabpanel" aria-labelledby="tab-politicas" hidden>
+      <div class="page-bar">
+        <div class="container page-bar__inner">
+          <h1 class="page-title">Políticas y Datos</h1>
+          <div class="pill-group" id="policy-status-filters" role="group" aria-label="Filtrar políticas">
+            <button class="pill is-active" data-policy-status="all">Todas</button>
+            <button class="pill" data-policy-status="completado">Completado</button>
+            <button class="pill" data-policy-status="comprometido">Comprometido</button>
+            <button class="pill" data-policy-status="deficiencias">Deficiencias</button>
+            <button class="pill" data-policy-status="bloqueado">Bloqueado</button>
+            <button class="pill" data-policy-status="retroceso">Retroceso</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1. Políticas -->
+      <div class="section-block section-block--tight">
+        <div class="container">
+          <div id="policies-grid" class="policies-grid"></div>
+        </div>
+      </div>
+
+      <!-- 2. Metas PMUS -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Metas PMUS 2023–2032</h2>
+          </div>
+          <div id="pmus-targets-grid" class="pmus-grid"></div>
+        </div>
+      </div>
+
+      <!-- 3. Radar de Transparencia -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Radar de Transparencia Municipal</h2>
+          </div>
+          <div class="table-wrap">
+            <table class="swiss-table" aria-label="Radar de transparencia">
+              <thead>
+                <tr>
+                  <th>Conjunto de datos</th>
+                  <th>Categoría</th>
+                  <th>Estado</th>
+                  <th>Titular</th>
+                  <th>Brecha</th>
+                </tr>
+              </thead>
+              <tbody id="transparency-table-body"></tbody>
+            </table>
+          </div>
+
+          <div class="cta-box">
+            <div class="cta-box__copy">
+              <h3 class="cta-box__title">¿Falta un dato oficial? Solicítalo por Registro Municipal.</h3>
+            </div>
+            <div class="cta-box__actions">
+              <a href="https://sedeelectronica.gijon.es/" target="_blank" rel="noopener noreferrer" class="btn btn--black btn--sm">Registro Gijón ↗</a>
+              <a href="https://oxm.es/" target="_blank" rel="noopener noreferrer" class="btn btn--white btn--sm">Guías OXM ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Pulso en Tiempo Real -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">En directo · Gijón</h2>
+            <button type="button" class="btn btn--outline-black btn--sm" id="btn-refresh-live">Actualizar ↻</button>
+          </div>
+          <div id="politicas-live-grid" class="live-pulse-grid" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <!-- 5. Fuentes y Actualización -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Fuentes y actualización</h2>
+          </div>
+          <div id="sources-tiers-grid" class="sources-tiers-grid"></div>
+        </div>
+      </div>
+
+      <!-- 6. Calidad del Dato -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Calidad del dato (ETL)</h2>
+            <span id="qa-generated-at" class="mono muted-label">—</span>
+          </div>
+          <div id="qa-metrics-strip" class="qa-metrics-strip"></div>
+          <div class="qa-lists-grid">
+            <article class="card">
+              <div class="card__head">
+                <h3 class="card__title">Correcciones automáticas</h3>
+                <span class="tbadge tbadge--abierto mono"><span class="tbadge__dot"></span>OK</span>
+              </div>
+              <ul id="qa-fixes-list" class="qa-list"></ul>
+            </article>
+            <article class="card">
+              <div class="card__head">
+                <h3 class="card__title">Avisos detectados</h3>
+                <span class="tbadge tbadge--pdf mono"><span class="tbadge__dot"></span>QA</span>
+              </div>
+              <ul id="qa-warnings-list" class="qa-list"></ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <img src="./assets/img/oxm-logo.png" alt="OXM" class="footer-logo" width="68" height="26" />
+        <span class="site-footer__motto">Porque cómo nos movemos es cultural.</span>
+      </div>
+      <div class="site-footer__meta mono">
+        <span id="meta-updated">Actualizado · —</span>
+        <span class="sep">✴︎</span>
+        <span id="footer-license">CC BY-SA 4.0</span>
+        <span class="sep">✴︎</span>
+        <a href="https://oxm.es/" target="_blank" rel="noopener noreferrer">oxm.es ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./vendor/maplibre-gl.js"></script>
+  <script src="./vendor/echarts.min.js"></script>
+  <script src="./js/map.js"></script>
+  <script src="./js/charts.js"></script>
+  <script src="./js/vision-cero.js"></script>
+  <script src="./js/barrios.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
