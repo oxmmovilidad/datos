@@ -79,6 +79,7 @@ window.OXM = window.OXM || {};
       this.renderSupplyCallouts();
       this.renderCaseCards();
       this.renderOxmStudies();
+      this.renderDgtCamerasViewer();
       this.renderTransparencyGaps();
     },
 
@@ -671,6 +672,75 @@ window.OXM = window.OXM || {};
           </article>`;
         })
         .join("");
+    },
+
+    /* ----------------------------------------------------------------------
+       Collapsed <details> live viewer for 14 DGT cameras (0 KB until opened)
+       ---------------------------------------------------------------------- */
+    renderDgtCamerasViewer() {
+      const details = document.getElementById("car-dgt-cameras-details");
+      const wrap = document.getElementById("car-dgt-cameras-viewer");
+      if (!details || !wrap) return;
+
+      const camData = this.getPv().dgt_cameras || {};
+      const items = Array.isArray(camData.items) ? camData.items : [];
+      if (!items.length) {
+        details.hidden = true;
+        return;
+      }
+
+      let mounted = false;
+      const loadSelected = () => {
+        const sel = document.getElementById("car-dgt-cam-select");
+        const img = document.getElementById("car-dgt-cam-img");
+        const err = document.getElementById("car-dgt-cam-err");
+        const meta = document.getElementById("car-dgt-cam-meta");
+        if (!sel || !img) return;
+        const item = items.find((c) => c.id === sel.value) || items[0];
+        const base = safeUrl(item && item.image_url);
+        if (!base) return;
+        if (err) err.hidden = true;
+        img.hidden = false;
+        img.src = `${base}?t=${Date.now()}`;
+        img.alt = `Cámara DGT ${item.name || ""}`;
+        const hhmm = new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+        if (meta) {
+          meta.textContent = `${item.road} · PK ${item.pk} · ${item.barrio_name || "Gijón"} · Actualizado ${hhmm}`;
+        }
+      };
+
+      details.addEventListener("toggle", () => {
+        if (!details.open || mounted) return;
+        mounted = true;
+        wrap.innerHTML = `
+          <div class="dgt-cam-controls">
+            <select id="car-dgt-cam-select" class="select-input" aria-label="Seleccionar cámara DGT">
+              ${items.map((c) => `<option value="${esc(c.id)}">${esc(c.name)} (PK ${esc(c.pk)})</option>`).join("")}
+            </select>
+            <button type="button" class="btn btn--black btn--sm" id="car-dgt-cam-refresh">Actualizar ↻</button>
+            <button type="button" class="btn btn--outline-black btn--sm" data-goto-tab="mapa" data-goto-param="seguridad">Ver 14 en mapa →</button>
+          </div>
+          <div class="dgt-cam-frame dgt-cam-frame--panel">
+            <img id="car-dgt-cam-img" alt="Cámara de tráfico DGT en directo" referrerpolicy="no-referrer" />
+            <p id="car-dgt-cam-err" class="card__note" hidden style="margin:8px 0 0">Imagen temporalmente no disponible desde DGT; pulsa Actualizar en unos segundos.</p>
+          </div>
+          <p id="car-dgt-cam-meta" class="mono card__note" style="margin:8px 0 0"></p>
+          <p class="card__note" style="margin:6px 0 0">Fuente: NAP DGT DATEX2 v3.7 (acceso directo bajo clic, 0 KB en reposo). El Ayuntamiento de Gijón publica 0 cámaras urbanas en su portal Open Data.</p>
+        `;
+        const sel = document.getElementById("car-dgt-cam-select");
+        const btn = document.getElementById("car-dgt-cam-refresh");
+        const img = document.getElementById("car-dgt-cam-img");
+        const err = document.getElementById("car-dgt-cam-err");
+        if (img) {
+          img.addEventListener("error", () => {
+            img.hidden = true;
+            if (err) err.hidden = false;
+          });
+        }
+        if (sel) sel.addEventListener("change", loadSelected);
+        if (btn) btn.addEventListener("click", loadSelected);
+        loadSelected();
+      });
     },
 
     /* ----------------------------------------------------------------------

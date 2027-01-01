@@ -31,6 +31,7 @@ window.OXM = window.OXM || {};
     "abandoned-circle",
     "crashes-circle",
     "fixed-radars-circle",
+    "dgt-cameras-circle",
     "speed-circle",
     "gijonbici-circle",
     "guppy-circle",
@@ -127,6 +128,7 @@ window.OXM = window.OXM || {};
         "fixed-radar-section-line",
         "crashes-circle",
         "fixed-radars-circle",
+        "dgt-cameras-circle",
         "speed-circle"
       ]),
       barrioMode: "neutral",
@@ -138,7 +140,8 @@ window.OXM = window.OXM || {};
         { type: "dot", color: "#9DFF20", stroke: "#000000", label: "Radar ciudadano Bushnell OXM (12 mediciones)" },
         { type: "dot", color: "#1D4ED8", stroke: "#FFFFFF", label: "Cabina radar fija DGT / Policía Local (23)" },
         { type: "dot", color: "#7C3AED", stroke: "#FFFFFF", label: "Cámara foto-rojo semáforo (2)" },
-        { type: "line", color: "#1D4ED8", label: "Radar de tramo AS-19 (1.059 m · 90 km/h)" }
+        { type: "line", color: "#1D4ED8", label: "Radar de tramo AS-19 (1.059 m · 90 km/h)" },
+        { type: "dot", color: "#0F766E", stroke: "#FFFFFF", label: "Cámara tráfico DGT en directo (14 · clic para foto)" }
       ]
     },
     atlas15: {
@@ -250,6 +253,7 @@ window.OXM = window.OXM || {};
   const LAYER_LABELS = [
     { id: "crashes-circle", label: "Siniestros viales (OXM)" },
     { id: "fixed-radars-circle", label: "Radares señalizados (26)" },
+    { id: "dgt-cameras-circle", label: "Cámaras DGT en directo (14)" },
     { id: "speed-circle", label: "Radar Bushnell (12 pts)" },
     { id: "barrios-fill", label: "Relleno de barrios y parroquias (46)" },
     { id: "barrios-outline", label: "Contorno de barrios y parroquias" },
@@ -542,6 +546,7 @@ window.OXM = window.OXM || {};
     map.addSource("aparcabicis-src", { type: "geojson", data: EMPTY_FC });
     map.addSource("guppy-src", { type: "geojson", data: EMPTY_FC });
     map.addSource("parkings-src", { type: "geojson", data: EMPTY_FC });
+    map.addSource("dgt-cameras-src", { type: "geojson", data: EMPTY_FC });
     map.addSource("crashes-src", { type: "geojson", data: datasets.crashes });
     map.addSource("speed-src", { type: "geojson", data: datasets.speed });
     map.addSource("abandoned-src", { type: "geojson", data: datasets.abandoned });
@@ -1048,6 +1053,21 @@ window.OXM = window.OXM || {};
       }
     });
 
+    // DGT live traffic cameras (14, lazy-loaded; JPEG fetched ONLY on user click)
+    map.addLayer({
+      id: "dgt-cameras-circle",
+      type: "circle",
+      source: "dgt-cameras-src",
+      layout: { visibility: "none" },
+      paint: {
+        "circle-radius": isPreview ? 4.5 : ["interpolate", ["linear"], ["zoom"], 10.5, 5.5, 14, 8],
+        "circle-color": "#0F766E",
+        "circle-stroke-width": 2,
+        "circle-stroke-color": "#FFFFFF",
+        "circle-opacity": 0.95
+      }
+    });
+
     // Guppy carsharing points (29 geolocated points, lazy-loaded on demand)
     map.addLayer({
       id: "guppy-circle",
@@ -1417,10 +1437,11 @@ window.OXM = window.OXM || {};
        ---------------------------------------------------------------------- */
     async ensureLazyGeoJson(kind) {
       const cfgMap = {
-        aparcabicis: { path: "./data/aparcabicis.geojson?v=20270101d", sourceId: "aparcabicis-src" },
-        busStops: { path: "./data/bus_stops.geojson?v=20270101d", sourceId: "bus-stops-src" },
-        guppy: { path: "./data/guppy_points.geojson?v=20270101d", sourceId: "guppy-src" },
-        parkings: { path: "./data/parkings_gijon.geojson?v=20270101d", sourceId: "parkings-src" }
+        aparcabicis: { path: "./data/aparcabicis.geojson?v=20270101e", sourceId: "aparcabicis-src" },
+        busStops: { path: "./data/bus_stops.geojson?v=20270101e", sourceId: "bus-stops-src" },
+        guppy: { path: "./data/guppy_points.geojson?v=20270101e", sourceId: "guppy-src" },
+        parkings: { path: "./data/parkings_gijon.geojson?v=20270101e", sourceId: "parkings-src" },
+        dgtCameras: { path: "./data/dgt_cameras.geojson?v=20270101e", sourceId: "dgt-cameras-src" }
       };
       const cfg = cfgMap[kind];
       if (!cfg) return null;
@@ -1716,7 +1737,9 @@ window.OXM = window.OXM || {};
       this.syncPlaceLabel();
 
       // Trigger on-demand data loading only for the active preset
-      if (resolvedKey === "bici") {
+      if (resolvedKey === "seguridad") {
+        this.ensureLazyGeoJson("dgtCameras");
+      } else if (resolvedKey === "bici") {
         this.ensureLazyGeoJson("aparcabicis");
         this.fetchGijonBiciLiveIfNeeded();
       } else if (resolvedKey === "transporte") {
@@ -1869,6 +1892,9 @@ window.OXM = window.OXM || {};
         if (input.checked && layerId === "parkings-circle") {
           this.ensureLazyGeoJson("parkings");
         }
+        if (input.checked && layerId === "dgt-cameras-circle") {
+          this.ensureLazyGeoJson("dgtCameras");
+        }
         if (input.checked && layerId === "gijonbici-circle") {
           this.fetchGijonBiciLiveIfNeeded();
         }
@@ -1891,6 +1917,7 @@ window.OXM = window.OXM || {};
         "speed-circle",
         "fixed-radars-circle",
         "fixed-radar-section-line",
+        "dgt-cameras-circle",
         "crashes-circle",
         "guppy-circle",
         "rail-station-circle",
@@ -1952,6 +1979,8 @@ window.OXM = window.OXM || {};
                 : "Radar fijo";
           const lim = p.speed_limit ? ` · <strong>${esc(p.speed_limit)} km/h</strong>` : "";
           tip = `<strong>${rLbl} (${esc(p.road || "Gijón")}):</strong> ${esc(p.name || "")}${lim}`;
+        } else if (lid === "dgt-cameras-circle") {
+          tip = `<strong>Cámara DGT (${esc(p.road || "")} PK ${esc(p.pk || "")}):</strong> ${esc(p.name || "")} · Clic para ver foto en directo`;
         } else if (lid === "guppy-circle") {
           tip = `<strong>Guppy:</strong> ${esc(p.name || "Punto carsharing")} · ${esc(p.plazas_totales ?? "—")} plazas (${esc(p.plazas_disponibles_snapshot ?? "—")} disp.*)`;
         } else if (lid === "parkings-circle") {
@@ -2147,6 +2176,35 @@ window.OXM = window.OXM || {};
           <div class="drawer-actions">
             <button class="btn btn--black btn--sm" data-goto-tab="vision-cero">Visión Cero →</button>
             ${p.barrio_id ? `<button class="btn btn--outline-black btn--sm" data-open-barrio="${esc(p.barrio_id)}">Barrio ${esc(p.barrio_name || "")} →</button>` : ""}
+          </div>
+        `;
+      } else if (layerId === "dgt-cameras-circle") {
+        kicker.textContent = "✴︎ CÁMARA DE TRÁFICO EN DIRECTO · DGT";
+        const imgUrl = safeUrl(p.image_url);
+        const liveUrl = imgUrl ? `${imgUrl}?t=${Date.now()}` : "";
+        html = `
+          <div class="drawer-tags">
+            <span class="status-pill status-pill--teal">● Directo DGT</span>
+            <span class="tbadge tbadge--abierto"><span class="tbadge__dot"></span>NAP DATEX2 v3.7</span>
+          </div>
+          <h3 class="drawer-title">${esc(p.name || "Cámara DGT")}</h3>
+          <div class="drawer-meta-grid">
+            <div class="drawer-meta-cell"><span class="drawer-meta-cell__k">Vía</span><span class="drawer-meta-cell__v mono">${esc(p.road || "—")}</span></div>
+            <div class="drawer-meta-cell"><span class="drawer-meta-cell__k">PK</span><span class="drawer-meta-cell__v mono">${esc(p.pk || "—")}</span></div>
+            <div class="drawer-meta-cell"><span class="drawer-meta-cell__k">Zona</span><span class="drawer-meta-cell__v">${esc(p.barrio_name || "Gijón")}</span></div>
+            <div class="drawer-meta-cell"><span class="drawer-meta-cell__k">Titular</span><span class="drawer-meta-cell__v">${esc(p.operator || "DGT")}</span></div>
+          </div>
+          ${
+            liveUrl
+              ? `<div class="dgt-cam-frame">
+                   <img id="drawer-dgt-cam-img" src="${esc(liveUrl)}" alt="Imagen en directo ${esc(p.name || "DGT")}" loading="eager" referrerpolicy="no-referrer" />
+                   <p id="drawer-dgt-cam-err" class="card__note" hidden style="margin:8px 0 0">Imagen temporalmente no disponible desde DGT; inténtalo en unos segundos.</p>
+                 </div>`
+              : ""
+          }
+          <div class="drawer-actions">
+            ${imgUrl ? `<button type="button" class="btn btn--black btn--sm" id="btn-refresh-dgt-cam" data-cam-base="${esc(imgUrl)}">Actualizar imagen ↻</button>` : ""}
+            <a class="btn btn--outline-black btn--sm" href="https://infocar.dgt.es/etraffic/" target="_blank" rel="noopener noreferrer">eTraffic DGT ↗</a>
           </div>
         `;
       } else if (layerId === "guppy-circle") {
@@ -2553,6 +2611,26 @@ window.OXM = window.OXM || {};
 
       body.innerHTML = html;
       drawer.hidden = false;
+
+      // Bind DGT camera refresh + fallback inside drawer
+      const dgtImg = body.querySelector("#drawer-dgt-cam-img");
+      const dgtErr = body.querySelector("#drawer-dgt-cam-err");
+      const dgtRefresh = body.querySelector("#btn-refresh-dgt-cam");
+      if (dgtImg && dgtErr) {
+        dgtImg.addEventListener("error", () => {
+          dgtImg.hidden = true;
+          dgtErr.hidden = false;
+        });
+      }
+      if (dgtRefresh && dgtImg) {
+        dgtRefresh.addEventListener("click", () => {
+          const base = dgtRefresh.dataset.camBase;
+          if (!base) return;
+          if (dgtErr) dgtErr.hidden = true;
+          dgtImg.hidden = false;
+          dgtImg.src = `${base}?t=${Date.now()}`;
+        });
+      }
 
       // Bind barrio jump buttons inside drawer
       body.querySelectorAll("[data-open-barrio]").forEach((btn) => {

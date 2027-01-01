@@ -5017,3 +5017,41 @@ input:focus-visible {
     width: 100%;
   }
 }
+
+
+/* Live DGT Traffic Cameras (0px sharp frame, loaded strictly on click) */
+.dgt-cam-panel {
+  padding-top: 12px;
+}
+
+.dgt-cam-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.dgt-cam-controls .select-input {
+  flex: 1 1 260px;
+  min-width: 220px;
+}
+
+.dgt-cam-frame {
+  background: #F5F6F3;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 6px;
+}
+
+.dgt-cam-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+  object-fit: contain;
+  background: #111111;
+}
+
+.dgt-cam-frame--panel img {
+  max-width: 640px;
+}

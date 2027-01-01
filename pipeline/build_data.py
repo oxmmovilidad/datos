@@ -1891,6 +1891,53 @@ def build_parkings_gijon_geojson(barrio_polygons, qa):
     return {"type": "FeatureCollection", "metadata": meta_out, "features": features}, stats
 
 
+def build_dgt_cameras_geojson(barrio_polygons, qa):
+    """
+    Normaliza `data/raw/v7_research/dgt_cameras.geojson` → `web/data/dgt_cameras.geojson`
+    (carga lazy bajo demanda: 14 cámaras oficiales DGT NAP DATEX2 v3.7 en Gijón/accesos).
+    """
+    raw_path = V7_RESEARCH_DIR / "dgt_cameras.geojson"
+    if not raw_path.exists():
+        return {"type": "FeatureCollection", "metadata": {"count": 0}, "features": []}, {"count": 0, "items": []}
+    raw_doc = json.loads(raw_path.read_text(encoding="utf-8"))
+    features = []
+    items = []
+    for f in raw_doc.get("features", []):
+        coords = (f.get("geometry") or {}).get("coordinates") or []
+        if len(coords) < 2:
+            continue
+        lon, lat = float(coords[0]), float(coords[1])
+        p = dict(f.get("properties") or {})
+        bid, bname, _ = assign_barrio(lat, lon, barrio_polygons, allow_rural=True)
+        p["layer"] = "dgt_camera"
+        p["barrio_id"] = bid
+        p["barrio_name"] = bname
+        features.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(lon, 6), round(lat, 6)]}, "properties": p})
+        items.append({
+            "id": p.get("id"),
+            "name": p.get("name"),
+            "road": p.get("road"),
+            "pk": p.get("pk"),
+            "image_url": p.get("image_url"),
+            "lat": round(lat, 6),
+            "lng": round(lon, 6),
+            "barrio_id": bid,
+            "barrio_name": bname,
+        })
+    meta_out = dict(raw_doc.get("metadata") or {})
+    meta_out["count"] = len(features)
+    qa["fixes_applied"].append(
+        f"Generado `dgt_cameras.geojson` bajo demanda con {len(features)} cámaras de tráfico DGT (NAP DATEX2 v3.7; 0 cámaras urbanas municipales en opendata.gijon.es)."
+    )
+    return {"type": "FeatureCollection", "metadata": meta_out, "features": features}, {
+        "count": len(features),
+        "municipal_cameras_opendata": 0,
+        "source": "NAP DGT DATEX2 v3.7",
+        "source_url": meta_out.get("source_url", "https://nap.dgt.es/datex2/v3/dgt/DevicePublication/camaras_datex2_v37.xml"),
+        "items": items,
+    }
+
+
 def build_osm_layers(barrio_polygons, barrio_counts, pt_summary, qa):
     osm = json.loads((RAW_DIR / "osm_gijon.json").read_text(encoding="utf-8"))
     nodes = {e["id"]: (e["lon"], e["lat"]) for e in osm["elements"] if e["type"] == "node"}
@@ -4958,6 +5005,13 @@ def build_dashboard_metrics(
             "gap_note": "0 datasets en opendata.gijon.es: api.guppy.es devuelve HTTP 403 (solo tabla WP de 34 puntos) y Hoppy GBFS aún no publica system_id de Gijón tras el relevo de Bird (dic 2026).",
         },
         {
+            "dataset": "Cámaras de tráfico en directo (14 estatales DGT vs 0 urbanas municipales)",
+            "category": "Vehículo privado y tráfico",
+            "status": "abierto",
+            "owner": "DGT (NAP DATEX2 v3.7) / Ayto. Gijón",
+            "gap_note": "14 cámaras estatales DGT abiertas en GJ-81, A-8 y A-66 con imagen JPEG directa (etraffic.dgt.es); frente a 0 cámaras urbanas públicas en opendata.gijon.es.",
+        },
+        {
             "dataset": "Multas de tráfico geolocalizadas (id=661 congelado 2018) y actas del Consejo",
             "category": "Gobernanza",
             "status": "cerrado",
@@ -5095,6 +5149,7 @@ def main():
     bus_stops_fc, bus_stops_stats = build_bus_stops_geojson(barrio_polygons, qa)
     guppy_points_fc, guppy_stats = build_guppy_points_geojson(barrio_polygons, qa)
     parkings_gijon_fc, parkings_stats = build_parkings_gijon_geojson(barrio_polygons, qa)
+    dgt_cameras_fc, dgt_cameras_stats = build_dgt_cameras_geojson(barrio_polygons, qa)
 
     # Registrar conteos precisos de las nuevas capas en qa_report.json
     qa["geo_precision_layers"] = {
@@ -5124,6 +5179,7 @@ def main():
         "guppy_spaces_geolocated": guppy_stats["geolocated_spaces"],
         "parkings_gijon_facilities": parkings_stats["total_features"],
         "parkings_gijon_spaces": parkings_stats["total_spaces_in_geojson"],
+        "dgt_cameras_live": dgt_cameras_stats["count"],
     }
 
     # 7. Construir barrios_summary.json
@@ -5146,6 +5202,8 @@ def main():
         parkings_stats,
         qa=qa,
     )
+
+    dashboard_metrics["private_vehicle"]["dgt_cameras"] = dgt_cameras_stats
 
     qa["public_transport_integration"] = {
         "emtusa_pax_2025": dashboard_metrics["public_transport"]["emtusa"]["summary"]["viajeros_2025"],
@@ -5175,6 +5233,7 @@ def main():
         "bus_stops.geojson",
         "guppy_points.geojson",
         "parkings_gijon.geojson",
+        "dgt_cameras.geojson",
     }
     outputs = {
         "crashes.geojson": crashes_fc,
@@ -5185,6 +5244,7 @@ def main():
         "bus_stops.geojson": bus_stops_fc,
         "guppy_points.geojson": guppy_points_fc,
         "parkings_gijon.geojson": parkings_gijon_fc,
+        "dgt_cameras.geojson": dgt_cameras_fc,
         "barrios_summary.json": barrios_summary,
         "dashboard_metrics.json": dashboard_metrics,
         "qa_report.json": qa,

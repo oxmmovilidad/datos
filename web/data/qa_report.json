@@ -18,7 +18,8 @@
     "Generado `bus_stops.geojson` bajo demanda con 537 paradas EMTUSA/CTA reales de OpenStreetMap (150 con marquesina declarada).",
     "Generado `guppy_points.geojson` bajo demanda con 29 puntos exclusivos Guppy geolocalizados (94 plazas; total oficial Gijón: 34 puntos / 108 plazas).",
     "Generado `parkings_gijon.geojson` bajo demanda con 61 aparcamientos/bolsas (14215 plazas declaradas; 35 gratuitos; ocupación en tiempo real: no disponible).",
-    "Sustituidas las 24 celdas Voronoi por 46 polígonos administrativos reales OSM (rel/345576: 24 barrios urbanos + Somió + 21 parroquias rurales) con asignación point-in-polygon exacta: 1551 puntos exactos, 8 por hueco de simplificación (<=100 m), 2 fuera del término municipal (vecino más cercano). Población: Padrón municipal opendata.gijon.es id=153/154 (266530 hab.)."
+    "Generado `dgt_cameras.geojson` bajo demanda con 14 cámaras de tráfico DGT (NAP DATEX2 v3.7; 0 cámaras urbanas municipales en opendata.gijon.es).",
+    "Sustituidas las 24 celdas Voronoi por 46 polígonos administrativos reales OSM (rel/345576: 24 barrios urbanos + Somió + 21 parroquias rurales) con asignación point-in-polygon exacta: 1561 puntos exactos, 8 por hueco de simplificación (<=100 m), 6 fuera del término municipal (vecino más cercano). Población: Padrón municipal opendata.gijon.es id=153/154 (266530 hab.)."
   ],
   "warnings": [
     "36 filas presentan contradicción Victimas=0 con Estado='heridos' (reclasificadas según evidencia del titular).",
@@ -59,7 +60,8 @@
     "guppy_points_geolocated": 29,
     "guppy_spaces_geolocated": 94,
     "parkings_gijon_facilities": 61,
-    "parkings_gijon_spaces": 14215
+    "parkings_gijon_spaces": 14215,
+    "dgt_cameras_live": 14
   },
   "public_transport_integration": {
     "emtusa_pax_2025": 23526491,
