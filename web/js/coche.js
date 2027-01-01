@@ -675,43 +675,19 @@ window.OXM = window.OXM || {};
     },
 
     /* ----------------------------------------------------------------------
-       Collapsed <details> live viewer for 14 DGT cameras (0 KB until opened)
+       Collapsed <details> live viewer for 14 DGT cameras (0 KB image until opened)
        ---------------------------------------------------------------------- */
     renderDgtCamerasViewer() {
       const details = document.getElementById("car-dgt-cameras-details");
       const wrap = document.getElementById("car-dgt-cameras-viewer");
       if (!details || !wrap) return;
 
-      const camData = this.getPv().dgt_cameras || {};
-      const items = Array.isArray(camData.items) ? camData.items : [];
-      if (!items.length) {
-        details.hidden = true;
-        return;
-      }
-
-      let mounted = false;
-      const loadSelected = () => {
-        const sel = document.getElementById("car-dgt-cam-select");
-        const img = document.getElementById("car-dgt-cam-img");
-        const err = document.getElementById("car-dgt-cam-err");
-        const meta = document.getElementById("car-dgt-cam-meta");
-        if (!sel || !img) return;
-        const item = items.find((c) => c.id === sel.value) || items[0];
-        const base = safeUrl(item && item.image_url);
-        if (!base) return;
-        if (err) err.hidden = true;
-        img.hidden = false;
-        img.src = `${base}?t=${Date.now()}`;
-        img.alt = `Cámara DGT ${item.name || ""}`;
-        const hhmm = new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
-        if (meta) {
-          meta.textContent = `${item.road} · PK ${item.pk} · ${item.barrio_name || "Gijón"} · Actualizado ${hhmm}`;
+      const mountWithItems = (items) => {
+        if (!items || !items.length) {
+          wrap.innerHTML = `<p class="card__note" style="margin:0">No se pudieron cargar las cámaras DGT en este momento. <a href="https://infocar.dgt.es/etraffic/" target="_blank" rel="noopener noreferrer">Abrir eTraffic DGT ↗</a></p>`;
+          return;
         }
-      };
 
-      details.addEventListener("toggle", () => {
-        if (!details.open || mounted) return;
-        mounted = true;
         wrap.innerHTML = `
           <div class="dgt-cam-controls">
             <select id="car-dgt-cam-select" class="select-input" aria-label="Seleccionar cámara DGT">
@@ -721,26 +697,91 @@ window.OXM = window.OXM || {};
             <button type="button" class="btn btn--outline-black btn--sm" data-goto-tab="mapa" data-goto-param="seguridad">Ver 14 en mapa →</button>
           </div>
           <div class="dgt-cam-frame dgt-cam-frame--panel">
-            <img id="car-dgt-cam-img" alt="Cámara de tráfico DGT en directo" referrerpolicy="no-referrer" />
-            <p id="car-dgt-cam-err" class="card__note" hidden style="margin:8px 0 0">Imagen temporalmente no disponible desde DGT; pulsa Actualizar en unos segundos.</p>
+            <img id="car-dgt-cam-img" alt="Cámara de tráfico DGT en directo" referrerpolicy="no-referrer" hidden />
+            <p id="car-dgt-cam-status" class="card__note" style="margin:6px 0">Pulsa Actualizar o selecciona una cámara para ver la imagen en directo.</p>
           </div>
           <p id="car-dgt-cam-meta" class="mono card__note" style="margin:8px 0 0"></p>
           <p class="card__note" style="margin:6px 0 0">Fuente: NAP DGT DATEX2 v3.7 (acceso directo bajo clic, 0 KB en reposo). El Ayuntamiento de Gijón publica 0 cámaras urbanas en su portal Open Data.</p>
         `;
+
         const sel = document.getElementById("car-dgt-cam-select");
         const btn = document.getElementById("car-dgt-cam-refresh");
         const img = document.getElementById("car-dgt-cam-img");
-        const err = document.getElementById("car-dgt-cam-err");
+        const statusEl = document.getElementById("car-dgt-cam-status");
+        const meta = document.getElementById("car-dgt-cam-meta");
+
+        let imageLoadedOnce = false;
+        const loadSelected = () => {
+          if (!sel || !img) return;
+          const item = items.find((c) => c.id === sel.value) || items[0];
+          const base = safeUrl(item && item.image_url);
+          if (!base) return;
+          imageLoadedOnce = true;
+          if (statusEl) {
+            statusEl.textContent = "Cargando imagen en directo desde DGT…";
+            statusEl.hidden = false;
+          }
+          img.hidden = false;
+          img.alt = `Cámara DGT ${item.name || ""}`;
+          img.src = `${base}?t=${Date.now()}`;
+          const hhmm = new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+          if (meta) {
+            meta.textContent = `${item.road} · PK ${item.pk} · ${item.barrio_name || "Gijón"} · Solicitado ${hhmm}`;
+          }
+        };
+
         if (img) {
+          img.addEventListener("load", () => {
+            if (statusEl) statusEl.hidden = true;
+            img.hidden = false;
+          });
           img.addEventListener("error", () => {
             img.hidden = true;
-            if (err) err.hidden = false;
+            if (statusEl) {
+              statusEl.textContent = "Imagen temporalmente no disponible desde DGT; prueba otra cámara o pulsa Actualizar.";
+              statusEl.hidden = false;
+            }
           });
         }
         if (sel) sel.addEventListener("change", loadSelected);
         if (btn) btn.addEventListener("click", loadSelected);
-        loadSelected();
-      });
+
+        const triggerIfOpen = () => {
+          if (details.open && !imageLoadedOnce) loadSelected();
+        };
+        details.addEventListener("toggle", triggerIfOpen);
+        const summary = details.querySelector("summary");
+        if (summary) {
+          summary.addEventListener("click", () => setTimeout(triggerIfOpen, 30));
+        }
+        if (details.open) loadSelected();
+      };
+
+      const camData = this.getPv().dgt_cameras || {};
+      const items = Array.isArray(camData.items) ? camData.items : [];
+      if (items.length) {
+        mountWithItems(items);
+        return;
+      }
+
+      // Fallback if dashboard_metrics.json came from an older cache: load dgt_cameras.geojson directly
+      fetch("./data/dgt_cameras.geojson?v=20270101f")
+        .then((r) => (r.ok ? r.json() : null))
+        .then((fc) => {
+          const list = (fc && Array.isArray(fc.features) ? fc.features : []).map((f) => {
+            const p = f.properties || {};
+            return {
+              id: p.id,
+              name: p.name,
+              road: p.road,
+              pk: p.pk,
+              image_url: p.image_url,
+              barrio_name: p.barrio_name
+            };
+          });
+          mountWithItems(list);
+        })
+        .catch(() => mountWithItems([]));
     },
 
     /* ----------------------------------------------------------------------

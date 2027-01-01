@@ -5021,7 +5021,8 @@ input:focus-visible {
 
 /* Live DGT Traffic Cameras (0px sharp frame, loaded strictly on click) */
 .dgt-cam-panel {
-  padding-top: 12px;
+  padding: 14px;
+  background: #FFFFFF;
 }
 
 .dgt-cam-controls {

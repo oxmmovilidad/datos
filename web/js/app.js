@@ -16,7 +16,7 @@ window.OXM = window.OXM || {};
     "prensa",
     "politicas"
   ];
-  const DATA_VER = "20270101d";
+  const DATA_VER = "20270101f";
   const DEFAULT_GBFS_STATUS_URL =
     "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/station_status.json";
 
