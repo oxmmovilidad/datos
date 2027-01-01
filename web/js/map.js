@@ -512,6 +512,45 @@ window.OXM = window.OXM || {};
     }
   }
 
+  function isWebGLSupported() {
+    try {
+      const canvas = document.createElement("canvas");
+      const gl =
+        canvas.getContext("webgl2", { failIfMajorPerformanceCaveat: false }) ||
+        canvas.getContext("webgl", { failIfMajorPerformanceCaveat: false }) ||
+        canvas.getContext("experimental-webgl", { failIfMajorPerformanceCaveat: false });
+      if (!gl) return false;
+      const ext = gl.getExtension("WEBGL_lose_context");
+      if (ext) ext.loseContext();
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function renderNoWebGLFallback(container, isPreview) {
+    if (!container) return;
+    container.innerHTML = `
+      <div class="map-fallback ${isPreview ? "map-fallback--preview" : ""}">
+        <span class="map-fallback__tag mono">MAPA · WEBGL DESACTIVADO</span>
+        <h4 class="map-fallback__title">Mapa interactivo no disponible en este navegador</h4>
+        <p class="map-fallback__desc">
+          Tu navegador bloquea WebGL (aceleración gráfica). El resto del observatorio —Visión Cero, gráficas, barrios y políticas— funciona con normalidad.
+        </p>
+        ${
+          isPreview
+            ? ""
+            : `<div class="map-fallback__actions">
+                 <button type="button" class="btn btn--black btn--sm" data-goto-tab="vision-cero">Visión Cero →</button>
+                 <button type="button" class="btn btn--outline-black btn--sm" data-goto-tab="barrios">Explorar 24 barrios</button>
+                 <button type="button" class="btn btn--outline-black btn--sm" data-goto-tab="analisis">Ver gráficas</button>
+               </div>`
+        }
+        <p class="map-fallback__hint mono">Para activar el mapa: habilita WebGL o la aceleración por hardware en los ajustes del navegador.</p>
+      </div>
+    `;
+  }
+
   const MapController = {
     mainMap: null,
     previewMap: null,
@@ -522,6 +561,7 @@ window.OXM = window.OXM || {};
     vruOnly: false,
     mainReady: false,
     previewReady: false,
+    webglAvailable: true,
     pendingFocusBarrio: null,
     pendingPreset: null,
 
@@ -529,9 +569,11 @@ window.OXM = window.OXM || {};
       this.datasets = datasets;
       if (typeof maplibregl === "undefined") {
         console.error("MapLibre GL JS no está disponible.");
+        this.webglAvailable = false;
         return;
       }
 
+      this.webglAvailable = isWebGLSupported();
       this.initPreviewMap();
       this.bindUI();
     },
@@ -540,30 +582,43 @@ window.OXM = window.OXM || {};
       const el = document.getElementById("home-map-canvas");
       if (!el || this.previewMap) return;
 
-      const map = new maplibregl.Map({
-        container: el,
-        style: buildBaseStyle(),
-        center: GIJON_CENTER,
-        zoom: 12.1,
-        attributionControl: false
-      });
+      if (!this.webglAvailable) {
+        renderNoWebGLFallback(el, true);
+        return;
+      }
 
-      map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+      try {
+        const map = new maplibregl.Map({
+          container: el,
+          style: buildBaseStyle(),
+          center: GIJON_CENTER,
+          zoom: 12.1,
+          attributionControl: false,
+          failIfMajorPerformanceCaveat: false
+        });
 
-      map.on("error", () => {
-        // Silent fallback to #F6F6F6 + GeoJSON layers offline
-      });
+        map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
 
-      const onReady = () => {
-        if (this.previewReady) return;
-        addAllSourcesAndLayers(map, this.datasets, true);
-        this.previewReady = true;
-        this.setPreviewPreset(this.currentPreviewPreset);
-      };
-      map.once("style.load", onReady);
-      map.once("load", onReady);
+        map.on("error", () => {
+          // Silent fallback to #F6F6F6 + GeoJSON layers offline
+        });
 
-      this.previewMap = map;
+        const onReady = () => {
+          if (this.previewReady) return;
+          addAllSourcesAndLayers(map, this.datasets, true);
+          this.previewReady = true;
+          this.setPreviewPreset(this.currentPreviewPreset);
+        };
+        map.once("style.load", onReady);
+        map.once("load", onReady);
+
+        this.previewMap = map;
+      } catch (err) {
+        console.warn("Mapa vista previa sin WebGL:", err);
+        this.webglAvailable = false;
+        this.previewMap = null;
+        renderNoWebGLFallback(el, true);
+      }
     },
 
     ensureMainMap() {
@@ -575,43 +630,60 @@ window.OXM = window.OXM || {};
       const el = document.getElementById("main-map-canvas");
       if (!el) return;
 
-      const map = new maplibregl.Map({
-        container: el,
-        style: buildBaseStyle(),
-        center: GIJON_CENTER,
-        zoom: GIJON_ZOOM
-      });
+      if (!this.webglAvailable) {
+        renderNoWebGLFallback(el, false);
+        const cfg = PRESET_CONFIG[this.pendingPreset || this.currentPreset] || PRESET_CONFIG.seguridad;
+        this.renderLegend(cfg);
+        return;
+      }
 
-      map.addControl(new maplibregl.NavigationControl(), "top-left");
-      map.addControl(new maplibregl.ScaleControl({ maxWidth: 110, unit: "metric" }), "bottom-right");
+      try {
+        const map = new maplibregl.Map({
+          container: el,
+          style: buildBaseStyle(),
+          center: GIJON_CENTER,
+          zoom: GIJON_ZOOM,
+          failIfMajorPerformanceCaveat: false
+        });
 
-      let rasterErrorReported = false;
-      map.on("error", (e) => {
-        if (!rasterErrorReported && e && e.sourceId === "osm-light") {
-          rasterErrorReported = true;
-          const st = document.getElementById("map-basemap-status");
-          if (st) st.textContent = "Modo cartografía local (barrios + OSM)";
-        }
-      });
+        map.addControl(new maplibregl.NavigationControl(), "top-left");
+        map.addControl(new maplibregl.ScaleControl({ maxWidth: 110, unit: "metric" }), "bottom-right");
 
-      const onMainReady = () => {
-        if (this.mainReady) return;
-        addAllSourcesAndLayers(map, this.datasets, false);
-        this.mainReady = true;
-        this.renderLayerToggles();
-        this.bindMapInteractions(map);
-        this.setPreset(this.pendingPreset || this.currentPreset);
-        this.pendingPreset = null;
-        if (this.pendingFocusBarrio) {
-          const bid = this.pendingFocusBarrio;
-          this.pendingFocusBarrio = null;
-          this.focusBarrio(bid);
-        }
-      };
-      map.once("style.load", onMainReady);
-      map.once("load", onMainReady);
+        let rasterErrorReported = false;
+        map.on("error", (e) => {
+          if (!rasterErrorReported && e && e.sourceId === "osm-light") {
+            rasterErrorReported = true;
+            const st = document.getElementById("map-basemap-status");
+            if (st) st.textContent = "Modo cartografía local (barrios + OSM)";
+          }
+        });
 
-      this.mainMap = map;
+        const onMainReady = () => {
+          if (this.mainReady) return;
+          addAllSourcesAndLayers(map, this.datasets, false);
+          this.mainReady = true;
+          this.renderLayerToggles();
+          this.bindMapInteractions(map);
+          this.setPreset(this.pendingPreset || this.currentPreset);
+          this.pendingPreset = null;
+          if (this.pendingFocusBarrio) {
+            const bid = this.pendingFocusBarrio;
+            this.pendingFocusBarrio = null;
+            this.focusBarrio(bid);
+          }
+        };
+        map.once("style.load", onMainReady);
+        map.once("load", onMainReady);
+
+        this.mainMap = map;
+      } catch (err) {
+        console.warn("Mapa principal sin WebGL:", err);
+        this.webglAvailable = false;
+        this.mainMap = null;
+        renderNoWebGLFallback(el, false);
+        const cfg = PRESET_CONFIG[this.pendingPreset || this.currentPreset] || PRESET_CONFIG.seguridad;
+        this.renderLegend(cfg);
+      }
     },
 
     bindUI() {

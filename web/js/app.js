@@ -115,27 +115,6 @@ window.OXM = window.OXM || {};
         ]);
 
         this.datasets = { crashes, abandoned, speed, osm, barrios, metrics, qa, sources, syncStatus };
-        this.hydrateMeta();
-        this.renderPulseKpis();
-        this.renderMyths();
-        this.renderPolicies();
-        this.renderPmusTargets();
-        this.renderTransparencyRadar();
-        this.renderSourcesArchitecture();
-        this.renderQaReport();
-
-        window.OXM.MapController.init(this.datasets);
-        window.OXM.ChartsController.init(this.datasets);
-        if (window.OXM.VisionCeroController) {
-          window.OXM.VisionCeroController.init(this.datasets);
-        }
-        window.OXM.BarriosController.init(this.datasets);
-
-        this.hideLoader();
-        this.handleHashChange();
-
-        // Non-blocking browser-side real-time telemetry (Open-Meteo + Sensor.Community)
-        this.fetchLivePulse();
       } catch (err) {
         console.error("Error cargando datos OXM:", err);
         this.hideLoader();
@@ -143,9 +122,50 @@ window.OXM = window.OXM || {};
         const detail = document.getElementById("data-error-detail");
         if (banner) banner.hidden = false;
         if (detail) {
-          detail.textContent = `${err.message}. Sirve el directorio web/ vía HTTP local (p. ej. python3 -m http.server) y verifica los archivos en web/data/.`;
+          const isLocalFile = window.location.protocol === "file:";
+          const msg = err && err.message ? err.message : "Error de conexión";
+          detail.textContent = isLocalFile
+            ? `${msg}. Abre el directorio web/ mediante un servidor HTTP local (p. ej. python3 -m http.server).`
+            : `${msg}. Comprueba tu conexión e inténtalo de nuevo recargando la página.`;
         }
+        return;
       }
+
+      const safeInit = (label, fn) => {
+        try {
+          fn();
+        } catch (err) {
+          console.error(`Error inicializando ${label}:`, err);
+        }
+      };
+
+      safeInit("meta", () => this.hydrateMeta());
+      safeInit("pulseKpis", () => this.renderPulseKpis());
+      safeInit("myths", () => this.renderMyths());
+      safeInit("policies", () => this.renderPolicies());
+      safeInit("pmusTargets", () => this.renderPmusTargets());
+      safeInit("transparency", () => this.renderTransparencyRadar());
+      safeInit("sources", () => this.renderSourcesArchitecture());
+      safeInit("qaReport", () => this.renderQaReport());
+
+      safeInit("MapController", () => {
+        if (window.OXM.MapController) window.OXM.MapController.init(this.datasets);
+      });
+      safeInit("ChartsController", () => {
+        if (window.OXM.ChartsController) window.OXM.ChartsController.init(this.datasets);
+      });
+      safeInit("VisionCeroController", () => {
+        if (window.OXM.VisionCeroController) window.OXM.VisionCeroController.init(this.datasets);
+      });
+      safeInit("BarriosController", () => {
+        if (window.OXM.BarriosController) window.OXM.BarriosController.init(this.datasets);
+      });
+
+      this.hideLoader();
+      safeInit("router", () => this.handleHashChange());
+
+      // Non-blocking browser-side real-time telemetry (Open-Meteo + Sensor.Community)
+      this.fetchLivePulse();
     },
 
     hideLoader() {

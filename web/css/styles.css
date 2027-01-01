@@ -335,6 +335,8 @@ input:focus-visible {
   flex-wrap: wrap;
   gap: 8px;
   align-items: center;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .global-loader {
@@ -3332,4 +3334,63 @@ input:focus-visible {
   width: auto;
   display: block;
   object-fit: contain;
+}
+
+/* Graceful fallback when WebGL is disabled/blocked by browser policy */
+.map-fallback {
+  height: 100%;
+  min-height: 320px;
+  background: #F5F6F3;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--oxm-ink);
+}
+
+.map-fallback--preview {
+  min-height: 260px;
+  padding: 22px 20px;
+}
+
+.map-fallback__tag {
+  background: var(--oxm-lime);
+  color: var(--oxm-ink);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 3px 8px;
+}
+
+.map-fallback__title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.map-fallback__desc {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--oxm-muted);
+  max-width: 52ch;
+}
+
+.map-fallback__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.map-fallback__hint {
+  margin: 2px 0 0;
+  font-size: 0.74rem;
+  color: var(--oxm-muted);
+  line-height: 1.45;
+  max-width: 56ch;
 }
