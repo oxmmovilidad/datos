@@ -92,6 +92,44 @@ def ensure_remote_dir(ftp: ftplib.FTP_TLS, remote_dir: str) -> None:
             ftp.cwd(curr)
 
 
+def cleanup_remote_file(ftp: ftplib.FTP_TLS, filename: str) -> None:
+    try:
+        ftp.delete(filename)
+    except Exception:
+        pass
+
+
+def upload_file_atomic(ftp: ftplib.FTP_TLS, local_path: Path) -> str:
+    """Sube primero a <nombre>.oxm_tmp y renombra atómicamente (RNFR/RNTO).
+
+    Si el servidor rechazara RNFR/RNTO, limpia el temporal y hace fallback a STOR directo.
+    Devuelve el modo usado ('atomic' o 'direct').
+    """
+    tmp_name = f"{local_path.name}.oxm_tmp"
+    try:
+        with local_path.open("rb") as fh:
+            ftp.storbinary(f"STOR {tmp_name}", fh)
+    except Exception:
+        cleanup_remote_file(ftp, tmp_name)
+        raise
+
+    try:
+        ftp.rename(tmp_name, local_path.name)
+        return "atomic"
+    except (ftplib.error_perm, ftplib.error_temp) as rename_exc:
+        cleanup_remote_file(ftp, tmp_name)
+        print(
+            f"  [fallback STOR directo para {local_path.name}: rename rechazado ({rename_exc})]",
+            flush=True,
+        )
+        with local_path.open("rb") as fh:
+            ftp.storbinary(f"STOR {local_path.name}", fh)
+        return "direct"
+    except Exception:
+        cleanup_remote_file(ftp, tmp_name)
+        raise
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Deploy OXM Dashboard via FTPS.")
     parser.add_argument(
@@ -114,7 +152,7 @@ def main() -> int:
     scan_dir = WEB_DIR / "data" if args.data_only else WEB_DIR
     files = sorted(
         p for p in scan_dir.rglob("*")
-        if p.is_file() and p.name != ".DS_Store"
+        if p.is_file() and p.name != ".DS_Store" and not p.name.endswith(".oxm_tmp")
     )
     if not files:
         print(f"No hay archivos que subir en {scan_dir}.", file=sys.stderr)
@@ -137,8 +175,7 @@ def main() -> int:
                         created_dirs.add(remote_dir)
                     else:
                         ftp.cwd(remote_dir)
-                    with local_path.open("rb") as fh:
-                        ftp.storbinary(f"STOR {local_path.name}", fh)
+                    upload_mode = upload_file_atomic(ftp, local_path)
                     break
                 except Exception as exc:
                     if attempt >= MAX_FILE_ATTEMPTS:
@@ -155,7 +192,7 @@ def main() -> int:
                     created_dirs.clear()
 
             total_bytes += size
-            print(f"  [{idx:02d}/{len(files)}] {rel.as_posix()} ({size:,} B)", flush=True)
+            print(f"  [{idx:02d}/{len(files)}] {rel.as_posix()} ({size:,} B · {upload_mode})", flush=True)
     finally:
         safe_close(ftp)
 

@@ -1,0 +1,220 @@
+{
+  "la_camocha": {
+    "id": "la-camocha",
+    "name": "La Camocha",
+    "lat": 43.4868,
+    "lng": -5.6636,
+    "osm": "node/2996014538",
+    "population_ine_sadei": 1233
+  },
+  "zone_centers": {
+    "cabuenes": [
+      43.52198,
+      -5.60069
+    ],
+    "caldones": [
+      43.4785,
+      -5.60923
+    ],
+    "castiello-bernueces": [
+      43.51247,
+      -5.63457
+    ],
+    "ceares": [
+      43.52462,
+      -5.65526
+    ],
+    "cenero": [
+      43.479,
+      -5.74686
+    ],
+    "centro": [
+      43.53993,
+      -5.66226
+    ],
+    "cimavilla": [
+      43.54712,
+      -5.66333
+    ],
+    "contrueces": [
+      43.51792,
+      -5.66337
+    ],
+    "deva": [
+      43.50267,
+      -5.59009
+    ],
+    "el-bibio": [
+      43.53648,
+      -5.64139
+    ],
+    "el-coto": [
+      43.53228,
+      -5.64979
+    ],
+    "el-llano": [
+      43.52963,
+      -5.66509
+    ],
+    "el-natahoyo": [
+      43.54097,
+      -5.68406
+    ],
+    "el-poligono": [
+      43.53349,
+      -5.67585
+    ],
+    "fano": [
+      43.4582,
+      -5.62609
+    ],
+    "fresno": [
+      43.5195,
+      -5.74076
+    ],
+    "granda": [
+      43.50352,
+      -5.65787
+    ],
+    "jove": [
+      43.55523,
+      -5.70827
+    ],
+    "la-arena": [
+      43.53884,
+      -5.64952
+    ],
+    "la-calzada": [
+      43.53902,
+      -5.69913
+    ],
+    "la-pedrera": [
+      43.48322,
+      -5.70111
+    ],
+    "las-mestas": [
+      43.53156,
+      -5.63951
+    ],
+    "laviada": [
+      43.53706,
+      -5.66977
+    ],
+    "leorio": [
+      43.47804,
+      -5.68366
+    ],
+    "llavandera": [
+      43.46689,
+      -5.64506
+    ],
+    "montevil": [
+      43.51997,
+      -5.67393
+    ],
+    "moreda": [
+      43.53634,
+      -5.68196
+    ],
+    "nuevo-gijon": [
+      43.52513,
+      -5.68283
+    ],
+    "nuevo-roces": [
+      43.51093,
+      -5.67262
+    ],
+    "perchera-la-brana": [
+      43.52812,
+      -5.68387
+    ],
+    "porceyo": [
+      43.50127,
+      -5.70861
+    ],
+    "puao": [
+      43.53455,
+      -5.73556
+    ],
+    "pumarin": [
+      43.52572,
+      -5.6732
+    ],
+    "roces": [
+      43.50765,
+      -5.68121
+    ],
+    "ruedes": [
+      43.46316,
+      -5.71465
+    ],
+    "samartin-guerces": [
+      43.47215,
+      -5.66995
+    ],
+    "san-andres-tacones": [
+      43.51266,
+      -5.76399
+    ],
+    "santa-barbara": [
+      43.52009,
+      -5.68902
+    ],
+    "santurio": [
+      43.49681,
+      -5.61991
+    ],
+    "serin": [
+      43.49704,
+      -5.79256
+    ],
+    "somio": [
+      43.53966,
+      -5.61794
+    ],
+    "tremanes": [
+      43.52478,
+      -5.70445
+    ],
+    "valdornon": [
+      43.45468,
+      -5.60202
+    ],
+    "vega-la-camocha": [
+      43.48973,
+      -5.64771
+    ],
+    "verina": [
+      43.54019,
+      -5.71829
+    ],
+    "viesques": [
+      43.52566,
+      -5.64622
+    ]
+  },
+  "zone_display": {
+    "vega-la-camocha": "Vega – La Camocha",
+    "cenero": "L'Abadía Cenero",
+    "castiello-bernueces": "Castiello de Bernueces",
+    "la-pedrera": "La Pedrera",
+    "leorio": "Leorio",
+    "samartin-guerces": "Samartín de Güerces",
+    "san-andres-tacones": "San Andrés de los Tacones",
+    "somio": "Somió",
+    "cabuenes": "Cabueñes",
+    "granda": "Granda",
+    "porceyo": "Porceyo",
+    "deva": "Deva",
+    "verina": "Veriña",
+    "serin": "Serín",
+    "santurio": "Santurio",
+    "caldones": "Caldones",
+    "llavandera": "Llavandera",
+    "valdornon": "Valdornón",
+    "fano": "Fano",
+    "fresno": "Fresno",
+    "ruedes": "Ruedes",
+    "puao": "Puao"
+  }
+}

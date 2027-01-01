@@ -1,0 +1,839 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.693157,
+          43.539521
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/147358060",
+        "name": "Cuatro Caminos",
+        "capacity": 14,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.672703,
+          43.541337
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/147358069",
+        "name": "Playa de Poniente",
+        "capacity": 18,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.669783,
+          43.53317
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/147358075",
+        "name": "Plaza los Institutos",
+        "capacity": 13,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.650454,
+          43.539182
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/1229979384",
+        "name": "Parque Fábrica de Gas",
+        "capacity": 13,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.667178,
+          43.527643
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/3358886084",
+        "name": "Valencia",
+        "capacity": 10,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.649043,
+          43.532742
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/5530831358",
+        "name": "CMI El Coto",
+        "capacity": 13,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.69824,
+          43.535513
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/11132422634",
+        "name": "Estación La Calzada",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.683118,
+          43.518812
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/11779910383",
+        "name": "Av Salvador Allende",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.693565,
+          43.54255
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12153618301",
+        "name": "Playa del Arbeyal",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.620896,
+          43.526346
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12176586678",
+        "name": "Pecuaria",
+        "capacity": 14,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.678217,
+          43.525028
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12211170347",
+        "name": "CMI Gijón Sur",
+        "capacity": 15,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674056,
+          43.527377
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12211170348",
+        "name": "Álava",
+        "capacity": 11,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661838,
+          43.545105
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12314126967",
+        "name": "Plaza Mayor",
+        "capacity": 12,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.61307,
+          43.523843
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12964042655",
+        "name": "Parque Científico Tecnológico I",
+        "capacity": 8,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648169,
+          43.53553
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12964047112",
+        "name": "CODEMA",
+        "capacity": 10,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.638242,
+          43.534062
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12964970082",
+        "name": "Las Mestas",
+        "capacity": 14,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.607707,
+          43.524899
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12965997625",
+        "name": "Hospital de Cabueñes",
+        "capacity": 14,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.631642,
+          43.535883
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12966042489",
+        "name": "Palacio de los Deportes",
+        "capacity": 16,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.636372,
+          43.5351
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12966416722",
+        "name": "El Molinón",
+        "capacity": 9,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.644005,
+          43.541003
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12966416723",
+        "name": "Playa de San Lorenzo",
+        "capacity": 11,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.64808,
+          43.526811
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12969169908",
+        "name": "Gloria Fuertes",
+        "capacity": 14,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65178,
+          43.528078
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12969169918",
+        "name": "Juan Botas",
+        "capacity": 15,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653959,
+          43.532176
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12969175220",
+        "name": "Feijoó",
+        "capacity": 10,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653519,
+          43.537855
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12977163465",
+        "name": "Luciano Castañón",
+        "capacity": 11,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.656999,
+          43.539577
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12977257523",
+        "name": "La Plazuela",
+        "capacity": 10,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65931,
+          43.542274
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12977257524",
+        "name": "La Escalerona",
+        "capacity": 18,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661709,
+          43.541232
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12977257525",
+        "name": "Plaza del Parchís",
+        "capacity": 13,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665935,
+          43.540053
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12977315586",
+        "name": "Plaza del Humedal",
+        "capacity": 15,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675088,
+          43.537463
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/12977315587",
+        "name": "Estación Sanz Crespo",
+        "capacity": 14,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.682512,
+          43.528732
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031667891",
+        "name": "Sierra del Sueve",
+        "capacity": 12,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673675,
+          43.519467
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031667894",
+        "name": "Velázquez",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662194,
+          43.532975
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031667895",
+        "name": "Los Fresnos",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6718,
+          43.5102
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031667900",
+        "name": "Nuevu Roces",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663719,
+          43.538573
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704806",
+        "name": "Plaza de Europa",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.678822,
+          43.533973
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704808",
+        "name": "Av Portugal",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.659476,
+          43.536496
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704813",
+        "name": "Hermanos Felgueroso",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.70463,
+          43.538175
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704816",
+        "name": "Cristasa",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674984,
+          43.532479
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704818",
+        "name": "Puerto de Somiedo",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.690559,
+          43.541814
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704820",
+        "name": "Santa Olaya",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663833,
+          43.527213
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704821",
+        "name": "CMI El Llano",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.686012,
+          43.538592
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704824",
+        "name": "Parque Fábrica de Loza",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665218,
+          43.521618
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704826",
+        "name": "Carretera del Obispo",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673319,
+          43.530811
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704828",
+        "name": "Av Constitución",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673695,
+          43.522204
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704831",
+        "name": "Murillo",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670004,
+          43.524923
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704832",
+        "name": "Guipúzcoa",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.683876,
+          43.536657
+        ]
+      },
+      "properties": {
+        "layer": "gijonbici",
+        "osm_ref": "node/13031704833",
+        "name": "Plaza Ciudad de la Habana",
+        "capacity": null,
+        "network": "Gijón bici",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2027-01-01T19:27:56Z",
+    "layer_file": "gijonbici_osm_verified.geojson",
+    "feature_count": 46,
+    "source": "OpenStreetMap (Overpass API) · ODbL 1.0"
+  }
+}

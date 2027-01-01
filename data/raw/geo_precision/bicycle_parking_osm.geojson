@@ -1,0 +1,2611 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.685726,
+          43.536482
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/1034695950",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.646836,
+          43.540252
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/2791708735",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "yes",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.651281,
+          43.540558
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/2791708742",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.695403,
+          43.501326
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/2812240503",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "wall_loops",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.684114,
+          43.489182
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/2978941965",
+        "name": "Aparcabicis",
+        "capacity": 16,
+        "rack_type": "wall_loops",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.640052,
+          43.528405
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/3005442647",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665938,
+          43.521189
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/3343849938",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664152,
+          43.521888
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/3343849939",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.658144,
+          43.525461
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/3343849940",
+        "name": "Aparcabicis",
+        "capacity": 16,
+        "rack_type": "stands",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.652172,
+          43.527884
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/3343849941",
+        "name": "Aparcabicis",
+        "capacity": 10,
+        "rack_type": "stands",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.680926,
+          43.518455
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/3529923805",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.671928,
+          43.534966
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/3529923806",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.667331,
+          43.539408
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4743045736",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66641,
+          43.538842
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4743045737",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666215,
+          43.538328
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4743045738",
+        "name": "Aparcabicis",
+        "capacity": 10,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661818,
+          43.541425
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4743045739",
+        "name": "Aparcabicis",
+        "capacity": 16,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.697284,
+          43.536708
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4811424931",
+        "name": "Aparcabicis",
+        "capacity": 12,
+        "rack_type": "",
+        "covered": "no",
+        "access": "permissive",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.689045,
+          43.536412
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4811424932",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "",
+        "covered": "no",
+        "access": "permissive",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6622,
+          43.527496
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4811424933",
+        "name": "Aparcabicis",
+        "capacity": 16,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "permissive",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663185,
+          43.527091
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4811424934",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "permissive",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.657299,
+          43.541489
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4811611584",
+        "name": "Aparcabicis",
+        "capacity": 10,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "permissive",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662554,
+          43.526325
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812039582",
+        "name": "Aparcabicis",
+        "capacity": 10,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "permissive",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.660872,
+          43.532803
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812039583",
+        "name": "Aparcabicis",
+        "capacity": 12,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66905,
+          43.532528
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812039584",
+        "name": "Aparcabicis",
+        "capacity": 3,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670157,
+          43.532936
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812039585",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "wall_loops",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66979,
+          43.533236
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812039586",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.679438,
+          43.525576
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812039587",
+        "name": "Aparcabicis",
+        "capacity": 10,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.680963,
+          43.524357
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812039588",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.668176,
+          43.53426
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812039589",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "wall_loops",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.642552,
+          43.536144
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812057769",
+        "name": "Aparcabicis",
+        "capacity": 2,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.676098,
+          43.537304
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812057770",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665303,
+          43.525498
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812057771",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666403,
+          43.525567
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812057772",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674463,
+          43.527141
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812057773",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673116,
+          43.526456
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812057774",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674895,
+          43.52808
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812057775",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673032,
+          43.53117
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4812060724",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.636044,
+          43.536517
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4825565262",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.61337,
+          43.524704
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827363667",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.621674,
+          43.524963
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827363668",
+        "name": "Aparcabicis",
+        "capacity": 10,
+        "rack_type": "wall_loops",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.623627,
+          43.525667
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827363669",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.643551,
+          43.534338
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827363670",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.645726,
+          43.534965
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827363671",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.633292,
+          43.533324
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827363672",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.646286,
+          43.537752
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827363673",
+        "name": "Aparcabicis",
+        "capacity": 3,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648316,
+          43.535734
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827363674",
+        "name": "Aparcabicis",
+        "capacity": 12,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666013,
+          43.546931
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827378408",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663793,
+          43.543574
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827378409",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.68093,
+          43.530073
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827378410",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674455,
+          43.519852
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827378411",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.694672,
+          43.543257
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827389772",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67695,
+          43.54182
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4827393970",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675335,
+          43.537554
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/4829305617",
+        "name": "Aparcabicis",
+        "capacity": 18,
+        "rack_type": "stands",
+        "covered": "yes",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.695212,
+          43.536587
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/5206615522",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.699878,
+          43.535959
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/5213185122",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653664,
+          43.540734
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/5217942296",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.676562,
+          43.540171
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/5494023822",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661161,
+          43.543363
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/5879664288",
+        "name": "Aparcabicis",
+        "capacity": 16,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662836,
+          43.541217
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/6054994449",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.650871,
+          43.536046
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/6322815410",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.608677,
+          43.52183
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/6560902301",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66216,
+          43.545221
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/6581592451",
+        "name": "Aparcabicis",
+        "capacity": 42,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.650478,
+          43.539149
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/6665422900",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661403,
+          43.536881
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/6682002575",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "rack",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65033,
+          43.534196
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/6810862479",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.652216,
+          43.527497
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/7122315064",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.647872,
+          43.489105
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/7162559399",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.617957,
+          43.55357
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/7638871201",
+        "name": "Aparcabicis",
+        "capacity": 15,
+        "rack_type": "wall_loops",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.617913,
+          43.553492
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/7638871203",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "wall_loops",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.617902,
+          43.553411
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/7638871204",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "wall_loops",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.617931,
+          43.553328
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/7638871205",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "wall_loops",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.649537,
+          43.533666
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/7694462974",
+        "name": "Aparcabicis",
+        "capacity": 10,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665416,
+          43.548592
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/7794549611",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.659475,
+          43.542333
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/7794549619",
+        "name": "Aparcabicis",
+        "capacity": 14,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664325,
+          43.543304
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/7796853603",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.645603,
+          43.531551
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/7990986644",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.652415,
+          43.531636
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8141513450",
+        "name": "Aparcabicis",
+        "capacity": 10,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.642853,
+          43.527115
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8234110198",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.642883,
+          43.527178
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8234110199",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.658015,
+          43.539643
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8234254087",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.678217,
+          43.524928
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8239808736",
+        "name": "Aparcabicis",
+        "capacity": 12,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.643349,
+          43.528361
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8337159215",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.692817,
+          43.541112
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8367111785",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.637335,
+          43.537716
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8449432244",
+        "name": "Aparcabicis",
+        "capacity": 30,
+        "rack_type": "stands",
+        "covered": "yes",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663746,
+          43.527224
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8482821550",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "permissive",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664911,
+          43.530757
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8485314267",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65472,
+          43.538336
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8599136307",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.694678,
+          43.539295
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8785250922",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.651691,
+          43.534263
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/8925845368",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.615948,
+          43.521762
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/9507734034",
+        "name": "Aparcabicis",
+        "capacity": 10,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653904,
+          43.537357
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/9701774118",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.689999,
+          43.541665
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/10824086631",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.655847,
+          43.52505
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/10931524045",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648678,
+          43.533616
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/11104094144",
+        "name": "Aparcabicis",
+        "capacity": 5,
+        "rack_type": "wall_loops",
+        "covered": "yes",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.681435,
+          43.517911
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/11780278464",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.64108,
+          43.547848
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/12065867800",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.640011,
+          43.547757
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/12076045260",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.645992,
+          43.544036
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/12495731323",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.645702,
+          43.544116
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/12495731324",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.678181,
+          43.539644
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/12640837898",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.693095,
+          43.539485
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/12640861457",
+        "name": "Aparcabicis",
+        "capacity": 10,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.647125,
+          43.531342
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/12640986319",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.640444,
+          43.528258
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/12641002212",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66899,
+          43.532523
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/12641006505",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.683479,
+          43.537527
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/12740867600",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.613251,
+          43.523945
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/13034114599",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.645624,
+          43.540163
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/13045343315",
+        "name": "Aparcabicis",
+        "capacity": 28,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.614072,
+          43.528163
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/13482833613",
+        "name": "Aparcabicis",
+        "capacity": null,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662358,
+          43.528339
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/13789366109",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.64308,
+          43.539272
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14088156217",
+        "name": "Aparcabicis",
+        "capacity": 3,
+        "rack_type": "",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.658019,
+          43.535171
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14106186676",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.677838,
+          43.535964
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14106186677",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.659358,
+          43.541333
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14107877443",
+        "name": "Aparcabicis",
+        "capacity": 14,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.654096,
+          43.53803
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14108105008",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65294,
+          43.537101
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14108105256",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.650096,
+          43.536944
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14108118307",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648177,
+          43.536164
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14108128087",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648156,
+          43.535562
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14108128088",
+        "name": "Aparcabicis",
+        "capacity": 8,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663435,
+          43.542266
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14110718624",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662323,
+          43.5428
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14110793438",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662473,
+          43.542986
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14110793439",
+        "name": "Aparcabicis",
+        "capacity": 2,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663583,
+          43.544082
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14110793864",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663687,
+          43.544808
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14110793865",
+        "name": "Aparcabicis",
+        "capacity": 24,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.652474,
+          43.5404
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14111249192",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.649647,
+          43.540221
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14111249193",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648012,
+          43.540121
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14111249194",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.647212,
+          43.540279
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14111249195",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.655209,
+          43.540615
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14112867348",
+        "name": "Aparcabicis",
+        "capacity": 18,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.640627,
+          43.53784
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14395826707",
+        "name": "Aparcabicis",
+        "capacity": 6,
+        "rack_type": "stands",
+        "covered": "no",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.652421,
+          43.538383
+        ]
+      },
+      "properties": {
+        "layer": "bicycle_parking",
+        "osm_ref": "node/14505878090",
+        "name": "Aparcabicis",
+        "capacity": 4,
+        "rack_type": "stands",
+        "covered": "",
+        "access": "yes",
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2027-01-01T19:27:56Z",
+    "layer_file": "bicycle_parking_osm.geojson",
+    "feature_count": 130,
+    "source": "OpenStreetMap (Overpass API) · ODbL 1.0"
+  }
+}

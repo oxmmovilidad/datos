@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "crashes_raw": 348,
   "crashes_valid": 344,
   "crashes_geocoded": 343,
@@ -12,7 +12,13 @@
     "Cruzados 217 vehículos de oum_locations.json con var oum_all_locations (abandonados.html) para rescatar 100 % de coordenadas y galerías.",
     "Enmascaradas por RGPD matrículas en 32 vehículos (0 matrículas en claro verificadas en salida).",
     "Convertidas 212 URLs de fotografías de http:// a https:// para eliminar contenido mixto.",
-    "Rescatados los 12 puntos de radar Bushnell (600 vehículos muestreados) desde velocidad_map.kml con flujo implícito y Street View."
+    "Rescatados los 12 puntos de radar Bushnell (600 vehículos muestreados) desde velocidad_map.kml con flujo implícito y Street View.",
+    "Sustituidas todas las geometrías aproximadas en `osm_layers.geojson` por trazados exactos OSM/oficiales: 18 ejes de ruido (1899 vértices), 4 peticiones ciclistas (239 vértices), ZBE La Calzada (103 vértices, 109,8 ha), 7 nodos + 2 tramos túnel Metrotrén, 2 redes férreas de pasajeros (920 vértices) + 11 estaciones Renfe con demanda diaria, 5 carriles bus (1630 m), 47 estaciones oficiales GijónBici GBFS 3.0 (593 anclajes) y 25 radares puntuales (`fixed_radar`) + 1 radar de tramo AS-19 (`fixed_radar_section`).",
+    "Fusionados 189 aparcabicis oficiales PMUS (id=828) + 130 OSM con deduplicación <20 m (41 coincidencias `oficial+osm` → 278 ubicaciones únicas, 829 plazas conocidas en 97 nodos OSM).",
+    "Generado `bus_stops.geojson` bajo demanda con 537 paradas EMTUSA/CTA reales de OpenStreetMap (150 con marquesina declarada).",
+    "Generado `guppy_points.geojson` bajo demanda con 29 puntos exclusivos Guppy geolocalizados (94 plazas; total oficial Gijón: 34 puntos / 108 plazas).",
+    "Generado `parkings_gijon.geojson` bajo demanda con 61 aparcamientos/bolsas (14215 plazas declaradas; 35 gratuitos; ocupación en tiempo real: no disponible).",
+    "Sustituidas las 24 celdas Voronoi por 46 polígonos administrativos reales OSM (rel/345576: 24 barrios urbanos + Somió + 21 parroquias rurales) con asignación point-in-polygon exacta: 1551 puntos exactos, 8 por hueco de simplificación (<=100 m), 2 fuera del término municipal (vecino más cercano). Población: Padrón municipal opendata.gijon.es id=153/154 (266530 hab.)."
   ],
   "warnings": [
     "36 filas presentan contradicción Victimas=0 con Estado='heridos' (reclasificadas según evidencia del titular).",
@@ -25,5 +31,54 @@
   "abandoned_total": 217,
   "plates_redacted": 32,
   "http_photos_upgraded": 212,
-  "speed_points_rescued": 12
+  "speed_points_rescued": 12,
+  "abandoned_lkg_fallback": false,
+  "geo_precision_layers": {
+    "cycleway": 169,
+    "noise_corridor": 18,
+    "noise_corridor_vertices": 1899,
+    "bike_gap": 4,
+    "bike_gap_vertices": 239,
+    "zbe_vertices": 103,
+    "metrotren_nodes": 7,
+    "metrotren_tunnels": 2,
+    "rail_lines_passenger": 2,
+    "rail_lines_vertices": 920,
+    "rail_stations": 11,
+    "bus_lanes": 5,
+    "bus_lanes_length_m": 1630,
+    "gijonbici_official_gbfs": 47,
+    "gijonbici_total_docks": 593,
+    "fixed_radar_points": 25,
+    "fixed_radar_sections": 1,
+    "aparcabicis_unique": 278,
+    "aparcabicis_oficial_pmus": 189,
+    "aparcabicis_osm": 130,
+    "aparcabicis_matched_20m": 41,
+    "bus_stops_osm": 537,
+    "guppy_points_geolocated": 29,
+    "guppy_spaces_geolocated": 94,
+    "parkings_gijon_facilities": 61,
+    "parkings_gijon_spaces": 14215
+  },
+  "public_transport_integration": {
+    "emtusa_pax_2025": 23526491,
+    "emtusa_lines_2025_count": 27,
+    "gijonbici_trips_2025": 456325,
+    "rail_stations_enriched": 11,
+    "rail_daily_weekday_movements": 6595,
+    "guppy_official_points": 34,
+    "guppy_geolocated_points": 29,
+    "vmp_planned_fleet_hoppy": 300,
+    "rgpd_plates_in_clear": 0
+  },
+  "v7_integration": {
+    "fixed_radars_total": 26,
+    "fixed_radars_points": 25,
+    "fixed_radars_sections": 1,
+    "parkings_gijon_features": 61,
+    "guppy_points_features": 29,
+    "padron_turismos_2025": 122971,
+    "padron_total_vehiculos_2025": 163891
+  }
 }

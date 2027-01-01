@@ -1,0 +1,2272 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2027-01-01T21:03:40Z",
+  "generated_date": "2027-01-01",
+  "schedule": "Diario 06:15 UTC",
+  "schedule_detail": "Actualización automática 1 vez al día vía GitHub Actions (sin consultas RSS desde el navegador).",
+  "sources_status": [
+    {
+      "id": "oxm_feed",
+      "name": "OXM (oxm.es)",
+      "type": "rss_direct",
+      "url": "https://oxm.es/feed/",
+      "status": "ok",
+      "http_status": 200,
+      "raw_items": 10,
+      "kept_items": 10,
+      "error": null
+    },
+    {
+      "id": "elcomercio_gijon",
+      "name": "El Comercio · Gijón",
+      "type": "rss_direct",
+      "url": "https://www.elcomercio.es/rss/2.0/?section=gijon",
+      "status": "ok",
+      "http_status": 200,
+      "raw_items": 100,
+      "kept_items": 4,
+      "error": null
+    },
+    {
+      "id": "lavoz_gijon",
+      "name": "La Voz de Asturias · Gijón",
+      "type": "rss_direct",
+      "url": "https://www.lavozdeasturias.es/gijon/index.xml",
+      "status": "ok",
+      "http_status": 200,
+      "raw_items": 25,
+      "kept_items": 3,
+      "error": null
+    },
+    {
+      "id": "migijon",
+      "name": "miGijón",
+      "type": "rss_direct",
+      "url": "https://migijon.com/feed/",
+      "status": "ok",
+      "http_status": 200,
+      "raw_items": 10,
+      "kept_items": 1,
+      "error": null
+    },
+    {
+      "id": "gnews_seguridad",
+      "name": "Google News · Seguridad vial Gijón",
+      "type": "google_news",
+      "url": "https://news.google.com/rss/search?q=%22Gij%C3%B3n%22%20%28tr%C3%A1fico%20OR%20siniestro%20OR%20atropello%20OR%20radar%20OR%20accidente%29&hl=es&gl=ES&ceid=ES:es",
+      "status": "ok",
+      "http_status": 200,
+      "raw_items": 100,
+      "kept_items": 51,
+      "error": null
+    },
+    {
+      "id": "gnews_transporte",
+      "name": "Google News · Transporte público Gijón",
+      "type": "google_news",
+      "url": "https://news.google.com/rss/search?q=%22Gij%C3%B3n%22%20%28EMTUSA%20OR%20autob%C3%BAs%20OR%20tren%20OR%20cercan%C3%ADas%20OR%20metrotr%C3%A9n%20OR%20ConeCTA%29&hl=es&gl=ES&ceid=ES:es",
+      "status": "ok",
+      "http_status": 200,
+      "raw_items": 100,
+      "kept_items": 46,
+      "error": null
+    },
+    {
+      "id": "gnews_bici_zbe",
+      "name": "Google News · Bici, ZBE y movilidad Gijón",
+      "type": "google_news",
+      "url": "https://news.google.com/rss/search?q=%22Gij%C3%B3n%22%20%28%22carril%20bici%22%20OR%20Gij%C3%B3nBici%20OR%20ZBE%20OR%20aparcamiento%20OR%20ORA%20OR%20movilidad%29&hl=es&gl=ES&ceid=ES:es",
+      "status": "ok",
+      "http_status": 200,
+      "raw_items": 100,
+      "kept_items": 64,
+      "error": null
+    },
+    {
+      "id": "gnews_peaton_ruido",
+      "name": "Google News · Peatones, ruido y coche Gijón",
+      "type": "google_news",
+      "url": "https://news.google.com/rss/search?q=%22Gij%C3%B3n%22%20%28peatonalizaci%C3%B3n%20OR%20aceras%20OR%20ruido%20OR%20patinetes%20OR%20Guppy%20OR%20aparcamientos%29&hl=es&gl=ES&ceid=ES:es",
+      "status": "ok",
+      "http_status": 200,
+      "raw_items": 100,
+      "kept_items": 79,
+      "error": null
+    }
+  ],
+  "categories": [
+    {
+      "id": "seguridad",
+      "label": "Seguridad vial y siniestros",
+      "count": 17
+    },
+    {
+      "id": "transporte",
+      "label": "Transporte público y tren",
+      "count": 24
+    },
+    {
+      "id": "bici_peaton",
+      "label": "Bici, peatones y espacio público",
+      "count": 13
+    },
+    {
+      "id": "coche_zbe",
+      "label": "Coche, aparcamiento y ZBE",
+      "count": 26
+    },
+    {
+      "id": "oxm",
+      "label": "Análisis OXM",
+      "count": 10
+    }
+  ],
+  "stats": {
+    "total_items": 90,
+    "rss_sources_ok": 8,
+    "rss_sources_total": 8,
+    "by_category": {
+      "seguridad": 17,
+      "transporte": 24,
+      "bici_peaton": 13,
+      "coche_zbe": 26,
+      "oxm": 10
+    },
+    "top_outlets": [
+      {
+        "outlet": "La Nueva España",
+        "count": 23
+      },
+      {
+        "outlet": "El Comercio",
+        "count": 22
+      },
+      {
+        "outlet": "OXM",
+        "count": 10
+      },
+      {
+        "outlet": "La Voz de Asturias",
+        "count": 8
+      },
+      {
+        "outlet": "miGijón",
+        "count": 8
+      },
+      {
+        "outlet": "Europa Press",
+        "count": 5
+      },
+      {
+        "outlet": "Gijón Radio TV",
+        "count": 3
+      },
+      {
+        "outlet": "RTPA",
+        "count": 3
+      },
+      {
+        "outlet": "MiOviedo",
+        "count": 2
+      },
+      {
+        "outlet": "COPE",
+        "count": 1
+      },
+      {
+        "outlet": "Servicios Emergencia",
+        "count": 1
+      },
+      {
+        "outlet": "Diario de León",
+        "count": 1
+      }
+    ],
+    "date_range": {
+      "oldest": "2026-04-20",
+      "newest": "2027-01-01"
+    },
+    "direct_links_count": 17,
+    "direct_links_pct": 18.9
+  },
+  "items": [
+    {
+      "title": "Un accidente en la autopista 'Y' a la altura de Serín, en Gijón, deja tres heridos graves y cinco leves",
+      "summary": "Tres vehículos se vieron implicados en el suceso, que obligó incluso a cortar la carretera. Guardia Civil, sanitarios y bomberos acudieron a la zona para excarcelar a dos personas atrapadas",
+      "url": "https://www.elcomercio.es/gijon/cortada-autopista-accidente-trafico-tres-vehiculos-implicados-20270101203754-nt.html",
+      "outlet": "El Comercio",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2027-01-01T20:49:02Z",
+      "date": "2027-01-01",
+      "source_feed": "elcomercio_gijon",
+      "is_direct_link": true,
+      "is_oxm": false,
+      "id": "press-0691437158f8"
+    },
+    {
+      "title": "Un accidente múltiple en Gijón deja ocho heridos, tres de ellos graves, y obliga a cortar la A-66, la principal autopista de Asturias",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOemRDbFJNR1g4UzVRakVQUnJ4SE56Z2ZYWmkwSy0walpxeGFTck5qU2FkdkZDTkRwbU1nRzhMNW0xSThjdjBfTkQ5bXhjRHpMa2tuWmM3TnU1c1lkM0M0em5DVDUwTlQ1YkZlTUhRNHIyWWJ3cVFNNHlBVVdvb1Iwczl6cVJHLXRpLXpxaGlRQ09uSXd5bjhKQ1pTWEFhcVFLSG9Da3o0MV9RRUs0WG13WF9mcXNBSWlqWEdMWTdzNUsxRkI3V3lsQlFjUWRmQlVBOWptYmxHRnU0Y0dBTkFWcVJfZ0tJaUVkT2ZtYkdsTktyUUNKbGtTVDVBX0VfQXJfdThhb1pMSHh4VEHSAZACQVVfeXFMT2o0VU5BbG8wX3U4RFNNaXU1dDk2cDlQTVBvenBURlpZMWJmUmktekVyME1qQWM2QkVLdmxVQUNVZXR4SkRYUHdqbkVIWmkxWGhjZXFBZnVscWxiY0NuUzE0czRMRFg0OWNCNFFncDZCT2hCLXhYbEJNdkNPN2Utbm5Dd2FmRU1nZDdtVnlZNVNqSzJ4OHpjMU1Zbm83U05OZUJYUEx0YTV2WDlld21HLTU5WE1KY2pKNGJTeXVpRVo3UTJadkRBRHFvM043X3hBQTBsSUNhLU9hVzVYSmJDdG5wMWlsZEpWcTAtSnBodngxQjNNU0NQc2NEeXA1LWFrNHNyMzhDMzhGaHNWM3c5UVk?oc=5",
+      "outlet": "COPE",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2027-01-01T20:30:27Z",
+      "date": "2027-01-01",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-0892a097f9d5"
+    },
+    {
+      "title": "Tres heridos graves y cinco leves en una colisión múltiple entre Gijón y Oviedo",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORi1vemNzRFZ6ZXZJSGc1dm1OVEJFdDJBSXltWlZ3aTQzOGJEQjhpM2lDU09iYktyZ01SSC1qOTVTRmV1aWZTRlNmQ3EydUJrNFBPaW5IcjVnd01YcE1IZjY4dThNUlM4bzZ3WGZBR1V5SndtYUg2cnpvUDdtT3ladURLMHdWWDhJOE5SRDVzQXd5cDR0UHlrY1RxR2hGR2JoN2RDbnoxR2xJRjZYcy1TSjZjMnZ4aWNhWHhyMGtXVWJuT042Yi0yV3JXaU7SAegBQVVfeXFMUDlTMXdjUkR0WkJReTlqZXNVSTZMQVQ5WTRtN1pRUXlVVUlHdTA1cm9Dd2R0QWowbVhXTW5FQlRPZ0hWSi0tS01iOEFfaWxkU0xLNllXRzdCV25KTXl0Ujd2bHRrRExPdW1BRXNza0tqUTZWOGRieG54aHBBeThqTDZDTGF4UW5POU55QmJDLVVpaV9iTkdmUTk4NV9adnlhd1JQREptaVVaY0NmQ1hBZWh4UmtqQV96Y0ZGdWF0dmh2NUhkR2JwU3YxWFF1emtSVVNOSG5IMllQMzBSak5fb0ZuYk9pZzBCbQ?oc=5",
+      "outlet": "La Voz de Asturias",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2027-01-01T20:20:58Z",
+      "date": "2027-01-01",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-c1c20be4eb5b"
+    },
+    {
+      "title": "Un accidente múltiple en Gijón obliga a cortar la A-66 y deja dos personas atrapadas",
+      "summary": "Tres vehículos se han visto implicados en el siniestro, que ha movilizado a los bomberos y a los servicios sanitarios en plena jornada de Año Nuevo Accidentado comienzo de año en las carreteras asturianas. Un accidente de tráfico…",
+      "url": "https://migijon.com/accidente-a66-gijon-heridos-atrapados/",
+      "outlet": "miGijón",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2027-01-01T19:41:55Z",
+      "date": "2027-01-01",
+      "source_feed": "migijon",
+      "is_direct_link": true,
+      "is_oxm": false,
+      "id": "press-32ee24b4bbf3"
+    },
+    {
+      "title": "Cortada la autopista 'Y' por un accidente de tráfico con tres vehículos implicados a la altura de El Gallinal, en Gijón",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdjRQWTVLNEpOMlBRbkN2cGxRazc2VEthUnh0SjhudG5tTE1nUXNqbXFLTmFUVldaTlY3YXdiRW52OHFvSjVEeUVHLVF6TTktM3FaSmZFTWtycVdDTmI2WEc3TEU5OVFMV0ZId0NZZTdkeFU3c1hpY3UxZGNudHNvUmYwWmpRRFRoUl9EbzQ3ZEsyRmpfR21rNElNZTcyQ1VRekN6R2Z0N1J1dkZHbWp6QWI4VnpveXPSAbwBQVVfeXFMTlNVcE90eXpId3BvNUFKV1dtYkMyUk1IVUZ1Mk5KNHpkMlF6YXBScGNBUnVpdEdQZTFkS2ZRa1JtQ2V6c2oyd2lYTVpTZEE5NW10bnRNU0tpeHh4d2RBWGFVaTJ0Tnk4WnJFcnJSUGdhZHVBV3NnazNOWFJ0SFVzRjlNTE9vOV80bmUxWjZ3Mm9HTFRXYzlEcTFGR1ZRUy10TUhTYWNWbGFPX1VseGFwdy1tTFdBRGhpcVZFNVc?oc=5",
+      "outlet": "El Comercio",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2027-01-01T19:38:12Z",
+      "date": "2027-01-01",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-628ca7eba3b1"
+    },
+    {
+      "title": "¿Qué costará más a partir del 1 de enero en Gijón? De los impuestos congelados al autobús con descuento pasando por los parkings algo más caros",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakY4ZlZCUXp0eUJ6YU9GRXVxd2R4bWN4a0RnTWgxeVZFR3dsa2Z2U0dqbFRZMHhOMXA5WDgwbS1vSXRoZkExdUItcmdveG9GcUFwVXV6SG55VFRuOXRNcXB4TDNSRU8tbWp5N0Vxb1c5dGlJSTV4dEdNVjNyXzBGUFNxcXd6d9IBiwFBVV95cUxQN2NQMDZJcmJWMXEyc0RYRkJpenUtaHJxTXR0U1RSTlc4dHRuaFFNMUh5TWRPR3VoQV9Cc0NyaEdhYVJnWnBNSVNqaWZmY1hXMnZySFozbFhmdUpTWEhGQlVEcGZIUURoa1RSc25JV2lfcVlSNW55MWF3YWlNWF9wREpRMlNaN0RWSElv?oc=5",
+      "outlet": "La Nueva España",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-31T03:01:21Z",
+      "date": "2026-12-31",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-414816f49751"
+    },
+    {
+      "title": "Gijón adquiere la parcela de la antigua nave de Flex y construirá 155 plazas de aparcamiento en La Calzada",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd2NQUjRselNGbzZSeHkzNVdnUmRJVTlacXlLbnZic0NUWVB2a2VIQURjY0FxWmpESndhT19CMzg0TFZfd0gwY3BRXy1adVl2cDRIWWVDMlBpM2tjZnEzSmpDX1NMQk4yZUNWV0tUUWswTHBta0tvNjM2Y2lnTHlPZHJ4MUIzY3lUTXBKcVhvdTRrNU1OZEoyZDdHaWZOdDhXTGNYSEY1cUgybmZ0T2g3MUNoa1ZPbjZKRWRIclVnbXAyTnNBMDlQQ04wLWxNcUZpN1lILUJvSkw4Y0luTV84Zw?oc=5",
+      "outlet": "Gijón Radio TV",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-30T23:19:03Z",
+      "date": "2026-12-30",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-e8cff90a2192"
+    },
+    {
+      "title": "Lo que hay detrás del precio del autobús en Gijón / Xixón",
+      "summary": "El informe de Facua de 2026 presenta Gijón como una de las ciudades con el transporte público más caro de España, con el precio del billete sencillo y el abono mensual por encima de Madrid y sólo por debajo de Barcelona. Este dato acompaña…",
+      "url": "https://oxm.es/2026/12/30/lo-que-hay-detras-del-precio-del-autobus-en-gijon-xixon/",
+      "outlet": "OXM",
+      "category": "oxm",
+      "secondary_categories": [
+        "transporte"
+      ],
+      "published_at": "2026-12-30T19:07:46Z",
+      "date": "2026-12-30",
+      "source_feed": "oxm_feed",
+      "is_direct_link": true,
+      "is_oxm": true,
+      "id": "press-a1131ec70364"
+    },
+    {
+      "title": "Gijón cierra la adquisición de la parcela de la antigua nave de Flex y ultima su reconversión en aparcamiento",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYzVmYUtWeTVMWVBMMkU3cmhfbGlFYlNTZHFRemdzUUpfd2dDR1BoWG5BdHdNbXo1ZkExM0ZSYlh3bUpWZG5mUkZYYktWMGlrMnJhcnB0UTVueTZjMXNjamZUZ0ZUSFhOWk13bU1Nd1dUaWFoLW1iLU0wSEVrblp4VU91Zk9oTnZXYU53bF93YnpZTzBXU0I1Y3E3b285Wll6c3ctc3hpUENrQ2JPUnJsUGpnZE9mSVhCb0lvYTh1VGhGdDVYbGVYa05jTHNHWWNhbk1CZ0FKN0lyb0U3UHNlbw?oc=5",
+      "outlet": "Europa Press",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-30T18:14:54Z",
+      "date": "2026-12-30",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-a279c9665954"
+    },
+    {
+      "title": "Gijón- El 70% de las personas usuarias de Emtusa paga 45 céntimos por cada viaje",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjJXTmxMOHNRWHpjWnc1UG5STFNyMUN5M0lFeHlXRUl5eTlSQTNhUjlUOUljcm1TVGlVUnlQcXlXWXpDUHFVdUhFcHBPcWVPUHZvd0YxWEZFcmxqdXhjR29BSmRqQVg2RS0yTy05Zm9TdURlU3ItREpxUklpc01oU3lpV19FZHFwYVFWTUJ1d1ZvN3FXaGRGSF9KUG9KRlpyTmRta3NJRGpTeTZ2alNrSjIxY0gtNXNMWTRfV2NoRG8wZGc?oc=5",
+      "outlet": "Europa Press",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-30T17:46:01Z",
+      "date": "2026-12-30",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-9380aaeeb773"
+    },
+    {
+      "title": "El 70% de los usuarios de EMTUSA paga solo 45 céntimos por viaje con la tarjeta ConeCTA",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ3VvVVc0X2R6Y2JtX1MweUNOVTFoLXp2LWFBRmViRUVUclZYcDJaSlF5QWJyei1DZ1RFZFRUY2tVVUJEQWtRbUtoaXF1ZFBwdGtkQldQQm9XMnZ1TzJGYzR5WTN3d3hIbEdZem1GN2hGdTFOb0h2akZiLWtaSXNLMV8yQS1qd3BFT1FKbEhCRkNLWThhQmVPcU1LY2NQMG1CWENzM0RWaGNiZVhyaDY4bzRMZ0JDcDBnbmo1NE96d3dLY00zelE?oc=5",
+      "outlet": "Gijón Radio TV",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-30T17:22:28Z",
+      "date": "2026-12-30",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-f7a0343bbf6c"
+    },
+    {
+      "title": "El autobús municipal de Gijón cierra el año con un récord de usuarios: 24,4 millones de viajeros",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMFpMQmdhRXVpdjI4dFVuQmZweHhQeHprWWd4QnRFMUNOcENBUFlQMUw0SWVWZnFUcFRmQkNZeEtwZ2RKUkpKLW1xSTEtT2tfVDIxdkJzQjVSdTNBSE9OWWdEUEFjdnNITTFVMVBpd0U3SzZkTTZqVUZ6V191Y3luZ0luaFpfSzNf0gGOAUFVX3lxTE9yN2hHSDdqUUVfMmN0YjNUOXppOUNIM2dTRWNaN0x2dWhuaC1XUU5HZnpkek9mbzV1UzdLbVZ4ZnQ4ZjNONWtuamZWWXNqREwxVFQ2UlZYeEM5LU1VZ2RGbVlVY1pLdkl6aHhXSVJ0emJxdUFVVlVDQkVtcUJLTmR2d0FqVEFucW1fcXhjd1E?oc=5",
+      "outlet": "La Nueva España",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-30T17:16:30Z",
+      "date": "2026-12-30",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-3f14d5057dc0"
+    },
+    {
+      "title": "Emtusa bate su récord de viajeros en 2026, con 24,4 millones de usuarios",
+      "summary": "La empresa de transportes gijonesa ha transportado casi un millón más de pasajeros que en 2025 y dos millones más que en 2024",
+      "url": "https://www.lavozdeasturias.es/noticia/gijon/2026/12/30/emtusa-bate-record-viajeros-2026-244-millones-usuarios/00031798649909517538327.htm",
+      "outlet": "La Voz de Asturias",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-30T17:05:00Z",
+      "date": "2026-12-30",
+      "source_feed": "lavoz_gijon",
+      "is_direct_link": true,
+      "is_oxm": false,
+      "id": "press-413f0eca393a"
+    },
+    {
+      "title": "La finca de Flex, ya en manos municipales, acogerá más de 150 plazas de aparcamiento para la zona oeste de Gijón",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRE45bkZsTEFwTjYwc3N6WkhuMktjZEFQNDB5QUZBcG1Ed0hEbW5BV1ZVMWp1WTZOaDZKRW9FV0VhS1VId2t3SGhoaVFnbnk5Z2laMmFYQ0Q4OEtnZ3NTUVk0anJUOFpRbWI4Qk5zY041cU9Gbm9tNjZnSGVxWk9QSUVJU25JWTk5NUFUTGQ2Qmw3Y3UwRE9WeHlILWlxZTM00gGmAUFVX3lxTFBWLTFKSVkwOENWdWtXVHA1RWtYNUlaTXBDYnFWWFNFUk9wenVNd0FrWmduNV96Q3lsX1lja1ZBcWRYRkxmQXVDb2YxUTNKczNCQlplWWRoeTdXdTVwOHlfT0x2a2QySkNHVzBMTy1uc29VTzdOX2gzWE52T013TlpadnB5SGZoWTJDUmhWRFZCNVp1eDN2c3Q5YjZVU0xwd25zM2VtT3c?oc=5",
+      "outlet": "La Nueva España",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-30T16:09:34Z",
+      "date": "2026-12-30",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-32cd5586a29e"
+    },
+    {
+      "title": "El Ayuntamiento de Gijón cierra la compra de la parcela de la antigua Flex para construir en ella un aparcamiento",
+      "summary": "Pagará 50.000 euros, tras haber corrido también con fondos municipales con el coste del derribo de la nave, y prevé que el nuevo estacionamiento, con 147 plazas, pueda estar operativo en verano",
+      "url": "https://www.elcomercio.es/gijon/ayuntamiento-gijon-cierra-compra-parcela-antigua-flex-20261230170647-nt.html",
+      "outlet": "El Comercio",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-30T16:06:47Z",
+      "date": "2026-12-30",
+      "source_feed": "elcomercio_gijon",
+      "is_direct_link": true,
+      "is_oxm": false,
+      "id": "press-3219fdcb037b"
+    },
+    {
+      "title": "San Silvestre Gijón 2026: cortes de tráfico y restricciones de aparcamiento",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zOUZHWVdLYzAycXE1U01WZUtPUmd3MzVnRl9BSFJjZ2VZMnp6ay01N2FLODNzTF9aRWpBQ3llVDMyVWJPWnJ0Vlp3QWxmY3h6MG9pNmZYOFJrUGxLOWlIaVMxQ3h4bTJTSFpaLWZyckhfQ1FYRlRLeDZpX1cxQQ?oc=5",
+      "outlet": "miGijón",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-30T08:00:00Z",
+      "date": "2026-12-30",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-ff0cdc32b7e5"
+    },
+    {
+      "title": "Autobús en Gijón: la tarjeta ConeCTA mantiene el viaje a 0,45 euros y será gratis para menores de 17 años",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02dlVRVlB1dHJRbDV5Z2pqaHBsdTJPMkFPRm5VTnZ3MDZGcmVRMktodnZUYnBMSVE4NERRN2RBckVXZkJjdXhCRF9hMjNSYXhiZ0VmRDlpVWJuZGZpbzJXS182S3U0Q3lTdEt3VXJENnJpYjFTSUhN?oc=5",
+      "outlet": "miGijón",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-30T04:00:00Z",
+      "date": "2026-12-30",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-8ff3d23b618d"
+    },
+    {
+      "title": "La tarjeta ConeCTA se renueva en Gijón, Oviedo y Mieres: estos son los cambios para los usuarios",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwSGJfX2thWkJ1YmRjWUFISWlzal92Q3JUUWF6NUZYdkpyTExMRUtLcVZqSVFtLVVzQXpWNWVGWE9Sazl5MlVmQ1ZYRUY1SkhFQUJYZ0Y0RGYzYUVmN3VIWXVhS1A5OTdnV0o0bU9pQjN6SW8?oc=5",
+      "outlet": "MiOviedo",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-30T04:00:00Z",
+      "date": "2026-12-30",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-59e4e565e550"
+    },
+    {
+      "title": "Asturias renueva los acuerdos con Gijón, Oviedo y Mieres para mantener el transporte urbano integrado en Conecta",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYWxiVWJBSDZmT09ubDJ1Tlo2bktnUjhaVXhTWVA0b3BfeG50b0pHd2t6T2hyMjYxeXQ5TTJ2dEJOeXlBTnNSbkxTcHdGRF94UVByb3JhUW1SU09haWhzM3NCUTVkdXh4RC1aVm1IX0hwMFVpYU84U045amsteG1XQU4zX2pJb3Z1bUxwOXZ2Y2s2emdzdGplMzBoMlFiak9TSE4zWEd3ZUJNWk0zZ2M3ZUlCaHBtMmxwQ1lQVWFJNWdtcWpObDh3UEo4NlNVS3BRUFpqcjFoMHRFZDdmYjZoWWRaZmV2SHpFQTRTbUh6Tk9ubFBrTFY1czVpMk5fRURoQ29SaFM0ZGvSAaQCQVVfeXFMUE93MjBsSVNmZHN2ZW85MFlGUEhVZ1pJNkJTZjZXYi02bmF0YTdQMlIxckg1N1ZhR3pfTDJ3bmVyWnAxZW5nbjVFbTBfUGJGYnBXZWdEQ2NPT1Y5aVQ3REFvSGY5X0szaExkOU5CeXdTeWlwZUZNcEFlSHFKbEZzaUNZVWxzU0tSYlNTcEgyRGp1MnU3TF9wS0NOQ0VCMFRDTlJhekxOSjJNODA2YzdycXlnNkZlQ1pRWFJfWmFKaVJHNTB3ZldFWkx6X25IREU0THExYUtJOFg0TVFkSG1WcjBFQmY4STFZT29qS1VnMWRKSEQ2U1ZUZG5CRlRyUzlMWUx0ZEV4aEQwS2ZHYTh0ZnFYeFUwd1hRbXRWYzNfVUlKR2FkRw?oc=5",
+      "outlet": "La Voz de Asturias",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-29T13:30:30Z",
+      "date": "2026-12-29",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-dcdef7a1b1f2"
+    },
+    {
+      "title": "La tarjeta Conecta seguirá siendo válida para los autobuses municipales de Gijón: claves de un convenio con novedades y mejoras",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORUREUkluWkNJMTNUNUlsbEdkUHdLeF9YWUgwM19TTzR0Ql9Ydi1wRHc5UHVhZWtuczdWNFA3aXFaTVRVYzdab2ItNHdZMDA5MWY3REpxaWhjWVZqRkE0YXNfME5fSnZJN0pidjZtam5TT2FyTUE1UHlHbWhiOUszWXNMOXdlWEhyQk9VX2sxajMtVUdSaHfSAZsBQVVfeXFMTmZEalc2Z2ZiSThHQmZXWl9qVXBNb0N2X3NPOW4xYzl1NGZ0QndXbkpMWWk2Z0ViZVE2TmY4dUVhN3BPNmtQeVNRMUlieWFIeFluU0pVWFVnNlVib2VrUVcwRE1GRW01SGZWcmRFakVwWG9rRXV4Rl9rV09WRVBySkVlTHRUUDJLOXZqMWRMT25fOXl6OURITC1WTE0?oc=5",
+      "outlet": "La Nueva España",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-29T11:07:17Z",
+      "date": "2026-12-29",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-e560d1455ae3"
+    },
+    {
+      "title": "Aviso para los conductores de Gijón: cortes de tráfico por la carrera San Silvestre",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTBUU1hKdXZmWTEtRmdlX3ZFNFlSZzhfNkQ5bmRSbnF3WmpKOF8tMXY0b3BIbmpISDAtQ1lxQ3BjdWltMnY4S0ZzZ0xKMEF5dXJEeGxydHZab041VjN0dzdzdjhEaTVuekh2T20zOERtZmJubWxFWHNLRUJCaFJ3TWE3aEZlY0N1RVZSM3A5VWozNE3SAZgBQVVfeXFMTktKaHdobXpobmZyS2ZKWHpFN0VqNWFvU1F6MjNOQUZQQ0dnZ2dJeHNoVHhyemRzcWZVWVNCTFJSaFZvRlhWTTBLcU5PU1VGWUViWXFiUTNidnNfMEFMLUVNVWRqb1A1LXY4MUk1WjJqMDRNU3RVZXNCQkg1S3R3cVotUDd5bGt5MnJWVWhiSjdreVRMeTdRdzQ?oc=5",
+      "outlet": "La Nueva España",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-28T16:53:06Z",
+      "date": "2026-12-28",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-adf489bb2963"
+    },
+    {
+      "title": "La Coordinadora Ecoloxista denuncia la «desfavorable» calidad del aire en Gijón",
+      "summary": "La organización ha instado al Ejecutivo autonómico a informar a la población cuando se superan los umbrales recomendados",
+      "url": "https://www.lavozdeasturias.es/noticia/gijon/2026/12/26/coordinadora-ecoloxista-denuncia-desfavorable-calidad-aire-gijon/00031798288758297669824.htm",
+      "outlet": "La Voz de Asturias",
+      "category": "bici_peaton",
+      "secondary_categories": [],
+      "published_at": "2026-12-26T13:00:05Z",
+      "date": "2026-12-26",
+      "source_feed": "lavoz_gijon",
+      "is_direct_link": true,
+      "is_oxm": false,
+      "id": "press-cee6d8b7744c"
+    },
+    {
+      "title": "Hoppy pone en marcha su servicio de alquiler de patinetes en Gijón tras la renuncia de Bird",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEwxbzYxVE5jM2I0ZFd0ZGs4NVA3S2RJZ3ZzTzdrend0N2I4YVBKaXBFSU1UTk1WbWhsMDF4dHVncE8ySU1vVFVUZ214ZzRDTVNxaUduMjctajZpYjhidWdmQzF2cEV5RW1uYlFkUFFGb0g1T1lPanhWN1JpS09QNjBPOTN2WG05RWdPYWdrZ9IBlAFBVV95cUxOeEZoTjhJU29BbzhDVlRMR2Rja3pSc2pVR281N3RnOE5LcDh4cG5IdjRiUG45OFV4ZnFFV29fRFFMeEtsRU8ySmdld2NFN3hPMTFoZTdhSGI0a2FUZ1NhbVpRdHhqajhEYklRdUFEZS1UX2hOaFJadzR2Mkl4MTY4QzdrdzREcER3bWExektfM0xvdXR0?oc=5",
+      "outlet": "La Nueva España",
+      "category": "bici_peaton",
+      "secondary_categories": [],
+      "published_at": "2026-12-25T19:58:01Z",
+      "date": "2026-12-25",
+      "source_feed": "gnews_peaton_ruido",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-8540b32b21d9"
+    },
+    {
+      "title": "Gijón cambia sus patinetes eléctricos",
+      "summary": "Tras el cese de actividad de Bird, la empresa gijonesa Movivia cierra un acuerdo con la marca belga Hoppy, cuyos vehículos ya están repartidos por las calles de Gijón",
+      "url": "https://www.elcomercio.es/gijon/gijon-cambia-patinetes-electricos-20261225172530-nt.html",
+      "outlet": "El Comercio",
+      "category": "bici_peaton",
+      "secondary_categories": [],
+      "published_at": "2026-12-25T16:25:31Z",
+      "date": "2026-12-25",
+      "source_feed": "elcomercio_gijon",
+      "is_direct_link": true,
+      "is_oxm": false,
+      "id": "press-4c0d5519f6ed"
+    },
+    {
+      "title": "Caminar Gijón/Xixón: cinco ejes peatonales",
+      "summary": "Caminar Gijón/Xixón. Los 5 ejes peatonales del OXM, es un informe de 16 páginas sobre la experiencia de caminar en la ciudad. El diagnóstico se apoya en una encuesta propia con 212 respuestas y en un inventario de 101 publicaciones de…",
+      "url": "https://oxm.es/2026/12/25/caminar-gijon-xixon-cinco-ejes-peatonales/",
+      "outlet": "OXM",
+      "category": "oxm",
+      "secondary_categories": [
+        "bici_peaton"
+      ],
+      "published_at": "2026-12-25T11:01:48Z",
+      "date": "2026-12-25",
+      "source_feed": "oxm_feed",
+      "is_direct_link": true,
+      "is_oxm": true,
+      "id": "press-f997d39ea678"
+    },
+    {
+      "title": "Gijón sufrirá cortes de tráfico por la carrera de Nochebuena 2026",
+      "summary": "La prueba arrancará a las 11.00 horas desde Las Mestas y recorrerá varias avenidas y calles de la ciudad",
+      "url": "https://www.lavozdeasturias.es/noticia/gijon/2026/12/23/gijon-sufrira-cortes-trafico-carrera-nochebuena-2026/00031798048621743411398.htm",
+      "outlet": "La Voz de Asturias",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-23T18:13:00Z",
+      "date": "2026-12-23",
+      "source_feed": "lavoz_gijon",
+      "is_direct_link": true,
+      "is_oxm": false,
+      "id": "press-a31f9516b022"
+    },
+    {
+      "title": "El incendio de centenares de vehículos eléctricos en Gijón plantea nuevos retos de seguridad contra el fuego en aparcamientos",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZEM0V0c1UTNubFRDWXNfSWF1SzI4djBVZ0VYaTdEUmlodUR3azR5VXp4eVVycENKTXhfUVZDVWVvbkU5TmlqaFpQZGhqYm1EMFlLTU1CeVJZV1ZLMHpXbElnU1FNVVZ6NGlJRkNGSWJnblVUMTZQOGlDT2dGbERBZE5MMlc4N2c3NE8xWlVGX1luMFFPTVF6Y3JWbzVGZk5yRnVCbGhHZFFQR29pdmhXSkxCWUJtNmdtcjZFTWtCM2JtOXBoZ0dJbDlUeDVxZXlsbXBlbnloUXFRZndZS3RROFpzeHlTaEQ0R3NpSzk5dXNYZnpNU2hEMTlLV3Etc25lS2FCYzRMOE8zY0VURlBuMmlrSWFRSDJrcGFR?oc=5",
+      "outlet": "Servicios Emergencia",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-23T12:24:00Z",
+      "date": "2026-12-23",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-25ac453ea88b"
+    },
+    {
+      "title": "El futuro del autobús municipal en Gijón: últimos flecos del pacto para que siga el uso de la tarjeta Conecta en Emtusa",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeHhBaWRnMUg5NFpDaGtaLWVRV0dNOWFoWTlyazVGdjF4YVVCcVFiTWJTY1hCTDI0d2xSc000LWdFYzlKLVJHMFljeEZ4aWR2aTBjUXRsN1VXRnNRTlE2N24tMENPN2tOcmpIQ191V0g4MHJKd0pfcEdkWkljQUhDYU9wOGk0MDI1MEkxOdIBkgFBVV95cUxPeUZVbVV6WUZnTThQQ21VcVJ0ZEk1VlpCcFJ0ZGZFeHlTVGp5aFQzRVlad25nbGJnNTFkbEJFeVlZQ1FtWFF5VTA3dGM0Uk5UZkRnRUN1b202Y2gwVElZa05VVm5iMDhmbU4wczYwVHNaRzVlSU5IU3ZZNzRTZUE3eEtXQmw4cDR5dG1Nb1ZlUFRTUQ?oc=5",
+      "outlet": "La Nueva España",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-21T08:00:00Z",
+      "date": "2026-12-21",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-2d59613cd86b"
+    },
+    {
+      "title": "El viento corta la vía entre León y Gijón y saca al pasaje al bus y la nieve cierra el paso en Feve",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWXU0dEtycGpSYlVJSTRwSGpxcUkzbVNFMU5IWmZMVVNBSDVuaHlLTF9fU09fOERRZU9VZkFTTFBnWGRVOTkwLVpnc0NmYnpWNW9PUFgwTWNPakhIR19DYWp1Q3pQOWhSWm5NbGc3ZGg5ZUhiVHJYT0ZKQzhUQmE2UngtYmtUWThxY0pvOUJxdXpTTlZQYnJ4R3BPX2JLekRsbFlwWkxqckxCdUIxem9veEwxSmk1U0xlZS0w0gHAAUFVX3lxTE03VGhpRzBoRVh0X0Q0anRWTDhuaFIwT25TYzBFblZ5Y2NDMW81dlBQMnNMQUhIVENXX1RqeDhxbkdEMWxxSFVuci1DbHZKZmloV3pvb0JBa3Zya3ZBQUFuakJIeFFDZ2ZCOUp4OWU0aDZabVlYdmU5Rk1HV0VVbnBKLTM4NWV0OG0tQ0FEcmxGa2ZuUGxFaHY3U3EzUVVkR0Y3eF9fa29rYktxTml0YmNJSDNzelgxaGlxTW1DU3Azdg?oc=5",
+      "outlet": "Diario de León",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-20T08:00:00Z",
+      "date": "2026-12-20",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-5244d73033a0"
+    },
+    {
+      "title": "Cortes de tráfico este domingo en Gijón por una carrera solidaria",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUNrLXdvb1BJTVZUTlNBcG9hYUU2LU1hVWdYaDBLVkwtQXdFVlRaQ2FwLVNqLVVGRzl3RFR0SDBuMWt1WFlPZmNWMTBsdjVhVlRsWFlJTlZwQ0x6VnhIMWhSVlJZNjFna3pGTndQR1k2WWVRNFRncTlGNHBrZVRKZUR6RW83Z29YaHktaVFqcmbSAZYBQVVfeXFMT2xYeUNtU0RuVFppcV92M0w3a2h1OVl6RjIyOVVEUlBJU1ZmaXA2NFFtZzhURTBBaGh5ZWs0YVlwMGhwdVNaMGhnN1lHS3p3M1lubmw1MHhtVTZWbndnTS1STUFZSm90c09FNnpjSWxrbzJZMU52akM3Q2pKdzdMRG5TelpNTzNqaGN5UXRZWUgzd3VvQnhB?oc=5",
+      "outlet": "La Nueva España",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-18T08:00:00Z",
+      "date": "2026-12-18",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-0da6c1104845"
+    },
+    {
+      "title": "El túnel del metrotrén cumple 20 años de su excavación en Gijón con más de 145 millones de euros gastados",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVUUzeF91SVd1b1h4RU9lV2gteHNTTHc5OWJYTjBSNmoyUDdTWDFoWG1ab2NiUlVnXy1mTGE3SC1nNEpMU2JYVXdfdmJIZ1VQMjhFWS1IZWN1MGNGRlRfVXkwZm50WWU5RlNkZktRTUtJZGQxOUREZFY4WUpQbXpiV001UXVVRzdpdEtaMtIBkgFBVV95cUxPektEdlZydUwtWFZYdFhFZm5weDNmQjhaLUxfRzF4OWNpMzRCZlZscFFSb2R1ZF8tYXFDc2NDN0VjWDZMTlFXZERHOUVRNlFWZGFrdlBEaHJQNWtPYmtSd0FxdW1CXzJSWGFTYzFXVnQxSm9wWEhGQVYxNjFlb1RaWmlzRTFqdHJ2alhvM3BsYmY4Zw?oc=5",
+      "outlet": "El Comercio",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-18T08:00:00Z",
+      "date": "2026-12-18",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-8a80404e3731"
+    },
+    {
+      "title": "Gijón avanza en la colocación de nuevos radares de tráfico: estas son las ubicaciones",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVDFlN1I4dXNVUkJSYzJzT0hzM2djRGMxa3p3Y1Zhd2NhZS16dy1heUdnclVLMEFZTWpSRU9Wbkp2RUl2Wkp6bldfeUk2dDNxRmlfTnJ5bm9BLWx3U21iNFFCYk9vN2IxSEZPWm9iMkstRXNaUzRnUWpzNThuUjV3UHo2NTVuTnQyLWdpOTVkYTNtRGRWSFMzTC1IOXpGSV9tZXBlblZZV0lmQzBNcGxHeVUtbXV1MldwRXhncGRaOUdBRWRyNk9iSVVXVzktc2UyYnN0TXh6SjFDQdIB9gFBVV95cUxOZEt3emdLOWMtREFhNXdqZXFBUjNkdVJkTWRtLWNrd191SXVTRGNLVVNCSzBiZVZyYnF5RkhjQ0FHMVJUZVNaZFNxc2xkYzNSY2hSXy1NbEpHNDBIdW5qMlVHTU9ISGRzT3RMWUJ4MHJKNjhOZXRUZm5yWkMwaklmR0l0ZnVRZ055SkJCbHhURDhxX3JNTkJKSjIxYlNBUk14Nm43c0VWTHg5bVU4VnYwTXZNS0lSN0RQdHZrVUp0eEp5VFpveDYtQWk1OHJDUlRvSUxBdERLVFFWWVU3SENvRG9nRDJxOXIydWF4aUd1aV9uVnNYdGc?oc=5",
+      "outlet": "La Voz de Asturias",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2026-12-18T08:00:00Z",
+      "date": "2026-12-18",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-e9fa817f0f89"
+    },
+    {
+      "title": "Hoppy sustituirá a Bird y traerá 300 patinetes eléctricos a Gijón",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aR2lDZE1ZbVY1M2JuRU1mSEZPbUJ6WXVocXpHaEVRYS1oOGpPT3g2MXdTR1FraW8zT05HRXJyVXoxb0hWbXhlRnFQUDZfOHNFV0hvQWtnQnM0U2Q5ZGwzdGZ2a2w5V1p0RlR0LVpaMHU4TWY3X0k0?oc=5",
+      "outlet": "miGijón",
+      "category": "bici_peaton",
+      "secondary_categories": [],
+      "published_at": "2026-12-18T04:00:00Z",
+      "date": "2026-12-18",
+      "source_feed": "gnews_peaton_ruido",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-a09a37ebff58"
+    },
+    {
+      "title": "El servicio de alquiler de patinetes en Gijón renovará su flota con 300 nuevos vehículos más sostenibles",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMmlzVzRCMC1yWTRyalNheGR3WFpXNlNQaUxEZk1SZm9lejVvc2JRMkJzSGl0XzA4RnFvRHNqZ0JRbmlXS1djNnowWWJkSGhXeHREWENJVjAydVBHTnFXSjluZVp6dlF0bElPb1plNEtVZFFtMDRSNHQ5SlZ0YnN5RzNBenJhci1CTnNLdHowUTY0ejFzeUxictIBngFBVV95cUxPOGx6WGxUUUJkNUpiNWZnNHFIUmp2eWhtcHpvSW96aGF5U0JsVlFKenFGemFPNUt5LU1HUkwybUhXdHd2ejJjYUpHUGhJZG1VbWFrWktadElmTHF5cHo1bU5MN0VuS2E1N05sT3BCMTVGRW5WYmtoZmlIVWRnWnBRV3RPOEhyVkVsTmxsb2tndW5FWER5REtmVktFclRXUQ?oc=5",
+      "outlet": "La Nueva España",
+      "category": "bici_peaton",
+      "secondary_categories": [],
+      "published_at": "2026-12-17T08:00:00Z",
+      "date": "2026-12-17",
+      "source_feed": "gnews_peaton_ruido",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-0cdc6761b61b"
+    },
+    {
+      "title": "Gijón sí mantendrá sus patinetes eléctricos de alquiler mientras Oviedo se queda sin ellos hasta enero",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbUVTRk5MQkVFVzB0SHFnd0MzbF8wTHVZbkZCOERGb19nLUVKbmptOG9TY1NUdmpnczFsdlBoVURhYXFPX2lUTUJ4TmdhVzRPXzRPeGNWRTdzbUNiSFdMblhsaDR1R0RLNFJpUGlXQzhZT1dyTkxERjZ5SUdORjJNWA?oc=5",
+      "outlet": "MiOviedo",
+      "category": "bici_peaton",
+      "secondary_categories": [],
+      "published_at": "2026-12-17T04:01:00Z",
+      "date": "2026-12-17",
+      "source_feed": "gnews_peaton_ruido",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-5bc5b06dd590"
+    },
+    {
+      "title": "Gijón aprueba la ZBE de La Calzada: las multas no llegarán hasta 2029",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hQTJBZVRiZ0RBNXFYbFdZV3FBMy1VR3FrR2NpVDd5WVR6Nkl1NEZDYmtIUjJmNlpjYWFlSFd4c2RoTm4zdnM2VHlSYlhrdlRYNmdGbDRWUTN4Z2hxcFkwQndLOTdsYmxjN0NNdTF3?oc=5",
+      "outlet": "miGijón",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-16T08:00:00Z",
+      "date": "2026-12-16",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-3dc026ab0d71"
+    },
+    {
+      "title": "Gijón mantendrá sus patinetes eléctricos de alquiler pese al cierre de Bird",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPczF5ZDFVbndSNnZhUnQ2bDctcG01dEtVaENMdFRsYm9MZEpEMnA2WXNEVERHZFJhalJaZV9LTUdBQk9mZ3ZBem9iZG9MNTRjMmlGMG14dlF1TEZBTGE5TFAyb3hrUnlEUjNiVXFLN2ZhNzZvbE1sN1BmRVNrWXVua2ViT2JzZXZWbk95R21iQVZBVHdQWHo2VUtKS0dIZ0xpdmJQX283cVM5Z9IBrwFBVV95cUxQcWVuX0g5STZod0tqQjhoaXVSWXR3eFplZTFjNHdENllhX19fWjVpc24zcTJaT0N4aTJHNnNCamNRNXJaaDFfeHFqUkNqMlV3NlI5OFFhYk1ROE5KLUozbTh2RnhHZ3FFTHNxNGdWX0tPU0NJZ2dBRlRKQnFndnc1ZzE1SFVoY044QkVmV012bl90YUFSNVNLNXRvWEUweXlGNDB1YVVJVXRkaWdyajh3?oc=5",
+      "outlet": "El Comercio",
+      "category": "bici_peaton",
+      "secondary_categories": [],
+      "published_at": "2026-12-13T08:00:00Z",
+      "date": "2026-12-13",
+      "source_feed": "gnews_peaton_ruido",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-ac4735ee5552"
+    },
+    {
+      "title": "Gijón/Xixón a 15 minutos: un Atlas para medir qué tenemos cerca y qué lejos",
+      "summary": "El Atlas del Gijón/Xixón de los 15 minutos, es una medición parcela a parcela de lo que la ciudad tiene a quince minutos caminando. El Atlas reúne quince temas cotidianos y quince mapas de isócronas, cubre los 24 barrios urbanos y se…",
+      "url": "https://oxm.es/2026/12/10/gijon-xixon-a-15-minutos-un-atlas-para-medir-que-tenemos-cerca-y-que-lejos/",
+      "outlet": "OXM",
+      "category": "oxm",
+      "secondary_categories": [],
+      "published_at": "2026-12-10T10:15:46Z",
+      "date": "2026-12-10",
+      "source_feed": "oxm_feed",
+      "is_direct_link": true,
+      "is_oxm": true,
+      "id": "press-a089771ce9ac"
+    },
+    {
+      "title": "Gijón adjudica las obras para la construcción de un nuevo tramo de carril bici en Albert Einstein, junto a Las Mestas",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU01Db3N6Wk5xWmJqX3dKM2NoTGI1cWhFTEVBal9OYTZYby11VVVvRjlsYTJKZ0pibk1NWFNYRGtjMFo1eTFPcmlPZnNxOXU4NnVQTFpMVXpMc3RHV0lMMWQ5a2d2QlV1ZVo1a1VzbFY2TnFKMTNWTXVYSG13RDVaOWlhODZMbjJVZHJneENMeDdWa3N2cnFLR09ZLS1TX1A1Z3Z4b3psMHFRWm_SAbABQVVfeXFMTjFHNDhKcUoycXRieWRtZ2s4NHZTRWRxQ2xzTzFldmVJdEJIcXBxOWMtWnFibTh3VzM0MzdGRFdyd1E5VzZzMzNLcFo5UTBOdlJJTjUzWFFpd21XVTRDLXRnMnQ1dDhQdjQ0Z3d2NHhwNVYyTVhMQ01CN09ZVHBuV2lBREViZ2tneHZTbFV5QWxLZnNQYWVzS3RnRS02SDdRbVFLSDNyVnA2TEczcnI4QWI?oc=5",
+      "outlet": "El Comercio",
+      "category": "bici_peaton",
+      "secondary_categories": [],
+      "published_at": "2026-12-08T08:00:00Z",
+      "date": "2026-12-08",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-a5977e8b54aa"
+    },
+    {
+      "title": "Arranca la obra de la nueva plaza peatonal en el antiguo solar de Peritos, en Gijón, que estará lista en marzo",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm5oQktyd3h6YXUwTXp1clJVbXNBNlk5cktwNE5zLTdNay05ODNudE5vRVZlei05WHVRdERXUm5Id3A2eVE4MDBqVmR4VjM5WnBiTi1qZjc1OThScW5XRDRGcGxDQWpEWThqV3dHTi1hMkpTMEJ5MHRfMmt5LWhENzR2VllQbmROQUhRWWNYbWhhOXfSAZgBQVVfeXFMUGs1dGRPUHFsOTF6cDdZWHJtN3VhSUVTa29qOFFDV2E2Zk9xeTBEdWhKRkNBeTl6WnExSmxUNHdqd2R4UjhlOEhyTWFhUm8tejlpZEFlMHlJR3F4Q1RMVi1tTHRSaGdXYWg5UDBLTmxJV3dzcGdlMjVfYmtEVzdmSmdWdHlFNjdSSWVlYXByTEpDa01CcHJSeHA?oc=5",
+      "outlet": "El Comercio",
+      "category": "bici_peaton",
+      "secondary_categories": [],
+      "published_at": "2026-12-06T08:00:00Z",
+      "date": "2026-12-06",
+      "source_feed": "gnews_peaton_ruido",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-b4fd1ccf669b"
+    },
+    {
+      "title": "Gijón prevé aprobar este mes la Zona de Bajas Emisiones de La Calzada",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONWZkUlh3Y3BkOUkyM0lCZjM5S2pZbnlOVVk3OTRMQkJEYm5TV2FHYkZDckNYV0haQk0zd0E3R3Eyc1hEQ09EU3lYUDZ0dVBJVng1LWxPaUJwZlBLZkNSNVo0bHpWX3NLMDFKc2xWYk44NXpGWHgzTkNiSFBDZE5meGs3Z2FvVHFKeDFnWkNkXzdiTnlycUlfQVc2M3JhSU41YXBfeWx5WTh1UDQxeUdMWE5lT2hXc3BLR0lURjFKZ3hTaFhDdkxONHl2cW9ycnBGN0HSAdcBQVVfeXFMT0F4S2lwa2ZpM05kTkRuMzF5Z2J3RmZkM09UdUREZWE3Nk5kNGNwekJHSzFINWZVMUxTWGF4N3pIM3l2LUFXTTZVY0dhUC1aTzdQQjBMTTF3Q2t3cVVYeUFKNkNBQ2k0V3RnYkFnY2VOTHFvLTQzNXlNa2l1QThHZW5CNEFjS0hueC1xT1JpazRjbjloRU5iem5aMEpjTVROSTJValEyWkgtNDNVSU54eEhsclFDOFhWU2tGTWNETVdFc3ZwdENqTlJsNkZBdWNycVdWVmtDRms?oc=5",
+      "outlet": "RTPA",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-06T08:00:00Z",
+      "date": "2026-12-06",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-cbe002b2e33d"
+    },
+    {
+      "title": "El futuro del autobús municipal de Gijón: el uso de la tarjeta Conecta está en el aire",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUEJYa0tMOEZuRHd2d19EVGEyOUxNcGdPR1MwdGtyV05NVFJ5ODZLbll4N3QtYmtqU3BDNXN2ZUZJSGxQVjZYZFZSZmFzcFVvZkRCc3ZaM3hhUXlGeklZbzZuMm12YVk0LW9aT3hha3RMSWNMMTFDMEU4TFBwaHpvQUhpQnotXzNxU3RXb0x3UVdTMXfSAZgBQVVfeXFMTlVxdnJZMWNZR3IyMkxGUGMzN2hzSld4dXFpVzcyUE1ibE14QVVQVVFsd2lGX0NFTVFUTnhreGpybVZ1d2ZSS2hnajlwd0tWaFc0UXZxS3Z5eFZmX0NVNVF6ZlpuS2FnTU5ibHN5R1lQZlVUNnlabUh3clJvWWYtZEtNOHh2NXluSFlyOWlSVHlVR2FWLXlCOGI?oc=5",
+      "outlet": "La Nueva España",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-05T08:00:00Z",
+      "date": "2026-12-05",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-22ea9db5800f"
+    },
+    {
+      "title": "El espectáculo \"Titizé\" conecta Gijón con Venecia (en imágenes)",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQzVOTWUtamhKam02TzF6SmhlSXoyam02SlotNVJHc1dKQ2NDSkhQamgwd3JZNTR0X0RVLV8xejZFMVRaOGhBaExGR0d4N2pTWHg4d0dqWDQ4OWFFTVZYRzZrQURmUGRrQ29zQmFhNVhWQXZRN0NOMG9mYW1vRVUxa1ZoUGVTMk9oSXVvT2k5WDZIRkdiT3psN3gtS3RYQQ?oc=5",
+      "outlet": "La Nueva España",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-12-04T08:00:00Z",
+      "date": "2026-12-04",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-cbaa73ba29de"
+    },
+    {
+      "title": "Herido grave un motorista tras chocar contra un coche en Gijón",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTGVuYmM0ZmNCa2pBaUJXaFUyY2RueHMyTUNEcFB1SXVwc3o1ckJFY2FHdmZZT2VyS2FQVGNROUo4TmN2RmEydEVGTzZvQjItTmtWNE9tWXR1aWRMU2RfU1Q2Sl9DbVlfYmR1UHJocXFNd3RGaFRGN21kaTdHNkNhbVVDS2tJcFdFN1pfSzczYzdERkt2QkRydzZ1M3p3RnhpY2pDMGxXTmF2cHV2VHExOVdCNE12U3hVUXdFVDZDcFI3cF9qaE1tYXBwUjFBV2RENVRr0gHvAUFVX3lxTFBDZmNMbmVXSHcwSDVHLWFXQnd1elk2TVozczlfRXlHa2xtdEx6ZzVGUE5ScEVLUTdSRmowNWlKRFZJbVJqZ1JjNkNOX0tuRndhTWV5MGdBbWp3WUt3SnQ4dHYyYjNjSkMzQm9kUGtzSVJEYUp4QVRobFZVcmVtdzZ2QktzNm9RMFRBbk1ZbXpzM3JST1UtT0JsLTVhckV2RWNjejV2NzFrQ24wS1diejhObW1VQ0JIbTZqa09fZEpjU3ZpZmNRNmF3SWJQdlRhOGxTVWVxRzdxWTFfMER3NXB4VWF4OFJjRG5OZmhKWVJV?oc=5",
+      "outlet": "La Voz de Asturias",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2026-12-02T08:00:00Z",
+      "date": "2026-12-02",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-7cc7d63c64f1"
+    },
+    {
+      "title": "Herido grave un motorista tras una colisión con un coche junto a los accesos a El Musel, en Gijón",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVUkzeGFFOVFwcGZBYTZrTWo1clcyWmRlbktQTHFnSThuZlRJNmt4aXEwSXdLV09wYkVpanMtSVo0MWpEbTJjUnllQmtaSmdpX2xVODdha1pnRDAwR2JZbjdJODRhTGdrSmV3cHB0eWtjTHo2WDJvSXpBUnF6SEpIMERLTnB5akZqUlBTam51OFdiRUN6aXJWMTREZ1hESG54SklwTzVR0gGrAUFVX3lxTE44bUo3Rk9Fbks3ME1fZXBlY3lWSWlqUXlkc29NenY5cnJ4VktOQlhPSzJ4SF9TNnExX293TnQtLWdTNXBKWFA1cThQbWttVlpsZ3cxOFBlWUw0MU5aQkR1ZGRuZ0VxM1FXZFA3ek9IRVVWTU5EbnFSYm50VTZtM05KMW92WGQ3SmNMb3VMbWxnRDc4Ym1rd3VnTk5zNlgwcWJxblA4VVFRNkNfdw?oc=5",
+      "outlet": "El Comercio",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2026-12-02T08:00:00Z",
+      "date": "2026-12-02",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-753a57e0748a"
+    },
+    {
+      "title": "Gijón construirá un nuevo aparcamiento con 170 plazas en la avenida José Manuel Palacio",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbnkzNDlQMGFyQ19jeWZacDlFZmwtd0VSRGtKOGNycUFtTmxzWFdpNjNQamJsZTNfNFhibFdweENNQUNjLWppMTkzSlkyclI3V1BNdkZxcHBNRi0yT2Y2YTgtb3VlTWFiTDJMUk54NVc0SXdFdnVmRExDekJSdjJidTAzWnQtaFFDUDhlQzdhLXhNcnBBTnpFTW8wTEFHaTY0and6SXdPS2E0R0ZpMERQaV9USms0NF9fNnpMOGtvdTlCYnNINTB3?oc=5",
+      "outlet": "Gijón Radio TV",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-12-01T08:00:00Z",
+      "date": "2026-12-01",
+      "source_feed": "gnews_peaton_ruido",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-1daea6d68395"
+    },
+    {
+      "title": "El Ayuntamiento de Gijón impulsa un nuevo aparcamiento de 170 plazas en el entorno del Museo del Ferrocarril",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdW5EVTI2Q1FrWUllSnhtTnJjTDRsRDFWWG00Y3dPdTJONU5saW83Yk9UNTVQaEpsV2pMNGFYdElFczE0VW1YLWNYRFBINVdDRV9yTTRnMVNSYThIY0xXUTB3U2xSbzQwZ0xZNjcxc19xM3lzYVdQaldfQzV0Ry1mNUJkTEphajgxbWNpQjgtb2lOLWtsT2M2THNQeEdPblVVTUY2WXVOU1ZqM285aUVVRdIBtgFBVV95cUxOcElZNU9XaHNHaDhqNTg2d1A0TDRMZWt5cmRzNXlRYXFPcVc3UlFFalV4aWt0SVJGOXFmSTk0Ny1vYmtaOHNjRWQ5cFIwd3RqeFBQQ3dZZk9aY3lSQlNUQm1MMHJHQXpRN3k3b1VHT0l6dWU5cnE4cXYyZF9UenJwLWVGUk1uMUFUSkpfQ1oxbkdCUDRSQnJzekZNWkg5VmZ0YXFMU25mb1Q2QnhweGo1YVM4S09Hdw?oc=5",
+      "outlet": "El Comercio",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-11-30T08:00:00Z",
+      "date": "2026-11-30",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-bca9f3ca159c"
+    },
+    {
+      "title": "Cinco heridos por el frenazo de un autobús en Gijón",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNXpJWWJBdW12VzlYb2cxSGFtcEZydktFOXhmNXE0RGVfWGVWOEVWUUdOVGtrSjhHQmt3RnNJU2M0U2NWUnI4YkxuUHVLeHN5R3VIUXBCcE43WFFNWXVkY0E0Zm5qbjNYeHo5ZGlFQ2FwY3JYZ0VEd2thTktlZHQwSEM5TXlKcXhQVlZpWGxYQjdfeXdf0gGaAUFVX3lxTE9mM2tNUmVURlpkUlFSTHdhZ1I4SUU1NFZIWldGWkxBb0NfeFFyU1dnQWQydTZLVHNzMnFFaU9lY2dpeWI3VkkxREtuek5RU0pqUjd1aXZ4SnZxblVoUU1sTDBfcjFtZW1raE4zT1k5bDliOHU0ZVVEWTFPX0gteTZ2UmlxMmMtZkhfOEdxYlZoMGt5emkwQ1Jsc3c?oc=5",
+      "outlet": "El Comercio",
+      "category": "seguridad",
+      "secondary_categories": [
+        "transporte"
+      ],
+      "published_at": "2026-11-28T08:00:00Z",
+      "date": "2026-11-28",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-c2020d9fab42"
+    },
+    {
+      "title": "Así fue MOVILÍZATE 2026",
+      "summary": "Desde el Observatorio Xixonés de Movilidad, junto con distintas organizaciones y entidades colaboradoras, organizamos una serie de actividades para hablar de nuestra ciudad, conocer otras experiencias y debatir sobre cómo nos movemos y…",
+      "url": "https://oxm.es/2026/11/25/asi-fue-movilizate-2026/",
+      "outlet": "OXM",
+      "category": "oxm",
+      "secondary_categories": [],
+      "published_at": "2026-11-25T09:23:34Z",
+      "date": "2026-11-25",
+      "source_feed": "oxm_feed",
+      "is_direct_link": true,
+      "is_oxm": true,
+      "id": "press-0ef62e5ee3da"
+    },
+    {
+      "title": "El promotor de la Ería del Piles, en Gijón, avanza en el cierre de sus parcelas y valla el aparcamiento de la zona",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObzVmOUlfZjVOc1B2TGZ3QUtHaEhBdzhNMGVHZVBreUhHLUV6NkwtX3ZsNG45b21zZFJNY3ZKRFlES3hMcGh2ZmdMTm0tbnVubXNQSTVDM1ZIS01oNDBYMnBtZlRCVGw4S2ZyUFAyTkVpY0g0YmczTWh6bHNTaUhYTEdOdklzUV9oSHFpMzN0YWw0cFM2R29odmRGci1JZGlxaXhGYUNDTC13bVVHcXZ6NU9iUERXQdIBuwFBVV95cUxQRk16Wkc4Vmo1SXZmZERWRzNPVS03aDIwQUprRjF6UnJCYnVXbnFRN2Z4b29IQXdMN1hPUWlKa2t2dVpxa3JQVWZHa0pwT2RfWkZ2UHkxLU1kXzcxbDRWazBKNU1feWQwc05ENE01Q0J6ZHd2czNPYkg4TkpCX0NxTkZ5MDJQY19jOHh6VlBBaktQcW9Da0dkckh1YmtVUFNURVptSTZUQWp0QkphQWxyclBxU05DWjhMcGlv?oc=5",
+      "outlet": "El Comercio",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-11-24T08:00:00Z",
+      "date": "2026-11-24",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-f1beb6276dc7"
+    },
+    {
+      "title": "Gijón llevará el estilo del paseo del Muro a parte de la calle Cabrales, que ampliará sus aceras",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXFORm9oZjlWVkEwbl82V1gzamdRazJINGNXX1c0Y1d6MTZjWlE2RzZiTjVaNXlVZTY1YTBhSTNKdHRDT0poaXdnWVJLdFhBLVplUDdKZkpwVUJpam5lUDBNSVRjN0RxU3RfNEh4MDd6YnNOVVJxYS1OdHdKMlp1WVRYT1lFMkdjclHSAY8BQVVfeXFMTTZoR3FLX0dYOXprUjVxVDZJRVZEZEdxNTJ6MGZvcEJ4U0pOQ2tEQS1KUU9DYkVpZE5CeFQ2TzRoQmJ4MS1zNzNPSVpDZTdwczVsSzdrR1JFd0Y1QTQyTlQwMG1tWjh1QkR4UHVUYnV4VHR5bm95THBmSkRtV3laeTdlYVNqb09xcXlZdGY5aEk?oc=5",
+      "outlet": "La Nueva España",
+      "category": "bici_peaton",
+      "secondary_categories": [],
+      "published_at": "2026-11-24T08:00:00Z",
+      "date": "2026-11-24",
+      "source_feed": "gnews_peaton_ruido",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-0d19250c1648"
+    },
+    {
+      "title": "Los vecinos de El Llano, en Gijón, celebran el nuevo espacio peatonal de La Escuelona, pero reclaman pasos de cebra y aparcamientos",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVDdOVzdjREpaeVBILXg0eUpicElFd21MYkNsWFA0dTY5M2psZzZzR3VUNnh5R0xBTW5xRkFuVVhTTnozdVAzUWVMUHRIa01TcDhWdnFlUExvOV9KQVNZbnlkWnphZkNqeEl6d25jbVJMTGR1aTVKZVl6X0VHMHhURXZEUkx6TGVZb3FzOXF0MnpGRFI1SEIxT1ZwUlk5RUFhT0xRb2xNa0llZ9IBrwFBVV95cUxPWlZGZG91VXk4V08wTGtfQ09iNFloQkoza1h5UVJXVkkxVWxoTExRNDl5ZGlDV1Yxd0xkZWRYZUNaMGxXVXdLX3pOaklwU2JkV1VZeGFqVFNNRW13eGNRT1F1a2lMMzQ4TkpzTGNuZ3dxbUJWdFdETWoxdTVtRlNlOHZWUXdpbVZJM19tMUxJRjYzdmRUc1dBWDdwLVEyajdXeloxZFQzTF93bVNFeGxZ?oc=5",
+      "outlet": "El Comercio",
+      "category": "bici_peaton",
+      "secondary_categories": [
+        "coche_zbe"
+      ],
+      "published_at": "2026-11-24T08:00:00Z",
+      "date": "2026-11-24",
+      "source_feed": "gnews_peaton_ruido",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-2c8457f02508"
+    },
+    {
+      "title": "Las nuevas tarifas de los principales aparcamientos subterráneos del centro de Gijón para 2027",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSUYzVExLMXVWZi0zMnlwM0xHOVcwSlBnU0xjdkRTT19nYWQ2NUdYTHhnRFdZWXYxZ2ZlNGZGRWstWUpWT3dyMjN2Z0lJMXgzTlpESU1vazhjZm1vdjNwQTNjekFYdzA3M1REVTlRVlVaSnZZZkVFNlRaN1dtbkZSRnA3d0NLMTNsd0l2M1hBVDUyOUtkbk4wdDJ4OW1VSUkwTnV2dUVta2J4YU44Nm1kNEl5V2ZKbl94dF85R3Vn0gHDAUFVX3lxTFBZYkNJNHlyclNiaEMtVXhtMDl3Mm5SM09iV2RDa0RYbWlnUEN4UXZKaGJ3Q01MQVY2MzEzM3Vjb3hSU0JUUmprMlp0Yk85SFlXN1FoMV9RZ0hrSURzQkkxcXF1OTlsbGdrcEpUekJZdkNSZHBpajAxdl9IV254QURpb0kxVi02djVYZVozbjllWHVIMDJxamp1VExyeEsxT1JDV24wUkVPNzEyVkdMRFVMRW9nMDRQZHhreTFDd3FuakVTNA?oc=5",
+      "outlet": "El Comercio",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-11-23T08:00:00Z",
+      "date": "2026-11-23",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-ee86283134c0"
+    },
+    {
+      "title": "Todos los aparcamientos subterráneos de Gijón suben precios en 2027: nuevas tarifas por minutos, días y meses",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS0R6NFg5ZVZxc3NxVHUtdW5lbExYeHdaeWVmTkZzZHN2UXpKdHJ1ci02Z2hNdERNWUtGektOVVlRMjhKbzhPWnNiT2dpOUc0M2tLbGlLMDBzWU1ETXFtLXdYbmRkTjlZamtORlc5ejFfNFBmWkxIX3MyeF8tdVFpNkdZbV8xLS1Db1pzbXlYVkVIdmxxTGg00gGcAUFVX3lxTE1VUjVBQmNHWk1kUGxzbzE1dkROazdXdmVXN29TcnFORENNTTdaY0hnamhZV1prZkpQRjdpb3NUZS1rQWpZUFVwZFUyWFNSdllQTjRfUFRzTS1LdzJPMHpuYXhnbFN2YmRnN2VuWFB6VkIyWjBMcnJlVF9ZdlRnS3lmUy16R3haZS1Sd09iSkxlazVVWFN2cW9EWnJ5Tg?oc=5",
+      "outlet": "La Nueva España",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-11-23T08:00:00Z",
+      "date": "2026-11-23",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-86ca9da1406a"
+    },
+    {
+      "title": "Herida una mujer al ser atropellada por una motocicleta en Gijón",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTS1KR05YY3lWU3JQQlpMZW9EeFR3X0hKcGZyakItUDlXcHdBZmdWWVRPRUd3OUtRQ3VqRHNwS1NnTWE4ejVXZXNyRkVMVXNNMlEzV1RGRHI5aktPRnlXbGhFTlRJSHk5a0pIMFRRX1MxQW90OXNuMWZKcFlwYmFNTG1lYkxsalVubGdrUmpXLWt2eG5i0gGaAUFVX3lxTFBiZDhWMWRTTXRCSTFQNzhxeXBWU2VFMnp1MDVhbTNiWG9wSE9haGVfTTVzbDJ6bWc3U2FQZzViR25lX1pRMDdPOUJuUDhCX3JxQnpFN0hFOUFySllGRFhFTExHSTZIUS1uZUwwcHd0VEtTOFdhR3BzY2E1OHIxcWNSREZCdzk3SWx1allaZ0V1LTBLaHRjT3VPMWc?oc=5",
+      "outlet": "El Comercio",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2026-11-20T08:00:00Z",
+      "date": "2026-11-20",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-b3f3d7d7d419"
+    },
+    {
+      "title": "Alsa Rail inicia su nuevo servicio de control y seguridad del tráfico ferroviario en el puerto de Gijón",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTWJCdmpvakxGYldnZWR4aldtV3BCd1NSRE4ybzg0WE9aV0hMc0pNTnRXOGE3a2ZMdjFHdjJudDF3b2tOZ2wtODl5dThLMXlERzYtUGM5ejR0OGd6Y1JIUW1taU9EQUl2NTNTTWVyQkNadDRRektEcXdWSkw3VzRIa0prNE5RY2dOWmJkOExESjdkbGRBYktCM2tiMDRJT2JPLXJDQUFPV1JjQnRiUlA2aWZuZ2pSQ0pOdWNGRjVvdDNsTkx5cUxIYzkyMmR6YjFHQlBWQWgxTjduQnBXSHNxRUp3MTZuTnRiOUdNbTd0WTN6ZDA?oc=5",
+      "outlet": "Cadena de Suministro",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-11-17T08:00:00Z",
+      "date": "2026-11-17",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-23569bac56f6"
+    },
+    {
+      "title": "Los taxistas de Gijón, en debate sobre su seguridad tras el intento de atropello a un compañero: «Vamos a tener que trabajar con un policía por la noche»",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLVN1V0c1RXhjZjJVVjJwQlFNRzk0MjY3S3R1M01peEEtT0k0VjR0VkZxdGR4M3VHTXpDbDlTeXg1ZTRfR2l0V3hCQ2hOTTRrNC1LMTF2R044VzJMYUN5YTgwUFZNeUx1Nk5JclpwQUpvTkU5MVJQMzZfakV6Q1NrZVJWOXFyWEVIWWFYcHBEbWZlZ0RUSmlVVFBrSWVzbFZpWm15UzlmRmxxMW1RTGNR0gG0AUFVX3lxTE1YV21hRDlnaThxZGZ2R1F0MnVycmp3UTRyZkdHWDhORTR3dTdTX1hiamR4OVFfT0RWUDR2RDluUFk2U1hmSFUxelgtb1h2T29NLUJxVnpzeFpTMVZVOEY1NGlaX1cyek9FcUpuZl9aSDltTFZkVjlFbXhtaE9OeFJqcU40a0libm9tZ0dBbU9lUXFGTjF5LUV1ZGllQnA3Zjlwc1dON2RDTTZDRnpSMDY4a2hyMA?oc=5",
+      "outlet": "El Comercio",
+      "category": "seguridad",
+      "secondary_categories": [
+        "transporte"
+      ],
+      "published_at": "2026-11-16T08:00:00Z",
+      "date": "2026-11-16",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-162cec0b3252"
+    },
+    {
+      "title": "Un conductor de un patinete eléctrico en Gijón se salta un semáforo, choca contra un coche y se niega a someterse a las pruebas de alcoholemia",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZi1sN0JGbmt0eTMyYW1HdENERk9CTlZ0d1dycjFmN3BLZ1FJV2JDVkZLUVIwNjNlenhwXzRSR3djRDBUWjVDUC1nbXRObzRaNkhrSzZfM2dZQ3plUjNFLXFXdC1RcWV5bjVqNFRwbEg5R3FybW0tMDV1TVZQcUViMWhONzM3S2pCYjJJM2w0M0p2X0cwTFpTMm5UT3FYNnRzNDhIc0JB0gGrAUFVX3lxTE5Fb0hpQko2S2hkTEw5aGMyTExPN3NVNnJXNmhpWDNZRVhzU1dYSFRHb2tnektDMkl1NTBoZld6dzJyZ3VhbmhWdjhSZjNuLU9kamRuaElkMXluUW02TTZ4d3M0SnhxZjRMcEk4bWZieG8wb3pPRm8yY3lNNU01MWNNTFJxVUNZeTFIelVvUlZqYUFLc1NLRU9ZN2x2VGhKTm5ZOVdKTWVYZnZwcw?oc=5",
+      "outlet": "La Nueva España",
+      "category": "seguridad",
+      "secondary_categories": [
+        "bici_peaton"
+      ],
+      "published_at": "2026-11-15T08:00:00Z",
+      "date": "2026-11-15",
+      "source_feed": "gnews_peaton_ruido",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-9644dda3677c"
+    },
+    {
+      "title": "Un conductor se da a la fuga en Gijón después de provocar un accidente contra un taxi",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDBDNXhaUXh6UTJFN0s5QkRYMF9NNU92dUtJVlZvbjFnWU1yNU5id1ZNeVlKcDdWd3lDeXJneFRRVjIzRXBuNndtajlMbnN2VlEwWWo5SUFQSHZ2MGk2MTJ1bkhtZUc3bExuS2RNS3FtaXhPRVo0NkRiaUZLS2RwQW5mMEpmT3hpNXdpQjNFNWVYS0dIanFvcGh30gGfAUFVX3lxTFBpRnN0NGhiY2FWZ2ZJMEVxaGtrM01iZ1V4Z3BQTW1IbkdrSGFiTW1rMGpLR2RzZVh0M0FkTWJzZTJpTVFXOWNad2FKbDhIUTl0SGFpY2U0Wm5FZk92MFkzZGptcUU2T3JIbVV4YW5XS3RhS0tITF9meDNOYV9lcTQtOWZ0bkdGUjRHakxZZGV1U2FuRk5YY2NGVU9yM3UtSQ?oc=5",
+      "outlet": "La Nueva España",
+      "category": "seguridad",
+      "secondary_categories": [
+        "transporte"
+      ],
+      "published_at": "2026-11-15T08:00:00Z",
+      "date": "2026-11-15",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-2a31d2fa952c"
+    },
+    {
+      "title": "Accidente con varios heridos en la AS-II en sentido Gijón por el choque entre dos turismos",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVEhUUVlveEFFYi1hSUxZY25oY2NvTFJOakd0TTNUZl9YU1lkVEFmMjZXVmJoS2FVemR4VFAtOUNZOW90WFcyaGFYZFQyazNsdzlWNGdBQ2dQbE0tTXEzMHJTOXBCZ2lVZ29ieG0xYkd2Q3dqTUVhXzNTQ0kwM2MxclpGY1Frb1hFNzktOUZDblZhTTJySG5NV01RV09WTHU5bWhSOXZxZFlQODRlR0Y5VHNRRWRxM2ctMlZkRVJsSzc5ZU8xQktDZUxfamNmT3FQNmFQY2w0UnU4ODlXRFZ6bzNOVjZDcmdlaENLR9IB8gFBVV95cUxPRWdENi0wek9MRm5pbUJ1dTMteWx6V0VURU51UHJqRmtGWlV3R0NUd3RRT3FDOFE0SzhtMXRVNHYyMEVYbFc5UjVJV0JBWmxTNExveFhKLXpHMVBXRVFzd2ZoRkFrYnMwNVR6cEtFQUN2SUREb0I3NXgwbDJBMTJPUW0wX3Z3Z1B6WXVhQndjakhlelJXc25NRmlXdHFCMVVCRWJWRTROaFR4TWJmVWhoTHIwcjVFaVZTV1ZsUTRvVzNFWWZ4eElNUG5xaWszUkV4T18xSnJta0Mwa2lmVWF1Nm1XVWZFc2NPbFRUcS1uUHZyUQ?oc=5",
+      "outlet": "RTPA",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2026-11-14T08:00:00Z",
+      "date": "2026-11-14",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-03b5088ba39e"
+    },
+    {
+      "title": "Herido el conductor de un patinete en Gijón que chocó de madrugada contra otro vehículo",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSUV1MHhmSG5uTGNkWHlyUWpBbkF1VFhTeHBSU29EcENnc0pXMkI5aW9LWDFWNDJMQml1bEZVQndvaVVPMmo3WGZvUmppZk82UkFJbDlpbGpqajBCM0tlOGhNYzd6OFllaXZ4Zk5FS3ZQbDlGTzZfcm1TUEJxOEh6dkkyQXNiSGp2cHVfZmt2UDRVUTNPdl9OY2EzOFQ2bk9OYXZxaE9QMUJ3WHfSAbABQVVfeXFMTXRKVDB6ODV6ajVwX01hY1pxUFRteEx2WTRpck1feHZTWkpuMHYzVE9hakNjTEhhci00RUt0aTVrSWZFdUJHMUNXTWZFYWYwLUpBZm1FWVZnMkp0dXVUeW1leXpIQkdwWHFKUE1uNUpjVzk0TGVxbUlaS0lNb3JRenJiQlRKS1VwMXV5OV94RUVqTUhzSXhUZk9yaWdTTzRhNnYzM0FoekVEenRZRHpOOVU?oc=5",
+      "outlet": "El Comercio",
+      "category": "seguridad",
+      "secondary_categories": [
+        "bici_peaton"
+      ],
+      "published_at": "2026-11-14T08:00:00Z",
+      "date": "2026-11-14",
+      "source_feed": "gnews_peaton_ruido",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-2b469ea1e5bf"
+    },
+    {
+      "title": "El Ayuntamiento de Gijón habilitará cien nuevas plazas de aparcamiento en Nuevo Roces antes de finalizar el año",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSWl3UmlocUw2STBXM1AzMXpOZHZVQy12Y3E0b1VXSHktRWRnRVNMakc0akZGeVRHcjlWaVk3WHhyQ2FOWXVoTFl5dDJvQnZmWUNwaDNBelRNNkhxY210a2k2MkwyNG1YbmVLX0lFeDBHNlRPSzNXQU5JSTdrUTFWc3RGY0ZkazV1bGo1QjYwQ0ZMM0RRbnoxTkpDM2tfSkRvN0VFWDh2YlpfOEFWdmVSQVBzREhyeU3SAbwBQVVfeXFMTk15alZuUjBqNmhOQlhuMlJfcGhNalloQmRLYVFCNVdVUUYtT29sNVZYemF0MWNCbW1oRlZjZGJTMGIzd1EtT0gtNlpwZ2JEakQ0M2F2ZTRxZHVBVjRld1lsbXhtYi0teWQxekp3bTBuaWJPRnVCZXNRSExxNGxLX1BNdjZZTHdFbGNCZ3ZzV01Rd3dXbm0wSXRDVWJKV1BpbXRTVzJvUUM0Wl9pSFpvOG96ZUlRV3FxUTJzREY?oc=5",
+      "outlet": "El Comercio",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-11-12T08:00:00Z",
+      "date": "2026-11-12",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-2bbe709e72bf"
+    },
+    {
+      "title": "El vial del campus de Gijón, ya remodelado, permite recuperar el transporte público",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1dzX1htSk5wMlR3RmNkaEh4LWNESUtuTGVicTZDT3pWemlnUUxKZzBBWldRYnBHdHpDTWdRb3d5dUxMQi1QQnMxY0ZkRHAtODlkMmZNcS02WGhrTEJwNFVEV2o1MUl2WG8wOGRvc09SR2F1RHhjMWctdWNMTVplUTFOTjhVMHNPVy1WWXBuZHbSAZYBQVVfeXFMTjN2ZGhzWFRQNkV0cjNOTGZvSF90cVg2ODhCdHo2Y0NvaHNJZnZvaERyYlFWd21qdzJEUlVtNkc0ZTdzc2hkNzFpZjRUZERYRjBRRTdmTTBaODJVWWhta0ZlS0lIVk9qS0l4M3JINFZrY1RlZ0RRU1F5RFlNX29qMm93dklwSnBjbklWdGdLVHJVODJDbk53?oc=5",
+      "outlet": "La Nueva España",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-11-12T08:00:00Z",
+      "date": "2026-11-12",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-d362261db953"
+    },
+    {
+      "title": "Gijón creará cien plazas de aparcamiento en Nuevo Roces antes de final de año",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX3N4N1llQXNpWGJLb1dMMk5GOEM2cDJxeUJDd2ItRWJLc0FMblN4akpIc3phVnBnclBWbkNtamc5d1BSOFQ0OXRyYUtGSkFxTTVScWI2NlR2djdaNXAwSlBXbHNVY0pTay1QUHdBZE9FQlo1cmx3UnhyXzBoZW1rVGlES3Jvbm9JNmJRVnFpdkVQd2hKTHNyWWhlUzViX1BUTHQ5OXJseC1nTWtBdU9RWWtCc1NYRERKZV9QWTJ6ak9hRWtyT0U0cFNDcVo2YlAyRC1ETWxZVkpxOE3SAfcBQVVfeXFMTXpGNEZ1Q2kyZ2M2bmcxUlVsRWhoX0dQdFdpTW4tekxSbUJLZ1FwZmo1QkVraXByN1U5SG5oV0dLbXFuS0drS2NSbnd5NnFaZE01ZWtqWEY1UlRKallKR0VKekxORVR3cnR5WkNyS1U4UXd3dHRjdWQxVl96c2ZvVzRMS3NkZFVTaGVqdmRkLWZxbFdHanZsT0ZQakNNVXhKSHVhNThUMHA1SmdvYmlRMmk2Z0V6SEZ0LUdpNEw2T1ctbC1Fa2Faa09rQ21sbG1NR012dVptaldWMi1YX2lnZ2tOV0lTSkpJLW5mMmZMZHlQcEsxaWhCaw?oc=5",
+      "outlet": "La Voz de Asturias",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-11-12T08:00:00Z",
+      "date": "2026-11-12",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-83594e2b08f6"
+    },
+    {
+      "title": "Gijón: Los autobuses de Emtusa retoman el paso, desde este viernes, por Blasco de Garay tras la reforma de la calle",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMEVXMGxYSFVFX0t6MzhZOVhUa1Z0dnVRVkhYYWNNUzZ3NFJ2QjhwUlN4el9tamgyanNSbWtLZ0FVVWV3cHRkTzduMWpRdzBwN1psbTA0QVRmU0JQaTN6RVg0aE0yYWNzR1ZnelA3ZFBKeURrdVlhY3RnUC0xQVN5Q2Y4YTltU2FIclY3Q1ZlcTZrR2o1bmwwWUJuQjZSaXo1cnhFZEZVcEpiWEtvV1dNTzhSR29TSkFXMnM4X2dVeG9neFZlT0pFeHdEY1JsdzA?oc=5",
+      "outlet": "Europa Press",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-11-12T08:00:00Z",
+      "date": "2026-11-12",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-c27651d4aa4b"
+    },
+    {
+      "title": "Gijón: Nuevo Roces contará con un centenar de plazas nuevas de aparcamiento",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcS1fdk9rSHZJbk1EaVRpbkd0U0R2TnFSbkgwSGp5Q1lvVl82WkRJcl9ZSTRxQ1h1eWxlRGtXcHRxUk1scTNyS2hWTFl4M2lSS2NPYVJQLXpndE1NWkZsdk16dXVpVzQ2RGNpM3dCMGlSRWhReloyZmgzQTdmQV9FT0o1ZldpVjRpQXoySHVfX01uajVCNk1pdEZHYkFITmtxbElkTVBVZVQxQnBpQmluLWlPSFZicjFDNFlFbm9US1dXLUE?oc=5",
+      "outlet": "Europa Press",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-11-12T08:00:00Z",
+      "date": "2026-11-12",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-d5db736afb2e"
+    },
+    {
+      "title": "El aparcamiento de Alcampo en Gijón incorpora una planta fotovoltaica de 1.150 kWp",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSk03dkNmazBOdi1UZ09ET0RBRFZBeWFZNUpUTTNvYjN0cFljaklyOTNubU1mWFpyb0MxOGV3S3I2VmZiUnQ2ZmJHbUppM0hRR2lvZkVlcjYyTFFEQ243Y2hjLUI4WC1fMU1QSGNGNndRLVlFWHl2bEZOdVdJclFMY05saEZ5bVBXQ0JSM3c4VE5QWm1wbGFueFNfQXBISlh4cFVQOE9QLXo?oc=5",
+      "outlet": "eseficiencia",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-11-10T08:00:00Z",
+      "date": "2026-11-10",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-397fef1ed08c"
+    },
+    {
+      "title": "Herido un conductor tras arrollar el tren Gijón-Laviana la furgoneta que conducía en un paso a nivel sin barreras en San Martín",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcW45WUpnNkN0Ml81SGdkeTRId1k5T0ExYjZ0cEtGRmtDSVZWS1piOGZjUWRoMFkzSWZmbWxvUlVwbTY2STZLZmU2dXlfV2drdTQyQUlGODAxalozZjk3UXRwM2paZW5nMTVSQ2lYZl9KeEg2Mm1DUHRfd2xyOVU2Ul9kWmtlek45TmVpeGpNWndjQXpxZ2xxRmdJcm5ZV3VhOThTYjZRRVVPbEVPNEFlYU1lSDJoLTl2ZUR1YU1qMElYd3JUWmFKSlBvM0x6djRXcGFGQ3JWU1RXTVdO0gHiAUFVX3lxTE4wTm1VX0JESFktMm50NjdDb21jcjV4Q0J6anpCN3JGRENNUXZIWTM0dU9EblF5TXc3Qk9xSHlybUUwSmdlUlBMRU0zVTFwR1hZdUg0TzFnRjdSZWUxbFFCNFhOcURwVU9HZ21OeWZvVGhRZTFSUzdtMmM2a3NaajVDRW9SeUhPY19FZWh6LUZkNGVIRU9DM1pNLWFOb240NkhwbW9IQVd2cUF0Y09XM2NJcmQ3eDdBXzl3blptZDhIbDY4NEs5TnFCbmlxblN6UG9Qd3ctV2VON3ZlNUVBVE5DOUE?oc=5",
+      "outlet": "El Comercio",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2026-11-10T08:00:00Z",
+      "date": "2026-11-10",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-53eb7e10b4af"
+    },
+    {
+      "title": "El Comité de Empresa de EMTUSA apoya la huelga general y llama a movilizarse el 11-N",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbG5kakt3Wi1fVEZvNTJ1VkhORE9LSUtwVldUekJuSGdHYW1BU1ctUUJtb3h5a0FMeHF2d0xrTWEtaU5aaFdiY0xYUnNpSDJuLUVxU0xpaW5CVnZKZ2E1dzN3WXRmYnRzenpLZmFXNTlxUlFmb2N6aDZhV1d4Q2d0RkJiV1ZSUEhFRjFxMEp0N096YkQwaF92ZXVpeXVxamtLZDBmY0tiWGk?oc=5",
+      "outlet": "miGijón",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-11-09T08:00:00Z",
+      "date": "2026-11-09",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-a88857e74e5e"
+    },
+    {
+      "title": "El nuevo parking del Museo del Ferrocarril de Gijón impulsa una inversión de medio millón de euros para crear 170 plazas de aparcamiento",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcF95dDFZcExIdmpHQm1xNzVIX19Qb3VqcXFlc2xaWW9tajU1c0lnU01KWXpTa1lRa0VTRnhqSEFGTVpZcDIxTnhFLTNMSEpTZWZLRUlPd3ZQano3UkR0MkpNYkNaclJmZkxxUTZ0V0JoWmhxWjlPTlFmaVB2cERRand3aEdKWHNBaENwRTFEOXMzQlFyN3MwTjNDQUZEa2V5YUHSAacBQVVfeXFMTS1yNWhlREY0c0JLTkNMRWllT1F6dlJuN19DdTF5QUxWS2hSZnFUSVZqZmRhbzkyV2FXamtpUnJpdVQ4aDhFVnJMNTlDU3E0VUJYQV9fMWJWa2Z0Uy1td3pBOFE1bXA5MS1FMjdGa29zM0FRVlRrTGNza3BISFhEdloxM19wOWFRa3BQaWVGRE9vYjhSa1FZc1hXQWxKSVY1MGZmZ0JjV0U?oc=5",
+      "outlet": "La Nueva España",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-11-09T08:00:00Z",
+      "date": "2026-11-09",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-ea3cf435acfb"
+    },
+    {
+      "title": "La parada de autobús de Gijón que se está tragando la maleza: «Los conductores ni la ven»",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2dLdk1kZkRsQkkwQkhPNVZ6Q1BBSWZRNVpaVDhaTHpTaDJlaUgzUnpiejNrWEpPajZGUnkyYWlzVUFJaGtRcDU5a2xEUUZnTFBwaWhnd20xSzFCa3VPU3NsQ1VjV2VLTFdxc1owM3oxREd3SHNKQkFUSmk2bjBiaWNLRXhoS3I0emhzMktyN2dQWjE1QmhhZmtvbENrR2h4V0hKYS1Hby0yeW8?oc=5",
+      "outlet": "miGijón",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-11-09T08:00:00Z",
+      "date": "2026-11-09",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-854288467990"
+    },
+    {
+      "title": "Gijón acumula unos 200 vehículos abandonados ocupando plazas de aparcamiento",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdDRyXzREUUZXdzFYZFhxWVhhWV8zNjdabWY0NU1fU29TazNOaU55MHNyYl9zYWluNlRXRlB3WjhtclpaLTFiamhHdmpGYzNzQlVkYktacExiSXNsYXNYSzdLNzl1cWNwcE1MNnFSQjIzU2lZTWEyUXpMcUprQlZKOHdXNUxHQTFmX2VlSVFRcVZfX3k5UmhhQU5vTUF4RmI0R182UHh0aklPQUN4V2kzXzVEWkdtRnU4Y0wxUi13NTRPZjB4Tm1rYzVDRlNFclh5N3VULS10NzJ0NnPSAeABQVVfeXFMUHRtRUdIN1pPbzdHWVVUcFFfVmRPdGFMZ3dRc1JWTVhUMEdPYUFHc08ybEpQTTkzZ3Z4Q0JvclhWRFc4bGx3TkJPa0hnSWVXM0xMRG5ScHo3WFhLa2YwNlVTd3QxMTI5ZUh2a3ZEdnJIX1JuY1k0Zm8xSGtrNHRaNmtNS0pmV3pHZ05yNjQxU0pkSExVOGlqLTBXR19UbXR6R0lHZ2RrUWNDMVpPM0d2T1otWEhxNXB6VVdrWF92c2NaR0xFNGtrYUphYWRjU053SHJJVG5WNkNicTVXbzBWOUI?oc=5",
+      "outlet": "RTPA",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-11-07T08:00:00Z",
+      "date": "2026-11-07",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-182a1af96551"
+    },
+    {
+      "title": "La radiografía del tren de Cercanías en Avilés: seis de cada diez trenes que llegan desde Gijón y Oviedo van con retraso",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0gwT0pVRmt1YWtzLXZuOW9aSmFmWFJCbjlITjdLMzI5UUZ4VVAwWFY4VjJ1UUoyLXFuRzBsSDRabGdFT1dLM3c2QWFHNmlWZ01TcHdwck1yVlg3S0QtX29FcmtPaVJkS1Jkb0JFc1o4WS1DYUtYLTZrN2JBRnY4NU13MVZDbnhzd3FBaFI4Z29mbS1x0gGaAUFVX3lxTFBIMHVNbmItamFfM1ZDMWZWbnlLMXphbnMwUkpCZ2o0dGtGYmpKNUc1NFZUMWRadGstcldRbm5fSEhMdUU0UDc4N1MxaFlmT250S1RrV3N4SzFrekNBOWdwY1ZXTzNtSHR6Yk1zSUQxUnNpOVVfNm5DczFDamVJZ1VRbTltaWZzRlZWMDFiMGtIR1RZM3h0VS1lakE?oc=5",
+      "outlet": "La Nueva España",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-11-06T08:00:00Z",
+      "date": "2026-11-06",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-f659b2e7fdc8"
+    },
+    {
+      "title": "La revisión del proyecto del metrotrén de Gijón analizará el estado del túnel y su afectación a edificios colindantes",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDBTVkpvU183SEMwTElqcl9YYUR5ekRXWjM0bTg1YjBNS0Z3MmdSUi1oMDBfRGNxQk1UTVJsVi1XSTViZHpEY0VtTXlUYkxUd0FKUHc4MDdmUDgxcTRGdXRGT3RGSlk4Vm9qT2hxd1VZd3BkeVVzclZrREJiSUlwN2FQcHpDeTgyMjFQQlNld244eUYzRXIyWlR30gGfAUFVX3lxTE5lU0NFOHFKMDFjLUg3OHFLNWtoR2RHcWlsYUQ4MnJQc1hFQmRTR0RRdk5YSFQ4Qmt3WFNVZklueDBwbU1UeXBoSDIwbTJCMy1qUmhjNlkweUpXVi1qQ1NjRkNxOEx6UnktNTNzWGlzaW1hMjV5TWVnUXJMMGUzdjBFN19JMDMtRnBHRVRDRHM0SW1MVEphSmxPd2d1S280aw?oc=5",
+      "outlet": "La Nueva España",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-11-06T08:00:00Z",
+      "date": "2026-11-06",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-b440ae05a3ba"
+    },
+    {
+      "title": "Adif gastará otros dos millones de euros para rehacer el proyecto de dos estaciones del metrotrén en Gijón",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWmxaejB1UEZmZ0xUUVNFd2RuVE9FbkdmVklBMmtyTmN4bGdjMGVtbEFxc2d3LVVydEpOVGdfbmFtclNZb1daU3pObnZQSVpudHZ1V211ekVnbmRzbVJvbFpTb2xVQktFNmVyNDZJZDJsS2ZHYVBhd0huWUNDdWg4TV9Jdk9wcW9jakNHQVh2XzVQaFE4VVBCNV81bGlLaDlEeTJIc3NzeC1NM0nSAbABQVVfeXFMTS1tTWJJYUg3cXNSX01NbDBFeXhlZy1nRUVsUnB2RXhBQ2tBZHFQN01BS0U5RzJ1blM1S2hhcE9SVGplLVFJRmJRVjRjTUsyckVucm1IcjNjTUN4MDV0b0J2eW5QeWlCQ1ljUU56NzYxTmNRRnF6WmVUcmxwV2Y5U2lPRGRmYVJKXzE2NTYxcHozMDBVTC1paXhiZzVjS19jMl9QLW1PNzYwNGFWeGJFQ24?oc=5",
+      "outlet": "El Comercio",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-11-05T08:00:00Z",
+      "date": "2026-11-05",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-2dd9d4fbd965"
+    },
+    {
+      "title": "El puerto de Gijón inicia la elaboración de su Plan de Movilidad Sostenible",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbDFSdmUxMFRNbnVaVGFlTDBJZGVGVFp3b2p2RTZfWlZLaTFFemJyLTU3bXM1REpfX3JoMjdBZ1NXR0l4NGJNLU8xQ3ZFb0FTQ2lKU2drWnlBa1FHb05UMk1sNUIwNlJZaGp4bmppa0xQMmVJb0NuOEZ0eUJHZGNGd0FxOTNRVm1VTzR4alFWZjEtaTRudEZJQTQ2N2dmVHVmeFFBdWtVaGhHdno2dkhra0toY0N4SC1YazE2dTFvQVlQZmxCQWQ2TV9Gdw?oc=5",
+      "outlet": "cadenadesuministro.es",
+      "category": "bici_peaton",
+      "secondary_categories": [],
+      "published_at": "2026-11-05T08:00:00Z",
+      "date": "2026-11-05",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-8da775d44a69"
+    },
+    {
+      "title": "Enésimo revés con el proyecto del metrotrén de Gijón: dos millones de euros más y otro año y medio de trabajos para actualizar el diseño de dos estaciones",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ0lqUmo0Yk5OYjVVTEtKN094TFVQX0VLdW9fcVpPV1FablpxcDRRQnRhdGpnZVI0bnVJVmtrOVM0Q3hnRHFrV3J0a3lmLVBtX0tWZmk2RzR6ZTZ3Z1RINkkwWld6QW1XOE5hYzl6bXNFcXRxeno0UV8yVlVPOFlPZ3FxR1l2NkVKTTdwcUtET2hZOHNiYnpQekotX2NtWEREcmU00gGoAUFVX3lxTE9CT3FodUg2WldLWnRHVlVobnRDTHVneEExNEp6cWF5OEhfb1hvdHJfVFpHYU5yZEtTMVlDVWdxSnFlbDVmZTlXakJqc1NNVGtxaUUxNVA5NFBqV05Va3VDX0wxUXhyNHVaSDlGRlc2UHVYb056cXkzVGNHbzJJY2VBLWxZLWtzZ21OX001cnB5NFFYUTlGZG9rMmRoR093c21QeVNnX1k5UQ?oc=5",
+      "outlet": "La Nueva España",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-11-05T08:00:00Z",
+      "date": "2026-11-05",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-8b9208379371"
+    },
+    {
+      "title": "La ordenanza de Zona de Bajas Emisiones de Gijón queda lista para su aprobación por el Pleno",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSW9UREFkYXVGV1hxZm1rZmo5MFkwZXhhek9fYXgwZmxlQmFZeDNLZkhZbGFueDBLcFZFaDVKaDRRVWQxOG80VVRvdzJJN2ZacnhDXzRpRUUzM0FhbjZlaHI3bWcxUkFHMHVLRlFPa3dMYTNDclJsTFZPeWwzcU00algwdVRVSlpzT0NEbDFLUnZJWjdvcFV6MzRDckVZTDJyVE5aLUN30gGrAUFVX3lxTFBXc2JqSWJjYVEtZ25ZUGt2ZTByQ0t5aW9QRWxnVGR6VWstbUlHQVYxeUt5R2Z0WWxHcjh2MVhINEVmX0NqNGpRWS15V2tMZnZRUVJ4TE9fM09UYjJ0N1p2bVJoVWFtVlNBTl9TdzBmek1RcVhDMWtSMlRhTms2QnRsYnZTUWV4UWQ2RnNlY21PcXJWTE9sNkRBc0xRNm92d3IxOElUd3lYbFY4WQ?oc=5",
+      "outlet": "El Comercio",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-11-05T08:00:00Z",
+      "date": "2026-11-05",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-f94152aa6b69"
+    },
+    {
+      "title": "El PSOE de Gijón alega contra el Plan Especial de Naval Azul: Advierte de problemas de tráfico y aparcamientos",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcDRWYS1MWEgtS00wRjRPaTFRUEFYZi1qX0FNOE1ZMzhJMlhqUVJPM185TTFPTTJLZDFUSDZpLVljempJb2N2MFdjakdTT2tLam4xa0hNNEVfQlc1TkVUblQxeWhQWl93QW9UV3lTUWxsYldXOUtPWGtheDR5S1ZrclJlUmhja2dtNngyS040Q0lWZDZHQmRKMUlRZ0tnc05tUVBzUGRWT0lrS0pQc0luTUFRdVh0ZUlJVDktVW5TakUzTWZXRWlOUXhFakhRSTZreGJHSmhnREtKckFER25QWll4ZTd6Qlp4?oc=5",
+      "outlet": "Europa Press",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-11-04T08:00:00Z",
+      "date": "2026-11-04",
+      "source_feed": "gnews_peaton_ruido",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-aa914e076210"
+    },
+    {
+      "title": "El Puerto de Gijón licita la redacción de un plan de movilidad sostenible con la vista puesta en el proyecto de Ionway",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQak0wTXo3bEhrR2F3a21EVFZ2NUR5NFUzaVRFcjFkMU1RRl84NmdqZ19wSmp5QnBtcHdWck5HdFdwNXFWa1hQOUc4ODBIR2JTcFpvUlk0YjNUakR2WWpuMDdOQ1N2djc5TVd0NkVMZzhWZFRHbjc4RktabWRFSXJBdU4wUVlDWjNSeXltNGd4VUtNUmNMa3BjamtLT2MxMUxYNFJkdURPaTNRRkxybk05Z2RlVzNYckFV0gG-AUFVX3lxTE9hQ1hlVVFQcTkyQVBuYmV3UXdsWC1OZGItM2w1c2cwdEN5TFBCTFN1WkpyV2lCU2xZS2VLclRDczhQWnNobC0tWGcxU2xXWFNNMG5Kek50em9VQTRuQkxvNUVWM1pBb29zRHhKRl82bU5GcEhTUjhZczlOSUVnY3hXQ0UtaVMxRUs4S3JSb1ZmazNJQVZpWGxZb2JnUWZ0ZHRLdUFZWFA5NkNVOXQ0aVh2a3VIaTNjdkdjXzZDX3c?oc=5",
+      "outlet": "El Comercio",
+      "category": "bici_peaton",
+      "secondary_categories": [],
+      "published_at": "2026-11-04T08:00:00Z",
+      "date": "2026-11-04",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-9d801991cf26"
+    },
+    {
+      "title": "Otro récord de los autobuses de Gijón: Emtusa supera por octavo mes consecutivo los dos millones de viajeros mensuales",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOTBRd1ZncmJOaWhyUVFCQ0hyeUdDMmdVU2VLS0dGSllEdTlaZnFHRVJBd2x1S0VIdFBWaFhzc0QxRTFNc1puYWxzb2VfakpMMl9yV0lpS1AxYUFMMjNmb1pHT2hxalNpUUtCelp4OF8wZml5djFZbkluV2VDN0VzVEZuYVB4OXIxLUlEczNmX3fSAZYBQVVfeXFMTUFBVlNGNnE1VzJkODl2RmpxbVhBYWRqSTA2Q1I2MXpTeE1yNjBPOXJIRUw4RjF5R2tYdVAzSzc4TWZNZGc4VGNTLTFVeTZjSzRiOEM3WkVNQy14MkFPS3VNZXlmSFBnbTNmeHVCbl9jNHpBWUVJS3FQVS1xSmlrbjFneXlsTUtKeGhQdm1jUjUzbEMxQ3FR?oc=5",
+      "outlet": "La Nueva España",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-11-04T08:00:00Z",
+      "date": "2026-11-04",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-d1cec4822dee"
+    },
+    {
+      "title": "El nuevo sistema de zona azul de Luanco arranca con tarifas superiores a las de Oviedo o Gijón",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVUx3UlBQRWtWOEF1NDh3Y1VtZ1NkMUNaWHIzakl0YVVJVEJhcG9NUDZEVEtDdkVxMXlLWXhScmVqbFRxdzNJdDk3QThvYUxaQUlJTlRremhEdmlqemh5cTBRcURHeF9ta2pYa21haEt0SUhZT21qUHR2RWhhLUZaNUdRd1N2ZzRjRFHSAY8BQVVfeXFMUHhIeDhfX2pSVEF4YUZkQ2pUMU0yeWZ6c2tycldnVmVGeUt2aWgzT3k2S3Q4MVNDN1lWVldPZTlqckxTS2ZMNkIzSmhGUTRwTVNFbXM0RXQ3SEF0TDdROHItbEZqSWxzdDdkUVpZNXVOMnJ2ZURqR3dkalN4N0Raa0ozUUliSmF4d0xOb0VDOEk?oc=5",
+      "outlet": "La Nueva España",
+      "category": "coche_zbe",
+      "secondary_categories": [],
+      "published_at": "2026-10-31T07:00:00Z",
+      "date": "2026-10-31",
+      "source_feed": "gnews_bici_zbe",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-f03de8783a5d"
+    },
+    {
+      "title": "Cuarto accidente en la \"Y\" seguido en Gijón: vuelca un camión de Emulsa",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWEtiNzZZSy1WWVF0ODhUVUowTlhZZlpDTjVtLVJuS0kxNl81QnpTWklQVmQ3aldiRE9KeUR3MllldTZMZVdtcnFWc3hNVER3bERrZFZreHpGeVVCSUlhZk1sajJyc0FiNk1EWndCUlJRWndvblItWlZaMXZ1WnVUMFdiMHZzdEEwbUVLeEZUWkM0d9IBlwFBVV95cUxQTjl3S1JId2dsalkzYXh2eEdRaGhjRFIxc1NfZEFxNEItdHpXOTEtQ2NFbFdOQzNsWnVUQWg5WlpuLU9tLWtmQUI3X09QODlwNkh2UzM5YXRLSXVfV2xXM0hBWHBGOWZ6QVRySGJMSHJiZGNIQTEwbC1CSkZxMUtUQ1VUMEx0UXpFelROazNKU1NISVZzelQw?oc=5",
+      "outlet": "La Nueva España",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2026-10-30T07:00:00Z",
+      "date": "2026-10-30",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-3a66650a308f"
+    },
+    {
+      "title": "Gijón conecta ciencia y empresa para convertir la investigación en nuevos tratamientos y tecnología sanitaria",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSTNQVEtSbVVHZi1nOC10U0Nac0pSWjY5OGNodVp2OUxOMHdPcU8tVFRVX2NUN21yblpTUDNzRlV0b0RaTzRUeDZYckZIMmFleWNhX1FWenF1YU9oZFpQNm9wVUxxekZ2MHpuanpldm5UQXdmQTdDYlY1NVRCZnhIRkNLVExzUEttZk1IN2NPelZUeWl1Z01hYzE4NlNwU3RaYzd5SkowUDVQMmY2NGdGYXZ0NUljM3RqMzQ5b1E1QWRNazRlSm9UaDJB?oc=5",
+      "outlet": "miGijón",
+      "category": "transporte",
+      "secondary_categories": [],
+      "published_at": "2026-10-30T07:00:00Z",
+      "date": "2026-10-30",
+      "source_feed": "gnews_transporte",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-3cec6bd2073b"
+    },
+    {
+      "title": "Semana Alternativa de la Movilidad #MOVILIZATE 2026",
+      "summary": "De nuevo, volvemos a la carga con la Semana Alternativa de la Movilidad, #MOVILIZATE. Una semana con todo tipo de propuestas de debate, culturales y sobre el terreno. Para ello junto a organizaciones y entidades colaboradoras, vamos a…",
+      "url": "https://oxm.es/2026/10/18/movilizate2026/",
+      "outlet": "OXM",
+      "category": "oxm",
+      "secondary_categories": [],
+      "published_at": "2026-10-18T15:47:49Z",
+      "date": "2026-10-18",
+      "source_feed": "oxm_feed",
+      "is_direct_link": true,
+      "is_oxm": true,
+      "id": "press-23237b10cfdd"
+    },
+    {
+      "title": "¿Qué alcaldía hizo más carriles bici en Gijón / Xixón?",
+      "summary": "La red de carriles bici de Gijón no surgió de la nada, si no que se fue construyendo año a año, mandato a mandato, desde 1988 hasta la actualidad. En este artículo revisaremos qué alcaldía ha contribuido más a la red ciclista de la ciudad…",
+      "url": "https://oxm.es/2026/08/18/que-alcaldia-hizo-mas-carriles-bici-en-gijon/",
+      "outlet": "OXM",
+      "category": "oxm",
+      "secondary_categories": [
+        "bici_peaton"
+      ],
+      "published_at": "2026-08-18T15:04:45Z",
+      "date": "2026-08-18",
+      "source_feed": "oxm_feed",
+      "is_direct_link": true,
+      "is_oxm": true,
+      "id": "press-2f251c003241"
+    },
+    {
+      "title": "Gijón/Xixón, entre las ciudades de su tamaño con más siniestros contra peatones y motoristas",
+      "summary": "Hemos comparado Gijón/Xixón con ciudades de tamaño parecido (Entre 200.000 y 300.000). Gijón/Xixón no solo está en la parte alta del grupo en siniestros con víctimas, sino que destaca especialmente en dos frentes muy concretos, los…",
+      "url": "https://oxm.es/2026/06/08/gijon-xixon-entre-las-ciudades-de-su-tamano-con-mas-siniestros-contra-peatones-y-motoristas/",
+      "outlet": "OXM",
+      "category": "oxm",
+      "secondary_categories": [
+        "seguridad",
+        "bici_peaton"
+      ],
+      "published_at": "2026-06-08T16:05:05Z",
+      "date": "2026-06-08",
+      "source_feed": "oxm_feed",
+      "is_direct_link": true,
+      "is_oxm": true,
+      "id": "press-da051e71a425"
+    },
+    {
+      "title": "VMP en el centro: Una restricción arbitraria que no mejora la seguridad vial",
+      "summary": "Desde OXM consideramos que prohibir la circulación de VMP’s por las calles principales del centro es una medida injustificada. Esta medida es una decisión populista, que poco tiene que ver con la seguridad de los peatones y resolver los…",
+      "url": "https://oxm.es/2026/05/29/vmp-en-el-centro-una-restriccin-arbitraria-que-no-mejora-la-seguridad-vial/",
+      "outlet": "OXM",
+      "category": "oxm",
+      "secondary_categories": [
+        "bici_peaton",
+        "seguridad"
+      ],
+      "published_at": "2026-05-29T09:04:10Z",
+      "date": "2026-05-29",
+      "source_feed": "oxm_feed",
+      "is_direct_link": true,
+      "is_oxm": true,
+      "id": "press-1520e5c35e0f"
+    },
+    {
+      "title": "Cambio a peor en la linea 18 de Emtusa.",
+      "summary": "Tras ver el gráfico que acompaña este artículo, surge cierta mueca de incredulidad al ver el nuevo trazado que presenta la línea 18 de EMTUSA. Desde el Observatorio, nos declaramos en contra de este cambio que comenzó a operar el lunes 27…",
+      "url": "https://oxm.es/2026/04/29/cambio-a-peor-en-la-linea-18-de-emtusa/",
+      "outlet": "OXM",
+      "category": "oxm",
+      "secondary_categories": [
+        "transporte"
+      ],
+      "published_at": "2026-04-29T15:15:42Z",
+      "date": "2026-04-29",
+      "source_feed": "oxm_feed",
+      "is_direct_link": true,
+      "is_oxm": true,
+      "id": "press-9bde6665c295"
+    },
+    {
+      "title": "¿Fraude en la zona de bajas emisiones?",
+      "summary": "El Observatorio Xixonés de Movilidad y Ecoloxistes n’Aición d’Asturies han presentado recientemente una solicitud formal ante el Ministerio de Transportes y Movilidad Sostenible para que revise la justificación de los fondos públicos…",
+      "url": "https://oxm.es/2026/04/20/fraude-en-la-zona-de-bajas-emisiones/",
+      "outlet": "OXM",
+      "category": "oxm",
+      "secondary_categories": [
+        "coche_zbe",
+        "bici_peaton"
+      ],
+      "published_at": "2026-04-20T20:31:45Z",
+      "date": "2026-04-20",
+      "source_feed": "oxm_feed",
+      "is_direct_link": true,
+      "is_oxm": true,
+      "id": "press-8b06f359da65"
+    }
+  ],
+  "hemeroteca_siniestros": {
+    "source": "Hemeroteca ciudadana de siniestros OXM (web/data/crashes.geojson)",
+    "available": true,
+    "total_crashes": 343,
+    "total_with_url": 341,
+    "fatal_crashes": 15,
+    "vru_crashes": 179,
+    "atropellos": 71,
+    "date_range": {
+      "oldest": "2023-01-02",
+      "newest": "2026-12-19"
+    },
+    "by_year": [
+      {
+        "year": 2023,
+        "count": 69,
+        "fatal": 3
+      },
+      {
+        "year": 2024,
+        "count": 89,
+        "fatal": 4
+      },
+      {
+        "year": 2025,
+        "count": 73,
+        "fatal": 5
+      },
+      {
+        "year": 2026,
+        "count": 112,
+        "fatal": 3
+      }
+    ],
+    "by_outlet": [
+      {
+        "outlet": "El Comercio",
+        "count": 202,
+        "share_pct": 58.9
+      },
+      {
+        "outlet": "La Nueva España",
+        "count": 117,
+        "share_pct": 34.1
+      },
+      {
+        "outlet": "Gijón Radio TV",
+        "count": 9,
+        "share_pct": 2.6
+      },
+      {
+        "outlet": "RTPA",
+        "count": 6,
+        "share_pct": 1.7
+      },
+      {
+        "outlet": "Archivo prensa",
+        "count": 3,
+        "share_pct": 0.9
+      },
+      {
+        "outlet": "miGijón",
+        "count": 3,
+        "share_pct": 0.9
+      },
+      {
+        "outlet": "La Voz de Asturias",
+        "count": 1,
+        "share_pct": 0.3
+      },
+      {
+        "outlet": "MSN",
+        "count": 1,
+        "share_pct": 0.3
+      },
+      {
+        "outlet": "Otro",
+        "count": 1,
+        "share_pct": 0.3
+      }
+    ],
+    "recent_items": [
+      {
+        "id": "oxm-2026-001",
+        "date": "2026-12-19",
+        "title": "Susto en Gijón tras chocar un vehículo con un motorista",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/susto-gijon-tras-chocar-vehiculo-motorista-20261219204034-nt.html",
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto",
+        "corridor": "Av. Pablo Iglesias",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche",
+          "moto"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-002",
+        "date": "2026-12-18",
+        "title": "Herida una mujer tras un accidente con tres vehículos implicados en el centro de Gijón: \"El golpe fue brutal\"",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/12/18/herida-mujer-accidente-tres-vehiculos-137656844.html",
+        "barrio_id": "centro",
+        "barrio_name": "Centro",
+        "corridor": "Marqués de San Esteban / Fomento / El Carmen",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-003",
+        "date": "2026-12-03",
+        "title": "Susto en la ronda de Gijón: un coche pierde el control y se sale de la vía",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/12/03/susto-ronda-gijon-coche-pierde-137158747.html",
+        "barrio_id": "roces",
+        "barrio_name": "Roces",
+        "corridor": "Av. de Oviedo / Ctra. Carbonera / Ceares",
+        "victims": 0,
+        "fatal": false,
+        "severity": "property",
+        "actors": [
+          "coche"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-004",
+        "date": "2026-12-02",
+        "title": "Un motorista resulta herido al colisionar con un coche en Gijón",
+        "outlet": "RTPA",
+        "url": "https://www.rtpa.es/noticias-sucesos/2026-12-02/Un-motorista-resulta-herido-al-colisionar-con-un-coche-en-Gijon_111796208695.html",
+        "barrio_id": "jove",
+        "barrio_name": "Jove",
+        "corridor": "Otros viales urbanos",
+        "victims": 1,
+        "fatal": false,
+        "severity": "severe",
+        "actors": [
+          "coche",
+          "moto"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-005",
+        "date": "2026-11-29",
+        "title": "Un conductor se da a la fuga en Gijón tras arrollar a un joven menor de edad en moto que acaba herido grave",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/11/29/conductor-da-fuga-gijon-arrollar-136988004.html",
+        "barrio_id": "santurio",
+        "barrio_name": "Santurio",
+        "corridor": "Otros viales urbanos",
+        "victims": 1,
+        "fatal": false,
+        "severity": "severe",
+        "actors": [
+          "coche",
+          "moto",
+          "peaton"
+        ],
+        "is_atropello": true
+      },
+      {
+        "id": "oxm-2026-006",
+        "date": "2026-11-28",
+        "title": "Cinco heridos por el frenazo de un autobús en Gijón",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/cinco-heridos-frenazo-autobus-gijon-20261128203916-nt.html",
+        "barrio_id": "nuevo-gijon",
+        "barrio_name": "Nuevo Gijón-La Peral",
+        "corridor": "Otros viales urbanos",
+        "victims": 5,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "bus"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-007",
+        "date": "2026-11-27",
+        "title": "Trasladan al Hospital de Jove a un motorista tras colisionar con un turismo en la carretera de Gijón en sentido Luanco",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/11/27/trasladan-hospital-jove-motorista-colisionar-136932414.html",
+        "barrio_id": "jove",
+        "barrio_name": "Jove",
+        "corridor": "Otros viales urbanos",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche",
+          "moto"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-009",
+        "date": "2026-11-20",
+        "title": "Herida una mujer al ser atropellada por una motocicleta en Gijón",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/herida-mujer-atropellada-moto-gijon-20261120191710-nt.html?mrfcid=202611206b00912d8711bf0d5283c38e",
+        "barrio_id": "montevil",
+        "barrio_name": "Montevil",
+        "corridor": "Av. de la Constitución / Foro / Pumarín",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "moto",
+          "peaton"
+        ],
+        "is_atropello": true
+      },
+      {
+        "id": "oxm-2026-008",
+        "date": "2026-11-20",
+        "title": "Susto en Gijón: un coche se empotra de noche contra una barbería",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/11/21/susto-gijon-coche-empotra-noche-136705027.html",
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares",
+        "corridor": "Otros viales urbanos",
+        "victims": 0,
+        "fatal": false,
+        "severity": "property",
+        "actors": [
+          "coche"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-010",
+        "date": "2026-11-17",
+        "title": "Susto en la carretera de Fontaciera, en Gijón: vuelca una furgoneta de grandes dimensiones y casi tira una farola",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/susto-carretera-fontaciera-gijon-vuelca-furgoneta-farola-20261117231246-nt.html",
+        "barrio_id": "porceyo",
+        "barrio_name": "Porceyo / Cenero",
+        "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
+        "victims": 0,
+        "fatal": false,
+        "severity": "property",
+        "actors": [
+          "furgoneta",
+          "mobiliario"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-011",
+        "date": "2026-11-16",
+        "title": "Una conductora arrolla un semáforo en El Náutico, en Gjión",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/conductora-arrolla-semaforo-nautico-gjion-20261116194648-nt.html",
+        "barrio_id": "centro",
+        "barrio_name": "Centro",
+        "corridor": "C/ Munuza / Plaza Parchís / El Náutico",
+        "victims": 0,
+        "fatal": false,
+        "severity": "property",
+        "actors": [
+          "coche",
+          "peaton",
+          "mobiliario"
+        ],
+        "is_atropello": true
+      },
+      {
+        "id": "oxm-2026-013",
+        "date": "2026-11-14",
+        "title": "Herido el conductor de un patinete en Gijón que chocó de madrugada contra otro vehículo",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/herido-leve-conductor-patinete-gijon-choco-madrugada-20261114194643-nt.html",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "corridor": "Av. Príncipe de Asturias / Cuatro Caminos",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche",
+          "vmp"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-012",
+        "date": "2026-11-14",
+        "title": "Un conductor se da a la fuga en Gijón después de provocar un accidente contra un taxi",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/gijon-oeste/2026/11/15/conductor-da-fuga-gijon-despues-136472651.html",
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada",
+        "corridor": "Av. Príncipe de Asturias / Cuatro Caminos",
+        "victims": 0,
+        "fatal": false,
+        "severity": "property",
+        "actors": [
+          "coche",
+          "taxi"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-014",
+        "date": "2026-10-30",
+        "title": "Un camión de Emulsa vuelca en en la AS-II en Gijón cuando se dirigía a la planta de Cogersa de Serín",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/camion-emulsa-vuelca-20261030124828-nt.html",
+        "barrio_id": "roces",
+        "barrio_name": "Roces",
+        "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
+        "victims": 0,
+        "fatal": false,
+        "severity": "property",
+        "actors": [
+          "camion"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-016",
+        "date": "2026-10-29",
+        "title": "Tercer atasco kilométrico en la autopista \"Y\", a la altura del nudo de Serín, en tan solo 24 horas por dos accidentes entre camiones",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/gijon-oeste/2026/10/29/enesimo-atasco-accidente-camiones-nudo-135874940.html",
+        "barrio_id": "verina",
+        "barrio_name": "Veriña / Serín",
+        "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
+        "victims": 0,
+        "fatal": false,
+        "severity": "property",
+        "actors": [
+          "camion"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-015",
+        "date": "2026-10-29",
+        "title": "Tercer atasco kilométrico en la autopista \"Y\", a la altura del nudo de Serín, en tan solo 24 horas por dos accidentes entre camiones",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/gijon-oeste/2026/10/29/enesimo-atasco-accidente-camiones-nudo-135874940.html",
+        "barrio_id": "verina",
+        "barrio_name": "Veriña / Serín",
+        "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
+        "victims": 0,
+        "fatal": false,
+        "severity": "property",
+        "actors": [
+          "camion"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-018",
+        "date": "2026-10-28",
+        "title": "Un accidente con seis vehículos implicados provoca retenciones kilométricas en la \"Y\" y colapsa la zona oeste de Gijón durante dos horas",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/gijon-oeste/2026/10/28/nuevo-accidente-carreteras-asturianas-provoca-135830439.html",
+        "barrio_id": "verina",
+        "barrio_name": "Veriña / Serín",
+        "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
+        "victims": 0,
+        "fatal": false,
+        "severity": "property",
+        "actors": [
+          "coche"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-017",
+        "date": "2026-10-28",
+        "title": "Un nuevo accidente con dos vehículos implicados en Gijón deja un herido leve y provoca cuatro kilómetros de retenciones",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/10/28/nuevo-accidente-vehiculos-implicados-gijon-135859475.html",
+        "barrio_id": "verina",
+        "barrio_name": "Veriña / Serín",
+        "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
+        "victims": 0,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-019",
+        "date": "2026-10-26",
+        "title": "Una furgoneta colisiona contra el muro de El Corte Inglés de Gijón",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/furgoneta-colisiona-muro-corte-ingles-gijon-20261026201134-nt.html",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
+        "corridor": "Otros viales urbanos",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "furgoneta",
+          "mobiliario"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-020",
+        "date": "2026-10-19",
+        "title": "Corte parcial de la autopista desde Gijón por un accidente a la altura del viaducto de Somonte",
+        "outlet": "RTPA",
+        "url": "https://www.rtpa.es/noticias-sucesos/2026-10-19/Corte-parcial-de-la-autopista-desde-Gijon-por-un-accidente-a-la-altura-del-viaducto-de-Somonte_111792394315.html",
+        "barrio_id": "verina",
+        "barrio_name": "Veriña / Serín",
+        "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
+        "victims": 2,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-021",
+        "date": "2026-10-17",
+        "title": "Susto en Gijón por un choque entre un coche y el autobús urbano",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/gijon-oeste/2026/10/17/susto-gijon-choque-coche-autobus-135449459.html",
+        "barrio_id": "laviada",
+        "barrio_name": "Laviada",
+        "corridor": "Marqués de San Esteban / Fomento / El Carmen",
+        "victims": 0,
+        "fatal": false,
+        "severity": "property",
+        "actors": [
+          "coche",
+          "bus"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-022",
+        "date": "2026-10-13",
+        "title": "Atascos y desvíos por una furgoneta que quedó anclada al pretil de una rotonda en Gijón",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/atascos-desvios-furgoneta-anclada-pretil-rotonda-gijon-20261013193011-nt.html",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "corridor": "Av. de la Constitución / Foro / Pumarín",
+        "victims": 0,
+        "fatal": false,
+        "severity": "property",
+        "actors": [
+          "furgoneta"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-023",
+        "date": "2026-10-09",
+        "title": "Herido grave un motorista en Gijón tras chocar con un coche en la avenida de la Constitución",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/motorista-herido-grave-accidente-coche-constitucion-20261009134900-nt.html",
+        "barrio_id": "laviada",
+        "barrio_name": "Laviada",
+        "corridor": "Av. de la Constitución / Foro / Pumarín",
+        "victims": 1,
+        "fatal": false,
+        "severity": "severe",
+        "actors": [
+          "coche",
+          "moto"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-024",
+        "date": "2026-10-03",
+        "title": "Fallece un motorista en Gijón tras perder el control de su vehículo a consecuencia de la lluvia",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/el-llano/2026/10/04/fallece-motorista-gijon-perder-control-134974095.html",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
+        "corridor": "Otros viales urbanos",
+        "victims": 1,
+        "fatal": true,
+        "severity": "fatal",
+        "actors": [
+          "moto"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-025",
+        "date": "2026-09-30",
+        "title": "Un coche invade la acera en la avenida de la Costa, en Gijón, y acaba chocando contra un mupi",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/coche-invade-acera-avenida-costa-gijon-choca-mupi-20260930215220-nt.html",
+        "barrio_id": "la-arena",
+        "barrio_name": "L'Arena",
+        "corridor": "Av. de la Costa / Begoña / Puerta de la Villa",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche",
+          "mobiliario"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-026",
+        "date": "2026-09-29",
+        "title": "Aparatoso accidente entre una furgoneta y un turismo en la plaza del Carmen de Gijón",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/aparatoso-accidente-furgoneta-turismo-plaza-carmen-gijon-20260929150541-nt.html",
+        "barrio_id": "centro",
+        "barrio_name": "Centro",
+        "corridor": "Marqués de San Esteban / Fomento / El Carmen",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche",
+          "furgoneta"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-027",
+        "date": "2026-09-27",
+        "title": "Un motorista herido en Gijón tras sufrir un accidente con un coche",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/09/27/motorista-herido-gijon-sufrir-accidente-134735183.html",
+        "barrio_id": "nuevo-roces",
+        "barrio_name": "Nuevo Roces",
+        "corridor": "Otros viales urbanos",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche",
+          "moto"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-030",
+        "date": "2026-09-24",
+        "title": "Una colisión ciclista en el Muro de Gijón deja a dos personas heridas",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/09/24/colision-ciclista-muro-gijon-deja-134655631.html",
+        "barrio_id": "cimavilla",
+        "barrio_name": "Cimavilla",
+        "corridor": "Otros viales urbanos",
+        "victims": 2,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "bici",
+          "mobiliario"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-029",
+        "date": "2026-09-24",
+        "title": "Un motorista atropella a una mujer en Gijón, agrede a un testigo y se da a la fuga",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/el-llano/2026/09/24/motorista-atropella-mujer-gijon-agrede-134624338.html",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
+        "corridor": "Otros viales urbanos",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "moto",
+          "peaton"
+        ],
+        "is_atropello": true
+      },
+      {
+        "id": "oxm-2026-028",
+        "date": "2026-09-24",
+        "title": "Una mujer herida en una colisión entre dos coches en el centro de Gijón",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/09/24/mujer-herida-colision-coches-centro-134650797.html",
+        "barrio_id": "centro",
+        "barrio_name": "Centro",
+        "corridor": "Av. de la Costa / Begoña / Puerta de la Villa",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche",
+          "taxi"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-032",
+        "date": "2026-09-21",
+        "title": "Dos accidentes en cuestión de minutos y a escasos metros en pleno centro de Gijón",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/09/21/accidentes-cuestion-minutos-escasos-metros-134503072.html",
+        "barrio_id": "centro",
+        "barrio_name": "Centro",
+        "corridor": "Marqués de San Esteban / Fomento / El Carmen",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche",
+          "peaton"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-031",
+        "date": "2026-09-21",
+        "title": "Dos accidentes en cuestión de minutos y a escasos metros en pleno centro de Gijón",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/09/21/accidentes-cuestion-minutos-escasos-metros-134503072.html",
+        "barrio_id": "centro",
+        "barrio_name": "Centro",
+        "corridor": "Marqués de San Esteban / Fomento / El Carmen",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche",
+          "moto"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-033",
+        "date": "2026-09-15",
+        "title": "Una motorista resulta herida en Gijón al estrellarse por confundir el acelerador con el embrague",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/09/15/motorista-resulta-herida-gijon-estrellarse-134316670.html",
+        "barrio_id": "viesques",
+        "barrio_name": "Viesques",
+        "corridor": "Otros viales urbanos",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "moto"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-034",
+        "date": "2026-09-14",
+        "title": "Una joven herida y cinco coches implicados en un accidente en Gijón: el siniestro genera un enorme atasco",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/09/14/herido-cinco-coches-implicados-accidente-134287153.html",
+        "barrio_id": "nuevo-roces",
+        "barrio_name": "Nuevo Roces",
+        "corridor": "Otros viales urbanos",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-035",
+        "date": "2026-09-11",
+        "title": "Evacuado en UVI Móvil tras sufrir un accidente de moto en Gijón",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/gijon-oeste/2026/09/11/evacuado-uvi-movil-sufrir-accidente-134180216.html",
+        "barrio_id": "tremanes",
+        "barrio_name": "Tremañes",
+        "corridor": "Otros viales urbanos",
+        "victims": 1,
+        "fatal": false,
+        "severity": "severe",
+        "actors": [
+          "coche",
+          "moto"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-037",
+        "date": "2026-09-01",
+        "title": "Herida muy grave una mujer de 61 años al ser atropellada por un patinete en el barrio de El Llano, en Gijón",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/herida-grave-mujer-anos-atropellada-patinete-barrio-20260901201152-nt.html",
+        "barrio_id": "centro",
+        "barrio_name": "Centro",
+        "corridor": "Av. del Llano",
+        "victims": 1,
+        "fatal": false,
+        "severity": "severe",
+        "actors": [
+          "peaton",
+          "vmp"
+        ],
+        "is_atropello": true
+      },
+      {
+        "id": "oxm-2026-036",
+        "date": "2026-09-01",
+        "title": "Susto en Gijón: atienden a un hombre tras sufrir una caída dentro de un autobús",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/gijon-oeste/2026/09/01/susto-gijon-atienden-hombre-sufrir-133853146.html",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
+        "corridor": "Av. Príncipe de Asturias / Cuatro Caminos",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "bus"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-038",
+        "date": "2026-08-27",
+        "title": "Un accidente entre dos coches en Gijón provoca tres heridos",
+        "outlet": "La Nueva España",
+        "url": "https://www.lne.es/gijon/2026/08/27/accidente-coches-gijon-provoca-tres-133719782.html",
+        "barrio_id": "centro",
+        "barrio_name": "Centro",
+        "corridor": "Otros viales urbanos",
+        "victims": 3,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "coche"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-039",
+        "date": "2026-08-24",
+        "title": "Una persona herida tras un espectacular accidente en la Ronda de Gijón",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/persona-herida-espectacular-accidente-ronda-gijon-20260824231338-nt.html",
+        "barrio_id": "tremanes",
+        "barrio_name": "Tremañes",
+        "corridor": "Otros viales urbanos",
+        "victims": 1,
+        "fatal": false,
+        "severity": "minor",
+        "actors": [
+          "furgoneta"
+        ],
+        "is_atropello": false
+      },
+      {
+        "id": "oxm-2026-041",
+        "date": "2026-08-21",
+        "title": "Buscan a un joven que huyó tras volcar de madrugada con un coche en Santa Bárbara, en Gijón",
+        "outlet": "El Comercio",
+        "url": "https://www.elcomercio.es/gijon/buscan-joven-huyo-volcar-coche-santa-barbara-gijon-20260821115143-nt.html",
+        "barrio_id": "santa-barbara",
+        "barrio_name": "Santa Bárbara",
+        "corridor": "Otros viales urbanos",
+        "victims": 0,
+        "fatal": false,
+        "severity": "property",
+        "actors": [
+          "coche",
+          "bus"
+        ],
+        "is_atropello": false
+      }
+    ]
+  }
+}

@@ -20,9 +20,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: oxm-data-sync
+  cancel-in-progress: false
+
 jobs:
   update-data:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -38,6 +43,14 @@ jobs:
             python3 pipeline/sync_live.py --dry-run
           else
             python3 pipeline/sync_live.py
+          fi
+
+      - name: Fetch daily Gijón mobility press RSS (fail-safe)
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 pipeline/fetch_press.py --dry-run
+          else
+            python3 pipeline/fetch_press.py
           fi
 
       - name: Commit and push updated data if real changes exist

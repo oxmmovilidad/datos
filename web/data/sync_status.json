@@ -1,107 +1,119 @@
 {
-  "synced_at": "2027-01-01T07:19:56Z",
-  "mode": "live",
+  "synced_at": "2027-01-01T22:18:39Z",
+  "mode": "offline",
   "dry_run": false,
-  "offline": false,
+  "offline": true,
   "overall_status": "ok",
   "summary": {
     "sources_checked": 8,
-    "sources_updated": 7,
-    "sources_fallback_lkg": 1
+    "sources_updated": 0,
+    "sources_fallback_lkg": 0
   },
   "sources": [
     {
       "id": "siniestros-2023",
       "label": "Google Sheets Siniestros OXM (2023)",
       "target": "data/raw/siniestros_tab_Gij_n_2023_0.csv",
-      "status": "updated",
-      "http_status": 200,
+      "status": "offline_lkg_ok",
+      "http_status": null,
       "bytes": 19002,
       "records": 70,
-      "message": "Actualizado correctamente: CSV válido (70 filas)"
+      "message": "Modo offline (last-known-good): CSV válido (70 filas)"
     },
     {
       "id": "siniestros-2024",
       "label": "Google Sheets Siniestros OXM (2024)",
       "target": "data/raw/siniestros_tab_Gij_n_2024_961406300.csv",
-      "status": "updated",
-      "http_status": 200,
+      "status": "offline_lkg_ok",
+      "http_status": null,
       "bytes": 24575,
       "records": 90,
-      "message": "Actualizado correctamente: CSV válido (90 filas)"
+      "message": "Modo offline (last-known-good): CSV válido (90 filas)"
     },
     {
       "id": "siniestros-2025",
       "label": "Google Sheets Siniestros OXM (2025)",
       "target": "data/raw/siniestros_tab_Gij_n_2025_994060818.csv",
-      "status": "updated",
-      "http_status": 200,
+      "status": "offline_lkg_ok",
+      "http_status": null,
       "bytes": 18328,
       "records": 74,
-      "message": "Actualizado correctamente: CSV válido (74 filas)"
+      "message": "Modo offline (last-known-good): CSV válido (74 filas)"
     },
     {
       "id": "siniestros-2026",
       "label": "Google Sheets Siniestros OXM (2026)",
       "target": "data/raw/siniestros_tab_Gij_n_2026_631219921.csv",
-      "status": "updated",
-      "http_status": 200,
+      "status": "offline_lkg_ok",
+      "http_status": null,
       "bytes": 30698,
       "records": 113,
-      "message": "Actualizado correctamente: CSV válido (113 filas)"
+      "message": "Modo offline (last-known-good): CSV válido (113 filas)"
     },
     {
       "id": "oxm-abandonados-html",
       "label": "Open User Map HTML (oxm.es/abandonados/)",
       "target": "data/raw/abandonados.html",
-      "status": "updated",
-      "http_status": 200,
-      "bytes": 326165,
+      "status": "offline_lkg_ok",
+      "http_status": null,
+      "bytes": 326205,
       "records": 217,
-      "message": "Actualizado correctamente: HTML OUM válido (217 ubicaciones)"
+      "message": "Modo offline (last-known-good): HTML OUM válido (217 ubicaciones)"
     },
     {
       "id": "oxm-oum-wp-api",
       "label": "WP REST API oum-location (oxm.es)",
       "target": "data/raw/oum_locations.json",
-      "status": "updated",
-      "http_status": 200,
-      "bytes": 327980,
+      "status": "offline_lkg_ok",
+      "http_status": null,
+      "bytes": 464662,
       "records": 217,
-      "message": "Actualizado correctamente (217 registros OUM en 3 páginas)."
+      "message": "Modo offline (last-known-good): 217 registros OUM"
     },
     {
       "id": "oxm-speed-kml",
       "label": "Mapa KML Velocidad Bushnell (OXM)",
       "target": "data/raw/velocidad_map.kml",
-      "status": "kept_lkg",
-      "http_status": 404,
+      "status": "offline_lkg_ok",
+      "http_status": null,
       "bytes": 19643,
-      "records": 0,
-      "message": "Fallo descarga (HTTPError 404: Not Found); se mantiene last-known-good."
+      "records": 12,
+      "message": "Modo offline (last-known-good): KML válido (12 puntos)"
     },
     {
       "id": "gijon-air-asturaire",
       "label": "Calidad del aire Ayto. Gijón / AsturAire",
       "target": "data/raw/air_quality_gijon.json",
-      "status": "updated",
-      "http_status": 200,
-      "bytes": 993,
-      "records": 7,
-      "message": "Actualizado correctamente: 7 estaciones con lecturas válidas"
+      "status": "offline_reference_fallback",
+      "http_status": null,
+      "bytes": 0,
+      "records": 6,
+      "message": "Modo offline: se mantienen las 6 estaciones con medias de referencia en osm_layers.geojson."
     }
   ],
   "build_verification": {
     "ok": true,
-    "files_verified": 8,
+    "files_verified": 12,
     "crashes_features": 343,
     "abandoned_features": 217,
     "speed_features": 12,
+    "osm_layers_features": 351,
     "vision_cero_fatal_events": 15,
     "vision_cero_fatalities": 16,
     "caminar_2026_survey": 212,
     "caminar_2026_inventory": 101,
-    "noise_corridors_features": 9,
+    "noise_corridors_features": 18,
+    "gijonbici_official_stations": 47,
+    "rail_stations_features": 11,
+    "fixed_radar_points": 25,
+    "fixed_radar_sections": 1,
+    "aparcabicis_features": 278,
+    "bus_stops_features": 537,
+    "guppy_points_features": 29,
+    "parkings_gijon_features": 61,
+    "press_news_items": 90,
+    "zones_real_polygons": 46,
+    "greenways_km": 36.43,
     "rgpd_plates_in_clear": 0,
     "http_photos_remaining": 0
   }

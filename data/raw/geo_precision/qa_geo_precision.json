@@ -1,0 +1,230 @@
+{
+  "generated_at": "2027-01-01T19:27:56Z",
+  "checks_passed": true,
+  "bbox_urban_qa": [
+    43.47,
+    -5.75,
+    43.57,
+    -5.58
+  ],
+  "bbox_concejo_qa": [
+    43.455,
+    -5.795,
+    43.575,
+    -5.565
+  ],
+  "layer_summaries": {
+    "noise_corridors_osm": {
+      "features": 18,
+      "total_vertices": 1899,
+      "min_linear_vertices": 19,
+      "max_linear_vertices": 235,
+      "out_of_bbox_coords": 0
+    },
+    "bike_gaps_osm": {
+      "features": 4,
+      "total_vertices": 239,
+      "min_linear_vertices": 11,
+      "max_linear_vertices": 106,
+      "out_of_bbox_coords": 0
+    },
+    "rail_osm": {
+      "features": 14,
+      "total_vertices": 4283,
+      "min_linear_vertices": 414,
+      "max_linear_vertices": 3352,
+      "out_of_bbox_coords": 0
+    },
+    "metrotren_verified": {
+      "features": 9,
+      "total_vertices": 153,
+      "min_linear_vertices": 55,
+      "max_linear_vertices": 91,
+      "out_of_bbox_coords": 0
+    },
+    "bus_lanes_osm": {
+      "features": 5,
+      "total_vertices": 59,
+      "min_linear_vertices": 4,
+      "max_linear_vertices": 21,
+      "out_of_bbox_coords": 0
+    },
+    "bus_stops_osm": {
+      "features": 537,
+      "total_vertices": 537,
+      "min_linear_vertices": null,
+      "max_linear_vertices": 0,
+      "out_of_bbox_coords": 0
+    },
+    "bicycle_parking_osm": {
+      "features": 130,
+      "total_vertices": 130,
+      "min_linear_vertices": null,
+      "max_linear_vertices": 0,
+      "out_of_bbox_coords": 0
+    },
+    "gijonbici_osm_verified": {
+      "features": 46,
+      "total_vertices": 46,
+      "min_linear_vertices": null,
+      "max_linear_vertices": 0,
+      "out_of_bbox_coords": 0
+    },
+    "zbe_la_calzada_osm": {
+      "features": 1,
+      "total_vertices": 103,
+      "min_linear_vertices": null,
+      "max_linear_vertices": 0,
+      "out_of_bbox_coords": 0
+    }
+  },
+  "old_vs_new_audit": {
+    "noise_corridor": [
+      {
+        "id": "noise-01",
+        "name": "Av. Príncipe de Asturias",
+        "old_vertices": 5,
+        "new_vertices": 111,
+        "old_max_offset_m": 569.2,
+        "old_mean_offset_m": 255.3
+      },
+      {
+        "id": "noise-02",
+        "name": "Av. de la Constitución",
+        "old_vertices": 8,
+        "new_vertices": 165,
+        "old_max_offset_m": 212.2,
+        "old_mean_offset_m": 35.6
+      },
+      {
+        "id": "noise-03",
+        "name": "C/ Juan Alvargonzález",
+        "old_vertices": 5,
+        "new_vertices": 41,
+        "old_max_offset_m": 526.5,
+        "old_mean_offset_m": 298.4
+      },
+      {
+        "id": "noise-04",
+        "name": "Av. del Llano",
+        "old_vertices": 5,
+        "new_vertices": 170,
+        "old_max_offset_m": 81.1,
+        "old_mean_offset_m": 32.2
+      },
+      {
+        "id": "noise-05",
+        "name": "Av. de la Costa",
+        "old_vertices": 6,
+        "new_vertices": 102,
+        "old_max_offset_m": 117.5,
+        "old_mean_offset_m": 31.7
+      },
+      {
+        "id": "noise-06",
+        "name": "Av. de Manuel Llaneza",
+        "old_vertices": 4,
+        "new_vertices": 43,
+        "old_max_offset_m": 88.4,
+        "old_mean_offset_m": 43.2
+      },
+      {
+        "id": "noise-07",
+        "name": "Av. de Argentina",
+        "old_vertices": 5,
+        "new_vertices": 67,
+        "old_max_offset_m": 744.0,
+        "old_mean_offset_m": 302.7
+      },
+      {
+        "id": "noise-08",
+        "name": "Av. de Pablo Iglesias",
+        "old_vertices": 5,
+        "new_vertices": 41,
+        "old_max_offset_m": 43.1,
+        "old_mean_offset_m": 16.2
+      },
+      {
+        "id": "noise-09",
+        "name": "C/ Severo Ochoa",
+        "old_vertices": 5,
+        "new_vertices": 88,
+        "old_max_offset_m": 108.2,
+        "old_mean_offset_m": 56.3
+      }
+    ],
+    "bike_gap": [
+      {
+        "name": "Conexión Milla del Conocimiento (C/ Albert Einstein)",
+        "old_vertices": 4,
+        "new_vertices": 24,
+        "old_max_offset_m": 1903.6,
+        "old_mean_offset_m": 1099.7
+      },
+      {
+        "name": "Conexión Av. Castilla – Ctra. Villaviciosa (Pintor Carreño Miranda)",
+        "old_vertices": 4,
+        "new_vertices": 11,
+        "old_max_offset_m": 860.7,
+        "old_mean_offset_m": 422.4
+      }
+    ],
+    "metrotren": [
+      {
+        "id": "mt-01-calzada",
+        "name": "Metrotrén · La Calzada",
+        "offset_corrected_m": 471.9,
+        "osm_ref": "way/272210254"
+      },
+      {
+        "id": "mt-02-intermodal",
+        "name": "Metrotrén · Estación Intermodal (Moreda / Sanz Crespo)",
+        "offset_corrected_m": 71.4,
+        "osm_ref": "way/84658593"
+      },
+      {
+        "id": "mt-03-plaza-europa",
+        "name": "Metrotrén · Plaza de Europa / El Humedal",
+        "offset_corrected_m": 134.4,
+        "osm_ref": "node/9729331593"
+      },
+      {
+        "id": "mt-04-el-bibio",
+        "name": "Metrotrén · El Bibio",
+        "offset_corrected_m": 227.7,
+        "osm_ref": "node/9729331592"
+      },
+      {
+        "id": "mt-05-viesques",
+        "name": "Metrotrén · Viesques / Bernueces",
+        "offset_corrected_m": 632.6,
+        "osm_ref": "way/1058836032:end"
+      },
+      {
+        "id": "mt-06-campus",
+        "name": "Metrotrén · Universidad / Campus de Gijón",
+        "offset_corrected_m": 382.9,
+        "osm_ref": "node/9729331594"
+      },
+      {
+        "id": "mt-07-cabuenes",
+        "name": "Metrotrén · Hospital de Cabueñes",
+        "offset_corrected_m": 352.9,
+        "osm_ref": "node/9729331597"
+      }
+    ],
+    "zbe": {
+      "old_vertices": 5,
+      "old_area_ha": 67.5,
+      "new_vertices": 103,
+      "new_area_ha": 109.8,
+      "new_perimeter_km": 4.38
+    }
+  },
+  "errors": [],
+  "gijonbici_cross_check": {
+    "osm_stations": 46,
+    "official_gbfs_stations": 47,
+    "note": "El feed oficial GBFS de GijónBici (en data/raw/pt_research/) tiene más estaciones activas y disponibilidad en tiempo real; OSM contiene 46 nodos verificados."
+  }
+}

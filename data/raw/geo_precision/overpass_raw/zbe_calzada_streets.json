@@ -1,0 +1,5020 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2027-01-01T19:23:49Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 4558999,
+  "bounds": {
+    "minlat": 43.5373283,
+    "minlon": -5.7060677,
+    "maxlat": 43.5381282,
+    "maxlon": -5.7055441
+  },
+  "nodes": [
+    25627143,
+    13260989198,
+    4526122880,
+    5023783003,
+    25627144
+  ],
+  "geometry": [
+    { "lat": 43.5381282, "lon": -5.7060677 },
+    { "lat": 43.5380834, "lon": -5.7060383 },
+    { "lat": 43.5380600, "lon": -5.7060230 },
+    { "lat": 43.5373782, "lon": -5.7055768 },
+    { "lat": 43.5373283, "lon": -5.7055441 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Calle de Orestes Menéndez",
+    "name:ast": "Cai de Orestes Menéndez",
+    "name:es": "Calle de Orestes Menéndez",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4559000,
+  "bounds": {
+    "minlat": 43.5373596,
+    "minlon": -5.7055724,
+    "maxlat": 43.5381872,
+    "maxlon": -5.7054071
+  },
+  "nodes": [
+    25627145,
+    5023783004,
+    5008947853,
+    5215975324,
+    13260989146,
+    28599845
+  ],
+  "geometry": [
+    { "lat": 43.5373596, "lon": -5.7054071 },
+    { "lat": 43.5374118, "lon": -5.7054176 },
+    { "lat": 43.5376035, "lon": -5.7054558 },
+    { "lat": 43.5380993, "lon": -5.7055555 },
+    { "lat": 43.5381171, "lon": -5.7055589 },
+    { "lat": 43.5381872, "lon": -5.7055724 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Calle del Arquitecto Mariano Marín Magallán",
+    "name:ast": "Cai del Arquiteutu Mariano Marín Magallán",
+    "name:es": "Calle del Arquitecto Mariano Marín Magallán",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4559002,
+  "bounds": {
+    "minlat": 43.5352622,
+    "minlon": -5.7052286,
+    "maxlat": 43.5368608,
+    "maxlon": -5.7041361
+  },
+  "nodes": [
+    25627147,
+    13247457275,
+    5023783008,
+    3812074407,
+    4061469253,
+    6709318352,
+    3812074388,
+    3283891626,
+    5008934827,
+    3812074382,
+    13789362657,
+    25627148,
+    5023783009,
+    25627149
+  ],
+  "geometry": [
+    { "lat": 43.5368608, "lon": -5.7052286 },
+    { "lat": 43.5368176, "lon": -5.7052033 },
+    { "lat": 43.5368178, "lon": -5.7052012 },
+    { "lat": 43.5365840, "lon": -5.7050532 },
+    { "lat": 43.5362684, "lon": -5.7048532 },
+    { "lat": 43.5361432, "lon": -5.7047739 },
+    { "lat": 43.5360771, "lon": -5.7047320 },
+    { "lat": 43.5360557, "lon": -5.7047184 },
+    { "lat": 43.5358058, "lon": -5.7045601 },
+    { "lat": 43.5355852, "lon": -5.7044203 },
+    { "lat": 43.5354034, "lon": -5.7043051 },
+    { "lat": 43.5353400, "lon": -5.7042649 },
+    { "lat": 43.5352938, "lon": -5.7042206 },
+    { "lat": 43.5352622, "lon": -5.7041361 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Calle de Agustín Argüelles",
+    "name:ast": "Cai d'Agustín Argüelles",
+    "name:es": "Calle de Agustín Argüelles",
+    "oneway": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4559004,
+  "bounds": {
+    "minlat": 43.5352622,
+    "minlon": -5.7041361,
+    "maxlat": 43.5353792,
+    "maxlon": -5.6999233
+  },
+  "nodes": [
+    25627149,
+    28976179,
+    13789362655,
+    29892582,
+    26033866
+  ],
+  "geometry": [
+    { "lat": 43.5352622, "lon": -5.7041361 },
+    { "lat": 43.5352880, "lon": -5.7032539 },
+    { "lat": 43.5353251, "lon": -5.7019738 },
+    { "lat": 43.5353662, "lon": -5.7005573 },
+    { "lat": 43.5353792, "lon": -5.6999233 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "oneway": "no",
+    "sidewalk": "both",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4560204,
+  "bounds": {
+    "minlat": 43.5353619,
+    "minlon": -5.6934248,
+    "maxlat": 43.5354408,
+    "maxlon": -5.6932809
+  },
+  "nodes": [
+    28351339,
+    28351341
+  ],
+  "geometry": [
+    { "lat": 43.5354408, "lon": -5.6934248 },
+    { "lat": 43.5353619, "lon": -5.6932809 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "lit": "yes",
+    "maxweight:signed": "no",
+    "name": "Calle Bertolt Brecht",
+    "name:ast": "Cai Bertolt Brecht",
+    "name:es": "Calle Bertolt Brecht",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4560205,
+  "bounds": {
+    "minlat": 43.5348011,
+    "minlon": -5.6932809,
+    "maxlat": 43.5353619,
+    "maxlon": -5.6920714
+  },
+  "nodes": [
+    28351341,
+    13247535779,
+    28634305,
+    11399763255,
+    8421474890
+  ],
+  "geometry": [
+    { "lat": 43.5353619, "lon": -5.6932809 },
+    { "lat": 43.5353080, "lon": -5.6931648 },
+    { "lat": 43.5348517, "lon": -5.6921814 },
+    { "lat": 43.5348207, "lon": -5.6921139 },
+    { "lat": 43.5348011, "lon": -5.6920714 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Bertolt Brecht",
+    "name:ast": "Cai Bertolt Brecht",
+    "name:es": "Calle Bertolt Brecht",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4582863,
+  "bounds": {
+    "minlat": 43.5343996,
+    "minlon": -5.6912408,
+    "maxlat": 43.5344189,
+    "maxlon": -5.6911608
+  },
+  "nodes": [
+    28976414,
+    100571613
+  ],
+  "geometry": [
+    { "lat": 43.5344189, "lon": -5.6912408 },
+    { "lat": 43.5343996, "lon": -5.6911608 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "foot": "no",
+    "highway": "tertiary",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4582909,
+  "bounds": {
+    "minlat": 43.5381872,
+    "minlon": -5.7055724,
+    "maxlat": 43.5382509,
+    "maxlon": -5.7050247
+  },
+  "nodes": [
+    28599845,
+    4605782807,
+    102910959
+  ],
+  "geometry": [
+    { "lat": 43.5381872, "lon": -5.7055724 },
+    { "lat": 43.5382416, "lon": -5.7051089 },
+    { "lat": 43.5382509, "lon": -5.7050247 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4582928,
+  "bounds": {
+    "minlat": 43.5364106,
+    "minlon": -5.6888296,
+    "maxlat": 43.5369640,
+    "maxlon": -5.6862074
+  },
+  "nodes": [
+    29052257,
+    968275369,
+    13232327408,
+    28976420
+  ],
+  "geometry": [
+    { "lat": 43.5364106, "lon": -5.6888296 },
+    { "lat": 43.5366066, "lon": -5.6876479 },
+    { "lat": 43.5366926, "lon": -5.6873012 },
+    { "lat": 43.5369640, "lon": -5.6862074 }
+  ],
+  "tags": {
+    "cycleway": "shared_lane",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4582952,
+  "bounds": {
+    "minlat": 43.5344624,
+    "minlon": -5.6907690,
+    "maxlat": 43.5349722,
+    "maxlon": -5.6894229
+  },
+  "nodes": [
+    28976433,
+    12841377322,
+    4948703470,
+    25669606
+  ],
+  "geometry": [
+    { "lat": 43.5344624, "lon": -5.6907690 },
+    { "lat": 43.5344946, "lon": -5.6906566 },
+    { "lat": 43.5347548, "lon": -5.6899830 },
+    { "lat": 43.5349722, "lon": -5.6894229 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4582959,
+  "bounds": {
+    "minlat": 43.5332503,
+    "minlon": -5.6922725,
+    "maxlat": 43.5343681,
+    "maxlon": -5.6910033
+  },
+  "nodes": [
+    25669602,
+    4948703471,
+    3396011351,
+    1235278151,
+    1119709877,
+    1235278338,
+    25669604
+  ],
+  "geometry": [
+    { "lat": 43.5332503, "lon": -5.6922725 },
+    { "lat": 43.5333772, "lon": -5.6921237 },
+    { "lat": 43.5335856, "lon": -5.6918810 },
+    { "lat": 43.5337298, "lon": -5.6917402 },
+    { "lat": 43.5341446, "lon": -5.6913276 },
+    { "lat": 43.5342508, "lon": -5.6911879 },
+    { "lat": 43.5343681, "lon": -5.6910033 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4583014,
+  "bounds": {
+    "minlat": 43.5364418,
+    "minlon": -5.6905150,
+    "maxlat": 43.5369605,
+    "maxlon": -5.6898432
+  },
+  "nodes": [
+    28976408,
+    6945039579,
+    875704453
+  ],
+  "geometry": [
+    { "lat": 43.5364418, "lon": -5.6898432 },
+    { "lat": 43.5367178, "lon": -5.6902228 },
+    { "lat": 43.5369605, "lon": -5.6905150 }
+  ],
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4583019,
+  "bounds": {
+    "minlat": 43.5343996,
+    "minlon": -5.6911608,
+    "maxlat": 43.5345265,
+    "maxlon": -5.6908575
+  },
+  "nodes": [
+    28976446,
+    100571613
+  ],
+  "geometry": [
+    { "lat": 43.5345265, "lon": -5.6908575 },
+    { "lat": 43.5343996, "lon": -5.6911608 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4583020,
+  "bounds": {
+    "minlat": 43.5359848,
+    "minlon": -5.6898432,
+    "maxlat": 43.5364418,
+    "maxlon": -5.6890516
+  },
+  "nodes": [
+    28979042,
+    1118706849,
+    28976408
+  ],
+  "geometry": [
+    { "lat": 43.5359848, "lon": -5.6890516 },
+    { "lat": 43.5362363, "lon": -5.6895146 },
+    { "lat": 43.5364418, "lon": -5.6898432 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "70",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4583045,
+  "bounds": {
+    "minlat": 43.5341321,
+    "minlon": -5.6914720,
+    "maxlat": 43.5344189,
+    "maxlon": -5.6912408
+  },
+  "nodes": [
+    28976414,
+    1119709892
+  ],
+  "geometry": [
+    { "lat": 43.5344189, "lon": -5.6912408 },
+    { "lat": 43.5341321, "lon": -5.6914720 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4596026,
+  "bounds": {
+    "minlat": 43.5430649,
+    "minlon": -5.6961785,
+    "maxlat": 43.5432694,
+    "maxlon": -5.6959158
+  },
+  "nodes": [
+    29052227,
+    875704616,
+    28976413
+  ],
+  "geometry": [
+    { "lat": 43.5432694, "lon": -5.6961785 },
+    { "lat": 43.5431790, "lon": -5.6960470 },
+    { "lat": 43.5430649, "lon": -5.6959158 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4596028,
+  "bounds": {
+    "minlat": 43.5363021,
+    "minlon": -5.6893721,
+    "maxlat": 43.5364106,
+    "maxlon": -5.6888296
+  },
+  "nodes": [
+    29052257,
+    6552779173,
+    29999833,
+    29052256
+  ],
+  "geometry": [
+    { "lat": 43.5364106, "lon": -5.6888296 },
+    { "lat": 43.5363649, "lon": -5.6890683 },
+    { "lat": 43.5363541, "lon": -5.6891140 },
+    { "lat": 43.5363021, "lon": -5.6893721 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4710272,
+  "bounds": {
+    "minlat": 43.5419919,
+    "minlon": -5.6954592,
+    "maxlat": 43.5420915,
+    "maxlon": -5.6950695
+  },
+  "nodes": [
+    29052241,
+    29999799,
+    3356636490,
+    29052234
+  ],
+  "geometry": [
+    { "lat": 43.5419919, "lon": -5.6954592 },
+    { "lat": 43.5420163, "lon": -5.6952542 },
+    { "lat": 43.5420638, "lon": -5.6951366 },
+    { "lat": 43.5420915, "lon": -5.6950695 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Brasil",
+    "name:ast": "Cai Brasil",
+    "name:es": "Calle Brasil",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4710273,
+  "bounds": {
+    "minlat": 43.5420915,
+    "minlon": -5.6950695,
+    "maxlat": 43.5422853,
+    "maxlon": -5.6950228
+  },
+  "nodes": [
+    29052234,
+    29052235
+  ],
+  "geometry": [
+    { "lat": 43.5420915, "lon": -5.6950695 },
+    { "lat": 43.5422853, "lon": -5.6950228 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "residential",
+    "lit": "yes",
+    "name": "Calle Brasil",
+    "name:ast": "Cai Brasil",
+    "name:es": "Calle Brasil",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4711418,
+  "bounds": {
+    "minlat": 43.5440905,
+    "minlon": -5.6968000,
+    "maxlat": 43.5444430,
+    "maxlon": -5.6964681
+  },
+  "nodes": [
+    4512562566,
+    875704750,
+    29984348
+  ],
+  "geometry": [
+    { "lat": 43.5440905, "lon": -5.6964681 },
+    { "lat": 43.5442234, "lon": -5.6965928 },
+    { "lat": 43.5444430, "lon": -5.6968000 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "tertiary",
+    "lit": "yes",
+    "name": "Avenida de Eduardo Castro",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4712395,
+  "bounds": {
+    "minlat": 43.5396492,
+    "minlon": -5.6929843,
+    "maxlat": 43.5396663,
+    "maxlon": -5.6928411
+  },
+  "nodes": [
+    28976412,
+    28976454
+  ],
+  "geometry": [
+    { "lat": 43.5396492, "lon": -5.6929843 },
+    { "lat": 43.5396663, "lon": -5.6928411 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "foot": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de Galicia",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4779582,
+  "bounds": {
+    "minlat": 43.5439828,
+    "minlon": -5.6968000,
+    "maxlat": 43.5444430,
+    "maxlon": -5.6966534
+  },
+  "nodes": [
+    29984348,
+    995558326,
+    995558218,
+    12809570236,
+    4546215431
+  ],
+  "geometry": [
+    { "lat": 43.5444430, "lon": -5.6968000 },
+    { "lat": 43.5442512, "lon": -5.6966951 },
+    { "lat": 43.5441420, "lon": -5.6966568 },
+    { "lat": 43.5440707, "lon": -5.6966534 },
+    { "lat": 43.5439828, "lon": -5.6966720 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lit": "yes",
+    "name": "Avenida de Eduardo Castro",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4780872,
+  "bounds": {
+    "minlat": 43.5444430,
+    "minlon": -5.6981126,
+    "maxlat": 43.5460285,
+    "maxlon": -5.6968000
+  },
+  "nodes": [
+    29984348,
+    3610019051,
+    1222241284,
+    14330947046,
+    1222238845,
+    3610019147,
+    4956266015
+  ],
+  "geometry": [
+    { "lat": 43.5444430, "lon": -5.6968000 },
+    { "lat": 43.5447732, "lon": -5.6970778 },
+    { "lat": 43.5451669, "lon": -5.6974017 },
+    { "lat": 43.5452470, "lon": -5.6974703 },
+    { "lat": 43.5453271, "lon": -5.6975389 },
+    { "lat": 43.5454147, "lon": -5.6976119 },
+    { "lat": 43.5460285, "lon": -5.6981126 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de Eduardo Castro",
+    "ref": "GI-1",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 8857557,
+  "bounds": {
+    "minlat": 43.5400280,
+    "minlon": -5.7008972,
+    "maxlat": 43.5404825,
+    "maxlon": -5.6994811
+  },
+  "nodes": [
+    64278525,
+    5634638509,
+    64278544,
+    64278539,
+    3629737241,
+    13622386868,
+    1224777572
+  ],
+  "geometry": [
+    { "lat": 43.5400280, "lon": -5.7008972 },
+    { "lat": 43.5400897, "lon": -5.7006936 },
+    { "lat": 43.5401936, "lon": -5.7003597 },
+    { "lat": 43.5403460, "lon": -5.6998980 },
+    { "lat": 43.5403839, "lon": -5.6997822 },
+    { "lat": 43.5403897, "lon": -5.6997644 },
+    { "lat": 43.5404825, "lon": -5.6994811 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Calle Brasil",
+    "name:ast": "Cai Brasil",
+    "name:es": "Calle Brasil",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 11542293,
+  "bounds": {
+    "minlat": 43.5392994,
+    "minlon": -5.7068015,
+    "maxlat": 43.5395289,
+    "maxlon": -5.7049304
+  },
+  "nodes": [
+    102910909,
+    3051031884,
+    5023752059,
+    102910921,
+    102910966,
+    5215975322,
+    13622386797,
+    1224766096
+  ],
+  "geometry": [
+    { "lat": 43.5392994, "lon": -5.7068015 },
+    { "lat": 43.5393112, "lon": -5.7067055 },
+    { "lat": 43.5393982, "lon": -5.7059962 },
+    { "lat": 43.5394168, "lon": -5.7058446 },
+    { "lat": 43.5394848, "lon": -5.7052896 },
+    { "lat": 43.5394934, "lon": -5.7052200 },
+    { "lat": 43.5394949, "lon": -5.7052082 },
+    { "lat": 43.5395289, "lon": -5.7049304 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Calle Gran Capitán",
+    "name:ast": "Cai Gran Capitán",
+    "name:es": "Calle Gran Capitán",
+    "name:etymology:wikidata": "Q318699",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 73207891,
+  "bounds": {
+    "minlat": 43.5407089,
+    "minlon": -5.6987929,
+    "maxlat": 43.5414226,
+    "maxlon": -5.6969385
+  },
+  "nodes": [
+    29052243,
+    3358609571,
+    3358609588,
+    29892560,
+    64278409,
+    4605504366,
+    29892561,
+    4605504367,
+    1224870838
+  ],
+  "geometry": [
+    { "lat": 43.5407089, "lon": -5.6987929 },
+    { "lat": 43.5407853, "lon": -5.6985943 },
+    { "lat": 43.5408735, "lon": -5.6983652 },
+    { "lat": 43.5409660, "lon": -5.6981249 },
+    { "lat": 43.5411025, "lon": -5.6977702 },
+    { "lat": 43.5411423, "lon": -5.6976668 },
+    { "lat": 43.5413143, "lon": -5.6972200 },
+    { "lat": 43.5413434, "lon": -5.6971444 },
+    { "lat": 43.5414226, "lon": -5.6969385 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "name": "Calle Brasil",
+    "name:ast": "Cai Brasil",
+    "name:es": "Calle Brasil",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 73207895,
+  "bounds": {
+    "minlat": 43.5394173,
+    "minlon": -5.6949866,
+    "maxlat": 43.5396098,
+    "maxlon": -5.6933222
+  },
+  "nodes": [
+    1867582374,
+    29999816,
+    11387479193,
+    29892578,
+    29984366,
+    2699342818,
+    29892557,
+    2699342816,
+    29984365,
+    5008996125,
+    1224870610
+  ],
+  "geometry": [
+    { "lat": 43.5396098, "lon": -5.6933222 },
+    { "lat": 43.5396051, "lon": -5.6933629 },
+    { "lat": 43.5396015, "lon": -5.6934023 },
+    { "lat": 43.5395922, "lon": -5.6934868 },
+    { "lat": 43.5395257, "lon": -5.6940222 },
+    { "lat": 43.5395041, "lon": -5.6941958 },
+    { "lat": 43.5394943, "lon": -5.6942854 },
+    { "lat": 43.5394453, "lon": -5.6947195 },
+    { "lat": 43.5394431, "lon": -5.6947517 },
+    { "lat": 43.5394390, "lon": -5.6947894 },
+    { "lat": 43.5394173, "lon": -5.6949866 }
+  ],
+  "tags": {
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 74005183,
+  "bounds": {
+    "minlat": 43.5356296,
+    "minlon": -5.6890516,
+    "maxlat": 43.5359848,
+    "maxlon": -5.6882599
+  },
+  "nodes": [
+    28976405,
+    28979042
+  ],
+  "geometry": [
+    { "lat": 43.5356296, "lon": -5.6882599 },
+    { "lat": 43.5359848, "lon": -5.6890516 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 74005184,
+  "bounds": {
+    "minlat": 43.5359082,
+    "minlon": -5.6900074,
+    "maxlat": 43.5363465,
+    "maxlon": -5.6892763
+  },
+  "nodes": [
+    28976410,
+    28976456,
+    9872236046,
+    875697178
+  ],
+  "geometry": [
+    { "lat": 43.5363465, "lon": -5.6900074 },
+    { "lat": 43.5361825, "lon": -5.6897974 },
+    { "lat": 43.5359384, "lon": -5.6893336 },
+    { "lat": 43.5359082, "lon": -5.6892763 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 74005185,
+  "bounds": {
+    "minlat": 43.5354118,
+    "minlon": -5.6892763,
+    "maxlat": 43.5359082,
+    "maxlon": -5.6881193
+  },
+  "nodes": [
+    875697178,
+    1118706803,
+    100571607
+  ],
+  "geometry": [
+    { "lat": 43.5359082, "lon": -5.6892763 },
+    { "lat": 43.5355155, "lon": -5.6883963 },
+    { "lat": 43.5354118, "lon": -5.6881193 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 74005189,
+  "bounds": {
+    "minlat": 43.5346950,
+    "minlon": -5.6881193,
+    "maxlat": 43.5354118,
+    "maxlon": -5.6858086
+  },
+  "nodes": [
+    100571607,
+    25669610
+  ],
+  "geometry": [
+    { "lat": 43.5354118, "lon": -5.6881193 },
+    { "lat": 43.5346950, "lon": -5.6858086 }
+  ],
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 74006581,
+  "bounds": {
+    "minlat": 43.5363465,
+    "minlon": -5.6909456,
+    "maxlat": 43.5371961,
+    "maxlon": -5.6900074
+  },
+  "nodes": [
+    28976411,
+    4321118010,
+    28976410
+  ],
+  "geometry": [
+    { "lat": 43.5371961, "lon": -5.6909456 },
+    { "lat": 43.5367410, "lon": -5.6905029 },
+    { "lat": 43.5363465, "lon": -5.6900074 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 74006584,
+  "bounds": {
+    "minlat": 43.5369605,
+    "minlon": -5.6920718,
+    "maxlat": 43.5387546,
+    "maxlon": -5.6905150
+  },
+  "nodes": [
+    875704453,
+    1011045744,
+    4962165183,
+    995558199,
+    1119709941,
+    3050736184,
+    30572570
+  ],
+  "geometry": [
+    { "lat": 43.5369605, "lon": -5.6905150 },
+    { "lat": 43.5373922, "lon": -5.6909295 },
+    { "lat": 43.5377297, "lon": -5.6912160 },
+    { "lat": 43.5378436, "lon": -5.6913127 },
+    { "lat": 43.5386019, "lon": -5.6919396 },
+    { "lat": 43.5386846, "lon": -5.6920078 },
+    { "lat": 43.5387546, "lon": -5.6920718 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 74006592,
+  "bounds": {
+    "minlat": 43.5420915,
+    "minlon": -5.6959158,
+    "maxlat": 43.5430649,
+    "maxlon": -5.6950695
+  },
+  "nodes": [
+    28976413,
+    5878275267,
+    1748057438,
+    3356636499,
+    29052234
+  ],
+  "geometry": [
+    { "lat": 43.5430649, "lon": -5.6959158 },
+    { "lat": 43.5422904, "lon": -5.6952371 },
+    { "lat": 43.5422502, "lon": -5.6952018 },
+    { "lat": 43.5422184, "lon": -5.6951771 },
+    { "lat": 43.5420915, "lon": -5.6950695 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 82264694,
+  "bounds": {
+    "minlat": 43.5368413,
+    "minlon": -5.7057255,
+    "maxlat": 43.5373596,
+    "maxlon": -5.7050147
+  },
+  "nodes": [
+    25670671,
+    875702394,
+    5441483292,
+    25627147,
+    958044640,
+    875702397,
+    1119774900,
+    25627146,
+    958052760,
+    875702400,
+    958052783,
+    5441483290,
+    25627145,
+    5441483291,
+    25627144,
+    1119774907,
+    875702403,
+    1119774826,
+    25670669,
+    958053110,
+    875702424,
+    25670671
+  ],
+  "geometry": [
+    { "lat": 43.5368718, "lon": -5.7055418 },
+    { "lat": 43.5368451, "lon": -5.7054406 },
+    { "lat": 43.5368413, "lon": -5.7053330 },
+    { "lat": 43.5368608, "lon": -5.7052286 },
+    { "lat": 43.5369080, "lon": -5.7051274 },
+    { "lat": 43.5369768, "lon": -5.7050533 },
+    { "lat": 43.5370594, "lon": -5.7050147 },
+    { "lat": 43.5371467, "lon": -5.7050159 },
+    { "lat": 43.5372202, "lon": -5.7050505 },
+    { "lat": 43.5372832, "lon": -5.7051134 },
+    { "lat": 43.5373298, "lon": -5.7051991 },
+    { "lat": 43.5373561, "lon": -5.7053000 },
+    { "lat": 43.5373596, "lon": -5.7054071 },
+    { "lat": 43.5373489, "lon": -5.7054778 },
+    { "lat": 43.5373283, "lon": -5.7055441 },
+    { "lat": 43.5372792, "lon": -5.7056312 },
+    { "lat": 43.5372133, "lon": -5.7056936 },
+    { "lat": 43.5371367, "lon": -5.7057255 },
+    { "lat": 43.5370568, "lon": -5.7057239 },
+    { "lat": 43.5369826, "lon": -5.7056901 },
+    { "lat": 43.5369191, "lon": -5.7056276 },
+    { "lat": 43.5368718, "lon": -5.7055418 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "name": "Plaza de Campomanes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 86078458,
+  "bounds": {
+    "minlat": 43.5396949,
+    "minlon": -5.6778095,
+    "maxlat": 43.5397603,
+    "maxlon": -5.6776365
+  },
+  "nodes": [
+    983676541,
+    1278118509,
+    25627152
+  ],
+  "geometry": [
+    { "lat": 43.5397603, "lon": -5.6776365 },
+    { "lat": 43.5397364, "lon": -5.6777105 },
+    { "lat": 43.5396949, "lon": -5.6778095 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:right": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de Juan Carlos I",
+    "name:etymology:wikidata": "Q19943",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 87397721,
+  "bounds": {
+    "minlat": 43.5437183,
+    "minlon": -5.7033075,
+    "maxlat": 43.5439521,
+    "maxlon": -5.7019998
+  },
+  "nodes": [
+    168654032,
+    1233785730,
+    1251652435,
+    1016260263,
+    243536533
+  ],
+  "geometry": [
+    { "lat": 43.5437183, "lon": -5.7019998 },
+    { "lat": 43.5437629, "lon": -5.7022004 },
+    { "lat": 43.5438806, "lon": -5.7028965 },
+    { "lat": 43.5439202, "lon": -5.7031310 },
+    { "lat": 43.5439521, "lon": -5.7033075 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida del Lauredal",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96682748,
+  "bounds": {
+    "minlat": 43.5341321,
+    "minlon": -5.6914720,
+    "maxlat": 43.5343996,
+    "maxlon": -5.6911608
+  },
+  "nodes": [
+    100571613,
+    1119709892
+  ],
+  "geometry": [
+    { "lat": 43.5343996, "lon": -5.6911608 },
+    { "lat": 43.5341321, "lon": -5.6914720 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96682772,
+  "bounds": {
+    "minlat": 43.5391396,
+    "minlon": -5.6973958,
+    "maxlat": 43.5392209,
+    "maxlon": -5.6966930
+  },
+  "nodes": [
+    29892562,
+    29892588,
+    1224870546
+  ],
+  "geometry": [
+    { "lat": 43.5392209, "lon": -5.6966930 },
+    { "lat": 43.5392160, "lon": -5.6967351 },
+    { "lat": 43.5391396, "lon": -5.6973958 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96682795,
+  "bounds": {
+    "minlat": 43.5396098,
+    "minlon": -5.6933222,
+    "maxlat": 43.5398343,
+    "maxlon": -5.6931394
+  },
+  "nodes": [
+    1119709888,
+    1119709821,
+    11381412310,
+    1867582380,
+    1867582374
+  ],
+  "geometry": [
+    { "lat": 43.5398343, "lon": -5.6931394 },
+    { "lat": 43.5397405, "lon": -5.6931690 },
+    { "lat": 43.5397072, "lon": -5.6931837 },
+    { "lat": 43.5396625, "lon": -5.6932151 },
+    { "lat": 43.5396098, "lon": -5.6933222 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96682801,
+  "bounds": {
+    "minlat": 43.5354408,
+    "minlon": -5.6934248,
+    "maxlat": 43.5356021,
+    "maxlon": -5.6932758
+  },
+  "nodes": [
+    28351339,
+    1119710092,
+    2771654378,
+    1119710124
+  ],
+  "geometry": [
+    { "lat": 43.5354408, "lon": -5.6934248 },
+    { "lat": 43.5355124, "lon": -5.6934055 },
+    { "lat": 43.5355626, "lon": -5.6933712 },
+    { "lat": 43.5356021, "lon": -5.6932758 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Calle Bertolt Brecht",
+    "name:ast": "Cai Bertolt Brecht",
+    "name:es": "Calle Bertolt Brecht",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96690784,
+  "bounds": {
+    "minlat": 43.5387581,
+    "minlon": -5.7011952,
+    "maxlat": 43.5387998,
+    "maxlon": -5.7011260
+  },
+  "nodes": [
+    1119775014,
+    1119774952
+  ],
+  "geometry": [
+    { "lat": 43.5387998, "lon": -5.7011260 },
+    { "lat": 43.5387581, "lon": -5.7011952 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96690786,
+  "bounds": {
+    "minlat": 43.5388045,
+    "minlon": -5.7009905,
+    "maxlat": 43.5388663,
+    "maxlon": -5.7006795
+  },
+  "nodes": [
+    1119774922,
+    1119775045,
+    1119775077,
+    1119774886,
+    1119775092
+  ],
+  "geometry": [
+    { "lat": 43.5388045, "lon": -5.7006795 },
+    { "lat": 43.5388363, "lon": -5.7007467 },
+    { "lat": 43.5388614, "lon": -5.7008272 },
+    { "lat": 43.5388663, "lon": -5.7009081 },
+    { "lat": 43.5388622, "lon": -5.7009905 }
+  ],
+  "tags": {
+    "foot": "yes",
+    "highway": "tertiary",
+    "junction": "roundabout",
+    "lanes": "1",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96690790,
+  "bounds": {
+    "minlat": 43.5386079,
+    "minlon": -5.7014506,
+    "maxlat": 43.5386333,
+    "maxlon": -5.7010735
+  },
+  "nodes": [
+    4956386569,
+    1119774825,
+    1176148775,
+    1119774905
+  ],
+  "geometry": [
+    { "lat": 43.5386333, "lon": -5.7014506 },
+    { "lat": 43.5386277, "lon": -5.7012615 },
+    { "lat": 43.5386185, "lon": -5.7011745 },
+    { "lat": 43.5386079, "lon": -5.7010735 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106466901,
+  "bounds": {
+    "minlat": 43.5425730,
+    "minlon": -5.6957355,
+    "maxlat": 43.5431306,
+    "maxlon": -5.6952698
+  },
+  "nodes": [
+    1224766579,
+    29984330,
+    995558280
+  ],
+  "geometry": [
+    { "lat": 43.5425730, "lon": -5.6952698 },
+    { "lat": 43.5428396, "lon": -5.6954924 },
+    { "lat": 43.5431306, "lon": -5.6957355 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106466908,
+  "bounds": {
+    "minlat": 43.5404046,
+    "minlon": -5.6946972,
+    "maxlat": 43.5416626,
+    "maxlon": -5.6936174
+  },
+  "nodes": [
+    1224766137,
+    2699342857,
+    29892571
+  ],
+  "geometry": [
+    { "lat": 43.5416626, "lon": -5.6946972 },
+    { "lat": 43.5405313, "lon": -5.6937262 },
+    { "lat": 43.5404046, "lon": -5.6936174 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641a",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106466910,
+  "bounds": {
+    "minlat": 43.5398807,
+    "minlon": -5.6909696,
+    "maxlat": 43.5399790,
+    "maxlon": -5.6901066
+  },
+  "nodes": [
+    1224766145,
+    29984293,
+    255588090,
+    3043853270
+  ],
+  "geometry": [
+    { "lat": 43.5398807, "lon": -5.6909696 },
+    { "lat": 43.5399116, "lon": -5.6906982 },
+    { "lat": 43.5399375, "lon": -5.6904706 },
+    { "lat": 43.5399790, "lon": -5.6901066 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de Galicia",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106466911,
+  "bounds": {
+    "minlat": 43.5395289,
+    "minlon": -5.7049304,
+    "maxlat": 43.5399164,
+    "maxlon": -5.7017214
+  },
+  "nodes": [
+    1224766096,
+    102910972,
+    12809605637,
+    4605782804,
+    102911026,
+    12809605646,
+    102911030,
+    6715364876,
+    102911042,
+    13622386862,
+    102911048,
+    102911060,
+    1224777577
+  ],
+  "geometry": [
+    { "lat": 43.5395289, "lon": -5.7049304 },
+    { "lat": 43.5395489, "lon": -5.7047647 },
+    { "lat": 43.5395821, "lon": -5.7044902 },
+    { "lat": 43.5395912, "lon": -5.7044144 },
+    { "lat": 43.5396153, "lon": -5.7042151 },
+    { "lat": 43.5396341, "lon": -5.7040595 },
+    { "lat": 43.5396842, "lon": -5.7036442 },
+    { "lat": 43.5397341, "lon": -5.7032313 },
+    { "lat": 43.5397493, "lon": -5.7031053 },
+    { "lat": 43.5397923, "lon": -5.7027504 },
+    { "lat": 43.5398127, "lon": -5.7025804 },
+    { "lat": 43.5398806, "lon": -5.7020269 },
+    { "lat": 43.5399164, "lon": -5.7017214 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Calle Gran Capitán",
+    "name:ast": "Cai Gran Capitán",
+    "name:es": "Calle Gran Capitán",
+    "name:etymology:wikidata": "Q318699",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106467862,
+  "bounds": {
+    "minlat": 43.5399164,
+    "minlon": -5.7017214,
+    "maxlat": 43.5400280,
+    "maxlon": -5.7008972
+  },
+  "nodes": [
+    1224777577,
+    5722101787,
+    102911076,
+    5634638511,
+    64278525
+  ],
+  "geometry": [
+    { "lat": 43.5399164, "lon": -5.7017214 },
+    { "lat": 43.5399235, "lon": -5.7016562 },
+    { "lat": 43.5399428, "lon": -5.7014972 },
+    { "lat": 43.5399967, "lon": -5.7010287 },
+    { "lat": 43.5400280, "lon": -5.7008972 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Calle Gran Capitán",
+    "name:ast": "Cai Gran Capitán",
+    "name:es": "Calle Gran Capitán",
+    "name:etymology:wikidata": "Q318699",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106467863,
+  "bounds": {
+    "minlat": 43.5404825,
+    "minlon": -5.6994811,
+    "maxlat": 43.5407089,
+    "maxlon": -5.6987929
+  },
+  "nodes": [
+    1224777572,
+    4605504369,
+    29052243
+  ],
+  "geometry": [
+    { "lat": 43.5404825, "lon": -5.6994811 },
+    { "lat": 43.5406773, "lon": -5.6988808 },
+    { "lat": 43.5407089, "lon": -5.6987929 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Calle Brasil",
+    "name:ast": "Cai Brasil",
+    "name:es": "Calle Brasil",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106475432,
+  "bounds": {
+    "minlat": 43.5414226,
+    "minlon": -5.6969385,
+    "maxlat": 43.5418762,
+    "maxlon": -5.6957600
+  },
+  "nodes": [
+    1224870838,
+    29892567,
+    67606093,
+    3358609860,
+    5042628900,
+    4761586502,
+    4761586501,
+    29892568,
+    5878275271,
+    29892569
+  ],
+  "geometry": [
+    { "lat": 43.5414226, "lon": -5.6969385 },
+    { "lat": 43.5415253, "lon": -5.6966717 },
+    { "lat": 43.5415351, "lon": -5.6966460 },
+    { "lat": 43.5415599, "lon": -5.6965815 },
+    { "lat": 43.5416404, "lon": -5.6963726 },
+    { "lat": 43.5417156, "lon": -5.6961772 },
+    { "lat": 43.5417510, "lon": -5.6960850 },
+    { "lat": 43.5417670, "lon": -5.6960436 },
+    { "lat": 43.5418488, "lon": -5.6958312 },
+    { "lat": 43.5418762, "lon": -5.6957600 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "name": "Calle Brasil",
+    "name:ast": "Cai Brasil",
+    "name:es": "Calle Brasil",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106475463,
+  "bounds": {
+    "minlat": 43.5389569,
+    "minlon": -5.6929843,
+    "maxlat": 43.5396492,
+    "maxlon": -5.6924296
+  },
+  "nodes": [
+    28976412,
+    1119709833,
+    1119709855,
+    3050736251,
+    29984353
+  ],
+  "geometry": [
+    { "lat": 43.5396492, "lon": -5.6929843 },
+    { "lat": 43.5395702, "lon": -5.6929198 },
+    { "lat": 43.5394695, "lon": -5.6928377 },
+    { "lat": 43.5390663, "lon": -5.6925167 },
+    { "lat": 43.5389569, "lon": -5.6924296 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106475475,
+  "bounds": {
+    "minlat": 43.5390285,
+    "minlon": -5.6983568,
+    "maxlat": 43.5391396,
+    "maxlon": -5.6973958
+  },
+  "nodes": [
+    1224870546,
+    29892559,
+    4815529792,
+    6715358037,
+    29892558
+  ],
+  "geometry": [
+    { "lat": 43.5391396, "lon": -5.6973958 },
+    { "lat": 43.5391119, "lon": -5.6976354 },
+    { "lat": 43.5391027, "lon": -5.6977152 },
+    { "lat": 43.5390413, "lon": -5.6982467 },
+    { "lat": 43.5390285, "lon": -5.6983568 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106475517,
+  "bounds": {
+    "minlat": 43.5397674,
+    "minlon": -5.6919634,
+    "maxlat": 43.5398807,
+    "maxlon": -5.6909696
+  },
+  "nodes": [
+    2759641710,
+    3043853241,
+    30572583,
+    1224766145
+  ],
+  "geometry": [
+    { "lat": 43.5397674, "lon": -5.6919634 },
+    { "lat": 43.5398288, "lon": -5.6914245 },
+    { "lat": 43.5398397, "lon": -5.6913316 },
+    { "lat": 43.5398807, "lon": -5.6909696 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de Galicia",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106475521,
+  "bounds": {
+    "minlat": 43.5387621,
+    "minlon": -5.7006795,
+    "maxlat": 43.5388045,
+    "maxlon": -5.7006617
+  },
+  "nodes": [
+    1119774996,
+    1119774922
+  ],
+  "geometry": [
+    { "lat": 43.5387621, "lon": -5.7006617 },
+    { "lat": 43.5388045, "lon": -5.7006795 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "junction": "roundabout",
+    "lanes": "1",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106475526,
+  "bounds": {
+    "minlat": 43.5416626,
+    "minlon": -5.6950695,
+    "maxlat": 43.5420915,
+    "maxlon": -5.6946972
+  },
+  "nodes": [
+    29052234,
+    1224766137
+  ],
+  "geometry": [
+    { "lat": 43.5420915, "lon": -5.6950695 },
+    { "lat": 43.5416626, "lon": -5.6946972 }
+  ],
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106475537,
+  "bounds": {
+    "minlat": 43.5394010,
+    "minlon": -5.6951347,
+    "maxlat": 43.5394173,
+    "maxlon": -5.6949866
+  },
+  "nodes": [
+    1224870610,
+    29892566
+  ],
+  "geometry": [
+    { "lat": 43.5394173, "lon": -5.6949866 },
+    { "lat": 43.5394010, "lon": -5.6951347 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 107137001,
+  "bounds": {
+    "minlat": 43.5364106,
+    "minlon": -5.6888296,
+    "maxlat": 43.5366048,
+    "maxlon": -5.6880242
+  },
+  "nodes": [
+    1231748556,
+    29052257
+  ],
+  "geometry": [
+    { "lat": 43.5366048, "lon": -5.6880242 },
+    { "lat": 43.5364106, "lon": -5.6888296 }
+  ],
+  "tags": {
+    "cycleway": "shared_lane",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 107137081,
+  "bounds": {
+    "minlat": 43.5366048,
+    "minlon": -5.6880242,
+    "maxlat": 43.5372441,
+    "maxlon": -5.6855869
+  },
+  "nodes": [
+    29020685,
+    1231748308,
+    3263141515,
+    150571797,
+    13232327409,
+    29052259,
+    1231748556
+  ],
+  "geometry": [
+    { "lat": 43.5372441, "lon": -5.6855869 },
+    { "lat": 43.5371972, "lon": -5.6857464 },
+    { "lat": 43.5370165, "lon": -5.6864166 },
+    { "lat": 43.5369027, "lon": -5.6868347 },
+    { "lat": 43.5367806, "lon": -5.6873214 },
+    { "lat": 43.5367377, "lon": -5.6874922 },
+    { "lat": 43.5366048, "lon": -5.6880242 }
+  ],
+  "tags": {
+    "cycleway:right": "shared_lane",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed:lanes": "50|30",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 107325895,
+  "bounds": {
+    "minlat": 43.5433592,
+    "minlon": -5.7069921,
+    "maxlat": 43.5439521,
+    "maxlon": -5.7033075
+  },
+  "nodes": [
+    243536533,
+    1233784533,
+    1251652410,
+    4605553085,
+    1251652417,
+    4932035542,
+    4932035541,
+    4605553087,
+    1016260329,
+    1233784618,
+    1233785978,
+    1233784840,
+    11377883002,
+    1016261430,
+    4605553589,
+    243536487
+  ],
+  "geometry": [
+    { "lat": 43.5439521, "lon": -5.7033075 },
+    { "lat": 43.5439374, "lon": -5.7035780 },
+    { "lat": 43.5439211, "lon": -5.7037252 },
+    { "lat": 43.5438273, "lon": -5.7045702 },
+    { "lat": 43.5438112, "lon": -5.7047148 },
+    { "lat": 43.5437867, "lon": -5.7049360 },
+    { "lat": 43.5437411, "lon": -5.7053473 },
+    { "lat": 43.5437171, "lon": -5.7055634 },
+    { "lat": 43.5437021, "lon": -5.7056982 },
+    { "lat": 43.5436843, "lon": -5.7058589 },
+    { "lat": 43.5436623, "lon": -5.7060188 },
+    { "lat": 43.5436307, "lon": -5.7061737 },
+    { "lat": 43.5435951, "lon": -5.7063099 },
+    { "lat": 43.5435872, "lon": -5.7063402 },
+    { "lat": 43.5433997, "lon": -5.7068763 },
+    { "lat": 43.5433592, "lon": -5.7069921 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida del Lauredal",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 109300074,
+  "bounds": {
+    "minlat": 43.5377444,
+    "minlon": -5.7093297,
+    "maxlat": 43.5377576,
+    "maxlon": -5.7092213
+  },
+  "nodes": [
+    1016260532,
+    4962165186
+  ],
+  "geometry": [
+    { "lat": 43.5377444, "lon": -5.7093297 },
+    { "lat": 43.5377576, "lon": -5.7092213 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Carretera d'Avilés",
+    "name:es": "Carretera de Avilés",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 109300076,
+  "bounds": {
+    "minlat": 43.5390039,
+    "minlon": -5.7106669,
+    "maxlat": 43.5402235,
+    "maxlon": -5.7098702
+  },
+  "nodes": [
+    1016260309,
+    5750319837,
+    3301851577,
+    5750319839,
+    5750319847
+  ],
+  "geometry": [
+    { "lat": 43.5402235, "lon": -5.7106669 },
+    { "lat": 43.5401349, "lon": -5.7106127 },
+    { "lat": 43.5394097, "lon": -5.7101400 },
+    { "lat": 43.5393354, "lon": -5.7100893 },
+    { "lat": 43.5390039, "lon": -5.7098702 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Calle del Campon",
+    "name:ast": "Cai del Campon",
+    "name:es": "Calle del Campon",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111470363,
+  "bounds": {
+    "minlat": 43.5432694,
+    "minlon": -5.6961785,
+    "maxlat": 43.5434292,
+    "maxlon": -5.6957805
+  },
+  "nodes": [
+    29052227,
+    1269931522,
+    6811522344,
+    6811522343,
+    29052226
+  ],
+  "geometry": [
+    { "lat": 43.5432694, "lon": -5.6961785 },
+    { "lat": 43.5432877, "lon": -5.6960743 },
+    { "lat": 43.5433223, "lon": -5.6959436 },
+    { "lat": 43.5433624, "lon": -5.6958779 },
+    { "lat": 43.5434292, "lon": -5.6957805 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "trunk",
+    "junction": "circular",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Acceso a El Musel",
+    "name:ast": "Accesu a El Musel",
+    "name:es": "Acceso a El Musel",
+    "nat_ref": "N-641a",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111470365,
+  "bounds": {
+    "minlat": 43.5475273,
+    "minlon": -5.6993939,
+    "maxlat": 43.5478622,
+    "maxlon": -5.6992995
+  },
+  "nodes": [
+    1222239011,
+    1269931519,
+    30595157,
+    1269931514
+  ],
+  "geometry": [
+    { "lat": 43.5475273, "lon": -5.6992995 },
+    { "lat": 43.5476328, "lon": -5.6993411 },
+    { "lat": 43.5477526, "lon": -5.6993761 },
+    { "lat": 43.5478622, "lon": -5.6993939 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de Eduardo Castro",
+    "ref": "GI-1",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111470366,
+  "bounds": {
+    "minlat": 43.5434292,
+    "minlon": -5.6958810,
+    "maxlat": 43.5440317,
+    "maxlon": -5.6956535
+  },
+  "nodes": [
+    29052226,
+    1269931518,
+    1269931486,
+    1269931513,
+    3629737535,
+    1269931472,
+    1269931509,
+    29052229
+  ],
+  "geometry": [
+    { "lat": 43.5434292, "lon": -5.6957805 },
+    { "lat": 43.5435664, "lon": -5.6956805 },
+    { "lat": 43.5436894, "lon": -5.6956535 },
+    { "lat": 43.5437931, "lon": -5.6956694 },
+    { "lat": 43.5438881, "lon": -5.6957202 },
+    { "lat": 43.5439066, "lon": -5.6957313 },
+    { "lat": 43.5439746, "lon": -5.6957978 },
+    { "lat": 43.5440317, "lon": -5.6958810 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "junction": "roundabout",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Accesu a El Musel",
+    "name:es": "Acceso a El Musel",
+    "nat_ref": "N-641a",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111470370,
+  "bounds": {
+    "minlat": 43.5432694,
+    "minlon": -5.6968275,
+    "maxlat": 43.5436341,
+    "maxlon": -5.6961785
+  },
+  "nodes": [
+    4512562565,
+    13200623879,
+    1269931521,
+    1269931531,
+    9889532101,
+    1269931507,
+    1269931526,
+    29052227
+  ],
+  "geometry": [
+    { "lat": 43.5436341, "lon": -5.6968275 },
+    { "lat": 43.5435739, "lon": -5.6968073 },
+    { "lat": 43.5435561, "lon": -5.6968013 },
+    { "lat": 43.5434678, "lon": -5.6967434 },
+    { "lat": 43.5433913, "lon": -5.6966570 },
+    { "lat": 43.5433265, "lon": -5.6965437 },
+    { "lat": 43.5432736, "lon": -5.6963475 },
+    { "lat": 43.5432694, "lon": -5.6961785 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "junction": "roundabout",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Accesu a El Musel",
+    "name:es": "Acceso a El Musel",
+    "nat_ref": "N-641a",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111470371,
+  "bounds": {
+    "minlat": 43.5439828,
+    "minlon": -5.6966720,
+    "maxlat": 43.5440905,
+    "maxlon": -5.6964681
+  },
+  "nodes": [
+    4512562566,
+    1269931530,
+    4546215431
+  ],
+  "geometry": [
+    { "lat": 43.5440905, "lon": -5.6964681 },
+    { "lat": 43.5440599, "lon": -5.6965491 },
+    { "lat": 43.5439828, "lon": -5.6966720 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "trunk",
+    "junction": "roundabout",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Accesu a El Musel",
+    "name:es": "Acceso a El Musel",
+    "nat_ref": "N-641a",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111470373,
+  "bounds": {
+    "minlat": 43.5478622,
+    "minlon": -5.6993939,
+    "maxlat": 43.5480895,
+    "maxlon": -5.6993708
+  },
+  "nodes": [
+    1269931514,
+    30595156
+  ],
+  "geometry": [
+    { "lat": 43.5478622, "lon": -5.6993939 },
+    { "lat": 43.5480895, "lon": -5.6993708 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de Eduardo Castro",
+    "ref": "GI-1",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111470374,
+  "bounds": {
+    "minlat": 43.5431306,
+    "minlon": -5.6957826,
+    "maxlat": 43.5434292,
+    "maxlon": -5.6957355
+  },
+  "nodes": [
+    995558280,
+    6811522345,
+    28976452,
+    29052226
+  ],
+  "geometry": [
+    { "lat": 43.5431306, "lon": -5.6957355 },
+    { "lat": 43.5432275, "lon": -5.6957699 },
+    { "lat": 43.5433245, "lon": -5.6957826 },
+    { "lat": 43.5434292, "lon": -5.6957805 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111733833,
+  "bounds": {
+    "minlat": 43.5392209,
+    "minlon": -5.6966930,
+    "maxlat": 43.5394010,
+    "maxlon": -5.6951347
+  },
+  "nodes": [
+    29892566,
+    29892591,
+    29892565,
+    29984376,
+    29892564,
+    2699342813,
+    29892562
+  ],
+  "geometry": [
+    { "lat": 43.5394010, "lon": -5.6951347 },
+    { "lat": 43.5393507, "lon": -5.6955694 },
+    { "lat": 43.5393290, "lon": -5.6957578 },
+    { "lat": 43.5393258, "lon": -5.6957850 },
+    { "lat": 43.5392567, "lon": -5.6963830 },
+    { "lat": 43.5392313, "lon": -5.6966029 },
+    { "lat": 43.5392209, "lon": -5.6966930 }
+  ],
+  "tags": {
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111733837,
+  "bounds": {
+    "minlat": 43.5418762,
+    "minlon": -5.6957600,
+    "maxlat": 43.5419919,
+    "maxlon": -5.6954592
+  },
+  "nodes": [
+    29892569,
+    29052241
+  ],
+  "geometry": [
+    { "lat": 43.5418762, "lon": -5.6957600 },
+    { "lat": 43.5419919, "lon": -5.6954592 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "name": "Calle Brasil",
+    "name:ast": "Cai Brasil",
+    "name:es": "Calle Brasil",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 112268534,
+  "bounds": {
+    "minlat": 43.5396663,
+    "minlon": -5.6933698,
+    "maxlat": 43.5402991,
+    "maxlon": -5.6928411
+  },
+  "nodes": [
+    28976454,
+    1119710034,
+    29988416
+  ],
+  "geometry": [
+    { "lat": 43.5396663, "lon": -5.6928411 },
+    { "lat": 43.5399056, "lon": -5.6930404 },
+    { "lat": 43.5402991, "lon": -5.6933698 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 112268537,
+  "bounds": {
+    "minlat": 43.5396663,
+    "minlon": -5.6928411,
+    "maxlat": 43.5397674,
+    "maxlon": -5.6919634
+  },
+  "nodes": [
+    28976454,
+    1867582384,
+    4898280362,
+    2759641710
+  ],
+  "geometry": [
+    { "lat": 43.5396663, "lon": -5.6928411 },
+    { "lat": 43.5396926, "lon": -5.6926194 },
+    { "lat": 43.5397620, "lon": -5.6920108 },
+    { "lat": 43.5397674, "lon": -5.6919634 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de Galicia",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 155227431,
+  "bounds": {
+    "minlat": 43.5380740,
+    "minlon": -5.7065359,
+    "maxlat": 43.5381282,
+    "maxlon": -5.7060677
+  },
+  "nodes": [
+    103191319,
+    25627143
+  ],
+  "geometry": [
+    { "lat": 43.5380740, "lon": -5.7065359 },
+    { "lat": 43.5381282, "lon": -5.7060677 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Carretera de Avilés",
+    "name:ast": "Carretera d'Avilés",
+    "name:es": "Carretera de Avilés",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 155227432,
+  "bounds": {
+    "minlat": 43.5379913,
+    "minlon": -5.7072041,
+    "maxlat": 43.5380740,
+    "maxlon": -5.7065359
+  },
+  "nodes": [
+    1676391474,
+    13791400526,
+    4815542557,
+    103191319
+  ],
+  "geometry": [
+    { "lat": 43.5379913, "lon": -5.7072041 },
+    { "lat": 43.5379973, "lon": -5.7071568 },
+    { "lat": 43.5380535, "lon": -5.7067097 },
+    { "lat": 43.5380740, "lon": -5.7065359 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Carretera de Avilés",
+    "name:ast": "Carretera d'Avilés",
+    "name:es": "Carretera de Avilés",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 164214934,
+  "bounds": {
+    "minlat": 43.5385917,
+    "minlon": -5.7010735,
+    "maxlat": 43.5386079,
+    "maxlon": -5.7009842
+  },
+  "nodes": [
+    1119774905,
+    1119774868
+  ],
+  "geometry": [
+    { "lat": 43.5386079, "lon": -5.7010735 },
+    { "lat": 43.5385917, "lon": -5.7009842 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "junction": "roundabout",
+    "lanes": "1",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 164214935,
+  "bounds": {
+    "minlat": 43.5387145,
+    "minlon": -5.7006617,
+    "maxlat": 43.5387621,
+    "maxlon": -5.7006547
+  },
+  "nodes": [
+    1119774950,
+    1119774996
+  ],
+  "geometry": [
+    { "lat": 43.5387145, "lon": -5.7006547 },
+    { "lat": 43.5387621, "lon": -5.7006617 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "junction": "roundabout",
+    "lanes": "1",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 164214936,
+  "bounds": {
+    "minlat": 43.5387998,
+    "minlon": -5.7011260,
+    "maxlat": 43.5388622,
+    "maxlon": -5.7009905
+  },
+  "nodes": [
+    1119775092,
+    1119774899,
+    1119775014
+  ],
+  "geometry": [
+    { "lat": 43.5388622, "lon": -5.7009905 },
+    { "lat": 43.5388346, "lon": -5.7010714 },
+    { "lat": 43.5387998, "lon": -5.7011260 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "junction": "roundabout",
+    "lanes": "1",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 164214938,
+  "bounds": {
+    "minlat": 43.5385917,
+    "minlon": -5.7009842,
+    "maxlat": 43.5387145,
+    "maxlon": -5.7006547
+  },
+  "nodes": [
+    1119774868,
+    1119774968,
+    1119774846,
+    1176148967,
+    1119775056,
+    1119774937,
+    1119774950
+  ],
+  "geometry": [
+    { "lat": 43.5385917, "lon": -5.7009842 },
+    { "lat": 43.5385954, "lon": -5.7009162 },
+    { "lat": 43.5386110, "lon": -5.7008365 },
+    { "lat": 43.5386222, "lon": -5.7007999 },
+    { "lat": 43.5386416, "lon": -5.7007540 },
+    { "lat": 43.5386699, "lon": -5.7007100 },
+    { "lat": 43.5387145, "lon": -5.7006547 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "tertiary",
+    "junction": "roundabout",
+    "lanes": "1",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 260096152,
+  "bounds": {
+    "minlat": 43.5362835,
+    "minlon": -5.6894391,
+    "maxlat": 43.5363021,
+    "maxlon": -5.6893721
+  },
+  "nodes": [
+    29052256,
+    6945038875
+  ],
+  "geometry": [
+    { "lat": 43.5363021, "lon": -5.6893721 },
+    { "lat": 43.5362835, "lon": -5.6894391 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de José Manuel Palacio",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 260186745,
+  "bounds": {
+    "minlat": 43.5387546,
+    "minlon": -5.6922408,
+    "maxlat": 43.5389515,
+    "maxlon": -5.6920718
+  },
+  "nodes": [
+    30572570,
+    3050736237
+  ],
+  "geometry": [
+    { "lat": 43.5387546, "lon": -5.6920718 },
+    { "lat": 43.5389515, "lon": -5.6922408 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 260186746,
+  "bounds": {
+    "minlat": 43.5404769,
+    "minlon": -5.6950228,
+    "maxlat": 43.5422853,
+    "maxlon": -5.6935247
+  },
+  "nodes": [
+    29892572,
+    2699342864,
+    11132624700,
+    11132669312,
+    1748057419,
+    1119775075,
+    11132669313,
+    29052235
+  ],
+  "geometry": [
+    { "lat": 43.5404769, "lon": -5.6935247 },
+    { "lat": 43.5406379, "lon": -5.6936586 },
+    { "lat": 43.5415218, "lon": -5.6943938 },
+    { "lat": 43.5417720, "lon": -5.6946018 },
+    { "lat": 43.5417920, "lon": -5.6946185 },
+    { "lat": 43.5420241, "lon": -5.6948116 },
+    { "lat": 43.5421305, "lon": -5.6948986 },
+    { "lat": 43.5422853, "lon": -5.6950228 }
+  ],
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 260186747,
+  "bounds": {
+    "minlat": 43.5371961,
+    "minlon": -5.6922410,
+    "maxlat": 43.5387211,
+    "maxlon": -5.6909456
+  },
+  "nodes": [
+    995558174,
+    30572574,
+    29984354,
+    4962165182,
+    29984355,
+    1119710017,
+    28976411
+  ],
+  "geometry": [
+    { "lat": 43.5387211, "lon": -5.6922410 },
+    { "lat": 43.5385423, "lon": -5.6920815 },
+    { "lat": 43.5384017, "lon": -5.6919597 },
+    { "lat": 43.5379367, "lon": -5.6915541 },
+    { "lat": 43.5378136, "lon": -5.6914467 },
+    { "lat": 43.5373308, "lon": -5.6910618 },
+    { "lat": 43.5371961, "lon": -5.6909456 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 262287550,
+  "bounds": {
+    "minlat": 43.5350363,
+    "minlon": -5.6882599,
+    "maxlat": 43.5356296,
+    "maxlon": -5.6863410
+  },
+  "nodes": [
+    28976404,
+    1118706880,
+    28976405
+  ],
+  "geometry": [
+    { "lat": 43.5350363, "lon": -5.6863410 },
+    { "lat": 43.5355155, "lon": -5.6879199 },
+    { "lat": 43.5356296, "lon": -5.6882599 }
+  ],
+  "tags": {
+    "foot": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "80",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 262287556,
+  "bounds": {
+    "minlat": 43.5343681,
+    "minlon": -5.6910033,
+    "maxlat": 43.5344624,
+    "maxlon": -5.6907690
+  },
+  "nodes": [
+    25669604,
+    28976433
+  ],
+  "geometry": [
+    { "lat": 43.5343681, "lon": -5.6910033 },
+    { "lat": 43.5344624, "lon": -5.6907690 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "noref": "yes",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 262287557,
+  "bounds": {
+    "minlat": 43.5344189,
+    "minlon": -5.6912408,
+    "maxlat": 43.5349946,
+    "maxlon": -5.6905709
+  },
+  "nodes": [
+    28976435,
+    4950673553,
+    8421474902,
+    3427562725,
+    28976414
+  ],
+  "geometry": [
+    { "lat": 43.5349946, "lon": -5.6905709 },
+    { "lat": 43.5347974, "lon": -5.6907941 },
+    { "lat": 43.5346101, "lon": -5.6910062 },
+    { "lat": 43.5345871, "lon": -5.6910322 },
+    { "lat": 43.5344189, "lon": -5.6912408 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "through|right"
+  }
+},
+{
+  "type": "way",
+  "id": 262287559,
+  "bounds": {
+    "minlat": 43.5344624,
+    "minlon": -5.6907690,
+    "maxlat": 43.5347178,
+    "maxlon": -5.6902852
+  },
+  "nodes": [
+    28976433,
+    12841377321,
+    1119710127,
+    100571609
+  ],
+  "geometry": [
+    { "lat": 43.5344624, "lon": -5.6907690 },
+    { "lat": 43.5345302, "lon": -5.6906849 },
+    { "lat": 43.5346724, "lon": -5.6903106 },
+    { "lat": 43.5347178, "lon": -5.6902852 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 262659660,
+  "bounds": {
+    "minlat": 43.5391298,
+    "minlon": -5.6928411,
+    "maxlat": 43.5396663,
+    "maxlon": -5.6923955
+  },
+  "nodes": [
+    1119710078,
+    1867582366,
+    28976454
+  ],
+  "geometry": [
+    { "lat": 43.5391298, "lon": -5.6923955 },
+    { "lat": 43.5395217, "lon": -5.6927187 },
+    { "lat": 43.5396663, "lon": -5.6928411 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 263266496,
+  "bounds": {
+    "minlat": 43.5378885,
+    "minlon": -5.7081448,
+    "maxlat": 43.5379913,
+    "maxlon": -5.7072041
+  },
+  "nodes": [
+    103191275,
+    11381128152,
+    1676391474
+  ],
+  "geometry": [
+    { "lat": 43.5378885, "lon": -5.7081448 },
+    { "lat": 43.5379021, "lon": -5.7080200 },
+    { "lat": 43.5379913, "lon": -5.7072041 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Carretera de Avilés",
+    "name:ast": "Carretera d'Avilés",
+    "name:es": "Carretera de Avilés",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 264651103,
+  "bounds": {
+    "minlat": 43.5455564,
+    "minlon": -5.6952348,
+    "maxlat": 43.5455838,
+    "maxlon": -5.6952155
+  },
+  "nodes": [
+    2703102937,
+    2703103142
+  ],
+  "geometry": [
+    { "lat": 43.5455564, "lon": -5.6952348 },
+    { "lat": 43.5455838, "lon": -5.6952155 }
+  ],
+  "tags": {
+    "access": "destination",
+    "covered": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Ronda Interior de Gijón",
+    "oneway": "yes",
+    "ref": "GJ-10",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 264651104,
+  "bounds": {
+    "minlat": 43.5455974,
+    "minlon": -5.6953570,
+    "maxlat": 43.5456297,
+    "maxlon": -5.6953340
+  },
+  "nodes": [
+    2703103145,
+    2703102941
+  ],
+  "geometry": [
+    { "lat": 43.5456297, "lon": -5.6953340 },
+    { "lat": 43.5455974, "lon": -5.6953570 }
+  ],
+  "tags": {
+    "access": "destination",
+    "covered": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Ronda Interior de Gijón",
+    "oneway": "yes",
+    "ref": "GJ-10",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 272210247,
+  "bounds": {
+    "minlat": 43.5355582,
+    "minlon": -5.6938423,
+    "maxlat": 43.5356736,
+    "maxlon": -5.6937337
+  },
+  "nodes": [
+    2771654394,
+    5441387385,
+    2771654390,
+    5441387398,
+    5441387396,
+    5441387386,
+    5441387387,
+    2771654380,
+    2771654377
+  ],
+  "geometry": [
+    { "lat": 43.5356736, "lon": -5.6937337 },
+    { "lat": 43.5356730, "lon": -5.6937571 },
+    { "lat": 43.5356646, "lon": -5.6937858 },
+    { "lat": 43.5356487, "lon": -5.6938132 },
+    { "lat": 43.5356363, "lon": -5.6938260 },
+    { "lat": 43.5356189, "lon": -5.6938370 },
+    { "lat": 43.5355983, "lon": -5.6938423 },
+    { "lat": 43.5355785, "lon": -5.6938404 },
+    { "lat": 43.5355582, "lon": -5.6938312 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "lit": "yes",
+    "sidewalk": "right",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 272210249,
+  "bounds": {
+    "minlat": 43.5354408,
+    "minlon": -5.6936408,
+    "maxlat": 43.5355439,
+    "maxlon": -5.6934248
+  },
+  "nodes": [
+    2771654371,
+    2771654367,
+    28351339
+  ],
+  "geometry": [
+    { "lat": 43.5355439, "lon": -5.6936408 },
+    { "lat": 43.5355001, "lon": -5.6935427 },
+    { "lat": 43.5354408, "lon": -5.6934248 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Bertolt Brecht",
+    "name:ast": "Cai Bertolt Brecht",
+    "name:es": "Calle Bertolt Brecht",
+    "sidewalk": "right",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 289655010,
+  "bounds": {
+    "minlat": 43.5343681,
+    "minlon": -5.6911608,
+    "maxlat": 43.5343996,
+    "maxlon": -5.6910033
+  },
+  "nodes": [
+    100571613,
+    25669604
+  ],
+  "geometry": [
+    { "lat": 43.5343996, "lon": -5.6911608 },
+    { "lat": 43.5343681, "lon": -5.6910033 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "foot": "no",
+    "highway": "tertiary",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 300256905,
+  "bounds": {
+    "minlat": 43.5399918,
+    "minlon": -5.6899947,
+    "maxlat": 43.5400518,
+    "maxlon": -5.6894686
+  },
+  "nodes": [
+    30572586,
+    3043853273,
+    3043556783,
+    150571803
+  ],
+  "geometry": [
+    { "lat": 43.5399918, "lon": -5.6899947 },
+    { "lat": 43.5400068, "lon": -5.6898628 },
+    { "lat": 43.5400158, "lon": -5.6897838 },
+    { "lat": 43.5400518, "lon": -5.6894686 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de Galicia",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 300256906,
+  "bounds": {
+    "minlat": 43.5400518,
+    "minlon": -5.6894686,
+    "maxlat": 43.5402806,
+    "maxlon": -5.6874990
+  },
+  "nodes": [
+    150571803,
+    1258857788,
+    29984306,
+    1258857776,
+    4898280363,
+    255173933
+  ],
+  "geometry": [
+    { "lat": 43.5400518, "lon": -5.6894686 },
+    { "lat": 43.5401573, "lon": -5.6885427 },
+    { "lat": 43.5401687, "lon": -5.6884429 },
+    { "lat": 43.5401787, "lon": -5.6883576 },
+    { "lat": 43.5402695, "lon": -5.6875918 },
+    { "lat": 43.5402806, "lon": -5.6874990 }
+  ],
+  "tags": {
+    "direction": "backward",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de Galicia",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 300289724,
+  "bounds": {
+    "minlat": 43.5399790,
+    "minlon": -5.6901066,
+    "maxlat": 43.5399918,
+    "maxlon": -5.6899947
+  },
+  "nodes": [
+    3043853270,
+    30572586
+  ],
+  "geometry": [
+    { "lat": 43.5399790, "lon": -5.6901066 },
+    { "lat": 43.5399918, "lon": -5.6899947 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de Galicia",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 307200169,
+  "bounds": {
+    "minlat": 43.5332503,
+    "minlon": -5.6922725,
+    "maxlat": 43.5341321,
+    "maxlon": -5.6914720
+  },
+  "nodes": [
+    1119709892,
+    3396011352,
+    25669602
+  ],
+  "geometry": [
+    { "lat": 43.5341321, "lon": -5.6914720 },
+    { "lat": 43.5336344, "lon": -5.6919575 },
+    { "lat": 43.5332503, "lon": -5.6922725 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 307215947,
+  "bounds": {
+    "minlat": 43.5389515,
+    "minlon": -5.6923955,
+    "maxlat": 43.5391298,
+    "maxlon": -5.6922408
+  },
+  "nodes": [
+    3050736237,
+    1119710078
+  ],
+  "geometry": [
+    { "lat": 43.5389515, "lon": -5.6922408 },
+    { "lat": 43.5391298, "lon": -5.6923955 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 307215950,
+  "bounds": {
+    "minlat": 43.5398343,
+    "minlon": -5.6935337,
+    "maxlat": 43.5403047,
+    "maxlon": -5.6931394
+  },
+  "nodes": [
+    3122995726,
+    5878191534,
+    1867582399,
+    1119709888
+  ],
+  "geometry": [
+    { "lat": 43.5403047, "lon": -5.6935337 },
+    { "lat": 43.5401012, "lon": -5.6933631 },
+    { "lat": 43.5398585, "lon": -5.6931597 },
+    { "lat": 43.5398343, "lon": -5.6931394 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 321676466,
+  "bounds": {
+    "minlat": 43.5387621,
+    "minlon": -5.7006617,
+    "maxlat": 43.5388483,
+    "maxlon": -5.6999159
+  },
+  "nodes": [
+    103191486,
+    13248760622,
+    3670656164,
+    1176147868,
+    1119774996
+  ],
+  "geometry": [
+    { "lat": 43.5388483, "lon": -5.6999159 },
+    { "lat": 43.5388456, "lon": -5.6999390 },
+    { "lat": 43.5388060, "lon": -5.7002819 },
+    { "lat": 43.5387756, "lon": -5.7005428 },
+    { "lat": 43.5387621, "lon": -5.7006617 }
+  ],
+  "tags": {
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 323384197,
+  "bounds": {
+    "minlat": 43.5377167,
+    "minlon": -5.7098059,
+    "maxlat": 43.5387505,
+    "maxlon": -5.7095816
+  },
+  "nodes": [
+    1251652439,
+    11377882892,
+    5722101794,
+    13260989153,
+    1016260230
+  ],
+  "geometry": [
+    { "lat": 43.5387505, "lon": -5.7098059 },
+    { "lat": 43.5383798, "lon": -5.7097258 },
+    { "lat": 43.5378292, "lon": -5.7096042 },
+    { "lat": 43.5377738, "lon": -5.7095931 },
+    { "lat": 43.5377167, "lon": -5.7095816 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle del Campon",
+    "name:ast": "Cai del Campon",
+    "name:es": "Calle del Campon",
+    "oneway": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 328838502,
+  "bounds": {
+    "minlat": 43.5403047,
+    "minlon": -5.6936174,
+    "maxlat": 43.5404046,
+    "maxlon": -5.6935337
+  },
+  "nodes": [
+    29892571,
+    3122995726
+  ],
+  "geometry": [
+    { "lat": 43.5404046, "lon": -5.6936174 },
+    { "lat": 43.5403047, "lon": -5.6935337 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641a",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 328838503,
+  "bounds": {
+    "minlat": 43.5422853,
+    "minlon": -5.6952698,
+    "maxlat": 43.5425730,
+    "maxlon": -5.6950228
+  },
+  "nodes": [
+    29052235,
+    1748057452,
+    5878275268,
+    1224766579
+  ],
+  "geometry": [
+    { "lat": 43.5422853, "lon": -5.6950228 },
+    { "lat": 43.5423205, "lon": -5.6950517 },
+    { "lat": 43.5423581, "lon": -5.6950842 },
+    { "lat": 43.5425730, "lon": -5.6952698 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641a",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 328838504,
+  "bounds": {
+    "minlat": 43.5419919,
+    "minlon": -5.6954592,
+    "maxlat": 43.5422184,
+    "maxlon": -5.6951771
+  },
+  "nodes": [
+    3356636499,
+    3356636493,
+    3356636491,
+    29052241
+  ],
+  "geometry": [
+    { "lat": 43.5422184, "lon": -5.6951771 },
+    { "lat": 43.5421440, "lon": -5.6952026 },
+    { "lat": 43.5420741, "lon": -5.6953019 },
+    { "lat": 43.5419919, "lon": -5.6954592 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Brasil",
+    "name:ast": "Cai Brasil",
+    "name:es": "Calle Brasil",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 332463448,
+  "bounds": {
+    "minlat": 43.5331410,
+    "minlon": -5.6923692,
+    "maxlat": 43.5332503,
+    "maxlon": -5.6922725
+  },
+  "nodes": [
+    30725723,
+    25669602
+  ],
+  "geometry": [
+    { "lat": 43.5331410, "lon": -5.6923692 },
+    { "lat": 43.5332503, "lon": -5.6922725 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "4",
+    "name": "Avenida de Los Campones",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left|through"
+  }
+},
+{
+  "type": "way",
+  "id": 332463449,
+  "bounds": {
+    "minlat": 43.5321117,
+    "minlon": -5.6932600,
+    "maxlat": 43.5331410,
+    "maxlon": -5.6923692
+  },
+  "nodes": [
+    147301104,
+    13620030885,
+    147196524,
+    4950673552,
+    30725723
+  ],
+  "geometry": [
+    { "lat": 43.5321117, "lon": -5.6932600 },
+    { "lat": 43.5328236, "lon": -5.6926507 },
+    { "lat": 43.5328828, "lon": -5.6926000 },
+    { "lat": 43.5329754, "lon": -5.6925173 },
+    { "lat": 43.5331410, "lon": -5.6923692 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "4",
+    "name": "Avenida de Los Campones",
+    "surface": "asphalt",
+    "turn:lanes:backward": "left|through"
+  }
+},
+{
+  "type": "way",
+  "id": 332463450,
+  "bounds": {
+    "minlat": 43.5347178,
+    "minlon": -5.6905709,
+    "maxlat": 43.5349946,
+    "maxlon": -5.6902852
+  },
+  "nodes": [
+    100571609,
+    12841377320,
+    875697253,
+    12841377319,
+    28976439,
+    28976435
+  ],
+  "geometry": [
+    { "lat": 43.5347178, "lon": -5.6902852 },
+    { "lat": 43.5347585, "lon": -5.6902898 },
+    { "lat": 43.5348846, "lon": -5.6903579 },
+    { "lat": 43.5349427, "lon": -5.6904282 },
+    { "lat": 43.5349789, "lon": -5.6905228 },
+    { "lat": 43.5349946, "lon": -5.6905709 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 361099795,
+  "bounds": {
+    "minlat": 43.5353792,
+    "minlon": -5.6999233,
+    "maxlat": 43.5354268,
+    "maxlon": -5.6980348
+  },
+  "nodes": [
+    26033866,
+    13789362653,
+    103191493,
+    13247535738,
+    953110545
+  ],
+  "geometry": [
+    { "lat": 43.5353792, "lon": -5.6999233 },
+    { "lat": 43.5353815, "lon": -5.6998278 },
+    { "lat": 43.5354230, "lon": -5.6981362 },
+    { "lat": 43.5354263, "lon": -5.6980579 },
+    { "lat": 43.5354268, "lon": -5.6980348 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "oneway": "no",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 361099796,
+  "bounds": {
+    "minlat": 43.5354393,
+    "minlon": -5.6975102,
+    "maxlat": 43.5354700,
+    "maxlon": -5.6964825
+  },
+  "nodes": [
+    2673364746,
+    26033867,
+    4940707068,
+    4180442940,
+    4940707084
+  ],
+  "geometry": [
+    { "lat": 43.5354393, "lon": -5.6975102 },
+    { "lat": 43.5354431, "lon": -5.6972666 },
+    { "lat": 43.5354472, "lon": -5.6971465 },
+    { "lat": 43.5354614, "lon": -5.6968024 },
+    { "lat": 43.5354700, "lon": -5.6964825 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "oneway": "no",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 361145600,
+  "bounds": {
+    "minlat": 43.5386668,
+    "minlon": -5.7015351,
+    "maxlat": 43.5387581,
+    "maxlon": -5.7011952
+  },
+  "nodes": [
+    1119774952,
+    1119774924,
+    4956386568
+  ],
+  "geometry": [
+    { "lat": 43.5387581, "lon": -5.7011952 },
+    { "lat": 43.5387156, "lon": -5.7012658 },
+    { "lat": 43.5386668, "lon": -5.7015351 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 361145603,
+  "bounds": {
+    "minlat": 43.5383123,
+    "minlon": -5.7044977,
+    "maxlat": 43.5383956,
+    "maxlon": -5.7037820
+  },
+  "nodes": [
+    102910967,
+    4605782808,
+    102910979,
+    236294430
+  ],
+  "geometry": [
+    { "lat": 43.5383123, "lon": -5.7044977 },
+    { "lat": 43.5383664, "lon": -5.7040337 },
+    { "lat": 43.5383804, "lon": -5.7039131 },
+    { "lat": 43.5383956, "lon": -5.7037820 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 361145616,
+  "bounds": {
+    "minlat": 43.5373753,
+    "minlon": -5.7120311,
+    "maxlat": 43.5374724,
+    "maxlon": -5.7114564
+  },
+  "nodes": [
+    103191349,
+    4962165189,
+    4962165190
+  ],
+  "geometry": [
+    { "lat": 43.5373753, "lon": -5.7120311 },
+    { "lat": 43.5374258, "lon": -5.7117565 },
+    { "lat": 43.5374724, "lon": -5.7114564 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Carretera de Avilés",
+    "name:ast": "Carretera d'Avilés",
+    "name:es": "Carretera de Avilés",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 362803813,
+  "bounds": {
+    "minlat": 43.5355788,
+    "minlon": -5.6937337,
+    "maxlat": 43.5356736,
+    "maxlon": -5.6936180
+  },
+  "nodes": [
+    2771654379,
+    2771654386,
+    5441387394,
+    5441387395,
+    5441387397,
+    2771654392,
+    5441387403,
+    2771654394
+  ],
+  "geometry": [
+    { "lat": 43.5355788, "lon": -5.6936192 },
+    { "lat": 43.5356032, "lon": -5.6936180 },
+    { "lat": 43.5356232, "lon": -5.6936248 },
+    { "lat": 43.5356422, "lon": -5.6936392 },
+    { "lat": 43.5356539, "lon": -5.6936536 },
+    { "lat": 43.5356676, "lon": -5.6936818 },
+    { "lat": 43.5356724, "lon": -5.6937037 },
+    { "lat": 43.5356736, "lon": -5.6937337 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "lit": "yes",
+    "sidewalk": "right",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 362803814,
+  "bounds": {
+    "minlat": 43.5356021,
+    "minlon": -5.6932758,
+    "maxlat": 43.5356973,
+    "maxlon": -5.6924995
+  },
+  "nodes": [
+    2931986954,
+    6567608629,
+    1119710124
+  ],
+  "geometry": [
+    { "lat": 43.5356973, "lon": -5.6924995 },
+    { "lat": 43.5356888, "lon": -5.6925566 },
+    { "lat": 43.5356021, "lon": -5.6932758 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 362816517,
+  "bounds": {
+    "minlat": 43.5389701,
+    "minlon": -5.6988625,
+    "maxlat": 43.5390285,
+    "maxlon": -5.6983568
+  },
+  "nodes": [
+    29892558,
+    6715358038,
+    103191488
+  ],
+  "geometry": [
+    { "lat": 43.5390285, "lon": -5.6983568 },
+    { "lat": 43.5389821, "lon": -5.6987585 },
+    { "lat": 43.5389701, "lon": -5.6988625 }
+  ],
+  "tags": {
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 362816518,
+  "bounds": {
+    "minlat": 43.5388483,
+    "minlon": -5.6999159,
+    "maxlat": 43.5389701,
+    "maxlon": -5.6988625
+  },
+  "nodes": [
+    103191488,
+    64315278,
+    11381412351,
+    103191486
+  ],
+  "geometry": [
+    { "lat": 43.5389701, "lon": -5.6988625 },
+    { "lat": 43.5389403, "lon": -5.6991204 },
+    { "lat": 43.5388620, "lon": -5.6997977 },
+    { "lat": 43.5388483, "lon": -5.6999159 }
+  ],
+  "tags": {
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 434064733,
+  "bounds": {
+    "minlat": 43.5442817,
+    "minlon": -5.6968000,
+    "maxlat": 43.5444430,
+    "maxlon": -5.6962397
+  },
+  "nodes": [
+    875704494,
+    4324112380,
+    4324112383,
+    4324112384,
+    4324112382,
+    29984348
+  ],
+  "geometry": [
+    { "lat": 43.5443850, "lon": -5.6962397 },
+    { "lat": 43.5443177, "lon": -5.6963279 },
+    { "lat": 43.5442817, "lon": -5.6964645 },
+    { "lat": 43.5442944, "lon": -5.6965667 },
+    { "lat": 43.5443488, "lon": -5.6966605 },
+    { "lat": 43.5444430, "lon": -5.6968000 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lit": "yes",
+    "name": "Avenida de Eduardo Castro",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 436430882,
+  "bounds": {
+    "minlat": 43.5381282,
+    "minlon": -5.7060677,
+    "maxlat": 43.5381872,
+    "maxlon": -5.7055724
+  },
+  "nodes": [
+    25627143,
+    13260989196,
+    4526122881,
+    28599845
+  ],
+  "geometry": [
+    { "lat": 43.5381282, "lon": -5.7060677 },
+    { "lat": 43.5381376, "lon": -5.7059889 },
+    { "lat": 43.5381440, "lon": -5.7059353 },
+    { "lat": 43.5381872, "lon": -5.7055724 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 483426331,
+  "bounds": {
+    "minlat": 43.5440317,
+    "minlon": -5.6964434,
+    "maxlat": 43.5441214,
+    "maxlon": -5.6958810
+  },
+  "nodes": [
+    29052229,
+    1269931503,
+    1269931516,
+    6629927017,
+    29052230
+  ],
+  "geometry": [
+    { "lat": 43.5440317, "lon": -5.6958810 },
+    { "lat": 43.5440952, "lon": -5.6960382 },
+    { "lat": 43.5441214, "lon": -5.6962161 },
+    { "lat": 43.5441170, "lon": -5.6963353 },
+    { "lat": 43.5440965, "lon": -5.6964434 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "trunk",
+    "junction": "roundabout",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Accesu a El Musel",
+    "name:es": "Acceso a El Musel",
+    "nat_ref": "N-641a",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 502839513,
+  "bounds": {
+    "minlat": 43.5436341,
+    "minlon": -5.6968330,
+    "maxlat": 43.5439828,
+    "maxlon": -5.6966720
+  },
+  "nodes": [
+    4546215431,
+    29052231,
+    1269931525,
+    11407982223,
+    4512562565
+  ],
+  "geometry": [
+    { "lat": 43.5439828, "lon": -5.6966720 },
+    { "lat": 43.5439689, "lon": -5.6966953 },
+    { "lat": 43.5438350, "lon": -5.6968002 },
+    { "lat": 43.5436977, "lon": -5.6968330 },
+    { "lat": 43.5436341, "lon": -5.6968275 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "junction": "roundabout",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Accesu a El Musel",
+    "name:es": "Acceso a El Musel",
+    "nat_ref": "N-641a",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 503816115,
+  "bounds": {
+    "minlat": 43.5354700,
+    "minlon": -5.6964825,
+    "maxlat": 43.5355582,
+    "maxlon": -5.6938312
+  },
+  "nodes": [
+    4940707084,
+    2771654375,
+    2771654377
+  ],
+  "geometry": [
+    { "lat": 43.5354700, "lon": -5.6964825 },
+    { "lat": 43.5355516, "lon": -5.6939633 },
+    { "lat": 43.5355582, "lon": -5.6938312 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "oneway": "no",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 505766074,
+  "bounds": {
+    "minlat": 43.5440905,
+    "minlon": -5.6964681,
+    "maxlat": 43.5440965,
+    "maxlon": -5.6964434
+  },
+  "nodes": [
+    29052230,
+    4512562566
+  ],
+  "geometry": [
+    { "lat": 43.5440965, "lon": -5.6964434 },
+    { "lat": 43.5440905, "lon": -5.6964681 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "trunk",
+    "junction": "roundabout",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "nat_ref": "N-641a",
+    "ref": "GJ-10",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 506493226,
+  "bounds": {
+    "minlat": 43.5387211,
+    "minlon": -5.6924296,
+    "maxlat": 43.5389569,
+    "maxlon": -5.6922410
+  },
+  "nodes": [
+    29984353,
+    995558174
+  ],
+  "geometry": [
+    { "lat": 43.5389569, "lon": -5.6924296 },
+    { "lat": 43.5387211, "lon": -5.6922410 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 511127028,
+  "bounds": {
+    "minlat": 43.5386402,
+    "minlon": -5.7016821,
+    "maxlat": 43.5386668,
+    "maxlon": -5.7015351
+  },
+  "nodes": [
+    4956386568,
+    1119775000
+  ],
+  "geometry": [
+    { "lat": 43.5386668, "lon": -5.7015351 },
+    { "lat": 43.5386402, "lon": -5.7016821 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 517801483,
+  "bounds": {
+    "minlat": 43.5384442,
+    "minlon": -5.7033646,
+    "maxlat": 43.5385677,
+    "maxlon": -5.7023044
+  },
+  "nodes": [
+    102910982,
+    4815529797,
+    102910994,
+    102911000
+  ],
+  "geometry": [
+    { "lat": 43.5384442, "lon": -5.7033646 },
+    { "lat": 43.5384943, "lon": -5.7029345 },
+    { "lat": 43.5385058, "lon": -5.7028356 },
+    { "lat": 43.5385677, "lon": -5.7023044 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 517801488,
+  "bounds": {
+    "minlat": 43.5385677,
+    "minlon": -5.7023044,
+    "maxlat": 43.5386308,
+    "maxlon": -5.7017598
+  },
+  "nodes": [
+    102911000,
+    102911015
+  ],
+  "geometry": [
+    { "lat": 43.5385677, "lon": -5.7023044 },
+    { "lat": 43.5386308, "lon": -5.7017598 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 517801493,
+  "bounds": {
+    "minlat": 43.5386308,
+    "minlon": -5.7017598,
+    "maxlat": 43.5386402,
+    "maxlon": -5.7016821
+  },
+  "nodes": [
+    102911015,
+    1119775000
+  ],
+  "geometry": [
+    { "lat": 43.5386308, "lon": -5.7017598 },
+    { "lat": 43.5386402, "lon": -5.7016821 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 517801496,
+  "bounds": {
+    "minlat": 43.5383956,
+    "minlon": -5.7037820,
+    "maxlat": 43.5384442,
+    "maxlon": -5.7033646
+  },
+  "nodes": [
+    236294430,
+    102910982
+  ],
+  "geometry": [
+    { "lat": 43.5383956, "lon": -5.7037820 },
+    { "lat": 43.5384442, "lon": -5.7033646 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 517801497,
+  "bounds": {
+    "minlat": 43.5382707,
+    "minlon": -5.7048544,
+    "maxlat": 43.5382888,
+    "maxlon": -5.7046971
+  },
+  "nodes": [
+    4956386570,
+    4956386571
+  ],
+  "geometry": [
+    { "lat": 43.5382707, "lon": -5.7048544 },
+    { "lat": 43.5382888, "lon": -5.7046971 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 565567276,
+  "bounds": {
+    "minlat": 43.5354366,
+    "minlon": -5.6976811,
+    "maxlat": 43.5354393,
+    "maxlon": -5.6975102
+  },
+  "nodes": [
+    2673364745,
+    2673364746
+  ],
+  "geometry": [
+    { "lat": 43.5354366, "lon": -5.6976811 },
+    { "lat": 43.5354393, "lon": -5.6975102 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "oneway": "no",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 565567277,
+  "bounds": {
+    "minlat": 43.5354268,
+    "minlon": -5.6980348,
+    "maxlat": 43.5354366,
+    "maxlon": -5.6976811
+  },
+  "nodes": [
+    953110545,
+    2673364745
+  ],
+  "geometry": [
+    { "lat": 43.5354268, "lon": -5.6980348 },
+    { "lat": 43.5354366, "lon": -5.6976811 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "oneway": "no",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 565567278,
+  "bounds": {
+    "minlat": 43.5355439,
+    "minlon": -5.6936408,
+    "maxlat": 43.5355788,
+    "maxlon": -5.6936192
+  },
+  "nodes": [
+    2771654371,
+    5441387393,
+    2771654379
+  ],
+  "geometry": [
+    { "lat": 43.5355439, "lon": -5.6936408 },
+    { "lat": 43.5355600, "lon": -5.6936274 },
+    { "lat": 43.5355788, "lon": -5.6936192 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "foot": "no",
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "lit": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 565567279,
+  "bounds": {
+    "minlat": 43.5355126,
+    "minlon": -5.6938312,
+    "maxlat": 43.5355582,
+    "maxlon": -5.6936408
+  },
+  "nodes": [
+    2771654377,
+    5441387388,
+    2771654370,
+    5441387389,
+    5441387390,
+    2771654369,
+    5441387391,
+    5441387392,
+    2771654371
+  ],
+  "geometry": [
+    { "lat": 43.5355582, "lon": -5.6938312 },
+    { "lat": 43.5355402, "lon": -5.6938147 },
+    { "lat": 43.5355279, "lon": -5.6937963 },
+    { "lat": 43.5355174, "lon": -5.6937695 },
+    { "lat": 43.5355126, "lon": -5.6937407 },
+    { "lat": 43.5355133, "lon": -5.6937114 },
+    { "lat": 43.5355189, "lon": -5.6936851 },
+    { "lat": 43.5355292, "lon": -5.6936611 },
+    { "lat": 43.5355439, "lon": -5.6936408 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "secondary",
+    "junction": "roundabout",
+    "lanes": "2",
+    "lit": "yes",
+    "sidewalk": "right",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 580823306,
+  "bounds": {
+    "minlat": 43.5402991,
+    "minlon": -5.6935247,
+    "maxlat": 43.5404769,
+    "maxlon": -5.6933698
+  },
+  "nodes": [
+    29988416,
+    2699342849,
+    29892572
+  ],
+  "geometry": [
+    { "lat": 43.5402991, "lon": -5.6933698 },
+    { "lat": 43.5403595, "lon": -5.6934224 },
+    { "lat": 43.5404769, "lon": -5.6935247 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641a",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 604260415,
+  "bounds": {
+    "minlat": 43.5377315,
+    "minlon": -5.7094469,
+    "maxlat": 43.5377444,
+    "maxlon": -5.7093297
+  },
+  "nodes": [
+    4962165185,
+    1016260532
+  ],
+  "geometry": [
+    { "lat": 43.5377315, "lon": -5.7094469 },
+    { "lat": 43.5377444, "lon": -5.7093297 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Carretera d'Avilés",
+    "name:es": "Carretera de Avilés",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 604260417,
+  "bounds": {
+    "minlat": 43.5382888,
+    "minlon": -5.7046971,
+    "maxlat": 43.5383123,
+    "maxlon": -5.7044977
+  },
+  "nodes": [
+    4956386571,
+    102910967
+  ],
+  "geometry": [
+    { "lat": 43.5382888, "lon": -5.7046971 },
+    { "lat": 43.5383123, "lon": -5.7044977 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 604260421,
+  "bounds": {
+    "minlat": 43.5382509,
+    "minlon": -5.7050247,
+    "maxlat": 43.5382707,
+    "maxlon": -5.7048544
+  },
+  "nodes": [
+    102910959,
+    4956386570
+  ],
+  "geometry": [
+    { "lat": 43.5382509, "lon": -5.7050247 },
+    { "lat": 43.5382707, "lon": -5.7048544 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 604260427,
+  "bounds": {
+    "minlat": 43.5396098,
+    "minlon": -5.6933222,
+    "maxlat": 43.5396492,
+    "maxlon": -5.6929843
+  },
+  "nodes": [
+    28976412,
+    1867582376,
+    1867582374
+  ],
+  "geometry": [
+    { "lat": 43.5396492, "lon": -5.6929843 },
+    { "lat": 43.5396184, "lon": -5.6932487 },
+    { "lat": 43.5396098, "lon": -5.6933222 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 604260432,
+  "bounds": {
+    "minlat": 43.5396492,
+    "minlon": -5.6931394,
+    "maxlat": 43.5398343,
+    "maxlon": -5.6929843
+  },
+  "nodes": [
+    1119709888,
+    28976412
+  ],
+  "geometry": [
+    { "lat": 43.5398343, "lon": -5.6931394 },
+    { "lat": 43.5396492, "lon": -5.6929843 }
+  ],
+  "tags": {
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "ref": "N-641a",
+    "surface": "asphalt",
+    "turn:lanes": "left|through|through|through;right"
+  }
+},
+{
+  "type": "way",
+  "id": 604311478,
+  "bounds": {
+    "minlat": 43.5460285,
+    "minlon": -5.6992995,
+    "maxlat": 43.5475273,
+    "maxlon": -5.6981126
+  },
+  "nodes": [
+    4956266015,
+    67643204,
+    8260079730,
+    4786068136,
+    30595158,
+    1222239011
+  ],
+  "geometry": [
+    { "lat": 43.5460285, "lon": -5.6981126 },
+    { "lat": 43.5461379, "lon": -5.6982018 },
+    { "lat": 43.5468460, "lon": -5.6987965 },
+    { "lat": 43.5469565, "lon": -5.6988893 },
+    { "lat": 43.5472551, "lon": -5.6991371 },
+    { "lat": 43.5475273, "lon": -5.6992995 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de Eduardo Castro",
+    "ref": "GI-1",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 604311479,
+  "bounds": {
+    "minlat": 43.5386333,
+    "minlon": -5.7016821,
+    "maxlat": 43.5386402,
+    "maxlon": -5.7014506
+  },
+  "nodes": [
+    1119775000,
+    4956386569
+  ],
+  "geometry": [
+    { "lat": 43.5386402, "lon": -5.7016821 },
+    { "lat": 43.5386333, "lon": -5.7014506 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 604311480,
+  "bounds": {
+    "minlat": 43.5377576,
+    "minlon": -5.7092213,
+    "maxlat": 43.5378885,
+    "maxlon": -5.7081448
+  },
+  "nodes": [
+    4962165186,
+    13260989149,
+    11381128156,
+    103191275
+  ],
+  "geometry": [
+    { "lat": 43.5377576, "lon": -5.7092213 },
+    { "lat": 43.5377615, "lon": -5.7091889 },
+    { "lat": 43.5378101, "lon": -5.7087896 },
+    { "lat": 43.5378885, "lon": -5.7081448 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Carretera de Avilés",
+    "name:ast": "Carretera d'Avilés",
+    "name:es": "Carretera de Avilés",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 604685541,
+  "bounds": {
+    "minlat": 43.5374724,
+    "minlon": -5.7114564,
+    "maxlat": 43.5377315,
+    "maxlon": -5.7094469
+  },
+  "nodes": [
+    4962165190,
+    25681495,
+    13260989152,
+    12243923561,
+    1016260230,
+    4962165185
+  ],
+  "geometry": [
+    { "lat": 43.5374724, "lon": -5.7114564 },
+    { "lat": 43.5375488, "lon": -5.7109646 },
+    { "lat": 43.5375788, "lon": -5.7107172 },
+    { "lat": 43.5376053, "lon": -5.7104992 },
+    { "lat": 43.5377167, "lon": -5.7095816 },
+    { "lat": 43.5377315, "lon": -5.7094469 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Carretera de Avilés",
+    "name:ast": "Carretera d'Avilés",
+    "name:es": "Carretera de Avilés",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 623728198,
+  "bounds": {
+    "minlat": 43.5355788,
+    "minlon": -5.6936192,
+    "maxlat": 43.5356021,
+    "maxlon": -5.6932758
+  },
+  "nodes": [
+    1119710124,
+    2771654382,
+    2771654379
+  ],
+  "geometry": [
+    { "lat": 43.5356021, "lon": -5.6932758 },
+    { "lat": 43.5355850, "lon": -5.6935171 },
+    { "lat": 43.5355788, "lon": -5.6936192 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "sidewalk": "right",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 657965461,
+  "bounds": {
+    "minlat": 43.5388554,
+    "minlon": -5.7098702,
+    "maxlat": 43.5390039,
+    "maxlon": -5.7098232
+  },
+  "nodes": [
+    5750319847,
+    1016260551
+  ],
+  "geometry": [
+    { "lat": 43.5390039, "lon": -5.7098702 },
+    { "lat": 43.5388554, "lon": -5.7098232 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Calle del Campon",
+    "name:ast": "Cai del Campon",
+    "name:es": "Calle del Campon",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 657965462,
+  "bounds": {
+    "minlat": 43.5387505,
+    "minlon": -5.7098232,
+    "maxlat": 43.5388554,
+    "maxlon": -5.7098059
+  },
+  "nodes": [
+    1016260551,
+    1251652439
+  ],
+  "geometry": [
+    { "lat": 43.5388554, "lon": -5.7098232 },
+    { "lat": 43.5387505, "lon": -5.7098059 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Calle del Campon",
+    "name:ast": "Cai del Campon",
+    "name:es": "Calle del Campon",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 741882506,
+  "bounds": {
+    "minlat": 43.5356973,
+    "minlon": -5.6924995,
+    "maxlat": 43.5361727,
+    "maxlon": -5.6899075
+  },
+  "nodes": [
+    6945038874,
+    29052258,
+    6567608631,
+    2931986954
+  ],
+  "geometry": [
+    { "lat": 43.5361727, "lon": -5.6899075 },
+    { "lat": 43.5361166, "lon": -5.6901818 },
+    { "lat": 43.5360353, "lon": -5.6906091 },
+    { "lat": 43.5356973, "lon": -5.6924995 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 741882507,
+  "bounds": {
+    "minlat": 43.5361727,
+    "minlon": -5.6899075,
+    "maxlat": 43.5362835,
+    "maxlon": -5.6894391
+  },
+  "nodes": [
+    6945038875,
+    6945038874
+  ],
+  "geometry": [
+    { "lat": 43.5362835, "lon": -5.6894391 },
+    { "lat": 43.5361727, "lon": -5.6899075 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "layer": "-1",
+    "lit": "yes",
+    "name": "Avenida de José Manuel Palacio",
+    "old_name": "Avenida de Juan Carlos I",
+    "surface": "asphalt",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 906925663,
+  "bounds": {
+    "minlat": 43.5344189,
+    "minlon": -5.6920714,
+    "maxlat": 43.5348011,
+    "maxlon": -5.6912408
+  },
+  "nodes": [
+    8421474890,
+    4855427642,
+    28976414
+  ],
+  "geometry": [
+    { "lat": 43.5348011, "lon": -5.6920714 },
+    { "lat": 43.5344901, "lon": -5.6913974 },
+    { "lat": 43.5344189, "lon": -5.6912408 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Bertolt Brecht",
+    "name:ast": "Cai Bertolt Brecht",
+    "name:es": "Calle Bertolt Brecht",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 942721743,
+  "bounds": {
+    "minlat": 43.5345265,
+    "minlon": -5.6908575,
+    "maxlat": 43.5347178,
+    "maxlon": -5.6902852
+  },
+  "nodes": [
+    100571609,
+    28976446
+  ],
+  "geometry": [
+    { "lat": 43.5347178, "lon": -5.6902852 },
+    { "lat": 43.5345265, "lon": -5.6908575 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "noref": "yes",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1163863314,
+  "bounds": {
+    "minlat": 43.5396663,
+    "minlon": -5.6935337,
+    "maxlat": 43.5403047,
+    "maxlon": -5.6928411
+  },
+  "nodes": [
+    3122995726,
+    10824109514,
+    10824109515,
+    11400052228,
+    10824109516,
+    10824109517,
+    28976454
+  ],
+  "geometry": [
+    { "lat": 43.5403047, "lon": -5.6935337 },
+    { "lat": 43.5402540, "lon": -5.6934150 },
+    { "lat": 43.5399537, "lon": -5.6931658 },
+    { "lat": 43.5398793, "lon": -5.6931033 },
+    { "lat": 43.5397858, "lon": -5.6930236 },
+    { "lat": 43.5397349, "lon": -5.6929587 },
+    { "lat": 43.5396663, "lon": -5.6928411 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "trunk",
+    "lanes": "1",
+    "name": "Avenida Príncipe de Asturias",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1387155612,
+  "bounds": {
+    "minlat": 43.5349946,
+    "minlon": -5.6905709,
+    "maxlat": 43.5357043,
+    "maxlon": -5.6898655
+  },
+  "nodes": [
+    2689112661,
+    28976432,
+    7136222537,
+    28976435
+  ],
+  "geometry": [
+    { "lat": 43.5357043, "lon": -5.6898655 },
+    { "lat": 43.5355977, "lon": -5.6899466 },
+    { "lat": 43.5351950, "lon": -5.6903708 },
+    { "lat": 43.5349946, "lon": -5.6905709 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "noref": "yes",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1387155616,
+  "bounds": {
+    "minlat": 43.5349722,
+    "minlon": -5.6894229,
+    "maxlat": 43.5351534,
+    "maxlon": -5.6882978
+  },
+  "nodes": [
+    25669606,
+    1119709982,
+    12841377309,
+    875697264,
+    875697265
+  ],
+  "geometry": [
+    { "lat": 43.5349722, "lon": -5.6894229 },
+    { "lat": 43.5349883, "lon": -5.6893010 },
+    { "lat": 43.5350525, "lon": -5.6890571 },
+    { "lat": 43.5351221, "lon": -5.6886772 },
+    { "lat": 43.5351534, "lon": -5.6882978 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "noref": "yes",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1387155617,
+  "bounds": {
+    "minlat": 43.5347178,
+    "minlon": -5.6902852,
+    "maxlat": 43.5351145,
+    "maxlon": -5.6893038
+  },
+  "nodes": [
+    12841250600,
+    28976445,
+    7136222540,
+    100571609
+  ],
+  "geometry": [
+    { "lat": 43.5351145, "lon": -5.6893038 },
+    { "lat": 43.5350285, "lon": -5.6894508 },
+    { "lat": 43.5348129, "lon": -5.6900460 },
+    { "lat": 43.5347178, "lon": -5.6902852 }
+  ],
+  "tags": {
+    "foot": "yes",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Los Campones",
+    "noref": "yes",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "surface": "asphalt"
+  }
+}
+
+  ]
+}

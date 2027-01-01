@@ -8,7 +8,7 @@
   <link rel="icon" href="./assets/img/oxm-favicon.png?v=2" type="image/png" sizes="350x350" />
   <link rel="apple-touch-icon" href="./assets/img/oxm-favicon.png?v=2" />
   <link rel="stylesheet" href="./vendor/maplibre-gl.css" />
-  <link rel="stylesheet" href="./css/styles.css?v=20270101" />
+  <link rel="stylesheet" href="./css/styles.css?v=20270101d" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
@@ -23,11 +23,14 @@
 
       <nav class="main-nav" aria-label="Secciones principales" role="tablist">
         <button class="nav-tab is-active" role="tab" aria-selected="true" data-tab="pulso" id="tab-pulso" aria-controls="view-pulso">Pulso</button>
-        <button class="nav-tab" role="tab" aria-selected="false" data-tab="vision-cero" id="tab-vision-cero" aria-controls="view-vision-cero">Visión Cero</button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="vision-cero" id="tab-vision-cero" aria-controls="view-vision-cero">Visión cero</button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="transporte" id="tab-transporte" aria-controls="view-transporte">Transporte público</button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="coche" id="tab-coche" aria-controls="view-coche">Vehículo privado</button>
         <button class="nav-tab" role="tab" aria-selected="false" data-tab="mapa" id="tab-mapa" aria-controls="view-mapa">Mapa</button>
-        <button class="nav-tab" role="tab" aria-selected="false" data-tab="analisis" id="tab-analisis" aria-controls="view-analisis">Análisis</button>
         <button class="nav-tab" role="tab" aria-selected="false" data-tab="barrios" id="tab-barrios" aria-controls="view-barrios">Barrios</button>
-        <button class="nav-tab" role="tab" aria-selected="false" data-tab="politicas" id="tab-politicas" aria-controls="view-politicas">Políticas</button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="analisis" id="tab-analisis" aria-controls="view-analisis">Análisis</button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="politicas" id="tab-politicas" aria-controls="view-politicas">Política</button>
+        <button class="nav-tab" role="tab" aria-selected="false" data-tab="prensa" id="tab-prensa" aria-controls="view-prensa">Prensa</button>
       </nav>
 
       <a href="https://oxm.es/" target="_blank" rel="noopener noreferrer" class="header-ext-link mono">oxm.es ↗</a>
@@ -75,7 +78,7 @@
               <form id="home-barrio-form" class="barrio-search-form" autocomplete="off">
                 <label for="home-barrio-select" class="sr-only">Selecciona un barrio de Gijón</label>
                 <select id="home-barrio-select" class="select-input">
-                  <option value="">Elige uno de los 24 barrios…</option>
+                  <option value="">Elige uno de los 46 barrios y parroquias…</option>
                 </select>
                 <button type="submit" class="btn btn--black">Ver</button>
               </form>
@@ -130,6 +133,7 @@
                   <button class="pill is-active" data-preview-preset="seguridad">Seguridad</button>
                   <button class="pill" data-preview-preset="atlas15">Atlas 15m</button>
                   <button class="pill" data-preview-preset="bici">Bici</button>
+                  <button class="pill" data-preview-preset="transporte">Transporte</button>
                   <button class="pill" data-preview-preset="abandonados">Abandonados</button>
                 </div>
               </div>
@@ -157,7 +161,7 @@
               <article class="card">
                 <div class="card__head">
                   <h3 class="card__title">Brecha Atlas 15 minutos</h3>
-                  <button class="btn-link mono" data-goto-tab="barrios">24 barrios →</button>
+                  <button class="btn-link mono" data-goto-tab="barrios">46 barrios y parroquias →</button>
                 </div>
                 <div id="chart-home-atlas" class="chart-box chart-box--sm"></div>
               </article>
@@ -356,6 +360,465 @@
     </section>
 
     <!-- =================================================================
+         VISTA 02B: TRANSPORTE PÚBLICO Y BICI
+         ================================================================= -->
+    <section id="view-transporte" class="view-section" role="tabpanel" aria-labelledby="tab-transporte" hidden>
+      <div class="page-bar">
+        <div class="container page-bar__inner">
+          <h1 class="page-title">Autobús, Bici pública, tren y flota compartida</h1>
+          <div class="card__tools">
+            <button class="btn btn--black btn--sm" data-goto-tab="mapa" data-goto-param="transporte">Mapa de transporte →</button>
+            <button class="btn btn--outline-black btn--sm" data-goto-tab="mapa" data-goto-param="bici">Mapa bici y aparcabicis →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOQUE A: TIEMPO REAL (GIJÓNBICI GBFS 3.0 + TRANSPARENCIA EMTUSA / AVISOS MOVILIDAD) -->
+      <div class="section-block section-block--tight">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Tiempo real y datos abiertos</h2>
+              <p class="section-sub">Disponibilidad en vivo de GijónBici (GBFS 3.0), avisos de movilidad y estado técnico de APIs EMTUSA.</p>
+            </div>
+            <div class="card__tools">
+              <span id="pt-gbfs-status-pill" class="status-pill status-pill--gray">○ Consultando GBFS…</span>
+              <button type="button" class="btn btn--outline-black btn--xs" id="pt-gbfs-refresh">Actualizar ↻</button>
+            </div>
+          </div>
+
+          <div class="pt-realtime-grid">
+            <!-- Panel GijónBici en vivo -->
+            <article class="card card--flush pt-live-panel">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">GijónBici en directo · 47 bases (GBFS 3.0)</h3>
+                  <p class="card__subtitle" id="pt-gbfs-subtitle">Consulta directa CORS a Fifteen/Inurba (593 anclajes · 31 bases con carga).</p>
+                </div>
+                <span class="tbadge tbadge--abierto"><span class="tbadge__dot"></span>CORS abierto</span>
+              </div>
+
+              <div class="pt-live-body">
+                <div id="pt-gbfs-kpis" class="pt-live-kpis"></div>
+
+                <div class="pt-gbfs-toolbar">
+                  <label for="pt-gbfs-search" class="sr-only">Buscar estación GijónBici o barrio</label>
+                  <input type="search" id="pt-gbfs-search" class="text-input pt-search-input" placeholder="Buscar estación o barrio…" />
+                  <span id="pt-gbfs-count" class="mono muted-label">47 bases</span>
+                </div>
+
+                <div class="pt-gbfs-table-wrap">
+                  <table class="swiss-table swiss-table--compact" aria-label="Disponibilidad en vivo de las 47 estaciones GijónBici">
+                    <thead>
+                      <tr>
+                        <th>Estación</th>
+                        <th>Barrio</th>
+                        <th>Ocupación</th>
+                        <th class="mono">Bicis / Libres</th>
+                        <th></th>
+                      </tr>
+                    </thead>
+                    <tbody id="pt-gbfs-tbody"></tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="card__foot mono" id="pt-gbfs-foot">GBFS 3.0 · gbfs.omega.fifteen.eu</div>
+            </article>
+
+            <!-- Panel EMTUSA Transparencia + Avisos en vivo -->
+            <article class="card pt-emtusa-live-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">EMTUSA en directo y datos abiertos</h3>
+                  <p class="card__subtitle">Avisos de movilidad en vivo, feeds abiertos CORS y auditoría técnica de APIs GPS.</p>
+                </div>
+                <span class="tbadge tbadge--abierto"><span class="tbadge__dot"></span>OpenData</span>
+              </div>
+
+              <div class="pt-avisos-box">
+                <div class="pt-avisos-box__head">
+                  <span class="mono pt-avisos-box__label">Avisos de Movilidad en directo · Open Data id=733</span>
+                  <span id="pt-avisos-pill" class="status-pill status-pill--gray">○ Consultando…</span>
+                </div>
+                <div id="pt-avisos-list" class="pt-avisos-list"></div>
+              </div>
+
+              <div id="pt-emtusa-opendata-strip" class="pt-opendata-strip"></div>
+
+              <details class="pt-api-details">
+                <summary>Estado técnico de APIs GPS (2 cerradas)</summary>
+                <div id="pt-emtusa-transparency" class="pt-transparency-stack"></div>
+              </details>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOQUE B: EMTUSA (MEMORIAS OFICIALES 2018-2025) -->
+      <div class="section-block section-block--tight">
+        <div class="container analysis-stack">
+          <div class="section-head" style="margin-bottom:4px">
+            <div>
+              <h2 class="section-title">EMTUSA · Red de autobuses (Memorias 2018–2025)</h2>
+              <p class="section-sub">Récord histórico de 23,53 M de viajeros en 2025 con 1,63 km de carril bus y migración masiva a ConeCTA tras julio 2025.</p>
+            </div>
+            <span class="tbadge tbadge--pdf"><span class="tbadge__dot"></span>Memorias PDF + OpenData</span>
+          </div>
+
+          <div id="pt-emtusa-kpis" class="pt-kpi-grid pt-kpi-grid--5"></div>
+
+          <div class="analysis-grid analysis-grid--2">
+            <article class="card chart-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">Viajeros anuales y velocidad comercial (2018–2025)</h3>
+                  <p class="card__subtitle">De 18,91 M (2019) a 23,53 M (2025, +24,4 %) mientras la velocidad comercial se mantiene en 14,75 km/h.</p>
+                </div>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="pt-emtusa-series">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="pt-emtusa-series">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-pt-emtusa-series" class="chart-box chart-box--md"></div>
+              <div class="card__foot mono">Memorias anuales EMTUSA 2018–2025</div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">Top 12 líneas EMTUSA por viajeros (2025)</h3>
+                  <p class="card__subtitle">L1, L12, L15 y L10 concentran el 60,3 % de toda la demanda; L4 opera 100 % eléctrica.</p>
+                </div>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="pt-emtusa-lines">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="pt-emtusa-lines">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-pt-emtusa-lines" class="chart-box chart-box--md"></div>
+              <div class="card__foot mono">Memoria EMTUSA 2025 · Variación interanual vs 2024</div>
+            </article>
+          </div>
+
+          <article class="card chart-card">
+            <div class="card__head">
+              <div class="card__title-group">
+                <h3 class="card__title">Efecto tarifazo 1 jul 2025 · Salto de la Tarjeta ConeCTA (CTA)</h3>
+                <p class="card__subtitle">Al perder las bonificaciones estatales EMTUSA por no activar la ZBE, ConeCTA saltó del 12,17 % (junio) al 54,13 % (noviembre).</p>
+              </div>
+              <div class="card__tools">
+                <button class="btn-export mono" data-export-png="pt-conecta-shift">[PNG]</button>
+                <button class="btn-export mono" data-export-csv="pt-conecta-shift">[CSV]</button>
+              </div>
+            </div>
+            <div id="chart-pt-conecta-shift" class="chart-box chart-box--md"></div>
+            <div id="pt-emtusa-balance-strip" class="oxm-callout-grid pt-balance-strip"></div>
+            <div class="pt-subgrid-2">
+              <div>
+                <div class="pt-subhead">
+                  <h4 class="pt-subhead__title">Tarifas EMTUSA (antes vs desde 1 jul 2025)</h4>
+                  <button class="btn-export mono" data-export-csv="pt-emtusa-fares">[CSV]</button>
+                </div>
+                <div class="pt-table-scroll">
+                  <table class="swiss-table swiss-table--compact" aria-label="Tarifas EMTUSA antes y después del 1 de julio de 2025">
+                    <thead>
+                      <tr>
+                        <th>Título</th>
+                        <th class="mono">Hasta 30/06/25</th>
+                        <th class="mono">Desde 01/07/25</th>
+                        <th class="mono">Δ</th>
+                      </tr>
+                    </thead>
+                    <tbody id="pt-fares-tbody"></tbody>
+                  </table>
+                </div>
+              </div>
+              <div>
+                <div class="pt-subhead">
+                  <h4 class="pt-subhead__title">Top líneas con alarmas antisolapamiento (jul–dic 2026)</h4>
+                  <button class="btn-export mono" data-export-csv="pt-emtusa-antibunching">[CSV]</button>
+                </div>
+                <div id="pt-antibunching-panel" class="pt-antibunching-panel"></div>
+              </div>
+            </div>
+            <div class="card__foot mono">Memoria EMTUSA 2025 · Open Data Gijón id=934 (86.348 alarmas de bus bunching)</div>
+          </article>
+        </div>
+      </div>
+
+      <!-- BLOQUE C: GIJÓNBICI (MEMORIA 2025) Y APARCABICIS -->
+      <div class="section-block section-block--tight">
+        <div class="container analysis-stack">
+          <div class="section-head" style="margin-bottom:4px">
+            <div>
+              <h2 class="section-title">GijónBici (Memoria 2025) y Aparcabicis de Gijón</h2>
+              <p class="section-sub">456.325 viajes en 2025 (+50,8 %) con 250 e-bikes y 278 ubicaciones únicas de aparcamiento ciclista.</p>
+            </div>
+            <button class="btn btn--black btn--xs" data-goto-tab="mapa" data-goto-param="bici">Ver bici y aparcabicis en el mapa →</button>
+          </div>
+
+          <div class="pt-bici-grid">
+            <article class="card chart-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">Viajes mensuales en GijónBici (2025)</h3>
+                  <p class="card__subtitle">456.325 viajes anuales (+50,8 % vs 2024) · pico de 48.359 viajes en julio · 4,63 viajes/bici·día.</p>
+                </div>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="pt-gijonbici-2025">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="pt-gijonbici-2025">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-pt-gijonbici-2025" class="chart-box chart-box--md"></div>
+              <div id="pt-gijonbici-top-bases" class="pt-top-bases"></div>
+              <div class="card__foot mono">Memoria Anual GijónBici 2025 (Inurba / Ayto. Gijón)</div>
+            </article>
+
+            <article class="card pt-aparcabicis-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">Aparcabicis de Gijón</h3>
+                  <p class="card__subtitle">Cruce espacial deduplicado (&lt;20 m) entre inventario PMUS oficial y OpenStreetMap.</p>
+                </div>
+                <span class="tbadge tbadge--abierto"><span class="tbadge__dot"></span>PMUS + OSM</span>
+              </div>
+              <div id="pt-aparcabicis-body" class="pt-aparcabicis-body"></div>
+              <div class="card__foot mono">Open Data Gijón id=828 (PMUS 2019) + OpenStreetMap</div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOQUE D: FERROCARRIL (CERCANÍAS, AVE/ALVIA, INTERMODAL Y METROTRÉN) -->
+      <div class="section-block">
+        <div class="container analysis-stack">
+          <div class="section-head" style="margin-bottom:4px">
+            <div>
+              <h2 class="section-title">Ferrocarril · Cercanías, Alta Velocidad, Intermodal y Metrotrén</h2>
+              <p class="section-sub">11 estaciones en el concejo (6.595 mov/día laborable), 6 servicios ferroviarios y un túnel de 3,86 km sin trenes desde 2006.</p>
+            </div>
+            <button class="btn btn--black btn--xs" data-goto-tab="mapa" data-goto-param="transporte">Ver vías y Metrotrén en el mapa →</button>
+          </div>
+
+          <div id="pt-rail-kpis" class="pt-kpi-grid pt-kpi-grid--4"></div>
+
+          <div class="analysis-grid analysis-grid--2">
+            <article class="card chart-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">Demanda diaria laborable en las 11 estaciones de Gijón</h3>
+                  <p class="card__subtitle">Sanz Crespo (67,2 %) y Calzada de Asturias (25,4 %) reúnen el 92,6 % de los viajeros ferroviarios del concejo.</p>
+                </div>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="pt-rail-stations">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="pt-rail-stations">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-pt-rail-stations" class="chart-box chart-box--lg"></div>
+              <div class="card__foot mono">Renfe Data CKAN · Movimientos/día laborable (Ancho Ibérico vs Métrico/FEVE)</div>
+            </article>
+
+            <article class="card pt-metrotren-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">Metrotrén e Intermodal de Moreda</h3>
+                  <p class="card__subtitle">Túnel excavado (2003–2006) de 3,86 km + ampliación proyectada de 2,57 km hacia Campus y Cabueñes.</p>
+                </div>
+                <span class="status-pill status-pill--amber">◆ Fase 1 BOE 2026</span>
+              </div>
+              <div id="pt-metrotren-body" class="pt-metrotren-body"></div>
+              <div id="pt-renfe-rt-note" class="pt-rt-note"></div>
+            </article>
+          </div>
+
+          <article class="card card--flush">
+            <div class="card__head">
+              <div class="card__title-group">
+                <h3 class="card__title">6 líneas y servicios ferroviarios desde Gijón-Sanz Crespo</h3>
+                <p class="card__subtitle">Frecuencias en laborables/domingos, tiempos de viaje y ancho de vía (Ibérico 1.668 mm vs Métrico/FEVE 1.000 mm).</p>
+              </div>
+              <div class="card__tools">
+                <button class="btn-export mono" data-export-csv="pt-rail-lines">[CSV]</button>
+              </div>
+            </div>
+            <div style="overflow-x:auto">
+              <table class="swiss-table" aria-label="Líneas ferroviarias desde Gijón">
+                <thead>
+                  <tr>
+                    <th>Línea</th>
+                    <th>Corredor</th>
+                    <th>Ancho</th>
+                    <th class="mono">Trenes/sentido</th>
+                    <th>Frecuencia / Tiempos</th>
+                  </tr>
+                </thead>
+                <tbody id="pt-rail-lines-tbody"></tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- BLOQUE E: FLOTA COMPARTIDA (GUPPY Y MOVIVIA / HOPPY) -->
+      <div class="section-block section-block--tight">
+        <div class="container analysis-stack">
+          <div class="section-head" style="margin-bottom:4px">
+            <div>
+              <h2 class="section-title">Flota compartida · Carsharing eléctrico y patinetes VMP</h2>
+              <p class="section-sub">Guppy (34 puntos exclusivos, 108 plazas) y transición de Movivia Ops. a Hoppy (~300 VMP), con 0 datasets municipales abiertos.</p>
+            </div>
+            <button class="btn btn--black btn--xs" data-goto-tab="mapa" data-goto-param="transporte">Ver Guppy en el mapa →</button>
+          </div>
+
+          <div class="analysis-grid analysis-grid--2">
+            <article class="card pt-shared-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">Guppy · Carsharing 100 % eléctrico</h3>
+                  <p class="card__subtitle">Free-floating en Zona Guppy + puntos exclusivos con aparcamiento gratuito en ORA azul.</p>
+                </div>
+                <span class="tbadge tbadge--ciudadano"><span class="tbadge__dot"></span>guppy.es + OSM</span>
+              </div>
+              <div id="pt-shared-guppy" class="pt-shared-body"></div>
+            </article>
+
+            <article class="card pt-shared-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">Movivia Ops. / Hoppy · Patinetes VMP</h3>
+                  <p class="card__subtitle">Relevo diciembre 2026 tras el cese de Bird en España, normativa municipal y auditoría GBFS.</p>
+                </div>
+                <span class="tbadge tbadge--cerrado"><span class="tbadge__dot"></span>Sin GBFS Gijón</span>
+              </div>
+              <div id="pt-shared-vmp" class="pt-shared-body"></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VISTA 02C: VEHÍCULO PRIVADO Y APARCAMIENTO (#coche)
+         ================================================================= -->
+    <section id="view-coche" class="view-section" role="tabpanel" aria-labelledby="tab-coche" hidden>
+      <div class="page-bar">
+        <div class="container page-bar__inner">
+          <h1 class="page-title">Vehículo privado y aparcamiento</h1>
+          <div class="card__tools">
+            <button class="btn btn--black btn--sm" data-goto-tab="mapa" data-goto-param="abandonados">Parkings y abandonados en mapa →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPIs Vehículo Privado -->
+      <div class="section-block section-block--tight">
+        <div class="container analysis-stack">
+          <div id="car-kpi-grid" class="pt-kpi-grid pt-kpi-grid--5"></div>
+
+          <!-- 2 Gráficas ECharts -->
+          <div class="analysis-grid analysis-grid--2">
+            <article class="card chart-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h2 class="card__title">Padrón Municipal de Vehículos 2025 por categoría</h2>
+                  <p class="card__subtitle">163.891 vehículos censados en Gijón (122.971 turismos · +1,38 % entre 2023 y 2025).</p>
+                </div>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="car-padron">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="car-padron">[CSV]</button>
+                </div>
+              </div>
+              <div id="chart-car-padron" class="chart-box chart-box--md"></div>
+              <div id="car-padron-trend" class="car-notes-strip"></div>
+              <div class="card__foot mono">Open Data Gijón ids 1010–1033 · Padrón Municipal de Vehículos (abril 2025)</div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h2 class="card__title">Oferta de aparcamiento en Gijón y recarga VE</h2>
+                  <p class="card__subtitle">Reparto OXM (74,2 % privado vs 25,8 % calle), desglose OpenData y brecha de recarga eléctrica.</p>
+                </div>
+                <div class="card__tools">
+                  <button class="btn-export mono" data-export-png="car-supply">[PNG]</button>
+                  <button class="btn-export mono" data-export-csv="car-supply">[CSV]</button>
+                </div>
+              </div>
+              <div id="car-supply-macro"></div>
+              <div id="chart-car-supply" class="chart-box chart-box--sm"></div>
+              <div id="car-ev-contrast"></div>
+              <div class="card__foot mono">PMUS / OXM · OpenData ids 451, 452, 453, 795 · OpenStreetMap</div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Estudios OXM, Saturación, ORA, Plazas Especiales y Externalidades -->
+      <div class="section-block section-block--tight">
+        <div class="container analysis-stack">
+          <div class="section-head" style="margin-bottom:4px">
+            <div>
+              <h2 class="section-title">Estudios OXM, saturación y externalidades</h2>
+              <p class="section-sub">Evidencia empírica sobre coste público por plaza, gestión ORA, reservas especiales e impacto urbano del automóvil.</p>
+            </div>
+          </div>
+
+          <div class="analysis-grid analysis-grid--2">
+            <article class="card car-case-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">Caso Parking Av. de Portugal y desvío L18</h3>
+                  <p class="card__subtitle">4,5 M€ NextGenerationEU para +208 plazas netas gratuitas y penalización del autobús urbano.</p>
+                </div>
+                <span class="status-pill status-pill--red">▲ 21.635 €/plaza</span>
+              </div>
+              <div id="car-case-portugal" class="car-case-body"></div>
+            </article>
+
+            <article class="card car-case-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">Zona ORA (13 sectores) y efecto frontera</h3>
+                  <p class="card__subtitle">Regulación en superficie, tarifas/horarios y desplazamiento de abandonados fuera de ORA.</p>
+                </div>
+                <span class="status-pill status-pill--amber">◆ ~5.500 plazas</span>
+              </div>
+              <div id="car-case-ora" class="car-case-body"></div>
+            </article>
+
+            <article class="card car-case-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">Plazas especiales y recarga VE</h3>
+                  <p class="card__subtitle">Reservas PMR, motos, carga/descarga, taxis y desfase del catálogo municipal de recarga.</p>
+                </div>
+                <span class="tbadge tbadge--pdf"><span class="tbadge__dot"></span>Catálogo 2019</span>
+              </div>
+              <div id="car-case-special" class="car-case-body"></div>
+            </article>
+
+            <article class="card car-case-card">
+              <div class="card__head">
+                <div class="card__title-group">
+                  <h3 class="card__title">Externalidades del tráfico rodado</h3>
+                  <p class="card__subtitle">Cruce con velocidad real (0/12), ruido 2022, encuesta peatonal Caminar 2026 y radares.</p>
+                </div>
+                <span class="status-pill status-pill--red">▲ Impacto urbano</span>
+              </div>
+              <div id="car-case-externalities" class="car-case-body"></div>
+            </article>
+          </div>
+
+          <div id="car-oxm-studies" class="car-studies-grid"></div>
+
+          <details class="pt-api-details">
+            <summary>Brechas técnicas de datos abiertos sobre vehículo privado (6 bloqueos detectados)</summary>
+            <div id="car-transparency-gaps" class="pt-transparency-stack"></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
          VISTA 03: MAPA MULTICAPA
          ================================================================= -->
     <section id="view-mapa" class="view-section" role="tabpanel" aria-labelledby="tab-mapa" hidden>
@@ -370,6 +833,9 @@
             </button>
             <button class="pill pill--preset" data-preset="bici">
               <span class="pill__dot" style="background:#0F766E"></span>Bici y GijónBici
+            </button>
+            <button class="pill pill--preset" data-preset="transporte">
+              <span class="pill__dot" style="background:#1D4ED8"></span>Transporte
             </button>
             <button class="pill pill--preset" data-preset="abandonados">
               <span class="pill__dot" style="background:#D97706"></span>Abandonados y ORA
@@ -396,6 +862,7 @@
 
             <div class="map-toolbar__right">
               <button class="btn btn--outline-black btn--xs" id="btn-toggle-layers" aria-expanded="false" aria-controls="map-layers-popover">Capas ▾</button>
+              <button class="btn btn--outline-black btn--xs" id="btn-fit-concejo" title="Encuadrar todo el concejo (46 barrios y parroquias)">Concejo</button>
               <button class="btn btn--outline-black btn--xs" id="btn-reset-map">Centrar</button>
             </div>
           </div>
@@ -745,31 +1212,81 @@
     <section id="view-barrios" class="view-section" role="tabpanel" aria-labelledby="tab-barrios" hidden>
       <div class="page-bar">
         <div class="container page-bar__inner">
-          <h1 class="page-title">24 barrios urbanos</h1>
+          <h1 class="page-title">46 barrios y parroquias</h1>
         </div>
       </div>
 
       <div class="section-block section-block--tight">
         <div class="container barrios-layout">
-          <aside class="barrios-sidebar" aria-label="Selector de barrios">
+          <aside class="barrios-sidebar" aria-label="Selector de barrios y parroquias">
             <div class="barrios-sidebar__controls">
-              <label for="barrio-search-input" class="sr-only">Buscar barrio</label>
-              <input type="search" id="barrio-search-input" class="text-input" placeholder="Buscar barrio…" />
+              <div class="barrio-scope-filter" id="barrio-scope-filter" role="group" aria-label="Filtrar por ámbito">
+                <button type="button" class="pill pill--sm is-active" data-barrio-scope="all" aria-pressed="true">Todos (46)</button>
+                <button type="button" class="pill pill--sm" data-barrio-scope="urban" aria-pressed="false">Casco urbano (24)</button>
+                <button type="button" class="pill pill--sm" data-barrio-scope="rural" aria-pressed="false">Periurbano y Rural (22)</button>
+              </div>
+              <label for="barrio-search-input" class="sr-only">Buscar barrio o parroquia</label>
+              <input type="search" id="barrio-search-input" class="text-input" placeholder="Buscar barrio o parroquia (ej. Camocha)…" />
               <div class="barrios-sort">
                 <label for="barrio-sort-select" class="mono">Orden:</label>
                 <select id="barrio-sort-select" class="select-input select-input--sm">
                   <option value="score-desc">Atlas 15m (↓)</option>
                   <option value="score-asc">Atlas 15m (↑)</option>
+                  <option value="pop-desc">Población (↓)</option>
                   <option value="crashes-desc">Más siniestros</option>
                   <option value="abandoned-desc">Más abandonados</option>
                   <option value="name-asc">A–Z</option>
                 </select>
               </div>
+              <span id="barrio-result-count" class="barrios-result-count mono">46 de 46 zonas</span>
             </div>
-            <div id="barrios-list" class="barrios-list" role="listbox" aria-label="Lista de barrios"></div>
+            <div id="barrios-list" class="barrios-list" role="listbox" aria-label="Lista de barrios y parroquias"></div>
           </aside>
 
           <div id="barrio-dossier" class="barrio-dossier" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VISTA 05B: NOTICIAS EN PRENSA (#prensa · carga 100 % lazy)
+         ================================================================= -->
+    <section id="view-prensa" class="view-section" role="tabpanel" aria-labelledby="tab-prensa" hidden>
+      <div class="page-bar">
+        <div class="container page-bar__inner">
+          <h1 class="page-title">Noticias en prensa</h1>
+          <div id="press-schedule-meta" class="press-schedule-meta">
+            <span class="status-pill status-pill--green">● Actualización diaria automática · 06:15 UTC</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-block section-block--tight">
+        <div class="container analysis-stack">
+          <div class="press-filters-bar">
+            <div class="pill-group" id="press-category-filters" role="group" aria-label="Filtrar por categoría">
+              <button class="pill is-active" data-press-cat="all">Todas</button>
+              <button class="pill" data-press-cat="seguridad">Seguridad vial</button>
+              <button class="pill" data-press-cat="transporte">Transporte</button>
+              <button class="pill" data-press-cat="bici_peaton">Bici y peatón</button>
+              <button class="pill" data-press-cat="coche_zbe">Vehículo y ZBE</button>
+              <button class="pill" data-press-cat="oxm">OXM</button>
+            </div>
+
+            <div class="press-filters-bar__controls">
+              <label for="press-outlet-select" class="sr-only">Filtrar por medio</label>
+              <select id="press-outlet-select" class="select-input select-input--sm">
+                <option value="all">Todos los medios</option>
+              </select>
+              <label for="press-search-input" class="sr-only">Buscar noticias</label>
+              <input type="search" id="press-search-input" class="text-input press-search-input" placeholder="Buscar titular, calle o tema…" />
+              <span id="press-result-count" class="mono muted-label">—</span>
+            </div>
+          </div>
+
+          <div id="press-news-grid" class="press-grid" aria-live="polite"></div>
+
+          <div id="press-hemeroteca-block" hidden></div>
         </div>
       </div>
     </section>
@@ -922,10 +1439,14 @@
 
   <script src="./vendor/maplibre-gl.js"></script>
   <script src="./vendor/echarts.min.js"></script>
-  <script src="./js/map.js?v=20270101"></script>
-  <script src="./js/charts.js"></script>
-  <script src="./js/vision-cero.js"></script>
-  <script src="./js/barrios.js"></script>
-  <script src="./js/app.js?v=20270101"></script>
+  <script src="./js/analytics.js?v=20270101d"></script>
+  <script src="./js/map.js?v=20270101d"></script>
+  <script src="./js/charts.js?v=20270101d"></script>
+  <script src="./js/vision-cero.js?v=20270101d"></script>
+  <script src="./js/transporte.js?v=20270101d"></script>
+  <script src="./js/coche.js?v=20270101d"></script>
+  <script src="./js/barrios.js?v=20270101d"></script>
+  <script src="./js/prensa.js?v=20270101d"></script>
+  <script src="./js/app.js?v=20270101d"></script>
 </body>
 </html>

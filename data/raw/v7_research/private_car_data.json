@@ -1,0 +1,435 @@
+{
+  "generated_at": "2027-01-01",
+  "city": "Gijón / Xixón",
+  "opendata_gijon_catalog_audit": {
+    "catalog_endpoint": "https://opendata.gijon.es/descargar.php?id=721&tipo=JSON",
+    "catalog_http_status": 200,
+    "catalog_cors": "*",
+    "total_datasets_audited": 784,
+    "transporte_sector_datasets": 188,
+    "datasets_verified": [
+      {
+        "id": 453,
+        "title": "Aparcamientos Subterráneos en Rotación",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 24,
+        "url": "https://opendata.gijon.es/descargar.php?id=453&tipo=KML"
+      },
+      {
+        "id": 452,
+        "title": "Aparcamientos en Superficie",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 59,
+        "spaces": 9446,
+        "url": "https://opendata.gijon.es/descargar.php?id=452&tipo=KML"
+      },
+      {
+        "id": 451,
+        "title": "Aparcamientos para Residentes",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 7,
+        "spaces": 1647,
+        "url": "https://opendata.gijon.es/descargar.php?id=451&tipo=KML"
+      },
+      {
+        "id": 803,
+        "title": "Aparcamientos Zona ORA",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 13,
+        "url": "https://opendata.gijon.es/descargar.php?id=803&tipo=KML"
+      },
+      {
+        "id": 449,
+        "title": "Aparcamientos para personas con movilidad reducida (PMR)",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 399,
+        "url": "https://opendata.gijon.es/descargar.php?id=449&tipo=KML"
+      },
+      {
+        "id": 450,
+        "title": "Aparcamientos para motos",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 254,
+        "url": "https://opendata.gijon.es/descargar.php?id=450&tipo=KML"
+      },
+      {
+        "id": 826,
+        "title": "Aparcamientos carga y descarga",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 227,
+        "url": "https://opendata.gijon.es/descargar.php?id=826&tipo=KML"
+      },
+      {
+        "id": 795,
+        "title": "Puntos de Recarga de Vehículos Eléctricos",
+        "format": "KML",
+        "updated": "2019-04-01",
+        "http": 200,
+        "cors": "*",
+        "records": 9,
+        "url": "https://opendata.gijon.es/descargar.php?id=795&tipo=KML"
+      },
+      {
+        "id": 842,
+        "title": "Zonas 30",
+        "format": "KML",
+        "updated": "2019-03-27",
+        "http": 200,
+        "cors": "*",
+        "records": 20,
+        "url": "https://opendata.gijon.es/descargar.php?id=842&tipo=KML"
+      },
+      {
+        "id": 539,
+        "title": "Licencias de Taxi",
+        "format": "JSON/CSV",
+        "updated": "2019-04-01",
+        "http": 200,
+        "cors": "*",
+        "records": 306,
+        "url": "https://opendata.gijon.es/descargar.php?id=539&tipo=JSON"
+      },
+      {
+        "id": 1026,
+        "title": "Padrón de Vehículos año 2025. Turismos (y 1027–1033 resto categorías)",
+        "format": "CSV/JSON",
+        "updated": "2025-04-09",
+        "http": 200,
+        "cors": "*",
+        "records": 122971,
+        "url": "https://opendata.gijon.es/descargar.php?id=1026&tipo=CSV"
+      },
+      {
+        "id": 661,
+        "title": "Multas de Tráfico (último año publicado: 2018)",
+        "format": "CSV/JSON",
+        "updated": "2019-04-01",
+        "http": 200,
+        "cors": "*",
+        "note": "Congelado desde 2018 (ids 658–661 para 2015–2018)."
+      }
+    ],
+    "missing_or_broken_datasets": {
+      "realtime_parking_occupancy_api": {
+        "exists": false,
+        "legacy_probe": "https://datos.gijon.es/doc/transporte/aparcamientos.json -> HTTP 502"
+      },
+      "traffic_counts_imd_sensors_api": {
+        "exists": false,
+        "legacy_probe": "https://datos.gijon.es/doc/transporte/trafico.json -> HTTP 502"
+      },
+      "fixed_radars_dataset": {
+        "exists": false
+      },
+      "shared_vmp_or_carsharing_dataset": {
+        "exists": false
+      },
+      "traffic_fines_post_2018": {
+        "exists": false,
+        "note": "Último año publicado en catálogo: 2018."
+      },
+      "zbe_nap_dgt_publication": {
+        "published": false,
+        "url_checked": "https://nap.dgt.es/datex2/v3/dgt/zbe/ControledZonePublication/",
+        "cities_published_spain": 46,
+        "asturias_published": [
+          "Oviedo.xml"
+        ],
+        "note": "Gijón NO figura entre las 46 ciudades españolas con ZBE publicada en el Punto de Acceso Nacional (NAP) de la DGT; Oviedo sí está publicada."
+      }
+    }
+  },
+  "vehicle_fleet_padron": {
+    "source": "Ayuntamiento de Gijón · Padrón Municipal de Vehículos (opendata.gijon.es ids 1010–1033, actualización abril 2025)",
+    "turismos_series": [
+      {
+        "year": 2023,
+        "turismos": 121299,
+        "dataset_id": 1010
+      },
+      {
+        "year": 2024,
+        "turismos": 121695,
+        "yoy_pct": 0.33,
+        "dataset_id": 1018
+      },
+      {
+        "year": 2025,
+        "turismos": 122971,
+        "yoy_pct": 1.05,
+        "dataset_id": 1026
+      }
+    ],
+    "breakdown_2025": {
+      "turismos": 122971,
+      "motocicletas": 21165,
+      "camiones_y_furgonetas": 9499,
+      "ciclomotores": 4495,
+      "tractores": 2824,
+      "remolques": 1457,
+      "semiremolques": 798,
+      "autobuses": 682,
+      "total_vehiculos": 163891,
+      "turismos_mas_camiones": 132470
+    },
+    "motorization_rates": {
+      "oxm_pmus_baseline_2020": {
+        "cars_and_vans": 120808,
+        "per_1000_inhabitants": 445,
+        "note": "Cifra de referencia del PMUS / estudios OXM (142.000 plazas para 120.808 turismos y furgonetas = 1,17 plazas/vehículo)."
+      },
+      "padron_2025_estimated": {
+        "turismos_2025": 122971,
+        "turismos_per_1000_hab_approx": 457.9,
+        "total_vehicles_2025": 163891,
+        "total_vehicles_per_1000_hab_approx": 610.3,
+        "pop_reference_note": "Referencia padrón municipal ~268.561 hab. (INE 2024)."
+      }
+    }
+  },
+  "parking_supply": {
+    "oxm_waffle_total": {
+      "total_spaces": 142000,
+      "cars_and_vans": 120808,
+      "spaces_per_vehicle": 1.17,
+      "private_spaces_pct": 74.2,
+      "private_spaces_approx": 105364,
+      "street_public_spaces_pct": 25.8,
+      "street_public_spaces_approx": 36636,
+      "pmus_2022_2032_removed_spaces": 1463,
+      "pmus_removed_pct_of_street": 4.0,
+      "pmus_removed_pct_of_total": 1.0,
+      "abandoned_vehicles_oxm": 217,
+      "abandoned_outside_ora_pct": 97.2,
+      "abandoned_inside_ora_pct": 2.8
+    },
+    "underground_rotation_id453": {
+      "facilities_count": 24,
+      "known_total_spaces_subset": 4466,
+      "known_rotation_spaces_subset": 2057,
+      "realtime_occupancy_api": false
+    },
+    "underground_residents_id451": {
+      "facilities_count": 7,
+      "total_spaces": 1647
+    },
+    "surface_lots_id452": {
+      "lots_count_2019": 59,
+      "total_spaces_2019": 9446,
+      "major_disuasorios_examples": [
+        {
+          "name": "El Molinón (Sur/Este)",
+          "spaces": 1050,
+          "free": true
+        },
+        {
+          "name": "Palacio de Deportes / Feria de Muestras",
+          "spaces": 990,
+          "free": true
+        },
+        {
+          "name": "La Calzada / Cuatro Caminos",
+          "spaces": 800,
+          "free": true
+        },
+        {
+          "name": "Av. de Portugal (reconstruido 2 niveles · 2026)",
+          "spaces": 486,
+          "previous_spaces": 278,
+          "net_new_spaces": 208,
+          "budget_eur": 4500000,
+          "cost_per_net_space_eur": 21635,
+          "free": true
+        },
+        {
+          "name": "Milla del Conocimiento / Campus–Cabueñes (bolsas superficie)",
+          "spaces": 2236,
+          "total_area_spaces_pmus": 6000,
+          "free": true
+        }
+      ]
+    }
+  },
+  "ora_regulated_parking": {
+    "manager": "Empresa Mixta de Tráfico (C/ Ezcurdia, 56)",
+    "sectors_in_opendata_id803": 13,
+    "sectors_list": [
+      "Zona 1",
+      "Zona 10",
+      "Zona 11",
+      "Zona 12",
+      "Zona 13",
+      "Zona 2",
+      "Zona 3",
+      "Zona 4",
+      "Zona 5",
+      "Zona 6",
+      "Zona 7",
+      "Zona 8",
+      "Zona 9"
+    ],
+    "estimated_spaces": {
+      "min": 5000,
+      "max": 6000,
+      "note": "Aproximadamente 5.000–6.000 plazas en superficie reguladas (13 sectores)."
+    },
+    "schedule": {
+      "weekdays": "Lunes a viernes: 09:00–14:00 y 16:00–20:00",
+      "saturday": "Sábados: 09:00–14:00",
+      "sunday_holidays": "Domingos y festivos: gratuito"
+    },
+    "tariffs_reference": {
+      "blue_zone_eur_hour": 0.95,
+      "max_stay_hours": 9,
+      "max_daily_eur": 8.55,
+      "fine_cancellation_approx_eur": 7.0,
+      "payment_apps": [
+        "Telpark",
+        "ElParking"
+      ],
+      "planned_color_reform": "Ordenanza proyecta esquema multizona (azul, verde, naranja, roja) para diferenciar rotación y residentes."
+    },
+    "oxm_policy_critique": {
+      "source": "https://oxm.es/2024/05/22/xixon-free-parking/",
+      "key_points": [
+        "Levantar la restricción por etiqueta ambiental en ORA supuso un retroceso para la calidad del aire.",
+        "Retirar el límite de 1 tarjeta ORA por familia devuelve coches de larga estancia a la calle, anulando la rotación y convirtiendo la ORA en un impuesto sin servicio.",
+        "La oferta gratuita en superficie desincentiva el uso de garajes subterráneos ya infrautilizados (ej. Parking Av. Castilla).",
+        "El 97,2 % de los 217 vehículos abandonados documentados por OXM ocupan calle gratuita fuera de zona ORA."
+      ]
+    }
+  },
+  "special_parking_and_ev": {
+    "pmr_spaces_id449": {
+      "count": 399,
+      "updated": "2019-03-14",
+      "cors": "*"
+    },
+    "moto_zones_id450": {
+      "count": 254,
+      "updated": "2019-03-14",
+      "cors": "*"
+    },
+    "loading_unloading_id826": {
+      "count": 227,
+      "updated": "2019-03-14",
+      "cors": "*"
+    },
+    "zonas_30_id842": {
+      "segments_count": 20,
+      "updated": "2019-03-27",
+      "cors": "*"
+    },
+    "ev_charging": {
+      "opendata_gijon_id795_2019": 9,
+      "osm_overpass_2027": 70,
+      "gap_factor": 7.8,
+      "top_operators_osm": [
+        {
+          "operator": "EDP",
+          "stations": 25
+        },
+        {
+          "operator": "Sin especificar",
+          "stations": 23
+        },
+        {
+          "operator": "Iberdrola",
+          "stations": 5
+        },
+        {
+          "operator": "Eranovum",
+          "stations": 5
+        },
+        {
+          "operator": "Zunder",
+          "stations": 4
+        },
+        {
+          "operator": "Endesa",
+          "stations": 3
+        },
+        {
+          "operator": "IBIL",
+          "stations": 1
+        },
+        {
+          "operator": "TotalEnergies",
+          "stations": 1
+        },
+        {
+          "operator": "Galp",
+          "stations": 1
+        },
+        {
+          "operator": "Repsol",
+          "stations": 1
+        }
+      ],
+      "note": "El catálogo abierto municipal (id=795) está congelado en 2019 con solo 9 puntos, frente a 70 estaciones de recarga mapeadas en OpenStreetMap."
+    },
+    "taxis_id539": {
+      "licenses": 306,
+      "cors": "*"
+    }
+  },
+  "oxm_private_car_studies": [
+    {
+      "title": "Xixón free parking",
+      "date": "2024-05-22",
+      "url": "https://oxm.es/2024/05/22/xixon-free-parking/",
+      "key_evidence": "140.000–142.000 plazas (74,2 % privadas) para ~120.808 turismos/furgonetas (1,17 plazas/coche). Retirar límites ORA y apostar por aparcamiento gratis empeora la rotación y vacía parkings subterráneos."
+    },
+    {
+      "title": "Aparcar en superficie: Ocupar mucho y aportar poco",
+      "date": "2024-04-17",
+      "url": "https://oxm.es/2024/04/17/aparcar-en-superficie-ocupar-mucho-y-aportar-poco/",
+      "key_evidence": "Desperdicio de suelo público por coche aparcado vs bici/bus. El PMUS 2022–2032 solo preveía suprimir 1.463 plazas en superficie (4 % de calle, 1 % del total) para ganar aceras, verde y carriles bici."
+    },
+    {
+      "title": "¿Milla del conocimiento o del aparcamiento?",
+      "date": "2025-11-05",
+      "url": "https://oxm.es/2025/11/05/milla-del-conocimiento-o-del-aparcamiento/",
+      "key_evidence": "La Milla del Conocimiento ya dispone de ~6.000 plazas según el propio PMUS; asfaltar una finca verde frente a Marina Civil (entorno BIC Laboral) carece de justificación técnica frente a la falta de bus rápido, aceras (<1 m) y conexión ciclista."
+    },
+    {
+      "title": "Cambio a peor en la línea 18 de EMTUSA (Parking Av. Portugal)",
+      "date": "2026-04-29",
+      "url": "https://oxm.es/2026/04/29/cambio-a-peor-en-la-linea-18-de-emtusa/",
+      "key_evidence": "Inversión de 4,5 M€ (NextGen) en 486 plazas (sobre un solar previo de 278 → +208 plazas netas a ~21.635 €/plaza neta) y desvío en bucle de la L18 que empeora los tiempos de viaje en Nuevo Gijón y El Polígono."
+    },
+    {
+      "title": "Abandonados (Mapa ciudadano OUM)",
+      "date": "2025-05-19",
+      "url": "https://oxm.es/2025/05/19/abandonados/",
+      "key_evidence": "217 vehículos abandonados geolocalizados ocupando espacio público gratuito (97,2 % fuera de zona ORA)."
+    },
+    {
+      "title": "¿Mejorar el tráfico o empeorar la ciudad? (Enlace de Roces AS-II / A-8)",
+      "date": "2025-11-17",
+      "url": "https://oxm.es/2025/11/17/mejorar-el-trafico-o-empeorar-la-ciudad/",
+      "key_evidence": "Ampliación de capacidad viaria para coche sin pasos de peatones ni aceras ni conexión ciclista entre Vía Verde de La Camocha y Av. Oviedo–Constitución."
+    }
+  ]
+}

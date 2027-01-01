@@ -1,0 +1,369 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.682522,
+            43.522676
+          ],
+          [
+            -5.682376,
+            43.522799
+          ],
+          [
+            -5.681773,
+            43.523305
+          ],
+          [
+            -5.681667,
+            43.523393
+          ],
+          [
+            -5.680966,
+            43.523982
+          ],
+          [
+            -5.680891,
+            43.524042
+          ],
+          [
+            -5.680779,
+            43.524151
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "bus_lane",
+        "id": "bus-lane-01",
+        "name": "Carril bus · Avenida de Oviedo",
+        "street": "Avenida de Oviedo",
+        "osm_bus_tags": "busway:right=lane",
+        "osm_ways_count": 2,
+        "osm_way_ids": [
+          73381933,
+          260186749
+        ],
+        "vertices": 7,
+        "length_m": 216,
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.664763,
+            43.5375
+          ],
+          [
+            -5.664769,
+            43.537469
+          ],
+          [
+            -5.664862,
+            43.536997
+          ],
+          [
+            -5.664888,
+            43.536867
+          ],
+          [
+            -5.664913,
+            43.536761
+          ],
+          [
+            -5.664963,
+            43.536543
+          ],
+          [
+            -5.664989,
+            43.536433
+          ],
+          [
+            -5.66514,
+            43.535783
+          ],
+          [
+            -5.665293,
+            43.535145
+          ],
+          [
+            -5.665314,
+            43.53506
+          ],
+          [
+            -5.665331,
+            43.534986
+          ],
+          [
+            -5.665451,
+            43.534468
+          ],
+          [
+            -5.665466,
+            43.534401
+          ],
+          [
+            -5.665495,
+            43.534282
+          ],
+          [
+            -5.665516,
+            43.534185
+          ],
+          [
+            -5.665596,
+            43.53384
+          ],
+          [
+            -5.665692,
+            43.533423
+          ],
+          [
+            -5.665788,
+            43.533006
+          ],
+          [
+            -5.665829,
+            43.532831
+          ],
+          [
+            -5.66594,
+            43.532351
+          ],
+          [
+            -5.665968,
+            43.532227
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "bus_lane",
+        "id": "bus-lane-02",
+        "name": "Carril bus · Avenida de Schulz",
+        "street": "Avenida de Schulz",
+        "osm_bus_tags": "lanes:psv=2",
+        "osm_ways_count": 6,
+        "osm_way_ids": [
+          96702328,
+          393281335,
+          393281336,
+          393281337,
+          408990134,
+          408990139
+        ],
+        "vertices": 21,
+        "length_m": 594,
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.680779,
+            43.524151
+          ],
+          [
+            -5.680672,
+            43.524243
+          ],
+          [
+            -5.680646,
+            43.524264
+          ],
+          [
+            -5.680615,
+            43.52429
+          ],
+          [
+            -5.679937,
+            43.524853
+          ],
+          [
+            -5.679519,
+            43.5252
+          ],
+          [
+            -5.679466,
+            43.525244
+          ],
+          [
+            -5.67931,
+            43.525374
+          ],
+          [
+            -5.678433,
+            43.526136
+          ],
+          [
+            -5.678176,
+            43.52636
+          ],
+          [
+            -5.678026,
+            43.526491
+          ],
+          [
+            -5.677882,
+            43.526612
+          ],
+          [
+            -5.677411,
+            43.527008
+          ],
+          [
+            -5.67698,
+            43.527369
+          ],
+          [
+            -5.676792,
+            43.52752
+          ],
+          [
+            -5.676761,
+            43.527548
+          ],
+          [
+            -5.676728,
+            43.527577
+          ],
+          [
+            -5.676651,
+            43.527642
+          ],
+          [
+            -5.676309,
+            43.527933
+          ],
+          [
+            -5.676224,
+            43.527986
+          ],
+          [
+            -5.676072,
+            43.528053
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "bus_lane",
+        "id": "bus-lane-03",
+        "name": "Carril bus · Avenida de la Constitución",
+        "street": "Avenida de la Constitución",
+        "osm_bus_tags": "busway:right=lane",
+        "osm_ways_count": 5,
+        "osm_way_ids": [
+          73382140,
+          109967438,
+          109967441,
+          109967446,
+          260186760
+        ],
+        "vertices": 21,
+        "length_m": 577,
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.664851,
+            43.538035
+          ],
+          [
+            -5.665402,
+            43.538273
+          ],
+          [
+            -5.665614,
+            43.538367
+          ],
+          [
+            -5.665789,
+            43.538445
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "bus_lane",
+        "id": "bus-lane-04",
+        "name": "Carril bus · Avenida de la Costa",
+        "street": "Avenida de la Costa",
+        "osm_bus_tags": "lanes:bus=1",
+        "osm_ways_count": 2,
+        "osm_way_ids": [
+          106475388,
+          545321470
+        ],
+        "vertices": 4,
+        "length_m": 88,
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.676391,
+            43.525391
+          ],
+          [
+            -5.676465,
+            43.525328
+          ],
+          [
+            -5.676583,
+            43.525228
+          ],
+          [
+            -5.676945,
+            43.524922
+          ],
+          [
+            -5.677548,
+            43.52441
+          ],
+          [
+            -5.677644,
+            43.524329
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "bus_lane",
+        "id": "bus-lane-05",
+        "name": "Carril bus · Calle Álava",
+        "street": "Calle Álava",
+        "osm_bus_tags": "busway=opposite_lane",
+        "osm_ways_count": 2,
+        "osm_way_ids": [
+          112396723,
+          112396773
+        ],
+        "vertices": 6,
+        "length_m": 155,
+        "source": "OpenStreetMap (Overpass API)"
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2027-01-01T19:27:56Z",
+    "layer_file": "bus_lanes_osm.geojson",
+    "feature_count": 5,
+    "source": "OpenStreetMap (Overpass API) · ODbL 1.0"
+  }
+}

@@ -1,0 +1,684 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated_at": "2027-01-01",
+    "scope": "Concejo de Gijón / Xixón (bbox 43.455,-5.795,43.575,-5.565)",
+    "total_systems": 26,
+    "by_type": {
+      "fijo": 23,
+      "foto_rojo": 2,
+      "tramo": 1
+    },
+    "dgt_datex2_verified_count": 7,
+    "sources": [
+      "DGT NAP DATEX2 PredefinedLocationsPublication/radares/content.xml (HTTP 200, sin CORS)",
+      "OpenStreetMap Overpass API (highway=speed_camera, enforcement=maxspeed/average_speed/traffic_signals)",
+      "Nota: opendata.gijon.es (catálogo id=721, 784 datasets) contiene 0 datasets de radares."
+    ],
+    "additional_non_geolocated_notes": {
+      "pedagogicos_informativos": 14,
+      "nuevas_cabinas_anunciadas_pendientes_osm": [
+        "C/ Ramón y Cajal (alt. Avelino González Mallada)",
+        "C/ Anselmo Solar"
+      ]
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.789632,
+          43.485491
+        ]
+      },
+      "properties": {
+        "id": "radar-01",
+        "tipo": "fijo",
+        "limite_kmh": 120,
+        "via": "Autovía Ruta de la Plata (PK 13,4 · Serín)",
+        "road_ref": "A-66",
+        "sentido": "Sentido Gijón (decreciente)",
+        "operador": "DGT",
+        "fuente": "DGT DATEX2 + OpenStreetMap",
+        "osm_node_id": 613852,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120429",
+        "dgt_offset_m": 2.8,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.790292,
+          43.477845
+        ]
+      },
+      "properties": {
+        "id": "radar-02",
+        "tipo": "fijo",
+        "limite_kmh": 120,
+        "via": "Autovía Ruta de la Plata (PK 14,31 · El Gallinal)",
+        "road_ref": "A-66",
+        "sentido": "Sentido Oviedo / Benavente (creciente)",
+        "operador": "DGT",
+        "fuente": "DGT DATEX2 + OpenStreetMap",
+        "osm_node_id": 1744691074,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120426",
+        "dgt_offset_m": 40.2,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.577019,
+          43.510344
+        ]
+      },
+      "properties": {
+        "id": "radar-03",
+        "tipo": "fijo",
+        "limite_kmh": 100,
+        "via": "Autovía del Cantábrico (Túnel del Infanzón · PK 378,2 / 371,2)",
+        "road_ref": "A-8",
+        "sentido": "Sentido Galicia / Oeste",
+        "operador": "DGT",
+        "fuente": "DGT DATEX2 + OpenStreetMap",
+        "osm_node_id": 992001883,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120668",
+        "dgt_offset_m": 9.0,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.590836,
+          43.503736
+        ]
+      },
+      "properties": {
+        "id": "radar-04",
+        "tipo": "fijo",
+        "limite_kmh": 100,
+        "via": "Autovía del Cantábrico (Túnel del Infanzón · PK 379,7 / 372,65)",
+        "road_ref": "A-8",
+        "sentido": "Sentido Cantabria / Este",
+        "operador": "DGT",
+        "fuente": "DGT DATEX2 + OpenStreetMap",
+        "osm_node_id": 992004627,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120669",
+        "dgt_offset_m": 8.8,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.72985,
+          43.515383
+        ]
+      },
+      "properties": {
+        "id": "radar-05",
+        "tipo": "fijo",
+        "limite_kmh": 120,
+        "via": "Autovía del Cantábrico (Viaducto de Somonte · PK 393,14 / 385,25)",
+        "road_ref": "A-8",
+        "sentido": "Sentido Galicia / Oeste",
+        "operador": "DGT",
+        "fuente": "DGT DATEX2 + OpenStreetMap",
+        "osm_node_id": 992006490,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120400",
+        "dgt_offset_m": 10.1,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.719438,
+          43.518185
+        ]
+      },
+      "properties": {
+        "id": "radar-06",
+        "tipo": "fijo",
+        "limite_kmh": 120,
+        "via": "Autovía del Cantábrico (Viaducto de Somonte · PK 392,24 / 386,14)",
+        "road_ref": "A-8",
+        "sentido": "Sentido Irún / Este",
+        "operador": "DGT",
+        "fuente": "DGT DATEX2 + OpenStreetMap",
+        "osm_node_id": 992006984,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120514",
+        "dgt_offset_m": 5.3,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6861,
+          43.529233
+        ]
+      },
+      "properties": {
+        "id": "radar-07",
+        "tipo": "fijo",
+        "limite_kmh": 80,
+        "via": "Acceso Sur a Gijón (PK 2,025)",
+        "road_ref": "GJ-81",
+        "sentido": "Entrada a Gijón (decreciente)",
+        "operador": "DGT",
+        "fuente": "DGT DATEX2 + OpenStreetMap",
+        "osm_node_id": 2378267358,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120544",
+        "dgt_offset_m": 3.7,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.702508,
+          43.525476
+        ]
+      },
+      "properties": {
+        "id": "radar-08",
+        "tipo": "fijo",
+        "limite_kmh": 90,
+        "via": "Ronda Oeste / Carretera Xixón–Avilés",
+        "road_ref": "GJ-10",
+        "sentido": "Acceso Oeste / Tremañes",
+        "operador": "DGT",
+        "fuente": "OpenStreetMap + DGT",
+        "osm_node_id": 13173732086,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.657686,
+          43.504048
+        ]
+      },
+      "properties": {
+        "id": "radar-09",
+        "tipo": "fijo",
+        "limite_kmh": 40,
+        "via": "Carretera de Gijón a Pola de Siero (Granda)",
+        "road_ref": "AS-377",
+        "sentido": "Travesía de Granda",
+        "operador": "DGT / Principado",
+        "fuente": "OpenStreetMap + DGT",
+        "osm_node_id": 13285769260,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.679177,
+          43.539053
+        ]
+      },
+      "properties": {
+        "id": "radar-10",
+        "tipo": "fijo",
+        "limite_kmh": 50,
+        "via": "Av. de José Manuel Palacio (entorno Comisaría)",
+        "road_ref": "Urbana",
+        "sentido": "Sentido La Calzada (Oeste)",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap + Prensa local",
+        "osm_node_id": 992006343,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.684665,
+          43.537437
+        ]
+      },
+      "properties": {
+        "id": "radar-11",
+        "tipo": "fijo",
+        "limite_kmh": 50,
+        "via": "Av. de José Manuel Palacio (n.º 13 / ant. Juan Carlos I)",
+        "road_ref": "Urbana",
+        "sentido": "Sentido Centro / Este",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap + Prensa local",
+        "osm_node_id": 2334938940,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.690746,
+          43.537291
+        ]
+      },
+      "properties": {
+        "id": "radar-12",
+        "tipo": "fijo",
+        "limite_kmh": 50,
+        "via": "Av. del Príncipe de Asturias (n.º 158)",
+        "road_ref": "N-641",
+        "sentido": "Sentido El Musel / Oeste",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap + Prensa local",
+        "osm_node_id": 2334938943,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.682355,
+          43.522883
+        ]
+      },
+      "properties": {
+        "id": "radar-13",
+        "tipo": "fijo",
+        "limite_kmh": 50,
+        "via": "Av. de Oviedo",
+        "road_ref": "Urbana",
+        "sentido": "Entrada urbana / Nuevo Gijón",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap + Prensa local",
+        "osm_node_id": 992007178,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.655816,
+          43.524379
+        ]
+      },
+      "properties": {
+        "id": "radar-14",
+        "tipo": "fijo",
+        "limite_kmh": 50,
+        "via": "Carretera de Ceares (entorno Ursulinas)",
+        "road_ref": "AS-248",
+        "sentido": "Sentido Centro (Norte)",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap + Prensa local",
+        "osm_node_id": 992003337,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674758,
+          43.517802
+        ]
+      },
+      "properties": {
+        "id": "radar-15",
+        "tipo": "fijo",
+        "limite_kmh": 50,
+        "via": "Carretera de la Carbonera (n.º 71–73)",
+        "road_ref": "AS-376",
+        "sentido": "Sentido Centro / Norte",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap + Prensa local",
+        "osm_node_id": 2334938945,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.63436,
+          43.53097
+        ]
+      },
+      "properties": {
+        "id": "radar-16",
+        "tipo": "fijo",
+        "limite_kmh": 50,
+        "via": "Av. Justo del Castillo y Quintana",
+        "road_ref": "N-632",
+        "sentido": "Sentido Norte / El Bibio",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap + Prensa local",
+        "osm_node_id": 2334938944,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.638432,
+          43.54211
+        ]
+      },
+      "properties": {
+        "id": "radar-17",
+        "tipo": "fijo",
+        "limite_kmh": 50,
+        "via": "Carretera de Somió",
+        "road_ref": "AS-356",
+        "sentido": "Sentido Centro / Oeste",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap + Prensa local",
+        "osm_node_id": 6492944080,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.619082,
+          43.522537
+        ]
+      },
+      "properties": {
+        "id": "radar-18",
+        "tipo": "fijo",
+        "limite_kmh": 50,
+        "via": "Av. del Jardín Botánico",
+        "road_ref": "N-632",
+        "sentido": "Sentido Oeste / Centro",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap + Prensa local",
+        "osm_node_id": 11203254732,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.643829,
+          43.53655
+        ]
+      },
+      "properties": {
+        "id": "radar-19",
+        "tipo": "fijo",
+        "limite_kmh": 50,
+        "via": "Av. de Torcuato Fernández Miranda",
+        "road_ref": "Urbana",
+        "sentido": "Sentido Este / El Bibio",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap + Prensa local",
+        "osm_node_id": 13537362757,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663446,
+          43.522349
+        ]
+      },
+      "properties": {
+        "id": "radar-20",
+        "tipo": "fijo",
+        "limite_kmh": 50,
+        "via": "Av. de El Llano (cruce C/ Río Nalón)",
+        "road_ref": "Urbana",
+        "sentido": "Sentido Norte / Centro",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap + Prensa local",
+        "osm_node_id": 13537431266,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674823,
+          43.509123
+        ]
+      },
+      "properties": {
+        "id": "radar-21",
+        "tipo": "fijo",
+        "limite_kmh": 40,
+        "via": "Av. de Roces",
+        "road_ref": "Urbana",
+        "sentido": "Entorno Roces / Nuevo Roces",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap",
+        "osm_node_id": 12453461615,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.671768,
+          43.511337
+        ]
+      },
+      "properties": {
+        "id": "radar-22",
+        "tipo": "fijo",
+        "limite_kmh": 40,
+        "via": "C/ Benito Otero Martínez (Nuevo Roces)",
+        "road_ref": "Urbana",
+        "sentido": "Acceso Nuevo Roces",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap",
+        "osm_node_id": 12453461616,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.696236,
+          43.550005
+        ]
+      },
+      "properties": {
+        "id": "radar-23",
+        "tipo": "fijo",
+        "limite_kmh": 50,
+        "via": "Ronda Interior de Gijón / Acceso El Musel",
+        "road_ref": "Urbana",
+        "sentido": "Bidireccional",
+        "operador": "Ayto. Gijón / Autoridad Portuaria",
+        "fuente": "OpenStreetMap",
+        "osm_node_id": 14017317585,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.69259,
+          43.53917
+        ]
+      },
+      "properties": {
+        "id": "radar-24",
+        "tipo": "foto_rojo",
+        "limite_kmh": 50,
+        "via": "Av. del Príncipe de Asturias (cruce C/ Toledo)",
+        "road_ref": "N-641",
+        "sentido": "Control semáforo en rojo · Sentido A-8",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap (REL 20423001)",
+        "osm_node_id": 992003711,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675229,
+          43.527747
+        ]
+      },
+      "properties": {
+        "id": "radar-25",
+        "tipo": "foto_rojo",
+        "limite_kmh": 50,
+        "via": "Av. Gaspar García Laviana (cruce C/ Severo Ochoa)",
+        "road_ref": "Urbana",
+        "sentido": "Control semáforo en rojo · Sentido Sur",
+        "operador": "Ayto. Gijón / Policía Local",
+        "fuente": "OpenStreetMap (REL 20423003)",
+        "osm_node_id": 5429834489,
+        "dgt_datex2_id": null,
+        "dgt_offset_m": null,
+        "direction_deg": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.772415,
+            43.553477
+          ],
+          [
+            -5.778842,
+            43.55216
+          ],
+          [
+            -5.780798,
+            43.551749
+          ],
+          [
+            -5.782755,
+            43.551347
+          ],
+          [
+            -5.783054,
+            43.551286
+          ],
+          [
+            -5.785044,
+            43.550878
+          ]
+        ]
+      },
+      "properties": {
+        "id": "radar-26-tramo-as19",
+        "tipo": "tramo",
+        "limite_kmh": 90,
+        "via": "AS-19 · Carretera de L'Empalme a Avilés (PK 4,34–3,55)",
+        "road_ref": "AS-19",
+        "sentido": "Bidireccional (control velocidad media · REL 20197101 / 20197102)",
+        "operador": "DGT",
+        "fuente": "OpenStreetMap (way/1476151702 · REL 20197101/20197102) + DGT",
+        "osm_way_id": 1476151702,
+        "osm_gantry_node_ids": [
+          13540561828,
+          13540561830
+        ],
+        "gantry_west": [
+          -5.784992,
+          43.550942
+        ],
+        "gantry_east": [
+          -5.772634,
+          43.553399
+        ],
+        "length_m": 1059.2
+      }
+    }
+  ]
+}

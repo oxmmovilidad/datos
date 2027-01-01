@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Estaciones de autobuses y trenes - PMUS Gijón.kml</name>
+	<Style id="sn_rail">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/rail.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="msn_bus0">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_bus0</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_bus0</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="msn_rail">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_rail</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_rail</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sh_rail">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/rail.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sh_bus">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/bus.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sn_bus0">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/bus.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Style id="sh_bus0">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/bus.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<StyleMap id="msn_bus">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_bus</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_bus</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Style id="sn_bus">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/bus.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+		</IconStyle>
+	</Style>
+	<Folder>
+		<name>Estaciones de autobuses y trenes - PMUS Gijón</name>
+		<Style>
+			<ListStyle>
+				<listItemType>checkHideChildren</listItemType>
+				<bgColor>00ffffff</bgColor>
+				<maxSnippetLines>2</maxSnippetLines>
+			</ListStyle>
+		</Style>
+		<ScreenOverlay>
+			<name>Cabecera estaciones trenes, autobuses</name>
+			<open>1</open>
+			<Style>
+				<ListStyle>
+					<listItemType>checkHideChildren</listItemType>
+					<ItemIcon>
+						<state>open closed error fetching0 fetching1 fetching2</state>
+						<href>http://movilidad.gijon.es/data/images/f0/f6/66492/147x118_v1_LogoGijonpeq2.jpg</href>
+					</ItemIcon>
+					<bgColor>00ffffff</bgColor>
+					<maxSnippetLines>2</maxSnippetLines>
+				</ListStyle>
+			</Style>
+			<Icon>
+				<href>http://movilidad.gijon.es/data/images/f0/f6/66464/219x44_v1_Estaciones.gif</href>
+			</Icon>
+			<overlayXY x="0" y="-4.1" xunits="fraction" yunits="fraction"/>
+			<screenXY x="0" y="0" xunits="fraction" yunits="fraction"/>
+			<rotationXY x="0" y="0" xunits="fraction" yunits="fraction"/>
+			<size x="0" y="0" xunits="fraction" yunits="fraction"/>
+		</ScreenOverlay>
+		<ScreenOverlay>
+			<name>Logo PMUS</name>
+			<open>1</open>
+			<Style>
+				<ListStyle>
+					<listItemType>checkHideChildren</listItemType>
+					<ItemIcon>
+						<state>open closed error fetching0 fetching1 fetching2</state>
+						<href>http://movilidad.gijon.es/data/images/f0/f6/66492/147x118_v1_LogoGijonpeq2.jpg</href>
+					</ItemIcon>
+					<bgColor>00ffffff</bgColor>
+					<maxSnippetLines>2</maxSnippetLines>
+				</ListStyle>
+			</Style>
+			<Icon>
+				<href>http://movilidad.gijon.es/data/images/f0/f6/66560/420x335_v1_LogoGijon.JPG</href>
+			</Icon>
+			<overlayXY x="0" y="0" xunits="fraction" yunits="fraction"/>
+			<screenXY x="0" y="0" xunits="fraction" yunits="fraction"/>
+			<rotationXY x="0" y="0" xunits="fraction" yunits="fraction"/>
+			<size x="219" y="174" xunits="pixels" yunits="pixels"/>
+		</ScreenOverlay>
+		<ScreenOverlay>
+			<name>Nota estaciones trenes, autobuses</name>
+			<open>1</open>
+			<Style>
+				<ListStyle>
+					<listItemType>checkHideChildren</listItemType>
+					<ItemIcon>
+						<state>open closed error fetching0 fetching1 fetching2</state>
+						<href>http://movilidad.gijon.es/data/images/f0/f6/66492/147x118_v1_LogoGijonpeq2.jpg</href>
+					</ItemIcon>
+					<bgColor>00ffffff</bgColor>
+					<maxSnippetLines>2</maxSnippetLines>
+				</ListStyle>
+			</Style>
+			<Icon>
+				<href>http://movilidad.gijon.es/data/images/f0/f6/66513/354x41_v1_NotaEst.png</href>
+			</Icon>
+			<overlayXY x="0" y="1" xunits="fraction" yunits="fraction"/>
+			<screenXY x="0.02" y="0.99" xunits="fraction" yunits="fraction"/>
+			<rotationXY x="0" y="0" xunits="fraction" yunits="fraction"/>
+			<size x="0" y="0" xunits="fraction" yunits="fraction"/>
+		</ScreenOverlay>
+		<Placemark>
+			<name>Estación provisional de RENFE</name>
+			<description><![CDATA[<img src="http://www.adif.es/es_ES/infraestructuras/estaciones/img/GIJON.jpg"/></br>
+</br>
+<b>Dirección:</b></br>
+Sanz Crespo s/n</br>
+Gijón</br>
+33207- Asturias</br>
+</br>
+<b>Teléfonos de contacto:</b></br>
+Información de estaciones: 902 432 343</br>
+Renfe: 902 320 320</br>
+Información, reserva, venta, cambio y anulación de billetes: 
+902 240 505</br>
+</br>
+<a href="http://www.adif.es/es_ES/infraestructuras/estaciones/15410/informacion_000387.shtml">http://www.adif.es/es_ES/infraestructuras/estaciones/15410/informacion_000387.shtml</a>]]></description>
+			<LookAt>
+				<longitude>-5.675073848610055</longitude>
+				<latitude>43.53790238259793</latitude>
+				<altitude>0</altitude>
+				<heading>-0.004004940618308043</heading>
+				<tilt>0</tilt>
+				<range>348.933617120017</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_rail</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-5.675305016286107,43.53781151168967,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Estación provisional de FEVE</name>
+			<description><![CDATA[<img src="http://www.adif.es/es_ES/infraestructuras/estaciones/img/GIJON.jpg"/></br>
+</br>
+<b>Horarios: </b><a href="http://www.feve.es/es/tratarAplicacionHorario.do">http://www.feve.es/es/tratarAplicacionHorario.do</a>]]></description>
+			<LookAt>
+				<longitude>-5.675073848610055</longitude>
+				<latitude>43.53790238259793</latitude>
+				<altitude>0</altitude>
+				<heading>-0.004004940618308043</heading>
+				<tilt>0</tilt>
+				<range>348.933617120017</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_rail</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-5.675121213635067,43.53765786755864,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Estación de autobuses ALSA</name>
+			<description><![CDATA[<img src="http://movilidad.gijon.es/data/images/f0/f6/66644/300x204_v1_EstacionALSA.jpg"/></br>
+</br>
+<a href="http://www.alsa.es/">http://www.alsa.es/</a>]]></description>
+			<LookAt>
+				<longitude>-5.6669411791426</longitude>
+				<latitude>43.53927377450967</latitude>
+				<altitude>0</altitude>
+				<heading>0.001596875680206795</heading>
+				<tilt>0</tilt>
+				<range>362.5431335020958</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_bus</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-5.667310421629017,43.53885859993796,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Estación Autos Sama</name>
+			<description><![CDATA[<img src="http://www.autos-sama.com/img/index/bus-02.png"/>
+</br>
+<a href="http://www.autos-sama.com/">http://www.autos-sama.com/</a>]]></description>
+			<LookAt>
+				<longitude>-5.666212372231759</longitude>
+				<latitude>43.54083718264806</latitude>
+				<altitude>0</altitude>
+				<heading>0.002098913831771004</heading>
+				<tilt>0</tilt>
+				<range>298.7069940416687</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_bus0</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>-5.666811489755201,43.54079675690223,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

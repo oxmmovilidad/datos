@@ -23,8 +23,8 @@
         "color": "#CA8A04",
         "streetview_url": "https://www.google.es/maps/@43.5283812,-5.6484891,3a,75y,326.58h,85.07t/data=!3m6!1e1!3m4!1s0SNM0ty3ds45lfdNA6e_Qw!2e0!7i16384!8i8192?entry=ttu",
         "chart_image_url": "https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiYR5RI3nqUG_GbpxIdmYUNAFqu-AHEyyLaVO52NwGj1UAsGife11E2SrwGErc-OZa7L7odfpGgOMl_VoDJs_pChjRMAbyjfmxLYhJB3z4OyS9wgIYblaXu4xRsJWPzOZohkKpDbqlO3QqQEBiDHuB-oeakgaUgjQMmgsn2X04RB0RBFsEqq2gXbGid4dQltVDQVTmak5X4oSHrvDgC5Ra-jI54aEz12j9TOb0XVThtLaUhlKF5h-v3FPY?fife=s16383",
-        "barrio_id": "viesques",
-        "barrio_name": "Viesques"
+        "barrio_id": "el-coto",
+        "barrio_name": "El Coto"
       }
     },
     {
@@ -49,8 +49,8 @@
         "color": "#CA8A04",
         "streetview_url": "https://www.google.es/maps/@43.527936,-5.6512492,3a,75y,130.25h,78.68t/data=!3m6!1e1!3m4!1sxnic1QXp5_aonUDgGxqz8g!2e0!7i16384!8i8192?entry=ttu",
         "chart_image_url": "https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjwkJ5rHunlbmpwUVrY-Z3WGp_hqa0MIKNA1qI5-guAJrop5CLzSu75fADwEwxeBDXaWo_sW8AqLxBpeH21ayrVqhOUlC9N-PRrMUEC4xOIWsxb69UWYW1TcsSBBw2Hg8JHlOf0S6XURYF2NDnlXpWHtS-na3nOpo4Qm_zsx-RKwjV2QT9G3bgwp34qxPZuUkuI1FvDQiN9SjlNEo6DSnWQTC2Uz8i3vdFJj8xIb3s2xzSwUVeLWUBRcOI?fife=s16383",
-        "barrio_id": "ceares",
-        "barrio_name": "Ceares"
+        "barrio_id": "viesques",
+        "barrio_name": "Viesques"
       }
     },
     {
@@ -179,8 +179,8 @@
         "color": "#D97706",
         "streetview_url": "https://www.google.es/maps/@43.5313425,-5.6722584,3a,75y,44.48h,76.59t/data=!3m6!1e1!3m4!1szjKZXeZkS-03DBWm6rqJpA!2e0!7i16384!8i8192?entry=ttu",
         "chart_image_url": "https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhlVqDQxsgV8gohryuyh46Y6gTK1qXRB12C4KbrXlWXAi8pGgHz_1xDJKedpfX-hhU4xM4aRdMjy58Klr94BYEO4y-VADpGSJ-4LS_x7f74JshJRJo3w0Oy_znU1l685AEoM3LT6XRAefh3La6Z8EEgnhPwsgJF5ftnXRRIutQBOatg28xVH-f8depIpjvr5B56ssPRn-U0BkB-iVGL3cPVS_WRy-kLFZKZlVRxUUYnmdRSmiNaQG2A8wo?fife=s16383",
-        "barrio_id": "el-poligono",
-        "barrio_name": "El Polígono"
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano"
       }
     },
     {
@@ -205,8 +205,8 @@
         "color": "#D97706",
         "streetview_url": "https://www.google.es/maps/@43.5296939,-5.6742002,3a,75y,24.11h,72.15t/data=!3m6!1e1!3m4!1srWXWU7M2l4YXMhMI8E4ZyQ!2e0!7i16384!8i8192?entry=ttu",
         "chart_image_url": "https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjdJDo3SI1dvZQL5V1jgqmcEooR2HafXOpryEONsdxJZjoBMIKEwMnS0IFdOwNBWaoiK3bPbeyiILwQuepJF3tm0SkzJJc8HAO9btOqZctWZW2ss9ov5J7mu7aY_cMIDmF9a31mVucI_DxCtGo4EdTiWhOJkUKG-DeqvQ1KfMGRAUrwrkF9K5hGAVSoUA8M_Yx7pZ-WJzvFRVCbSG5AavpJmu6mtyNagAfafEVmGqf21gOSC-qUPnkW89w?fife=s16383",
-        "barrio_id": "el-poligono",
-        "barrio_name": "El Polígono"
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín"
       }
     },
     {

@@ -45,9 +45,12 @@ import xml.etree.ElementTree as ET
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT_DIR / "data" / "raw"
+GEO_PRECISION_DIR = RAW_DIR / "geo_precision"
+PT_RESEARCH_DIR = RAW_DIR / "pt_research"
+V7_RESEARCH_DIR = RAW_DIR / "v7_research"
 OUT_DIR = ROOT_DIR / "web" / "data"
 
-GENERATED_DATE = "2026-12-31"
+GENERATED_DATE = "2027-01-01"
 
 # ==============================================================================
 # 1. GEOGRAFÍA URBANA DE GIJÓN / XIXÓN (24 BARRIOS URBANOS + PERIMETRO URBANO)
@@ -469,48 +472,56 @@ URBAN_BARRIOS = [
     },
 ]
 
-# Parroquias periurbanas / rurales (para asignar etiqueta fiel a siniestros fuera del casco urbano)
+# Somió (periurbano, Padrón urbano pero fuera del Atlas 15 min de OXM) y las 21 parroquias oficiales
+# del Distrito Rural (admin_level=9, ref:ine=33024XX0000). Tupla: (id, nombre visible, clave Padrón).
+# Clave Padrón = nombre en opendata.gijon.es id=153/154 en minúsculas, sin tildes ni signos.
+PERIURBAN_DIR = RAW_DIR / "periurban"
+
+SOMIO_ZONE = {"id": "somio", "name": "Somió", "padron_key": "somio"}
+
 RURAL_PARISHES = [
-    ("somio", "Somió", 43.53615, -5.62186),
-    ("cabuenes", "Cabueñes", 43.52192, -5.60650),
-    ("la-guia", "La Guía", 43.53345, -5.63344),
-    ("castiello", "Castiello de Bernueces", 43.51480, -5.64256),
-    ("deva", "Deva", 43.50550, -5.60300),
-    ("granda", "Granda", 43.50278, -5.65993),
-    ("santurio", "Santurio", 43.50201, -5.62243),
-    ("porceyo", "Porceyo / Cenero", 43.49500, -5.70200),
-    ("verina", "Veriña / Serín", 43.51500, -5.73500),
+    ("vega-la-camocha", "Vega – La Camocha", "vega"),
+    ("cabuenes", "Cabueñes", "cabuenes"),
+    ("cenero", "L'Abadía Cenero", "labadiacenero"),
+    ("castiello-bernueces", "Castiello de Bernueces", "castiellobernueces"),
+    ("la-pedrera", "La Pedrera", "lapedrera"),
+    ("granda", "Granda", "granda"),
+    ("porceyo", "Porceyo", "porceyo"),
+    ("deva", "Deva", "deva"),
+    ("verina", "Veriña", "verina"),
+    ("serin", "Serín", "serin"),
+    ("santurio", "Santurio", "santurio"),
+    ("leorio", "Leorio", "leoriollorio"),
+    ("samartin-guerces", "Samartín de Güerces", "samartindeguerces"),
+    ("caldones", "Caldones", "caldones"),
+    ("llavandera", "Llavandera", "llavandera"),
+    ("valdornon", "Valdornón", "valdornon"),
+    ("fano", "Fano", "fano"),
+    ("fresno", "Fresno", "fresno"),
+    ("ruedes", "Ruedes", "ruedes"),
+    ("san-andres-tacones", "San Andrés de los Tacones", "sanandresdelostacones"),
+    ("puao", "Puao", "puao"),
 ]
 
-# Contorno aproximado del casco urbano de Gijón (en orden CCW, siguiendo la costa real
-# del Cantábrico al norte —Jove/Arbeyal, Poniente, Cimavilla, San Lorenzo, Rinconín— y el
-# cinturón urbano al este, sur y oeste) para recortar las celdas Voronoi de los 24 barrios.
-URBAN_CLIP_RING_LNGLAT = [
-    # Costa Oeste -> Este (norte) recorrida de Este a Oeste para mantener orientación CCW:
-    (-5.6325, 43.5415),  # El Rinconín / Playa San Lorenzo Este
-    (-5.6435, 43.5412),  # Muro Este / Piles
-    (-5.6540, 43.5416),  # Playa San Lorenzo centro
-    (-5.6600, 43.5440),  # Campo Valdés / base Cimavilla
-    (-5.6615, 43.5498),  # Cerro Santa Catalina NE
-    (-5.6656, 43.5496),  # Cerro Santa Catalina NW
-    (-5.6664, 43.5445),  # Puerto Deportivo
-    (-5.6725, 43.5426),  # Playa de Poniente
-    (-5.6835, 43.5432),  # Natahoyo costa
-    (-5.6918, 43.5442),  # Playa del Arbeyal
-    (-5.6975, 43.5495),  # Jove / acceso El Musel
-    (-5.7095, 43.5502),  # Jove Oeste
-    (-5.7120, 43.5405),  # El Cerillero Oeste
-    (-5.7040, 43.5245),  # Tremañes Oeste
-    (-5.6935, 43.5180),  # Santa Bárbara Sur
-    (-5.6855, 43.5110),  # Roces Oeste
-    (-5.6765, 43.5045),  # Nuevo Roces Sur-Oeste
-    (-5.6655, 43.5055),  # Nuevo Roces Sur-Este
-    (-5.6565, 43.5145),  # Contrueces Sur-Este
-    (-5.6445, 43.5210),  # Viesques Sur
-    (-5.6350, 43.5270),  # Viesques / Las Mestas Este
-    (-5.6325, 43.5355),  # El Molinón / El Bibio Este
-]
+# Clave Padrón (id=153) de los 24 barrios urbanos del Padrón -> ids de zona (Roces + Nuevo Roces se agregan)
+URBAN_PADRON_KEYS = {
+    "el-natahoyo": "elnatahoyo", "la-calzada": "lacalzada", "el-poligono": "elpoligono",
+    "pumarin": "pumarin", "montevil": "montevil", "contrueces": "contrueces",
+    "santa-barbara": "santabarbara", "moreda": "moreda", "jove": "jovexove", "tremanes": "tremanes",
+    "el-llano": "elllano", "laviada": "laviada", "centro": "centro", "cimavilla": "cimavilla",
+    "la-arena": "larena", "el-coto": "elcoto", "el-bibio": "elbibio", "ceares": "cearesciares",
+    "las-mestas": "lesmestes", "viesques": "viesques", "perchera-la-brana": "percheralabrana",
+    "nuevo-gijon": "nuevogijonlaperal", "roces": "roces", "nuevo-roces": "roces",
+}
 
+# Líneas EMTUSA ausentes en las relaciones route=bus de OSM: se asignan por el nombre oficial de la
+# línea en la Memoria EMTUSA 2025 (p. ej. B4 «Búho 4 (Vega/Viesques/Arena – Humedal)»).
+EMTUSA_LINE_ZONE_BY_NAME = {
+    "B4": ["vega-la-camocha"],
+    "B6": ["somio"],
+    "E71": ["cabuenes"],
+    "L26": ["deva"],
+}
 
 # ==============================================================================
 # 2. UTILIDADES GEOMÉTRICAS (PROYECCIÓN LOCAL + VORONOI + POINT-IN-POLYGON)
@@ -602,73 +613,131 @@ def point_in_ring(lng, lat, ring):
     return inside
 
 
-def build_barrio_voronoi_polygons():
+def _ring_bbox(ring):
+    xs = [p[0] for p in ring]
+    ys = [p[1] for p in ring]
+    return (min(xs), min(ys), max(xs), max(ys))
+
+
+def _point_segment_dist_m(lat, lng, a, b):
+    """Distancia (m) de un punto al segmento a-b ([lng, lat]) en proyección local equirrectangular."""
+    k = math.cos(math.radians(lat))
+    px, py = 0.0, 0.0
+    ax, ay = (a[0] - lng) * k, a[1] - lat
+    bx, by = (b[0] - lng) * k, b[1] - lat
+    dx, dy = bx - ax, by - ay
+    dd = dx * dx + dy * dy
+    t = 0.0 if dd == 0 else max(0.0, min(1.0, ((px - ax) * dx + (py - ay) * dy) / dd))
+    cx, cy = ax + t * dx, ay + t * dy
+    return math.hypot(cx - px, cy - py) * 111320.0
+
+
+def build_zone_registry():
+    """46 zonas: 24 urbanos OXM + Somió (periurbano) + 21 parroquias rurales, en orden estable."""
+    zones = []
+    for b in URBAN_BARRIOS:
+        zones.append({
+            "id": b["id"], "name": b["name"], "zone_type": "urbano", "district": b["district"],
+            "lat": b["lat"], "lng": b["lng"], "padron_key": URBAN_PADRON_KEYS[b["id"]],
+        })
+    zones.append({
+        "id": SOMIO_ZONE["id"], "name": SOMIO_ZONE["name"], "zone_type": "periurbano",
+        "district": "Periurbano", "padron_key": SOMIO_ZONE["padron_key"],
+    })
+    for zid, name, pkey in RURAL_PARISHES:
+        zones.append({"id": zid, "name": name, "zone_type": "rural", "district": "Distrito Rural",
+                      "padron_key": pkey})
+    return zones
+
+
+def load_zone_polygons():
     """
-    Construye 24 polígonos Voronoi limpios en Python puro recortados al casco
-    urbano real de Gijón, garantizando orientación CCW (RFC 7946) y validez.
+    Carga los 46 polígonos administrativos reales (OSM rel/345576: admin_level 10 barrios + admin_level 9
+    parroquias) generados por pipeline/fetch_periurban.py. Devuelve la estructura usada por assign_barrio:
+      {"zones": [registro...], "by_id": {id: registro}, "rings": {id: [anillo,...]},
+       "bbox": {id: (minx, miny, maxx, maxy)}, "center": {id: (lat, lng)}, "osm": {id: [rel/..]}}
     """
-    base_xy = [to_xy(lng, lat) for (lng, lat) in URBAN_CLIP_RING_LNGLAT]
-    if polygon_signed_area(base_xy) < 0:
-        base_xy.reverse()
+    zpath = PERIURBAN_DIR / "zones.geojson"
+    if not zpath.exists():
+        raise FileNotFoundError(
+            f"Falta {zpath}: ejecuta `python3 pipeline/fetch_periurban.py` (o --build con los raw en data/raw/periurban/)"
+        )
+    doc = json.loads(zpath.read_text(encoding="utf-8"))
+    zones = build_zone_registry()
+    rings, bbox, center, osm_refs, vertices = {}, {}, {}, {}, {}
+    for f in doc["features"]:
+        pr = f["properties"]
+        zid = pr["zone_id"]
+        geom = f["geometry"]
+        polys = [geom["coordinates"]] if geom["type"] == "Polygon" else geom["coordinates"]
+        zr = [poly[0] for poly in polys]
+        rings[zid] = zr
+        allpts = [pt for r in zr for pt in r]
+        bbox[zid] = _ring_bbox(allpts)
+        center[zid] = (pr["center_lat"], pr["center_lng"])
+        osm_refs[zid] = pr.get("osm", [])
+        vertices[zid] = pr.get("vertices")
+    for z in zones:
+        if z["id"] not in rings:
+            raise AssertionError(f"Polígono OSM ausente para la zona {z['id']}")
+        if "lat" not in z:
+            z["lat"], z["lng"] = center[z["id"]]
+    return {
+        "zones": zones, "by_id": {z["id"]: z for z in zones}, "rings": rings, "bbox": bbox,
+        "center": center, "osm": osm_refs, "vertices": vertices,
+    }
 
-    sites_xy = [to_xy(b["lng"], b["lat"]) for b in URBAN_BARRIOS]
-    polygons = {}
 
-    for i, barrio in enumerate(URBAN_BARRIOS):
-        cell = list(base_xy)
-        ax, ay = sites_xy[i]
-        for j, (bx, by) in enumerate(sites_xy):
-            if i == j:
-                continue
-            cell = clip_polygon_halfplane(cell, ax, ay, bx, by)
-            if len(cell) < 3:
-                break
+ASSIGN_STATS = Counter()
 
-        # Limpiar vértices casi duplicados
-        cleaned = []
-        for pt in cell:
-            if not cleaned or math.hypot(pt[0] - cleaned[-1][0], pt[1] - cleaned[-1][1]) > 1.5:
-                cleaned.append(pt)
-        if len(cleaned) >= 2 and math.hypot(cleaned[0][0] - cleaned[-1][0], cleaned[0][1] - cleaned[-1][1]) <= 1.5:
-            cleaned.pop()
 
-        if polygon_signed_area(cleaned) < 0:
-            cleaned.reverse()
-
-        ring = [list(to_lnglat(x, y)) for (x, y) in cleaned]
-        if ring and ring[0] != ring[-1]:
-            ring.append(list(ring[0]))
-
-        assert len(ring) >= 4, f"Voronoi inválido para {barrio['id']}"
-        assert point_in_ring(barrio["lng"], barrio["lat"], ring), f"Centroide fuera de celda para {barrio['id']}"
-        polygons[barrio["id"]] = ring
-
-    return polygons
+def locate_zone_strict(lat, lng, barrio_polygons):
+    """Id de la zona que contiene el punto (ray-casting exacto) o None si cae fuera de los 46 polígonos."""
+    for z in barrio_polygons["zones"]:
+        zid = z["id"]
+        x0, y0, x1, y1 = barrio_polygons["bbox"][zid]
+        if lng < x0 or lng > x1 or lat < y0 or lat > y1:
+            continue
+        for ring in barrio_polygons["rings"][zid]:
+            if point_in_ring(lng, lat, ring):
+                return zid
+    return None
 
 
 def assign_barrio(lat, lng, barrio_polygons, allow_rural=True):
     """
-    Asigna (barrio_id, barrio_name, is_urban_barrio) usando primero point-in-polygon
-    contra los 24 barrios urbanos y después proximidad a barrios/parroquias rurales.
+    Asigna (zona_id, zona_nombre, es_urbano) por point-in-polygon exacto (ray-casting) contra los 46
+    polígonos administrativos reales del concejo. Si el punto no cae dentro de ninguno (hueco de
+    simplificación de <20 m entre vecinos, o punto fuera del término municipal) se usa el polígono más
+    cercano por distancia al contorno. `allow_rural` se conserva por compatibilidad y ya no tiene efecto:
+    se eliminó el forzado de estaciones periurbanas a barrios urbanos.
     """
-    # 1. Comprobar pertenencia exacta a uno de los 24 polígonos urbanos
-    for b in URBAN_BARRIOS:
-        if point_in_ring(lng, lat, barrio_polygons[b["id"]]):
-            return b["id"], b["name"], True
+    zones = barrio_polygons["zones"]
+    for z in zones:
+        zid = z["id"]
+        x0, y0, x1, y1 = barrio_polygons["bbox"][zid]
+        if lng < x0 or lng > x1 or lat < y0 or lat > y1:
+            continue
+        for ring in barrio_polygons["rings"][zid]:
+            if point_in_ring(lng, lat, ring):
+                ASSIGN_STATS["pip_exact"] += 1
+                return zid, z["name"], z["zone_type"] == "urbano"
 
-    # 2. Si está muy cerca del borde urbano (<= 650 m de algún centroide urbano)
-    best_u = min(URBAN_BARRIOS, key=lambda b: haversine_m(lat, lng, b["lat"], b["lng"]))
-    dist_u = haversine_m(lat, lng, best_u["lat"], best_u["lng"])
-
-    if not allow_rural or dist_u <= 750.0:
-        return best_u["id"], best_u["name"], True
-
-    # 3. Comprobar parroquias rurales/periurbanas conocidas (Somió, Cabueñes, Deva, etc.)
-    best_r = min(RURAL_PARISHES, key=lambda r: haversine_m(lat, lng, r[2], r[3]))
-    dist_r = haversine_m(lat, lng, best_r[2], best_r[3])
-    if dist_r < dist_u:
-        return best_r[0], best_r[1], False
-    return best_u["id"], best_u["name"], True
+    best_id, best_d = None, 1e12
+    for z in zones:
+        zid = z["id"]
+        x0, y0, x1, y1 = barrio_polygons["bbox"][zid]
+        # Descartar por bbox expandido ~0.01° (~1 km) salvo que aún no haya candidato
+        if best_id is not None and (lng < x0 - 0.02 or lng > x1 + 0.02 or lat < y0 - 0.02 or lat > y1 + 0.02):
+            continue
+        for ring in barrio_polygons["rings"][zid]:
+            for a, b in zip(ring, ring[1:]):
+                d = _point_segment_dist_m(lat, lng, a, b)
+                if d < best_d:
+                    best_d, best_id = d, zid
+    z = barrio_polygons["by_id"][best_id]
+    ASSIGN_STATS["nearest_gap_le_100m" if best_d <= 100.0 else "nearest_outside_concejo"] += 1
+    return best_id, z["name"], z["zone_type"] == "urbano"
 
 
 # ==============================================================================
@@ -1167,10 +1236,54 @@ def classify_vehicle_type(title, desc):
 
 
 def build_abandoned(barrio_polygons, qa):
-    wp_items = json.loads((RAW_DIR / "oum_locations.json").read_text(encoding="utf-8"))
+    wp_path = RAW_DIR / "oum_locations.json"
+    html_path = RAW_DIR / "abandonados.html"
+    lkg_path = OUT_DIR / "abandoned.geojson"
+
+    # P0-2 Anti-cascada en CI: los ficheros crudos OUM están en .gitignore por RGPD.
+    # Si faltan en un runner limpio (p. ej. caída puntual de oxm.es), reutilizamos
+    # web/data/abandoned.geojson ya anonimizado como respaldo LKG en vez de abortar el ETL.
+    if not wp_path.exists() or not html_path.exists():
+        if lkg_path.exists() and lkg_path.stat().st_size >= 100:
+            geojson_obj = json.loads(lkg_path.read_text(encoding="utf-8"))
+            features = geojson_obj.get("features", [])
+            http_photos_upgraded = 0
+            for feat in features:
+                props = feat.get("properties", {})
+                upgraded = []
+                for u in props.get("photos", []) or []:
+                    if isinstance(u, str) and u.startswith("http://"):
+                        u = "https://" + u[len("http://"):]
+                        http_photos_upgraded += 1
+                    upgraded.append(u)
+                props["photos"] = upgraded
+
+            dumped = json.dumps(geojson_obj, ensure_ascii=False)
+            leaked_modern = RE_PLATE_MODERN.findall(dumped)
+            leaked_prov = RE_PLATE_PROVINCIAL.findall(dumped)
+            assert not leaked_modern and not leaked_prov, f"Fuga RGPD detectada en LKG: modern={leaked_modern}, prov={leaked_prov}"
+
+            plates_redacted_vehicles = sum(
+                1 for f in features if f.get("properties", {}).get("plate_redacted")
+            )
+            qa["abandoned_total"] = len(features)
+            qa["plates_redacted"] = plates_redacted_vehicles
+            qa["http_photos_upgraded"] = http_photos_upgraded
+            qa["abandoned_lkg_fallback"] = True
+            qa["warnings"].append(
+                f"Modo respaldo LKG (P0-2): faltaban los crudos OUM ({wp_path.name} / {html_path.name}); "
+                f"se reutiliza web/data/abandoned.geojson existente ({len(features)} vehículos verificados RGPD, 0 matrículas en claro)."
+            )
+            return geojson_obj
+        raise FileNotFoundError(
+            f"Faltan los crudos OUM ({wp_path} / {html_path}) y no existe respaldo LKG en {lkg_path}."
+        )
+
+    qa["abandoned_lkg_fallback"] = False
+    wp_items = json.loads(wp_path.read_text(encoding="utf-8"))
     wp_by_id = {int(item["id"]): item for item in wp_items}
 
-    html_src = (RAW_DIR / "abandonados.html").read_text(encoding="utf-8", errors="replace")
+    html_src = html_path.read_text(encoding="utf-8", errors="replace")
     m = re.search(r"var\s+oum_all_locations\s*=\s*(\[.*?\]);", html_src, re.S)
     assert m is not None, "No se encontró var oum_all_locations en abandonados.html"
     js_items = json.loads(m.group(1))
@@ -1373,89 +1486,412 @@ def build_speed(barrio_polygons, qa):
 
 
 # ==============================================================================
-# 7. ETL 4 — CAPAS CARTOGRÁFICAS OSM + REFERENCIA + 24 BARRIOS (`osm_layers.geojson`)
+# 7. ETL 4 — CAPAS CARTOGRÁFICAS PRECISAS OSM + TRANSPORTE PÚBLICO + 24 BARRIOS
 # ==============================================================================
 
-# 9 avenidas urbanas críticas de ruido viario (Mapa Estratégico del Ruido de Gijón 2022)
-# Coordenadas reales [lng, lat] siguiendo el trazado viario urbano de Gijón para `osm_layers.geojson`
-# (`layer: "noise_corridor"`) y tabla de cruce con Visión Cero en `dashboard_metrics.json`.
-NOISE_CRITICAL_CORRIDORS = [
-    {
-        "id": "noise-01",
-        "name": "Av. Príncipe de Asturias",
-        "barrios": "La Calzada · El Natahoyo",
-        "overlap_vision_cero": True,
-        "notes": "Eje arterial Oeste con tráfico pesado portuario y punto negro de siniestralidad en Cuatro Caminos (incl. atropello mortal en 2025).",
-        "coords": [[-5.7025, 43.5410], [-5.6975, 43.5405], [-5.6931, 43.5400], [-5.6895, 43.5382], [-5.6845, 43.5374]],
-    },
-    {
-        "id": "noise-02",
-        "name": "Av. de la Constitución",
-        "barrios": "Centro · Laviada · El Polígono · Pumarín · Montevil",
-        "overlap_vision_cero": True,
-        "notes": "Principal acceso sur: pico de 110 km/h medido por OXM, 0/4 radares en verde y siniestro mortal con 2 peatones en feb 2026.",
-        "coords": [[-5.6648, 43.5375], [-5.6675, 43.5355], [-5.6705, 43.5332], [-5.6730, 43.5310], [-5.6757, 43.5282], [-5.6780, 43.5265], [-5.6793, 43.5253], [-5.6808, 43.5222]],
-    },
-    {
-        "id": "noise-03",
-        "name": "C/ Juan Alvargonzález",
-        "barrios": "El Llano",
-        "overlap_vision_cero": False,
-        "notes": "Eje interior denso de El Llano con elevada exposición acústica residencial en fachada y tráfico continuo de paso.",
-        "coords": [[-5.6645, 43.5342], [-5.6650, 43.5318], [-5.6655, 43.5299], [-5.6660, 43.5276], [-5.6665, 43.5252]],
-    },
-    {
-        "id": "noise-04",
-        "name": "Av. del Llano",
-        "barrios": "El Llano · Contrueces",
-        "overlap_vision_cero": True,
-        "notes": "Gran avenida distribuidora con clúster recurrente de siniestralidad (incl. atropello mortal en ago 2024) y alta intensidad viaria.",
-        "coords": [[-5.6610, 43.5344], [-5.6614, 43.5316], [-5.6625, 43.5285], [-5.6635, 43.5252], [-5.6644, 43.5220]],
-    },
-    {
-        "id": "noise-05",
-        "name": "Av. de la Costa",
-        "barrios": "Centro · L'Arena · El Bibio",
-        "overlap_vision_cero": True,
-        "notes": "Corredor central con mayor densidad de atropellos y colisiones en Begoña y Puerta de la Villa.",
-        "coords": [[-5.6652, 43.5379], [-5.6618, 43.5370], [-5.6580, 43.5373], [-5.6557, 43.5375], [-5.6515, 43.5373], [-5.6472, 43.5370]],
-    },
-    {
-        "id": "noise-06",
-        "name": "Av. de Manuel Llaneza",
-        "barrios": "Centro · El Llano",
-        "overlap_vision_cero": False,
-        "notes": "Eje transversal entre Puerta de la Villa y El Llano/El Coto con tráfico intenso de acceso al centro urbano.",
-        "coords": [[-5.6665, 43.5356], [-5.6639, 43.5354], [-5.6612, 43.5358], [-5.6588, 43.5363]],
-    },
-    {
-        "id": "noise-07",
-        "name": "Av. de Argentina",
-        "barrios": "La Calzada · Jove",
-        "overlap_vision_cero": True,
-        "notes": "Corredor viario e industrial junto a la ZBE inactiva de La Calzada y estación de aire con picos de PM10.",
-        "coords": [[-5.6933, 43.5398], [-5.6963, 43.5393], [-5.6989, 43.5413], [-5.7022, 43.5432], [-5.7052, 43.5450]],
-    },
-    {
-        "id": "noise-08",
-        "name": "Av. de Pablo Iglesias",
-        "barrios": "El Coto · L'Arena · El Bibio",
-        "overlap_vision_cero": True,
-        "notes": "Avenida urbana de alto flujo en El Coto con siniestros frecuentes en cruces sin visibilidad despejada (daylighting).",
-        "coords": [[-5.6586, 43.5362], [-5.6557, 43.5358], [-5.6520, 43.5354], [-5.6485, 43.5351], [-5.6455, 43.5349]],
-    },
-    {
-        "id": "noise-09",
-        "name": "C/ Severo Ochoa",
-        "barrios": "El Polígono · Pumarín",
-        "overlap_vision_cero": False,
-        "notes": "Vía residencial densa paralela a Av. Constitución con niveles acústicos elevados por tráfico de agitación.",
-        "coords": [[-5.6694, 43.5331], [-5.6703, 43.5319], [-5.6714, 43.5305], [-5.6725, 43.5288], [-5.6736, 43.5269]],
-    },
-]
+RAIL_OSM_TO_RENFE_CODE = {
+    "st-sanz-crespo": "15410",
+    "st-calzada": "15401",
+    "st-verina": "15400",
+    "st-tremanes-carreno": "05203",
+    "st-tremanes-langreo": "05403",
+    "st-centro-transportes": "05204",
+    "st-monteana": "15303",
+    "st-serin": "15302",
+    "st-sotiello": "05405",
+    "st-pinzales": "05407",
+    "st-aguda": "05409",
+}
 
 
-def build_osm_layers(barrio_polygons, barrio_counts):
+def load_pt_research_summary():
+    p = PT_RESEARCH_DIR / "pt_research_summary.json"
+    assert p.exists(), f"Falta el resumen de transporte público: {p}"
+    return json.loads(p.read_text(encoding="utf-8"))
+
+
+def load_v7_research_data():
+    shared_path = V7_RESEARCH_DIR / "shared_mobility.json"
+    private_path = V7_RESEARCH_DIR / "private_car_data.json"
+    assert shared_path.exists(), f"Falta el resumen de flota compartida: {shared_path}"
+    assert private_path.exists(), f"Falta el resumen de vehículo privado: {private_path}"
+    return {
+        "shared_mobility": json.loads(shared_path.read_text(encoding="utf-8")),
+        "private_car": json.loads(private_path.read_text(encoding="utf-8")),
+    }
+
+
+def count_geom_vertices(geom):
+    gtype = geom.get("type")
+    coords = geom.get("coordinates") or []
+    if gtype == "Point":
+        return 1
+    if gtype == "LineString":
+        return len(coords)
+    if gtype == "MultiLineString":
+        return sum(len(line) for line in coords)
+    if gtype == "Polygon":
+        return sum(len(ring) for ring in coords)
+    if gtype == "MultiPolygon":
+        return sum(len(ring) for poly in coords for ring in poly)
+    return 0
+
+
+def round_coords_recursive(coords, ndigits=6):
+    if isinstance(coords, list) and coords and isinstance(coords[0], (int, float)):
+        return [round(float(coords[0]), ndigits), round(float(coords[1]), ndigits)]
+    if isinstance(coords, list):
+        return [round_coords_recursive(c, ndigits) for c in coords]
+    return coords
+
+
+def strip_heavy_props(props, drop_keys=("osm_way_ids",)):
+    return {k: v for k, v in props.items() if k not in drop_keys}
+
+
+def extract_gbfs_name(raw_name):
+    if isinstance(raw_name, str):
+        return raw_name.strip() or "Estación GijónBici"
+    if isinstance(raw_name, list):
+        for item in raw_name:
+            if isinstance(item, dict) and item.get("text"):
+                return str(item["text"]).strip()
+    return "Estación GijónBici"
+
+
+def build_aparcabicis_geojson(barrio_polygons, qa):
+    """
+    Fusiona con deduplicación espacial (<20 m, emparejamiento 1-a-1 por mínima distancia)
+    los 189 aparcabicis oficiales del PMUS (opendata.gijon.es id=828) y los 130 nodos OSM
+    (bicycle_parking_osm.geojson), generando `web/data/aparcabicis.geojson`.
+    """
+    official_doc = json.loads((PT_RESEARCH_DIR / "aparcabicis_official.json").read_text(encoding="utf-8"))
+    osm_doc = json.loads((GEO_PRECISION_DIR / "bicycle_parking_osm.geojson").read_text(encoding="utf-8"))
+
+    off_feats = official_doc.get("features", [])
+    osm_feats = osm_doc.get("features", [])
+
+    # Emparejamiento voraz 1-a-1 por menor distancia (< 20 m)
+    threshold_m = 20.0
+    candidate_pairs = []
+    for i, of in enumerate(osm_feats):
+        oc = of["geometry"]["coordinates"]
+        for j, ff in enumerate(off_feats):
+            fc = ff["geometry"]["coordinates"]
+            dist = haversine_m(oc[1], oc[0], fc[1], fc[0])
+            if dist < threshold_m:
+                candidate_pairs.append((dist, i, j))
+    candidate_pairs.sort(key=lambda x: x[0])
+
+    used_osm = set()
+    used_off = set()
+    matched_map = {}  # osm_idx -> (off_idx, dist_m)
+    for dist, i, j in candidate_pairs:
+        if i not in used_osm and j not in used_off:
+            used_osm.add(i)
+            used_off.add(j)
+            matched_map[i] = (j, round(dist, 1))
+
+    merged_features = []
+    seq = 0
+    known_places_osm = 0
+    with_capacity_count = 0
+
+    # 1) Nodos OSM (tanto los emparejados como `oficial+osm` como los exclusivos `osm`)
+    for i, of in enumerate(osm_feats):
+        seq += 1
+        oc = of["geometry"]["coordinates"]
+        lng, lat = round(float(oc[0]), 6), round(float(oc[1]), 6)
+        op = of.get("properties", {})
+        barrio_id, barrio_name, _ = assign_barrio(lat, lng, barrio_polygons, allow_rural=True)
+
+        cap_val = op.get("capacity")
+        if cap_val is not None:
+            try:
+                cap_val = int(cap_val)
+            except (TypeError, ValueError):
+                cap_val = None
+        if cap_val is not None and cap_val > 0:
+            known_places_osm += cap_val
+            with_capacity_count += 1
+
+        rack_type = op.get("bicycle_parking") or op.get("rack_type") or ""
+        covered = op.get("covered") or ""
+        access = op.get("access") or "yes"
+
+        if i in matched_map:
+            off_idx, match_dist = matched_map[i]
+            fp = off_feats[off_idx].get("properties", {})
+            source_tag = "oficial+osm"
+            official_id = fp.get("id")
+        else:
+            source_tag = "osm"
+            official_id = None
+            match_dist = None
+
+        merged_features.append({
+            "type": "Feature",
+            "geometry": {"type": "Point", "coordinates": [lng, lat]},
+            "properties": {
+                "id": f"apb-{seq:03d}",
+                "layer": "aparcabicis",
+                "name": op.get("name") or "Aparcabicis",
+                "source": source_tag,
+                "capacity": cap_val,
+                "covered": covered,
+                "bicycle_parking": rack_type,
+                "access": access,
+                "barrio_id": barrio_id,
+                "barrio_name": barrio_name,
+                "osm_ref": op.get("osm_ref"),
+                "official_id": official_id,
+                "match_distance_m": match_dist,
+            },
+        })
+
+    # 2) Nodos oficiales PMUS sin pareja OSM a <20 m (`oficial_pmus`)
+    for j, ff in enumerate(off_feats):
+        if j in used_off:
+            continue
+        seq += 1
+        fc = ff["geometry"]["coordinates"]
+        lng, lat = round(float(fc[0]), 6), round(float(fc[1]), 6)
+        fp = ff.get("properties", {})
+        barrio_id, barrio_name, _ = assign_barrio(lat, lng, barrio_polygons, allow_rural=True)
+
+        merged_features.append({
+            "type": "Feature",
+            "geometry": {"type": "Point", "coordinates": [lng, lat]},
+            "properties": {
+                "id": f"apb-{seq:03d}",
+                "layer": "aparcabicis",
+                "name": fp.get("name") or "Aparcabicis municipal (PMUS)",
+                "source": "oficial_pmus",
+                "capacity": None,
+                "covered": "",
+                "bicycle_parking": "",
+                "access": "yes",
+                "barrio_id": barrio_id,
+                "barrio_name": barrio_name,
+                "osm_ref": None,
+                "official_id": fp.get("id"),
+                "match_distance_m": None,
+            },
+        })
+
+    stats = {
+        "official_pmus_count": len(off_feats),
+        "osm_count": len(osm_feats),
+        "osm_with_capacity": with_capacity_count,
+        "osm_known_places": known_places_osm,
+        "dedup_threshold_m": int(threshold_m),
+        "matched_both_count": len(matched_map),
+        "only_official_count": len(off_feats) - len(used_off),
+        "only_osm_count": len(osm_feats) - len(used_osm),
+        "total_unique_locations": len(merged_features),
+    }
+
+    qa["fixes_applied"].append(
+        f"Fusionados {stats['official_pmus_count']} aparcabicis oficiales PMUS (id=828) + {stats['osm_count']} OSM "
+        f"con deduplicación <{stats['dedup_threshold_m']} m ({stats['matched_both_count']} coincidencias `oficial+osm` → "
+        f"{stats['total_unique_locations']} ubicaciones únicas, {stats['osm_known_places']} plazas conocidas en {stats['osm_with_capacity']} nodos OSM)."
+    )
+
+    return {"type": "FeatureCollection", "features": merged_features}, stats
+
+
+def build_bus_stops_geojson(barrio_polygons, qa):
+    """
+    Genera `web/data/bus_stops.geojson` bajo demanda con las 537 paradas EMTUSA/CTA
+    verificadas en OpenStreetMap (`bus_stops_osm.geojson`), enriquecidas con barrio.
+    """
+    raw_doc = json.loads((GEO_PRECISION_DIR / "bus_stops_osm.geojson").read_text(encoding="utf-8"))
+    features = []
+    with_shelter = 0
+    with_ref = 0
+
+    for f in raw_doc.get("features", []):
+        coords = f["geometry"]["coordinates"]
+        lng, lat = round(float(coords[0]), 6), round(float(coords[1]), 6)
+        p = f.get("properties", {})
+        barrio_id, barrio_name, _ = assign_barrio(lat, lng, barrio_polygons, allow_rural=True)
+
+        shelter = p.get("shelter") or ""
+        ref = p.get("ref") or ""
+        if shelter == "yes":
+            with_shelter += 1
+        if ref:
+            with_ref += 1
+
+        features.append({
+            "type": "Feature",
+            "geometry": {"type": "Point", "coordinates": [lng, lat]},
+            "properties": {
+                "layer": "bus_stop",
+                "osm_id": p.get("osm_id"),
+                "name": p.get("name") or "Parada EMTUSA",
+                "ref": ref,
+                "operator": p.get("operator") or "EMTUSA / CTA",
+                "shelter": shelter,
+                "bench": p.get("bench") or "",
+                "wheelchair": p.get("wheelchair") or "",
+                "barrio_id": barrio_id,
+                "barrio_name": barrio_name,
+                "source": p.get("source") or "OpenStreetMap (Overpass API)",
+            },
+        })
+
+    stats = {
+        "total_stops": len(features),
+        "with_shelter": with_shelter,
+        "with_ref": with_ref,
+    }
+    qa["fixes_applied"].append(
+        f"Generado `bus_stops.geojson` bajo demanda con {stats['total_stops']} paradas EMTUSA/CTA reales de OpenStreetMap "
+        f"({stats['with_shelter']} con marquesina declarada)."
+    )
+    return {"type": "FeatureCollection", "features": features}, stats
+
+
+def build_guppy_points_geojson(barrio_polygons, qa):
+    """
+    Normaliza `data/raw/v7_research/guppy_points.geojson` → `web/data/guppy_points.geojson`
+    (carga lazy bajo demanda: 29 puntos geolocalizados / 94 plazas exclusivas Guppy en Gijón).
+    """
+    raw_doc = json.loads((V7_RESEARCH_DIR / "guppy_points.geojson").read_text(encoding="utf-8"))
+    features = []
+    total_spaces = 0
+    avail_snapshot = 0
+
+    for f in raw_doc.get("features", []):
+        coords = f["geometry"]["coordinates"]
+        lng, lat = round(float(coords[0]), 6), round(float(coords[1]), 6)
+        p = f.get("properties", {})
+        barrio_id, barrio_name, _ = assign_barrio(lat, lng, barrio_polygons, allow_rural=True)
+
+        plazas_totales = int(p.get("plazas_totales") or 0)
+        plazas_disp = p.get("plazas_disponibles_snapshot")
+        total_spaces += plazas_totales
+        if isinstance(plazas_disp, (int, float)):
+            avail_snapshot += int(plazas_disp)
+
+        features.append({
+            "type": "Feature",
+            "geometry": {"type": "Point", "coordinates": [lng, lat]},
+            "properties": {
+                "layer": "guppy_point",
+                "id": p.get("id"),
+                "name": p.get("name") or "Punto Guppy",
+                "plazas_totales": plazas_totales,
+                "plazas_disponibles_snapshot": int(plazas_disp) if isinstance(plazas_disp, (int, float)) else None,
+                "coord_source": p.get("coord_source") or "",
+                "source_ref": p.get("source_ref") or "",
+                "official_source": p.get("official_source") or "https://www.guppy.es/carsharing/asturias/gijon/",
+                "barrio_id": barrio_id,
+                "barrio_name": barrio_name,
+            },
+        })
+
+    meta_in = dict(raw_doc.get("metadata") or {})
+    meta_out = {
+        "generated_at": GENERATED_DATE,
+        "official_points_total": int(meta_in.get("official_points_total") or 34),
+        "geolocated_points": len(features),
+        "official_spaces_total": int(meta_in.get("official_spaces_total") or 108),
+        "geolocated_spaces": total_spaces,
+        "available_snapshot_geolocated": avail_snapshot,
+        "osm_car_sharing_nodes_matched": int(meta_in.get("osm_car_sharing_nodes_matched") or 0),
+        "ungeolocated_points_omitted_to_avoid_guessing": meta_in.get("ungeolocated_points_omitted_to_avoid_guessing") or [],
+        "source": meta_in.get("source") or "https://www.guppy.es/carsharing/asturias/gijon/ + OpenStreetMap Overpass",
+    }
+    stats = {
+        "geolocated_points": len(features),
+        "geolocated_spaces": total_spaces,
+        "official_points_total": meta_out["official_points_total"],
+        "official_spaces_total": meta_out["official_spaces_total"],
+    }
+    qa["fixes_applied"].append(
+        f"Generado `guppy_points.geojson` bajo demanda con {stats['geolocated_points']} puntos exclusivos Guppy "
+        f"geolocalizados ({stats['geolocated_spaces']} plazas; total oficial Gijón: {stats['official_points_total']} puntos / {stats['official_spaces_total']} plazas)."
+    )
+    return {"type": "FeatureCollection", "metadata": meta_out, "features": features}, stats
+
+
+def build_parkings_gijon_geojson(barrio_polygons, qa):
+    """
+    Normaliza `data/raw/v7_research/parkings_gijon.geojson` → `web/data/parkings_gijon.geojson`
+    (carga lazy bajo demanda: 61 aparcamientos subterráneos, disuasorios y grandes bolsas de superficie).
+    """
+    raw_doc = json.loads((V7_RESEARCH_DIR / "parkings_gijon.geojson").read_text(encoding="utf-8"))
+    features = []
+    by_type = Counter()
+    total_spaces = 0
+    free_count = 0
+
+    for f in raw_doc.get("features", []):
+        coords = f["geometry"]["coordinates"]
+        lng, lat = round(float(coords[0]), 6), round(float(coords[1]), 6)
+        p = f.get("properties", {})
+        barrio_id, barrio_name, _ = assign_barrio(lat, lng, barrio_polygons, allow_rural=True)
+
+        tipo = p.get("tipo") or "otros"
+        by_type[tipo] += 1
+        plazas_tot = p.get("plazas_totales")
+        if isinstance(plazas_tot, (int, float)):
+            total_spaces += int(plazas_tot)
+        gratuito = bool(p.get("gratuito", False))
+        if gratuito:
+            free_count += 1
+
+        features.append({
+            "type": "Feature",
+            "geometry": {"type": "Point", "coordinates": [lng, lat]},
+            "properties": {
+                "layer": "parking_facility",
+                "id": p.get("id"),
+                "name": p.get("name") or "Aparcamiento",
+                "tipo": tipo,
+                "plazas_totales": int(plazas_tot) if isinstance(plazas_tot, (int, float)) else None,
+                "plazas_rotacion": int(p["plazas_rotacion"]) if isinstance(p.get("plazas_rotacion"), (int, float)) else None,
+                "gratuito": gratuito,
+                "ocupacion_tiempo_real": bool(p.get("ocupacion_tiempo_real", False)),
+                "fuente": p.get("fuente") or "",
+                "nota": p.get("nota") or "",
+                "barrio_id": barrio_id,
+                "barrio_name": barrio_name,
+            },
+        })
+
+    meta_in = dict(raw_doc.get("metadata") or {})
+    meta_out = {
+        "generated_at": GENERATED_DATE,
+        "total_features": len(features),
+        "by_type": dict(by_type),
+        "free_facilities_count": free_count,
+        "paid_or_resident_count": len(features) - free_count,
+        "total_spaces_in_geojson": total_spaces,
+        "opendata_453_underground_count": int(meta_in.get("opendata_453_underground_count") or 24),
+        "opendata_451_resident_count": int(meta_in.get("opendata_451_resident_count") or 7),
+        "opendata_451_resident_spaces": int(meta_in.get("opendata_451_resident_spaces") or 1647),
+        "opendata_452_all_surface_lots": int(meta_in.get("opendata_452_all_surface_lots") or 59),
+        "opendata_452_all_surface_spaces_2019": int(meta_in.get("opendata_452_all_surface_spaces_2019") or 9446),
+        "realtime_occupancy_api_available": False,
+        "sources": meta_in.get("sources") or [],
+    }
+    stats = {
+        "total_features": len(features),
+        "by_type": dict(by_type),
+        "free_facilities_count": free_count,
+        "total_spaces_in_geojson": total_spaces,
+    }
+    qa["fixes_applied"].append(
+        f"Generado `parkings_gijon.geojson` bajo demanda con {stats['total_features']} aparcamientos/bolsas "
+        f"({stats['total_spaces_in_geojson']} plazas declaradas; {stats['free_facilities_count']} gratuitos; ocupación en tiempo real: no disponible)."
+    )
+    return {"type": "FeatureCollection", "metadata": meta_out, "features": features}, stats
+
+
+def build_osm_layers(barrio_polygons, barrio_counts, pt_summary, qa):
     osm = json.loads((RAW_DIR / "osm_gijon.json").read_text(encoding="utf-8"))
     nodes = {e["id"]: (e["lon"], e["lat"]) for e in osm["elements"] if e["type"] == "node"}
 
@@ -1473,7 +1909,6 @@ def build_osm_layers(barrio_polygons, barrio_counts):
         if len(coords) < 2:
             continue
 
-        # Calcular longitud aproximada en metros
         length_m = 0.0
         for a, b in zip(coords, coords[1:]):
             length_m += haversine_m(a[1], a[0], b[1], b[0])
@@ -1493,80 +1928,65 @@ def build_osm_layers(barrio_polygons, barrio_counts):
         })
         cycleway_count += 1
 
-    # 2) Estaciones GijónBici reales de OSM
-    for el in osm["elements"]:
-        if el["type"] != "node":
-            continue
-        tags = el.get("tags", {})
-        if tags.get("amenity") != "bicycle_rental":
-            continue
-        lat, lng = float(el["lat"]), float(el["lon"])
-        cap_raw = tags.get("capacity", "")
-        capacity = int(cap_raw) if str(cap_raw).isdigit() else 12
+    # 2) 47 estaciones oficiales GijónBici desde feed GBFS 3.0 oficial (cruce 1-a-1 con station_status.json)
+    gbfs_info = json.loads((PT_RESEARCH_DIR / "gijonbici_gbfs_station_information.json").read_text(encoding="utf-8"))
+    gbfs_stations = gbfs_info.get("data", {}).get("stations", [])
+    gijonbici_total_docks = 0
+    for st in gbfs_stations:
+        lat = round(float(st["lat"]), 6)
+        lng = round(float(st["lon"]), 6)
+        capacity = int(st.get("capacity") or 0)
+        gijonbici_total_docks += capacity
+        name = extract_gbfs_name(st.get("name"))
         barrio_id, barrio_name, _ = assign_barrio(lat, lng, barrio_polygons, allow_rural=False)
         gijonbici_by_barrio[barrio_id] += 1
         gijonbici_count += 1
         features.append({
             "type": "Feature",
-            "geometry": {"type": "Point", "coordinates": [round(lng, 6), round(lat, 6)]},
+            "geometry": {"type": "Point", "coordinates": [lng, lat]},
             "properties": {
                 "layer": "gijonbici",
-                "name": tags.get("name", "Estación GijónBici"),
+                "station_id": str(st["station_id"]),
+                "name": name,
                 "capacity": capacity,
+                "lat": lat,
+                "lon": lng,
+                "is_charging_station": bool(st.get("is_charging_station", False)),
                 "barrio_id": barrio_id,
                 "barrio_name": barrio_name,
+                "source": "GijónBici GBFS 3.0 (Fifteen / Inurba)",
             },
         })
 
-    # 3) Conexiones ciclistas reclamadas por OXM (`bike_gap`)
-    bike_gaps = [
-        {
-            "name": "Conexión Milla del Conocimiento (C/ Albert Einstein)",
-            "status": "comprometido",
-            "firmas": 223,
-            "coords": [[-5.6318, 43.5248], [-5.6258, 43.5241], [-5.6190, 43.5234], [-5.6122, 43.5218]],
-        },
-        {
-            "name": "Conexión Av. Castilla – Ctra. Villaviciosa (Pintor Carreño Miranda)",
-            "status": "comprometido",
-            "firmas": 105,
-            "coords": [[-5.6434, 43.5364], [-5.6416, 43.5342], [-5.6392, 43.5320], [-5.6368, 43.5297]],
-        },
-    ]
-    for gap in bike_gaps:
-        features.append({
-            "type": "Feature",
-            "geometry": {"type": "LineString", "coordinates": gap["coords"]},
-            "properties": {
-                "layer": "bike_gap",
-                "name": gap["name"],
-                "status": gap["status"],
-                "firmas": gap["firmas"],
-            },
-        })
+    # 3) 4 conexiones ciclistas reclamadas por OXM con trazado exacto OSM (`bike_gap`)
+    bike_gaps_doc = json.loads((GEO_PRECISION_DIR / "bike_gaps_osm.geojson").read_text(encoding="utf-8"))
+    bike_gap_vertices = 0
+    bike_gap_count = 0
+    for f in bike_gaps_doc.get("features", []):
+        geom = {
+            "type": f["geometry"]["type"],
+            "coordinates": round_coords_recursive(f["geometry"]["coordinates"]),
+        }
+        props = strip_heavy_props(f.get("properties", {}))
+        props["layer"] = "bike_gap"
+        bike_gap_vertices += count_geom_vertices(geom)
+        bike_gap_count += 1
+        features.append({"type": "Feature", "geometry": geom, "properties": props})
 
-    # 4) Polígono aproximado de la ZBE de La Calzada (`zbe`)
-    zbe_ring = [
-        [-5.7042, 43.5432],
-        [-5.6916, 43.5434],
-        [-5.6912, 43.5378],
-        [-5.7038, 43.5369],
-        [-5.7042, 43.5432],
-    ]
-    features.append({
-        "type": "Feature",
-        "geometry": {"type": "Polygon", "coordinates": [zbe_ring]},
-        "properties": {
-            "layer": "zbe",
-            "name": "ZBE de La Calzada (PRTR)",
-            "status": "Sin activar — cámaras instaladas, sin ordenanza ni régimen sancionador",
-            "notes": "Financiada con fondos europeos Next Generation (Orden TMA/892/2021). Denunciada por OXM y Ecoloxistes n'Aición ante el Ministerio en abril de 2026.",
-        },
-    })
+    # 4) Polígono preciso de 103 vértices de la ZBE de La Calzada (`zbe`)
+    zbe_doc = json.loads((GEO_PRECISION_DIR / "zbe_la_calzada_osm.geojson").read_text(encoding="utf-8"))
+    zbe_vertices = 0
+    for f in zbe_doc.get("features", []):
+        geom = {
+            "type": f["geometry"]["type"],
+            "coordinates": round_coords_recursive(f["geometry"]["coordinates"]),
+        }
+        props = strip_heavy_props(f.get("properties", {}))
+        props["layer"] = "zbe"
+        zbe_vertices += count_geom_vertices(geom)
+        features.append({"type": "Feature", "geometry": geom, "properties": props})
 
     # 5) 6 estaciones fijas de calidad del aire de Gijón (`air_station`)
-    #    Si `data/raw/air_quality_gijon.json` existe (actualizado por sync_live.py),
-    #    enriquece las lecturas recientes conservando las referencias anuales si falta alguna.
     live_air = {}
     live_air_ts = None
     air_raw_path = RAW_DIR / "air_quality_gijon.json"
@@ -1612,71 +2032,354 @@ def build_osm_layers(barrio_polygons, barrio_counts):
             "properties": props,
         })
 
-    # 6) 7 nodos previstos del Metrotrén (`metrotren`)
-    metrotren_nodes = [
-        ("Metrotrén · La Calzada", 43.5396, -5.6970, "Prevista (acceso Oeste)"),
-        ("Metrotrén · Estación Intermodal (Moreda)", 43.5374, -5.6763, "Estación provisional / Proyecto Intermodal"),
-        ("Metrotrén · El Humedal / Plaza Europa", 43.5395, -5.6660, "Intercambiador descartado en 2024 (-2,5 M€ EU)"),
-        ("Metrotrén · El Bibio", 43.5364, -5.6435, "Túnel ejecutado, estación sin abrir (~33.500 hab.)"),
-        ("Metrotrén · Viesques / Castiello", 43.5290, -5.6425, "Prevista con disuasorio 750 plazas"),
-        ("Metrotrén · Campus / Univ. Laboral", 43.5239, -5.6228, "Túnel ejecutado, parada pendiente"),
-        ("Metrotrén · Hospital de Cabueñes", 43.5228, -5.6085, "Ampliación final prevista"),
-    ]
-    for name, lat, lng, status in metrotren_nodes:
-        features.append({
-            "type": "Feature",
-            "geometry": {"type": "Point", "coordinates": [lng, lat]},
-            "properties": {
-                "layer": "metrotren",
-                "name": name,
-                "status": status,
-            },
-        })
+    # 6) 7 nodos anclados + 2 tramos reales de túnel del Metrotrén (`metrotren` y `metrotren_tunnel`)
+    mt_doc = json.loads((GEO_PRECISION_DIR / "metrotren_verified.geojson").read_text(encoding="utf-8"))
+    metrotren_nodes_count = 0
+    metrotren_tunnels_count = 0
+    metrotren_nodes_summary = []
+    for f in mt_doc.get("features", []):
+        gtype = f["geometry"]["type"]
+        geom = {
+            "type": gtype,
+            "coordinates": round_coords_recursive(f["geometry"]["coordinates"]),
+        }
+        props = strip_heavy_props(f.get("properties", {}))
+        if gtype == "Point":
+            props["layer"] = "metrotren"
+            metrotren_nodes_count += 1
+            metrotren_nodes_summary.append({
+                "id": props.get("id"),
+                "name": props.get("name"),
+                "stage": props.get("stage"),
+                "status": props.get("status"),
+                "osm_ref": props.get("osm_ref"),
+            })
+        else:
+            props["layer"] = "metrotren_tunnel"
+            metrotren_tunnels_count += 1
+        features.append({"type": "Feature", "geometry": geom, "properties": props})
 
-    # 7) 24 polígonos Voronoi recortados `barrio_zone`
-    for b in URBAN_BARRIOS:
-        bid = b["id"]
-        c = barrio_counts[bid]
-        features.append({
+    # 7) Red ferroviaria de pasajeros (`rail_line`: Ibérico + Métrico) y 11 estaciones/apeaderos (`rail_station`)
+    #    enriquecidas 1-a-1 con demanda diaria oficial Renfe CKAN desde `pt_research_summary.json`
+    renfe_by_code = {
+        str(s["code"]): s
+        for s in pt_summary.get("rail_gijon", {}).get("gijon_concejo_stations", [])
+    }
+    rail_doc = json.loads((GEO_PRECISION_DIR / "rail_osm.geojson").read_text(encoding="utf-8"))
+    rail_line_count = 0
+    rail_line_vertices = 0
+    rail_station_count = 0
+    for f in rail_doc.get("features", []):
+        p = f.get("properties", {})
+        layer_name = p.get("layer")
+        if layer_name == "rail_line":
+            # Excluir ramales exclusivos de mercancías/puerto para mantener limpio el mapa de pasajeros
+            if p.get("rail_class") == "freight_port":
+                continue
+            geom = {
+                "type": f["geometry"]["type"],
+                "coordinates": round_coords_recursive(f["geometry"]["coordinates"]),
+            }
+            props = strip_heavy_props(p)
+            props["layer"] = "rail_line"
+            rail_line_count += 1
+            rail_line_vertices += count_geom_vertices(geom)
+            features.append({"type": "Feature", "geometry": geom, "properties": props})
+        elif layer_name == "rail_station":
+            coords = f["geometry"]["coordinates"]
+            lng, lat = round(float(coords[0]), 6), round(float(coords[1]), 6)
+            props = strip_heavy_props(p)
+            props["layer"] = "rail_station"
+            code = str(props.get("renfe_code") or RAIL_OSM_TO_RENFE_CODE.get(props.get("id", ""), ""))
+            renfe = renfe_by_code.get(code)
+            if renfe:
+                props["renfe_code"] = renfe["code"]
+                props["viajeros_dia_laborable"] = renfe["daily_pax_total"]
+                props["viajeros_dia_iberico"] = renfe["daily_pax_iberian"]
+                props["viajeros_dia_metrico"] = renfe["daily_pax_metric"]
+                props["trenes_dia"] = renfe["weekday_cercanias_trains_both_dirs"]
+                props["lineas"] = renfe["lines"]
+                props["lines"] = " · ".join(renfe["lines"])
+            barrio_id, barrio_name, _ = assign_barrio(lat, lng, barrio_polygons, allow_rural=True)
+            props["barrio_id"] = barrio_id
+            props["barrio_name"] = barrio_name
+            rail_station_count += 1
+            features.append({
+                "type": "Feature",
+                "geometry": {"type": "Point", "coordinates": [lng, lat]},
+                "properties": props,
+            })
+
+    # 8) 5 carriles bus reales OSM (`bus_lane`, 1.630 m)
+    bus_lanes_doc = json.loads((GEO_PRECISION_DIR / "bus_lanes_osm.geojson").read_text(encoding="utf-8"))
+    bus_lane_count = 0
+    bus_lane_length_m = 0
+    for f in bus_lanes_doc.get("features", []):
+        geom = {
+            "type": f["geometry"]["type"],
+            "coordinates": round_coords_recursive(f["geometry"]["coordinates"]),
+        }
+        props = strip_heavy_props(f.get("properties", {}))
+        props["layer"] = "bus_lane"
+        bus_lane_count += 1
+        bus_lane_length_m += int(props.get("length_m") or 0)
+        features.append({"type": "Feature", "geometry": geom, "properties": props})
+
+    # 9) 46 polígonos administrativos reales OSM `barrio_zone` (24 urbanos + Somió + 21 parroquias rurales).
+    #    Las propiedades de conteo se completan en `build_barrios_summary` cuando todas las capas están asignadas.
+    zone_features = {}
+    for z in barrio_polygons["zones"]:
+        zid = z["id"]
+        rings = barrio_polygons["rings"][zid]
+        if len(rings) == 1:
+            geom = {"type": "Polygon", "coordinates": [rings[0]]}
+        else:
+            geom = {"type": "MultiPolygon", "coordinates": [[r] for r in rings]}
+        feat = {
             "type": "Feature",
-            "geometry": {"type": "Polygon", "coordinates": [barrio_polygons[bid]]},
+            "geometry": geom,
             "properties": {
                 "layer": "barrio_zone",
-                "barrio_id": bid,
-                "barrio_name": b["name"],
-                "district": b["district"],
-                "in_ora": b["in_ora"],
-                "atlas_score": b["atlas_score"],
-                "crashes_count": c["crashes_total"],
-                "abandoned_count": c["abandoned_total"],
-                "gijonbici_stations": gijonbici_by_barrio[bid],
+                "barrio_id": zid,
+                "barrio_name": z["name"],
+                "district": z["district"],
+                "zone_type": z["zone_type"],
+                "center_lat": barrio_polygons["center"][zid][0],
+                "center_lng": barrio_polygons["center"][zid][1],
+                "osm": barrio_polygons["osm"][zid],
             },
+        }
+        zone_features[zid] = feat
+        features.append(feat)
+
+    # 9b) 6 sendas verdes periurbanas (`greenway`) con trazado OSM vértice a vértice y longitud real
+    greenway_features = build_greenway_features(barrio_polygons)
+    features.extend(greenway_features)
+
+    # 9c) Marcador puntual del núcleo La Camocha (subnúcleo dentro de la parroquia de Vega)
+    places = json.loads((PERIURBAN_DIR / "places.json").read_text(encoding="utf-8"))
+    cam = places["la_camocha"]
+    features.append({
+        "type": "Feature",
+        "geometry": {"type": "Point", "coordinates": [cam["lng"], cam["lat"]]},
+        "properties": {
+            "layer": "place_marker",
+            "id": "la-camocha",
+            "name": "La Camocha",
+            "kind": "nucleo_poblacion",
+            "barrio_id": "vega-la-camocha",
+            "barrio_name": "Vega – La Camocha",
+            "population_ine_sadei": cam["population_ine_sadei"],
+            "osm": cam["osm"],
+            "note": "Núcleo y Poblado minero de La Camocha (~1.233 hab. INE/SADEI) dentro de la parroquia de Vega (3.466 hab. Padrón municipal).",
+            "source": "OpenStreetMap + INE/SADEI",
+        },
+    })
+
+    # 10) 18 ejes viarios reales de ruido urbano (`noise_corridor`, 1.899 vértices OSM; Top 11 oficial 2022 + 7 arteriales)
+    noise_doc = json.loads((GEO_PRECISION_DIR / "noise_corridors_osm.geojson").read_text(encoding="utf-8"))
+    noise_corridor_count = 0
+    noise_corridor_vertices = 0
+    noise_corridors_summary = []
+    for f in noise_doc.get("features", []):
+        geom = {
+            "type": f["geometry"]["type"],
+            "coordinates": round_coords_recursive(f["geometry"]["coordinates"]),
+        }
+        props = strip_heavy_props(f.get("properties", {}))
+        props["layer"] = "noise_corridor"
+        noise_corridor_count += 1
+        v_cnt = count_geom_vertices(geom)
+        noise_corridor_vertices += v_cnt
+        features.append({"type": "Feature", "geometry": geom, "properties": props})
+        noise_corridors_summary.append({
+            "id": props.get("id"),
+            "name": props.get("name"),
+            "official_noise_2022_rank": props.get("official_noise_2022_rank"),
+            "in_official_top11": bool(props.get("in_official_top11", False)),
+            "barrios": props.get("barrios", ""),
+            "overlap_vision_cero": bool(props.get("overlap_vision_cero", False)),
+            "axis_length_m": props.get("axis_length_m"),
+            "vertices": v_cnt,
+            "notes": props.get("notes", ""),
         })
 
-    # 8) 9 ejes viarios críticos de ruido urbano (`noise_corridor`, Mapa del Ruido 2022)
-    for nc in NOISE_CRITICAL_CORRIDORS:
-        features.append({
-            "type": "Feature",
-            "geometry": {"type": "LineString", "coordinates": nc["coords"]},
-            "properties": {
-                "layer": "noise_corridor",
-                "id": nc["id"],
-                "name": nc["name"],
-                "barrios": nc["barrios"],
-                "overlap_vision_cero": nc["overlap_vision_cero"],
-                "notes": nc["notes"],
-                "source": "Mapa Estratégico del Ruido de Gijón (2022)",
-                "who_day_db": 53,
-                "who_night_db": 45,
-                "url": "https://www.gijon.es/es/publicaciones/mapa-del-ruido-2022",
-            },
-        })
+    # Ordenar resumen editorial: Top 11 oficial por ranking 1..11 y después ejes arteriales Visión Cero
+    noise_corridors_summary.sort(
+        key=lambda x: (0, x["official_noise_2022_rank"]) if x["official_noise_2022_rank"] is not None else (1, x["id"])
+    )
+
+    # 11) 26 radares señalizados (25 Point `fixed_radar` + 1 LineString `fixed_radar_section` AS-19)
+    radars_doc = json.loads((V7_RESEARCH_DIR / "fixed_radars.geojson").read_text(encoding="utf-8"))
+    radars_meta = radars_doc.get("metadata") or {}
+    fixed_radar_points_count = 0
+    fixed_radar_sections_count = 0
+    radars_by_type = Counter()
+    radars_by_operator_exact = Counter()
+    radars_by_speed = Counter()
+    fijos_dgt = 0
+    fijos_policia_local = 0
+    tramo_dgt = 0
+    foto_rojo_policia_local = 0
+    tramo_as19_info = None
+    fixed_radars_items = []
+
+    for f in radars_doc.get("features", []):
+        gtype = f["geometry"]["type"]
+        coords = round_coords_recursive(f["geometry"]["coordinates"])
+        geom = {"type": gtype, "coordinates": coords}
+        p = f.get("properties", {})
+
+        radar_type = p.get("tipo") or "fijo"
+        speed_limit = int(p["limite_kmh"]) if p.get("limite_kmh") is not None else None
+        road = p.get("road_ref") or "Urbana"
+        name = p.get("via") or "Radar señalizado"
+        operator = p.get("operador") or "DGT"
+        direction = p.get("sentido") or ""
+        source = p.get("fuente") or "DGT DATEX2 + OpenStreetMap"
+        length_m = round(float(p["length_m"]), 1) if p.get("length_m") is not None else None
+
+        if gtype == "Point":
+            layer_name = "fixed_radar"
+            fixed_radar_points_count += 1
+            ref_lng, ref_lat = coords[0], coords[1]
+        else:
+            layer_name = "fixed_radar_section"
+            fixed_radar_sections_count += 1
+            mid = coords[len(coords) // 2]
+            ref_lng, ref_lat = mid[0], mid[1]
+
+        barrio_id, barrio_name, _ = assign_barrio(ref_lat, ref_lng, barrio_polygons, allow_rural=True)
+
+        radars_by_type[radar_type] += 1
+        radars_by_operator_exact[operator] += 1
+        if speed_limit is not None:
+            radars_by_speed[speed_limit] += 1
+
+        op_l = operator.lower()
+        if radar_type == "fijo":
+            if "dgt" in op_l:
+                fijos_dgt += 1
+            else:
+                fijos_policia_local += 1
+        elif radar_type == "tramo":
+            tramo_dgt += 1
+        elif radar_type == "foto_rojo":
+            foto_rojo_policia_local += 1
+
+        props = {
+            "layer": layer_name,
+            "id": p.get("id"),
+            "radar_type": radar_type,
+            "speed_limit": speed_limit,
+            "road": road,
+            "name": name,
+            "operator": operator,
+            "direction": direction,
+            "source": source,
+            "length_m": length_m,
+            "dgt_datex2_id": p.get("dgt_datex2_id"),
+            "barrio_id": barrio_id,
+            "barrio_name": barrio_name,
+        }
+        if p.get("osm_node_id") is not None:
+            props["osm_node_id"] = p["osm_node_id"]
+        if p.get("osm_way_id") is not None:
+            props["osm_way_id"] = p["osm_way_id"]
+
+        features.append({"type": "Feature", "geometry": geom, "properties": props})
+
+        item_summary = {
+            "id": props["id"],
+            "layer": layer_name,
+            "radar_type": radar_type,
+            "speed_limit": speed_limit,
+            "road": road,
+            "name": name,
+            "operator": operator,
+            "direction": direction,
+            "source": source,
+            "length_m": length_m,
+            "dgt_datex2_id": props["dgt_datex2_id"],
+            "barrio_id": barrio_id,
+            "barrio_name": barrio_name,
+        }
+        fixed_radars_items.append(item_summary)
+        if radar_type == "tramo":
+            tramo_as19_info = item_summary
+
+    non_geo_notes = radars_meta.get("additional_non_geolocated_notes") or {}
+    fixed_radars_summary = {
+        "generated_at": GENERATED_DATE,
+        "scope": radars_meta.get("scope") or "Concejo de Gijón / Xixón",
+        "total_systems": fixed_radar_points_count + fixed_radar_sections_count,
+        "point_radars_count": fixed_radar_points_count,
+        "section_radars_count": fixed_radar_sections_count,
+        "layers": {
+            "points": "fixed_radar",
+            "sections": "fixed_radar_section",
+        },
+        "by_type": {
+            "fijo": radars_by_type.get("fijo", 0),
+            "tramo": radars_by_type.get("tramo", 0),
+            "foto_rojo": radars_by_type.get("foto_rojo", 0),
+        },
+        "by_operator_summary": {
+            "fijos_dgt": fijos_dgt,
+            "fijos_policia_local": fijos_policia_local,
+            "tramo_dgt": tramo_dgt,
+            "foto_rojo_policia_local": foto_rojo_policia_local,
+            "dgt_total": fijos_dgt + tramo_dgt,
+            "municipal_total": fijos_policia_local + foto_rojo_policia_local,
+        },
+        "by_operator_exact": dict(radars_by_operator_exact),
+        "by_speed_limit": [
+            {"limit_kmh": lim, "count": cnt}
+            for lim, cnt in sorted(radars_by_speed.items())
+        ],
+        "dgt_datex2_verified_count": int(radars_meta.get("dgt_datex2_verified_count") or 0),
+        "pedagogicos_informativos": int(non_geo_notes.get("pedagogicos_informativos") or 14),
+        "announced_pending_geolocation": non_geo_notes.get("nuevas_cabinas_anunciadas_pendientes_osm") or [],
+        "tramo_as19": tramo_as19_info,
+        "opendata_gijon_datasets": 0,
+        "sources": radars_meta.get("sources") or [],
+        "items": fixed_radars_items,
+    }
+
+    qa["fixes_applied"].append(
+        f"Sustituidas todas las geometrías aproximadas en `osm_layers.geojson` por trazados exactos OSM/oficiales: "
+        f"{noise_corridor_count} ejes de ruido ({noise_corridor_vertices} vértices), {bike_gap_count} peticiones ciclistas "
+        f"({bike_gap_vertices} vértices), ZBE La Calzada ({zbe_vertices} vértices, 109,8 ha), {metrotren_nodes_count} nodos + "
+        f"{metrotren_tunnels_count} tramos túnel Metrotrén, {rail_line_count} redes férreas de pasajeros ({rail_line_vertices} vértices) + "
+        f"{rail_station_count} estaciones Renfe con demanda diaria, {bus_lane_count} carriles bus ({bus_lane_length_m} m), "
+        f"{gijonbici_count} estaciones oficiales GijónBici GBFS 3.0 ({gijonbici_total_docks} anclajes) y "
+        f"{fixed_radar_points_count} radares puntuales (`fixed_radar`) + {fixed_radar_sections_count} radar de tramo AS-19 (`fixed_radar_section`)."
+    )
 
     return {"type": "FeatureCollection", "features": features}, {
         "cycleway_count": cycleway_count,
         "gijonbici_count": gijonbici_count,
+        "gijonbici_total_docks": gijonbici_total_docks,
         "gijonbici_by_barrio": gijonbici_by_barrio,
-        "noise_corridor_count": len(NOISE_CRITICAL_CORRIDORS),
+        "zone_features": zone_features,
+        "greenway_features": greenway_features,
+        "bike_gap_count": bike_gap_count,
+        "bike_gap_vertices": bike_gap_vertices,
+        "zbe_vertices": zbe_vertices,
+        "metrotren_nodes_count": metrotren_nodes_count,
+        "metrotren_tunnels_count": metrotren_tunnels_count,
+        "metrotren_nodes_summary": metrotren_nodes_summary,
+        "rail_line_count": rail_line_count,
+        "rail_line_vertices": rail_line_vertices,
+        "rail_station_count": rail_station_count,
+        "bus_lane_count": bus_lane_count,
+        "bus_lane_length_m": bus_lane_length_m,
+        "noise_corridor_count": noise_corridor_count,
+        "noise_corridor_vertices": noise_corridor_vertices,
+        "noise_corridors_summary": noise_corridors_summary,
+        "fixed_radar_points_count": fixed_radar_points_count,
+        "fixed_radar_sections_count": fixed_radar_sections_count,
+        "fixed_radars_summary": fixed_radars_summary,
     }
 
 
@@ -1684,38 +2387,367 @@ def build_osm_layers(barrio_polygons, barrio_counts):
 # 8. ETL 5 — RESUMEN POR BARRIOS (`barrios_summary.json`)
 # ==============================================================================
 
-def build_barrios_summary(barrio_counts, gijonbici_by_barrio):
-    barrios_out = []
-    for b in URBAN_BARRIOS:
-        bid = b["id"]
-        missing = set(b["missing_themes"])
-        theme_access = {tid: (0 if tid in missing else 1) for tid in ALL_THEME_IDS}
-        assert sum(theme_access.values()) == b["atlas_score"], (
-            f"Suma theme_access ({sum(theme_access.values())}) != atlas_score ({b['atlas_score']}) en {bid}"
-        )
+GREENWAY_NOTE = (
+    "Senda verde / ruta ciclable periurbana trazada en OpenStreetMap (relación route=bicycle). "
+    "OXM la distingue de los 35 km de carril bici urbano segregado: no computa en ese total."
+)
 
-        c = barrio_counts[bid]
-        barrios_out.append({
-            "id": bid,
-            "name": b["name"],
-            "district": b["district"],
-            "lat": b["lat"],
-            "lng": b["lng"],
-            "in_ora": b["in_ora"],
-            "atlas_score": b["atlas_score"],
-            "atlas_max": 15,
-            "atlas_note": b["atlas_note"],
+
+def _compact_key(name):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", name or "")
+    t = "".join(ch for ch in t if not unicodedata.combining(ch)).lower()
+    return re.sub(r"[^a-z0-9]", "", t)
+
+
+def load_padron():
+    """Padrón municipal vigente (opendata.gijon.es id=153 barrios urbanos + id=154 parroquias rurales)."""
+    out = {}
+    for fname in ("padron_urbano.csv", "padron_rural.csv"):
+        with open(PERIURBAN_DIR / fname, encoding="utf-8-sig", newline="") as fh:
+            for row in csv.DictReader(fh):
+                out[_compact_key(row["BARRIO"])] = int(row["TOTAL"])
+    return out
+
+
+def build_greenway_features(barrio_polygons):
+    """6 sendas verdes OSM (`data/raw/periurban/greenways_osm.geojson`) + reparto de km por zona."""
+    doc = json.loads((PERIURBAN_DIR / "greenways_osm.geojson").read_text(encoding="utf-8"))
+    feats = []
+    for f in doc["features"]:
+        geom = f["geometry"]
+        lines = [geom["coordinates"]] if geom["type"] == "LineString" else geom["coordinates"]
+        km_by_zone = defaultdict(float)
+        border = set()
+        for line in lines:
+            for a, b in zip(line, line[1:]):
+                seg_km = haversine_m(a[1], a[0], b[1], b[0]) / 1000.0
+                zid = locate_zone_strict((a[1] + b[1]) / 2.0, (a[0] + b[0]) / 2.0, barrio_polygons)
+                if zid:
+                    km_by_zone[zid] += seg_km
+            # Zonas que la senda bordea (vértice a <=150 m del contorno de una zona donde no discurre)
+            for pt in line[::2]:
+                for z in barrio_polygons["zones"]:
+                    zid = z["id"]
+                    x0, y0, x1, y1 = barrio_polygons["bbox"][zid]
+                    if pt[0] < x0 - 0.003 or pt[0] > x1 + 0.003 or pt[1] < y0 - 0.002 or pt[1] > y1 + 0.002:
+                        continue
+                    for ring in barrio_polygons["rings"][zid]:
+                        if any(_point_segment_dist_m(pt[1], pt[0], r1, r2) <= 150.0 for r1, r2 in zip(ring, ring[1:])):
+                            border.add(zid)
+                            break
+        crossing = {zid: km for zid, km in km_by_zone.items() if km >= 0.05}
+        parishes = [
+            {"zone_id": zid, "name": barrio_polygons["by_id"][zid]["name"], "km": round(km, 2)}
+            for zid, km in sorted(crossing.items(), key=lambda kv: -kv[1])
+        ]
+        bordering = [
+            {"zone_id": zid, "name": barrio_polygons["by_id"][zid]["name"]}
+            for zid in sorted(border - set(crossing))
+        ]
+        p = f["properties"]
+        props = {
+            "layer": "greenway",
+            "id": p["id"],
+            "name": p["name"],
+            "length_km": p["length_km"],
+            "parishes": parishes,
+            "parishes_border": bordering,
+            "osm": p["osm"],
+            "source": "OpenStreetMap",
+            "note": GREENWAY_NOTE,
+        }
+        feats.append({"type": "Feature", "geometry": geom, "properties": props})
+    return feats
+
+
+def build_emtusa_lines_by_zone(barrio_polygons, pt_summary):
+    """
+    Líneas EMTUSA por zona: (1) paradas stop/platform de las relaciones OSM route=bus (18 de 27 líneas)
+    asignadas por point-in-polygon, (2) B4/B6/E71/L26 (ausentes en OSM) por el nombre oficial de la línea
+    en la Memoria EMTUSA 2025. Viajeros 2025 oficiales de `pt_research_summary.json`.
+    """
+    pax = {
+        ln["code"]: ln
+        for ln in pt_summary["emtusa_memorias"]["ridership_by_line_2023_2025"]
+    }
+    by_zone = defaultdict(dict)
+    rpath = PERIURBAN_DIR / "bus_routes_stops.json"
+    if rpath.exists():
+        for line in json.loads(rpath.read_text(encoding="utf-8")):
+            code = line["ref"]
+            if code not in pax:
+                continue
+            counts = Counter()
+            for lng, lat in line["stops"]:
+                zid = locate_zone_strict(lat, lng, barrio_polygons)
+                if zid:
+                    counts[zid] += 1
+            for zid, n in counts.items():
+                by_zone[zid][code] = {"stops_in_zone": n, "source": "OpenStreetMap route=bus"}
+    for code, zids in EMTUSA_LINE_ZONE_BY_NAME.items():
+        for zid in zids:
+            by_zone[zid].setdefault(code, {"stops_in_zone": None, "source": "Nombre oficial de la línea (Memoria EMTUSA 2025)"})
+    out = {}
+    for zid, lines in by_zone.items():
+        items = []
+        for code, meta in lines.items():
+            ln = pax[code]
+            items.append({
+                "code": code,
+                "nombre": ln["route"],
+                "viajeros_2025": int(ln["pax_2025"]),
+                "stops_in_zone": meta["stops_in_zone"],
+                "source": meta["source"],
+            })
+        items.sort(key=lambda x: -x["viajeros_2025"])
+        out[zid] = items
+    return out
+
+
+def build_barrios_summary(barrio_polygons, barrio_counts, osm_layers_fc, osm_stats, bus_stops_fc,
+                          aparcabicis_fc, parkings_fc, guppy_fc, pt_summary, qa):
+    zones = barrio_polygons["zones"]
+    urban_meta = {b["id"]: b for b in URBAN_BARRIOS}
+    padron = load_padron()
+    gijonbici_by_barrio = osm_stats["gijonbici_by_barrio"]
+    greenway_feats = osm_stats["greenway_features"]
+    emtusa_by_zone = build_emtusa_lines_by_zone(barrio_polygons, pt_summary)
+
+    def count_by_zone(fc, layers=None):
+        c = Counter()
+        for f in fc["features"]:
+            p = f["properties"]
+            if layers and p.get("layer") not in layers:
+                continue
+            if p.get("barrio_id"):
+                c[p["barrio_id"]] += 1
+        return c
+
+    bus_c = count_by_zone(bus_stops_fc)
+    apb_c = count_by_zone(aparcabicis_fc)
+    park_c = count_by_zone(parkings_fc)
+    guppy_c = count_by_zone(guppy_fc)
+    radar_c = count_by_zone(osm_layers_fc, {"fixed_radar", "fixed_radar_section"})
+
+    rail_by_zone = defaultdict(list)
+    for f in osm_layers_fc["features"]:
+        p = f["properties"]
+        if p.get("layer") == "rail_station":
+            rail_by_zone[p["barrio_id"]].append({
+                "name": p.get("name"),
+                "lines": p.get("lineas") or [],
+                "viajeros_dia_laborable": p.get("viajeros_dia_laborable"),
+                "trenes_dia": p.get("trenes_dia"),
+            })
+    rail_c = {zid: len(v) for zid, v in rail_by_zone.items()}
+
+    greenways_by_zone = defaultdict(list)
+    for gf in greenway_feats:
+        gp = gf["properties"]
+        for r in gp["parishes"]:
+            greenways_by_zone[r["zone_id"]].append({
+                "id": gp["id"], "name": gp["name"], "length_km": gp["length_km"],
+                "km_in_zone": r["km"], "relation": "atraviesa",
+            })
+        for r in gp["parishes_border"]:
+            greenways_by_zone[r["zone_id"]].append({
+                "id": gp["id"], "name": gp["name"], "length_km": gp["length_km"],
+                "km_in_zone": 0.0, "relation": "bordea",
+            })
+
+    # Sendas que terminan en el núcleo de La Camocha (p. ej. Vía Verde: último tramo a <600 m de Vega, aunque el
+    # Poblado minero cae al otro lado del límite OSM, en Samartín de Güerces)
+    cam_lat, cam_lng = 43.4868, -5.6636
+    for gf in greenway_feats:
+        gp = gf["properties"]
+        g = gf["geometry"]
+        lines = [g["coordinates"]] if g["type"] == "LineString" else g["coordinates"]
+        ends = [ln[0] for ln in lines] + [ln[-1] for ln in lines]
+        if any(haversine_m(e[1], e[0], cam_lat, cam_lng) <= 600.0 for e in ends) and not any(
+            x["id"] == gp["id"] for x in greenways_by_zone["vega-la-camocha"]
+        ):
+            greenways_by_zone["vega-la-camocha"].append({
+                "id": gp["id"], "name": gp["name"], "length_km": gp["length_km"],
+                "km_in_zone": 0.0, "relation": "termina_en_nucleo_la_camocha",
+            })
+            gp["parishes_border"].append({"zone_id": "vega-la-camocha", "name": "Vega – La Camocha"})
+
+    # Entorno del núcleo La Camocha (600 m): el Poblado minero queda a caballo del límite Vega / Samartín de Güerces
+    cam_area = {"bus_stops": Counter(), "aparcabicis": Counter()}
+    for f in bus_stops_fc["features"]:
+        c = f["geometry"]["coordinates"]
+        if haversine_m(c[1], c[0], cam_lat, cam_lng) <= 600.0:
+            cam_area["bus_stops"][f["properties"]["barrio_id"]] += 1
+    for f in aparcabicis_fc["features"]:
+        c = f["geometry"]["coordinates"]
+        if haversine_m(c[1], c[0], cam_lat, cam_lng) <= 600.0:
+            cam_area["aparcabicis"][f["properties"]["barrio_id"]] += 1
+
+    # Población (Padrón municipal). Roces y Nuevo Roces comparten cifra agregada del Padrón (10.020).
+    pop = {z["id"]: padron[z["padron_key"]] for z in zones}
+    shared_roces = ("roces", "nuevo-roces")
+    assert pop["roces"] == pop["nuevo-roces"] == 10020, "Padrón Roces debe ser 10.020 (agregado Roces+Nuevo Roces)"
+
+    def dedup_sum(ids):
+        seen, tot = set(), 0
+        for zid in ids:
+            key = "roces" if zid in shared_roces else zid
+            if key in seen:
+                continue
+            seen.add(key)
+            tot += pop[zid]
+        return tot
+
+    roces_bus = bus_c["roces"] + bus_c["nuevo-roces"]
+
+    barrios_out = []
+    for z in zones:
+        zid, zt = z["id"], z["zone_type"]
+        c = barrio_counts[zid]
+        p_ = pop[zid]
+        bus_n = roces_bus if zid in shared_roces else bus_c[zid]
+        lines = emtusa_by_zone.get(zid, [])
+        ent = {
+            "id": zid,
+            "name": z["name"],
+            "district": z["district"],
+            "zone_type": zt,
+            "lat": z["lat"],
+            "lng": z["lng"],
+            "in_ora": bool(urban_meta[zid]["in_ora"]) if zid in urban_meta else False,
+        }
+        if zid in urban_meta:
+            b = urban_meta[zid]
+            missing = set(b["missing_themes"])
+            theme_access = {tid: (0 if tid in missing else 1) for tid in ALL_THEME_IDS}
+            assert sum(theme_access.values()) == b["atlas_score"], (
+                f"Suma theme_access ({sum(theme_access.values())}) != atlas_score ({b['atlas_score']}) en {zid}"
+            )
+            ent.update({
+                "atlas_score": b["atlas_score"], "atlas_max": 15, "atlas_scope": "atlas_oxm_urbano",
+                "atlas_note": b["atlas_note"], "theme_access": theme_access,
+            })
+            issues = list(b["key_issues"])
+        else:
+            ent.update({
+                "atlas_score": None, "atlas_max": None, "atlas_scope": "fuera_ambito_urbano",
+                "atlas_note": (
+                    "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren "
+                    "las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona."
+                ),
+                "theme_access": None,
+            })
+            issues = []
+            if c["crashes_total"]:
+                issues.append(
+                    f"{c['crashes_total']} siniestros geolocalizados (prensa/OXM)"
+                    + (f", {c['crashes_fatal']} mortal(es)" if c["crashes_fatal"] else "")
+                )
+            if not lines:
+                issues.append("Sin línea EMTUSA con parada en la parroquia: depende de transporte interurbano CTA/escolar")
+            elif bus_n and p_:
+                issues.append(f"{bus_n} paradas OSM ({bus_n * 1000.0 / p_:.1f} por 1.000 hab.)")
+            if rail_by_zone.get(zid):
+                issues.append("Estación/apeadero de tren: " + ", ".join(r["name"] for r in rail_by_zone[zid]))
+            if greenways_by_zone.get(zid):
+                issues.append("Senda verde: " + ", ".join(sorted({g["name"] for g in greenways_by_zone[zid]})))
+            if c["abandoned_total"]:
+                issues.append(f"{c['abandoned_total']} vehículo(s) abandonado(s) denunciados en OXM")
+
+        ent.update({
+            "population": p_,
+            "population_note": (
+                "El Padrón municipal (opendata.gijon.es id=153) agrega Roces y Nuevo Roces: 10.020 hab. en total."
+                if zid in shared_roces else None
+            ),
+            "population_shared_with": ("nuevo-roces" if zid == "roces" else "roces") if zid in shared_roces else None,
+            "subnucleo_note": (
+                "Incluye el Poblado de La Camocha (~1.233 hab. INE/SADEI) y la parroquia de Vega (3.466 hab. Padrón municipal)."
+                if zid == "vega-la-camocha" else None
+            ),
             "crashes_total": c["crashes_total"],
             "crashes_2026": c["crashes_2026"],
             "crashes_vru": c["crashes_vru"],
+            "crashes_fatal": c["crashes_fatal"],
             "abandoned_total": c["abandoned_total"],
-            "gijonbici_stations": gijonbici_by_barrio[bid],
-            "key_issues": b["key_issues"],
-            "theme_access": theme_access,
+            "gijonbici_stations": gijonbici_by_barrio[zid],
+            "bus_stops_count": bus_n,
+            "bus_stops_per_1k": round(bus_n * 1000.0 / p_, 2) if p_ else None,
+            "emtusa_lines": lines,
+            "rail_stations": rail_by_zone.get(zid, []),
+            "greenways": greenways_by_zone.get(zid, []),
+            "aparcabicis_count": apb_c[zid],
+            "parkings_count": park_c[zid],
+            "guppy_points_count": guppy_c[zid],
+            "radars_count": radar_c[zid],
+            "key_issues": issues,
+        })
+        only_weak = lines and all(l["code"].startswith("B") or l["code"] == "L35" for l in lines)
+        if zt != "urbano" and (not lines or only_weak):
+            ent["cta_interurban_note"] = (
+                "Sin línea EMTUSA regular diurna con parada en la parroquia (según OSM + Memoria EMTUSA 2025): "
+                "depende de líneas interurbanas del Consorcio de Transportes de Asturias (CTA), transporte escolar "
+                "o a demanda. Las líneas CTA aún no están integradas en este dashboard."
+            )
+        else:
+            ent["cta_interurban_note"] = None
+        barrios_out.append(ent)
+
+        # Propiedades enriquecidas del polígono `barrio_zone`
+        zf = osm_stats["zone_features"][zid]["properties"]
+        zf.update({
+            "population": p_,
+            "atlas_score": ent["atlas_score"],
+            "atlas_scope": ent["atlas_scope"],
+            "in_ora": ent["in_ora"],
+            "crashes_count": c["crashes_total"],
+            "fatal_crashes_count": c["crashes_fatal"],
+            "abandoned_count": c["abandoned_total"],
+            "gijonbici_stations": gijonbici_by_barrio[zid],
+            "bus_stops_count": bus_n,
+            "rail_stations_count": rail_c.get(zid, 0),
+            "aparcabicis_count": apb_c[zid],
+            "radars_count": radar_c[zid],
         })
 
+    urban_ids = [z["id"] for z in zones if z["zone_type"] == "urbano"]
+    other_ids = [z["id"] for z in zones if z["zone_type"] != "urbano"]
+    assert len(zones) == 46 and len(urban_ids) == 24 and len(other_ids) == 22
+    summary_counts = {
+        "total_zones": len(zones),
+        "urban_count": len(urban_ids),
+        "periurban_rural_count": len(other_ids),
+        "population_total": dedup_sum([z["id"] for z in zones]),
+        "population_urban": dedup_sum(urban_ids),
+        "population_periurban_rural": dedup_sum(other_ids),
+        "greenways_total_km": round(sum(g["properties"]["length_km"] for g in greenway_feats), 2),
+        "greenways_count": len(greenway_feats),
+    }
+    qa["fixes_applied"].append(
+        f"Sustituidas las 24 celdas Voronoi por 46 polígonos administrativos reales OSM (rel/345576: 24 barrios urbanos "
+        f"+ Somió + 21 parroquias rurales) con asignación point-in-polygon exacta: {ASSIGN_STATS['pip_exact']} puntos exactos, "
+        f"{ASSIGN_STATS['nearest_gap_le_100m']} por hueco de simplificación (<=100 m), "
+        f"{ASSIGN_STATS['nearest_outside_concejo']} fuera del término municipal (vecino más cercano). "
+        f"Población: Padrón municipal opendata.gijon.es id=153/154 ({summary_counts['population_total']} hab.)."
+    )
     return {
         "generated_at": GENERATED_DATE,
+        "summary_counts": summary_counts,
+        "la_camocha_marker": {
+            "id": "la-camocha", "name": "La Camocha", "lat": 43.4868, "lng": -5.6636,
+            "zone_id": "vega-la-camocha", "osm": "node/2996014538", "population_ine_sadei": 1233,
+            "radius_600m": {
+                "bus_stops_by_zone": dict(cam_area["bus_stops"]),
+                "aparcabicis_by_zone": dict(cam_area["aparcabicis"]),
+                "note": "Las paradas La Mina / Casa Bautista del Poblado minero caen justo al oeste del límite OSM de Vega, en Samartín de Güerces.",
+            },
+        },
+        "emtusa_lines_note": (
+            "Líneas EMTUSA por zona: paradas de las 18 líneas con relación route=bus en OpenStreetMap asignadas por "
+            "point-in-polygon, más B4/B6/E71/L26 por el nombre oficial de la línea (Memoria EMTUSA 2025). "
+            "Viajeros 2025 oficiales por línea (no por zona)."
+        ),
         "themes": ATLAS_THEMES,
         "barrios": barrios_out,
     }
@@ -2431,10 +3463,11 @@ def build_caminar_2026():
     }
 
 
-def build_noise_map_2022():
+def build_noise_map_2022(noise_corridors_summary):
     """
     Construye el bloque `noise_map_2022` con las cifras oficiales verificadas del
-    Mapa Estratégico del Ruido de Gijón (2022, Ayuntamiento de Gijón / SICA-MITECO).
+    Mapa Estratégico del Ruido de Gijón (2022, Ayuntamiento de Gijón / SICA-MITECO)
+    y los 18 corredores viarios verificados en OpenStreetMap (Top 11 oficial + 7 arteriales).
     """
     return {
         "meta": {
@@ -2479,16 +3512,7 @@ def build_noise_map_2022():
             {"band": "70–75 dB", "pop": 0, "pct": 0.0, "level": "critical"},
             {"band": "> 75 dB", "pop": 0, "pct": 0.0, "level": "critical"},
         ],
-        "critical_corridors": [
-            {
-                "id": nc["id"],
-                "name": nc["name"],
-                "barrios": nc["barrios"],
-                "overlap_vision_cero": nc["overlap_vision_cero"],
-                "notes": nc["notes"],
-            }
-            for nc in NOISE_CRITICAL_CORRIDORS
-        ],
+        "critical_corridors": noise_corridors_summary,
         "sources_evaluated": [
             {
                 "id": "trafico_viario",
@@ -2518,7 +3542,705 @@ def build_noise_map_2022():
     }
 
 
-def build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=None):
+def build_public_transport(pt_summary, osm_stats, aparcabicis_stats, bus_stops_stats, shared_mobility_raw, guppy_stats):
+    """
+    Construye el bloque `public_transport` de `dashboard_metrics.json` con datos 100 %
+    verificados de `data/raw/pt_research/pt_research_summary.json` (EMTUSA 2018–2025,
+    GijónBici Memoria 2025 + GBFS 3.0, Aparcabicis PMUS+OSM, Ferrocarril Renfe/Metrotrén)
+    y `data/raw/v7_research/shared_mobility.json` (Guppy + Movivia Ops. / Hoppy).
+    """
+    em = pt_summary["emtusa_memorias"]
+    em_rt = pt_summary["emtusa_realtime"]
+    gb = pt_summary["gijonbici_realtime"]
+    ap_raw = pt_summary["aparcabicis_official"]
+    rail = pt_summary["rail_gijon"]
+
+    annual_raw = em["annual_series"]
+    row_2025 = next(r for r in annual_raw if r["year"] == 2025)
+    row_2024 = next(r for r in annual_raw if r["year"] == 2024)
+    row_2019 = next(r for r in annual_raw if r["year"] == 2019)
+
+    pax_2025 = int(row_2025["passengers"])
+    pax_2024 = int(row_2024["passengers"])
+    pax_2019 = int(row_2019["passengers"])
+    yoy_24_25_pct = round((pax_2025 - pax_2024) * 100.0 / pax_2024, 2)
+    vs_2019_pct = round((pax_2025 - pax_2019) * 100.0 / pax_2019, 1)
+
+    fleet_2025 = em["fleet"]["as_of_2025_12_31_memoria"]
+    fleet_2026 = em["fleet"]["as_of_2026_12_21_opendata_id939"]
+    fin_2025 = em["finances_eur"]["2025"]
+    fin_2024 = em["finances_eur"]["2024"]
+    qual = em["quality_and_punctuality"]
+    net = em["network"]
+    fares = em["fares_2024_vs_jul2025"]
+    diesel_2025 = int(fleet_2025["diesel_euro6"]) + int(fleet_2025["diesel_eev"]) + int(fleet_2025["diesel_euro4"])
+    complaints_yoy_pct = round((qual["complaints_2025"] - qual["complaints_2024"]) * 100.0 / qual["complaints_2024"], 1)
+
+    # Serie anual 2018-2025
+    annual_series = [
+        {
+            "year": r["year"],
+            "viajeros": int(r["passengers"]),
+            "km": round(float(r["km"])),
+            "velocidad_kmh": float(r["commercial_speed_kmh"]),
+            "ocupacion_pct": float(r["occupancy_pct"]),
+            "trips": int(r["trips"]),
+            "single_tickets": int(r["single_tickets"]),
+            "pass_validations": int(r["pass_validations"]),
+            "municipal_contribution_eur": r["municipal_contribution_eur"],
+        }
+        for r in annual_raw
+    ]
+
+    # Líneas 2025 (todas las 27 líneas + notas verificadas)
+    line_notes = {
+        "L4": "Primera línea 100 % eléctrica de Asturias",
+        "E71": "Servicio exprés al Hospital de Cabueñes",
+        "L35": "Transporte a la demanda (DRT)",
+        "B5": "Nueva línea nocturna incorporada en 2025",
+        "B6": "Nueva línea nocturna incorporada en 2025",
+    }
+    lines_2025 = []
+    for ln in em["ridership_by_line_2023_2025"]:
+        code = ln["code"]
+        note = line_notes.get(code, "Servicio nocturno Búho" if code.startswith("B") else "")
+        lines_2025.append({
+            "code": code,
+            "official_id": ln["official_id"],
+            "nombre": ln["route"],
+            "viajeros_2025": int(ln["pax_2025"]),
+            "viajeros_2024": int(ln["pax_2024"]),
+            "viajeros_2023": int(ln["pax_2023"]),
+            "variacion_pct": ln["yoy_24_25_pct"],
+            "share_pct": round(int(ln["pax_2025"]) * 100.0 / pax_2025, 2),
+            "note": note,
+        })
+
+    # Desglose de flota
+    fleet_total_25 = int(fleet_2025["total"])
+    fleet_breakdown = {
+        "memoria_2025": [
+            {
+                "type": "Eléctricos 100 %",
+                "count": int(fleet_2025["electric_100pct"]),
+                "pct": round(int(fleet_2025["electric_100pct"]) * 100.0 / fleet_total_25, 1),
+                "detail": fleet_2025["milestone"],
+            },
+            {
+                "type": "Híbridos Euro VI",
+                "count": int(fleet_2025["hybrid_euro6"]),
+                "pct": round(int(fleet_2025["hybrid_euro6"]) * 100.0 / fleet_total_25, 1),
+                "detail": "Autobuses híbridos diésel-eléctricos Euro VI.",
+            },
+            {
+                "type": "Diésel",
+                "count": diesel_2025,
+                "pct": round(diesel_2025 * 100.0 / fleet_total_25, 1),
+                "detail": f"{fleet_2025['diesel_euro6']} Euro VI · {fleet_2025['diesel_eev']} EEV · {fleet_2025['diesel_euro4']} Euro IV.",
+            },
+        ],
+        "composition_2025": {
+            "total": fleet_total_25,
+            "standard": int(fleet_2025["standard"]),
+            "articulated": int(fleet_2025["articulated"]),
+            "low_floor_pct": fleet_2025["low_floor_pct"],
+            "ramp_pct": fleet_2025["ramp_pct"],
+            "mean_age_years": fleet_2025["mean_age_years"],
+            "mean_age_2024": fleet_2025["mean_age_2024"],
+        },
+        "opendata_2026_update": {
+            "as_of": "2026-12-21",
+            "source_url": em["sources"]["flota_opendata_id939"],
+            "total": int(fleet_2026["total"]),
+            "standard": int(fleet_2026["standard"]),
+            "articulated": int(fleet_2026["articulated"]),
+            "microbus": int(fleet_2026["microbus"]),
+            "electric_100pct": int(fleet_2026["electric_100pct"]),
+            "hybrid": int(fleet_2026["hybrid"]),
+            "diesel": int(fleet_2026["diesel"]),
+            "total_places": int(fleet_2026["total_places"]),
+            "mean_age_years": fleet_2026["mean_age_years"],
+            "note": fleet_2026["note"],
+        },
+    }
+
+    # Salto Tarjeta ConeCTA 2025
+    monthly_cta = fares["conecta_monthly_shift_2025"]
+    cta_total_uses = sum(int(m["cta_pax"]) for m in monthly_cta)
+    jun_cta = next(m for m in monthly_cta if m["month"] == "Jun")
+    nov_cta = next(m for m in monthly_cta if m["month"] == "Nov")
+    dec_cta = next(m for m in monthly_cta if m["month"] == "Dic")
+    conecta_shift = {
+        "trigger_date": "2025-07-01",
+        "jun_2025_pct": jun_cta["cta_pct"],
+        "nov_2025_pct": nov_cta["cta_pct"],
+        "dec_2025_pct": dec_cta["cta_pct"],
+        "annual_uses_2025": cta_total_uses,
+        "yoy_pct": 234.4,
+        "context": fares["context"],
+        "monthly_2025": monthly_cta,
+        "fare_titles": fares["titles"],
+    }
+
+    # Antisolapamiento 2026 (OpenData id=934)
+    ab_raw = em_rt["open_cors_enabled_emtusa_datasets"]["antisolapamiento_id934"]
+    ab_total = int(ab_raw["alarms_in_snapshot"])
+    antibunching_2026 = {
+        "opendata_id": 934,
+        "source_url": ab_raw["url"],
+        "period": f"{ab_raw['time_range'][0][:10]} a {ab_raw['time_range'][1][:10]}",
+        "total_alarms": ab_total,
+        "top_lines": [
+            {
+                "line": item["line"],
+                "code": f"L{item['line']}",
+                "alarms": int(item["alarms"]),
+                "share_pct": round(int(item["alarms"]) * 100.0 / ab_total, 1),
+            }
+            for item in ab_raw["top_lines_bunching_alarms"]
+        ],
+        "note": qual["punctuality_note"],
+    }
+
+    # Transparencia tiempo real EMTUSA
+    open_ds = em_rt["open_cors_enabled_emtusa_datasets"]
+    realtime_transparency = {
+        "probe_date": em_rt["probe_date"],
+        "legacy_busgijontr": {
+            "url": em_rt["legacy_open_realtime"]["busgijontr_json"]["url"],
+            "http_status": em_rt["legacy_open_realtime"]["busgijontr_json"]["http_status"],
+            "status": "caido_retirado",
+            "in_official_catalog": False,
+            "note": em_rt["legacy_open_realtime"]["static_files_legacy"]["note"],
+        },
+        "siri_api": {
+            "url": em_rt["current_siri_realtime_api"]["base_url"],
+            "http_status": em_rt["current_siri_realtime_api"]["http_status"],
+            "status": "cerrado_oauth2",
+            "cors_acao": em_rt["current_siri_realtime_api"]["cors_acao"],
+            "note": em_rt["current_siri_realtime_api"]["auth_required"],
+            "google_maps_note": em_rt["current_siri_realtime_api"]["google_maps_gtfs_rt_note"],
+        },
+        "open_cors_endpoints": [
+            {
+                "id": 939,
+                "name": "Flota EMTUSA",
+                "url": open_ds["flota_id939"]["url"],
+                "frequency": open_ds["flota_id939"]["frequency"],
+                "cors_open": True,
+                "detail": f"{open_ds['flota_id939']['buses_count']} vehículos, {open_ds['flota_id939']['total_capacity_seats_standing']} plazas.",
+            },
+            {
+                "id": 935,
+                "name": "Ocupación por parada EMTUSA",
+                "url": open_ds["ocupacion_id935"]["url"],
+                "frequency": open_ds["ocupacion_id935"]["frequency"],
+                "cors_open": True,
+                "detail": f"{open_ds['ocupacion_id935']['records_in_snapshot']} registros/snapshot, {open_ds['ocupacion_id935']['unique_buses_active']} buses activos y {open_ds['ocupacion_id935']['unique_stops_observed']} paradas.",
+            },
+            {
+                "id": 934,
+                "name": "Alarmas antisolapamiento (bus bunching)",
+                "url": open_ds["antisolapamiento_id934"]["url"],
+                "frequency": open_ds["antisolapamiento_id934"]["frequency"],
+                "cors_open": True,
+                "detail": f"{open_ds['antisolapamiento_id934']['alarms_in_snapshot']} alarmas registradas (jul–dic 2026).",
+            },
+            {
+                "id": 733,
+                "name": "Avisos e incidencias de movilidad",
+                "url": open_ds["avisos_movilidad_id733"]["url"],
+                "frequency": open_ds["avisos_movilidad_id733"]["frequency"],
+                "cors_open": True,
+                "detail": "Cortes de tráfico, obras y afecciones al transporte público actualizados cada hora.",
+            },
+        ],
+    }
+
+    emtusa_block = {
+        "summary": {
+            "year": 2025,
+            "viajeros_2025": pax_2025,
+            "viajeros_2024": pax_2024,
+            "viajeros_2019": pax_2019,
+            "crecimiento_vs_2024_pct": yoy_24_25_pct,
+            "crecimiento_vs_2019_pct": vs_2019_pct,
+            "km_2025": round(float(row_2025["km"])),
+            "trips_2025": int(row_2025["trips"]),
+            "velocidad_comercial_kmh": float(row_2025["commercial_speed_kmh"]),
+            "ocupacion_pct": float(row_2025["occupancy_pct"]),
+            "lineas_total": int(net["regular_lines"]),
+            "lineas_diurnas": int(net["day_lines"]),
+            "lineas_nocturnas": int(net["night_lines_regular"]),
+            "nota_nocturnas_2025": net["note_night_expansion_2025"],
+            "paradas_oficiales": int(net["stops_official"]),
+            "paradas_osm_mapeadas": bus_stops_stats["total_stops"],
+            "red_km": float(net["network_length_km"]),
+            "carriles_bus_osm_count": osm_stats["bus_lane_count"],
+            "carriles_bus_osm_km": round(osm_stats["bus_lane_length_m"] / 1000.0, 2),
+            "flota_memoria_2025": fleet_total_25,
+            "flota_electricos_2025": int(fleet_2025["electric_100pct"]),
+            "flota_hibridos_2025": int(fleet_2025["hybrid_euro6"]),
+            "flota_diesel_2025": diesel_2025,
+            "flota_edad_media_2025": float(fleet_2025["mean_age_years"]),
+            "flota_opendata_2026": int(fleet_2026["total"]),
+            "flota_plazas_2026": int(fleet_2026["total_places"]),
+            "satisfaccion": float(qual["satisfaction_score_2025"]),
+            "satisfaccion_muestra_n": int(qual["satisfaction_sample_n"]),
+            "quejas_2025": int(qual["complaints_2025"]),
+            "quejas_2024": int(qual["complaints_2024"]),
+            "quejas_variacion_pct": complaints_yoy_pct,
+            "ingresos_m_eur": round(float(fin_2025["total_revenue"]) / 1e6, 2),
+            "recaudacion_m_eur": round(float(fin_2025["farebox_service_revenue"]) / 1e6, 2),
+            "subvenciones_m_eur": round(float(fin_2025["operating_subsidies_total"]) / 1e6, 2),
+            "beneficio_neto_m_eur": round(float(fin_2025["net_profit"]) / 1e6, 2),
+            "cobertura_tarifaria_pct": float(fin_2025["farebox_coverage_ratio_pct"]),
+            "cobertura_tarifaria_2024_pct": float(fin_2024["farebox_coverage_ratio_pct"]),
+            "plantilla_2025": int(net["staff_31_12_2025"]),
+            "conductores_2025": int(net["drivers_31_12_2025"]),
+        },
+        "annual_series": annual_series,
+        "lines_2025": lines_2025,
+        "fleet_breakdown": fleet_breakdown,
+        "conecta_shift": conecta_shift,
+        "antibunching_2026": antibunching_2026,
+        "realtime_transparency": realtime_transparency,
+    }
+
+    # GijónBici 2025 + GBFS 3.0 en vivo
+    peak_m = max(gb["monthly_trips_2025"], key=lambda m: m["trips"])
+    gijonbici_2025_block = {
+        "summary": {
+            "trips_2025": int(gb["trips_2025"]),
+            "trips_2024": int(gb["trips_2024"]),
+            "yoy_24_25_pct": float(gb["yoy_24_25_pct"]),
+            "monthly_avg_2025": int(gb["monthly_avg_2025"]),
+            "monthly_avg_2024": int(gb["monthly_avg_2024"]),
+            "peak_month": f"{peak_m['month']} 2025",
+            "peak_month_trips": int(peak_m["trips"]),
+            "avg_trips_per_bike_day": float(gb["avg_trips_per_bike_day_2025"]),
+            "peak_trips_per_bike_day": float(gb["peak_trips_per_bike_day_jul2025"]),
+            "fleet_ebikes": int(gb["fleet_ebikes"]),
+            "stations_total": int(gb["stations_total"]),
+            "stations_with_charging": int(gb["stations_with_charging"]),
+            "total_docks_gbfs": osm_stats["gijonbici_total_docks"],
+            "memoria_2025_pdf": gb["official_memoria_2025_pdf"],
+            "memoria_2024_pdf": gb["official_memoria_2024_pdf"],
+        },
+        "monthly_trips_2025": gb["monthly_trips_2025"],
+        "top_3_stations_2025": gb["top_15_stations_2025"][:3],
+        "top_15_stations_2025": gb["top_15_stations_2025"],
+        "gbfs_live": {
+            "version": "3.0",
+            "provider": "Fifteen / Inurba (GijónBici)",
+            "cors_open": True,
+            "browser_direct_fetch_ok": True,
+            "station_information_url": gb["endpoints"]["station_information"],
+            "station_status_url": gb["endpoints"]["station_status"],
+            "system_information_url": gb["endpoints"]["system_information"],
+            "caveat": gb["endpoints"]["important_caveat"],
+            "snapshot_totals": gb["live_snapshot_totals"],
+        },
+    }
+
+    # Aparcabicis deduplicados (PMUS oficial + OSM)
+    aparcabicis_block = {
+        "official_pmus_count": aparcabicis_stats["official_pmus_count"],
+        "osm_count": aparcabicis_stats["osm_count"],
+        "osm_with_capacity": aparcabicis_stats["osm_with_capacity"],
+        "osm_known_places": aparcabicis_stats["osm_known_places"],
+        "dedup_threshold_m": aparcabicis_stats["dedup_threshold_m"],
+        "matched_both_count": aparcabicis_stats["matched_both_count"],
+        "only_official_count": aparcabicis_stats["only_official_count"],
+        "only_osm_count": aparcabicis_stats["only_osm_count"],
+        "total_unique_locations": aparcabicis_stats["total_unique_locations"],
+        "geojson_file": "data/aparcabicis.geojson",
+        "official_source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML, 2019-03-14)",
+        "official_url": ap_raw["source_url"],
+        "osm_source": "OpenStreetMap (Overpass API)",
+        "note": ap_raw["note"],
+    }
+
+    # Ferrocarril (Renfe Cercanías, Media/Larga Distancia, Metrotrén & Intermodal)
+    rail_lines = list(rail["lines_serving_gijon"])
+    rail_lines.append({
+        "line": "MD (Media Distancia / Regional)",
+        "gauge": "Ancho Ibérico (1.668 mm)",
+        "corridor": "Gijón-Sanz Crespo – Oviedo – León – Valladolid",
+        "weekday_trains_per_dir_from_gijon": 4,
+        "sunday_trains_per_dir": 4,
+        "headway_weekday_min": "Servicios regionales / Intercity coordinados",
+        "breakdown_weekday": "4 servicios Regional / Intercity por sentido hacia León y Valladolid.",
+    })
+
+    gijon_total_pax = int(rail["ridership_asturias_context"]["ckan_typical_weekday_gijon_concejo_movements"])
+    rail_stations = []
+    for st in rail["gijon_concejo_stations"]:
+        rail_stations.append({
+            "code": st["code"],
+            "name": st["name"],
+            "gauge": st["gauge"],
+            "lines": st["lines"],
+            "lat": st["lat"],
+            "lon": st["lon"],
+            "trenes_dia": int(st["weekday_cercanias_trains_both_dirs"]),
+            "viajeros_dia_iberico": int(st["daily_pax_iberian"]),
+            "viajeros_dia_metrico": int(st["daily_pax_metric"]),
+            "viajeros_dia_laborable": int(st["daily_pax_total"]),
+            "share_gijon_pct": round(int(st["daily_pax_total"]) * 100.0 / gijon_total_pax, 1) if gijon_total_pax else 0.0,
+        })
+
+    mt_status = rail["intermodal_and_metrotren_status"]
+    rail_rt = rail["realtime_gtfs_rt"]
+    rail_block = {
+        "summary": {
+            "stations_concejo_count": len(rail_stations),
+            "daily_weekday_movements_gijon": gijon_total_pax,
+            "gijon_share_asturias_pct": float(rail["ridership_asturias_context"]["ckan_gijon_share_of_asturias_movements_pct"]),
+            "sanz_crespo_daily_pax": 4429,
+            "calzada_daily_pax": 1672,
+            "asturias_weekday_iberian_boardings": int(rail["ridership_asturias_context"]["ckan_typical_weekday_asturias_iberian_boardings"]),
+            "asturias_weekday_metric_boardings": int(rail["ridership_asturias_context"]["ckan_typical_weekday_asturias_metric_boardings"]),
+            "asturias_cercanias_2023": rail["ridership_asturias_context"]["annual_cercanias_asturias_2023"],
+            "asturias_cercanias_2024": rail["ridership_asturias_context"]["annual_cercanias_asturias_2024"],
+            "asturias_av_ld_pajares": rail["ridership_asturias_context"]["annual_av_ld_pajares"],
+            "reliability_note": rail["ridership_asturias_context"]["reliability_note"],
+        },
+        "lines": rail_lines,
+        "stations": rail_stations,
+        "metrotren_intermodal": {
+            "current_terminal": mt_status["current_terminal"],
+            "tunnel_excavated_km": 3.86,
+            "tunnel_excavated_years": "2003–2006",
+            "tunnel_extension_km": 2.57,
+            "stations_planned": osm_stats["metrotren_nodes_count"],
+            "tunnel_note": mt_status["metrotren_tunnel"],
+            "intermodal_moreda_phase1": mt_status["intermodal_moreda_phase1_2025_2026"],
+            "phase1_budget_note": ">50 M€ · Convenio tripartito BOE 2026 (derribo viaducto Carlos Marx + pozo de cruce)",
+            "nodes": osm_stats["metrotren_nodes_summary"],
+        },
+        "realtime_gtfs_rt": {
+            "http_status": rail_rt["vehicle_positions"]["http_status"],
+            "cors_open": False,
+            "browser_direct_fetch_ok": False,
+            "vehicle_positions_url": rail_rt["vehicle_positions"]["url"],
+            "trip_updates_url": rail_rt["trip_updates"]["url"],
+            "alerts_url": rail_rt["alerts"]["url"],
+            "live_trains_spain_sample": rail_rt["vehicle_positions"]["live_trains_spain"],
+            "live_trains_asturias_sample": rail_rt["vehicle_positions"]["live_trains_asturias_bbox"],
+            "note": rail_rt["integration_note"],
+        },
+    }
+
+    guppy_raw = shared_mobility_raw["guppy"]
+    guppy_pts = guppy_raw["gijon_exclusive_points"]
+    vmp_raw = shared_mobility_raw["vmp_movivia_hoppy"]
+
+    shared_mobility_block = {
+        "meta": {
+            "generated_at": GENERATED_DATE,
+            "guppy_points_geojson": "data/guppy_points.geojson",
+            "opendata_gijon_datasets": 0,
+        },
+        "guppy": {
+            "operator": guppy_raw["operator"],
+            "service_type": guppy_raw["service_type"],
+            "website": guppy_raw["website"],
+            "summary": {
+                "total_points": int(guppy_pts["total_points"]),
+                "total_spaces": int(guppy_pts["total_spaces"]),
+                "available_snapshot": int(guppy_pts["available_snapshot"]),
+                "geolocated_points": guppy_stats["geolocated_points"],
+                "geolocated_spaces": guppy_stats["geolocated_spaces"],
+                "osm_car_sharing_nodes": int(guppy_pts["osm_car_sharing_nodes_in_gijon"]),
+                "public_realtime_api": bool(guppy_raw["api_audit"]["public_vehicle_realtime_api"]),
+            },
+            "coverage_asturias": guppy_raw["coverage_asturias"],
+            "coverage_interprovincial": guppy_raw["coverage_interprovincial"],
+            "fleet_models": guppy_raw["fleet_models"],
+            "key_zones_included": guppy_pts["key_zones_included"],
+            "ora_parking_rule": guppy_pts["ora_parking_rule"],
+            "tariffs_2026": guppy_raw["tariffs_2026"],
+            "points_table": guppy_pts["points_table"],
+            "api_audit": guppy_raw["api_audit"],
+        },
+        "vmp_movivia_hoppy": {
+            "local_operator": vmp_raw["local_operator"],
+            "local_operator_web": vmp_raw["local_operator_web"],
+            "transition_dec_2026": vmp_raw["platform_transition_dec_2026"],
+            "tariffs_reference": vmp_raw["tariffs_reference"],
+            "municipal_regulation_gijon": vmp_raw["municipal_regulation_gijon"],
+            "api_and_gbfs_audit": vmp_raw["api_and_gbfs_audit"],
+        },
+    }
+
+    return {
+        "meta": {
+            "generated_at": GENERATED_DATE,
+            "policy": pt_summary["meta"]["policy"],
+            "bus_stops_geojson": "data/bus_stops.geojson",
+            "aparcabicis_geojson": "data/aparcabicis.geojson",
+            "guppy_points_geojson": "data/guppy_points.geojson",
+        },
+        "emtusa": emtusa_block,
+        "gijonbici_2025": gijonbici_2025_block,
+        "aparcabicis": aparcabicis_block,
+        "rail": rail_block,
+        "shared_mobility": shared_mobility_block,
+    }
+
+
+def build_private_vehicle(
+    private_car_raw,
+    parking_waffle,
+    abandoned_fc,
+    speed_fc,
+    noise_map_2022,
+    caminar_2026,
+    fixed_radars_summary,
+    parkings_stats,
+):
+    """
+    Construye el bloque `private_vehicle` de `dashboard_metrics.json` cruzando
+    `data/raw/v7_research/private_car_data.json` con las métricas vivas propias de OXM
+    (waffle de aparcamiento, abandonados OUM, velocidad Bushnell, ruido 2022, Caminar 2026 y radares).
+    """
+    cat = private_car_raw["opendata_gijon_catalog_audit"]
+    missing = cat["missing_or_broken_datasets"]
+    fleet = private_car_raw["vehicle_fleet_padron"]
+    supply = private_car_raw["parking_supply"]
+    ora = private_car_raw["ora_regulated_parking"]
+    special = private_car_raw["special_parking_and_ev"]
+
+    # Cruces directos con los datos vivos generados por OXM
+    ab_feats = abandoned_fc.get("features", [])
+    ab_total = len(ab_feats)
+    ab_in_ora = sum(1 for f in ab_feats if f.get("properties", {}).get("in_ora"))
+    ab_out_ora = ab_total - ab_in_ora
+    ab_out_ora_pct = round(ab_out_ora * 100.0 / ab_total, 1) if ab_total else 0.0
+    ab_in_ora_pct = round(ab_in_ora * 100.0 / ab_total, 1) if ab_total else 0.0
+
+    sp_feats = speed_fc.get("features", [])
+    sp_total = len(sp_feats)
+    sp_green = sum(1 for f in sp_feats if f.get("properties", {}).get("severity") == "green")
+    sp_critical = sum(1 for f in sp_feats if f.get("properties", {}).get("severity") in ("red", "magenta"))
+    sp_sample_vehicles = sum(int(f.get("properties", {}).get("sample_size") or 0) for f in sp_feats)
+
+    nm_sum = noise_map_2022["summary"]
+    c26_sidewalks_rating = next(
+        (r for r in caminar_2026["ratings"] if "Aceras" in r.get("indicator", "")),
+        {"mean": 2.61, "fail_pct": 44.8, "pass_pct": 16.0},
+    )
+    c26_inv_sidewalks = next(
+        (x for x in caminar_2026["instagram_inventory"]["by_axis"] if "Aceras" in x.get("axis", "")),
+        {"total": 35, "pct": 34.7},
+    )
+    c26_imp_sidewalks = next(
+        (x for x in caminar_2026["questions"]["improvements"] if "Aceras" in x.get("label", "")),
+        {"count": 95, "pct": 44.8},
+    )
+    c26_cross_traffic = next(
+        (x for x in caminar_2026["questions"]["crossing_problems"] if "tráfico" in x.get("label", "").lower()),
+        {"count": 41, "pct": 19.3},
+    )
+    c26_cross_speed = next(
+        (x for x in caminar_2026["questions"]["crossing_problems"] if "velocidad" in x.get("label", "").lower()),
+        {"count": 34, "pct": 16.0},
+    )
+    c26_cross_yield = next(
+        (x for x in caminar_2026["questions"]["crossing_problems"] if "ceden" in x.get("label", "").lower()),
+        {"count": 17, "pct": 8.0},
+    )
+
+    turismos_2023 = fleet["turismos_series"][0]["turismos"]
+    turismos_2025 = fleet["turismos_series"][-1]["turismos"]
+    turismos_diff = turismos_2025 - turismos_2023
+    turismos_diff_pct = round(turismos_diff * 100.0 / turismos_2023, 2)
+
+    av_portugal = next(
+        (x for x in supply["surface_lots_id452"]["major_disuasorios_examples"] if "Portugal" in x.get("name", "")),
+        {
+            "name": "Av. de Portugal (reconstruido 2 niveles · 2026)",
+            "spaces": 486,
+            "previous_spaces": 278,
+            "net_new_spaces": 208,
+            "budget_eur": 4500000,
+            "cost_per_net_space_eur": 21635,
+            "free": True,
+        },
+    )
+
+    return {
+        "meta": {
+            "generated_at": GENERATED_DATE,
+            "parkings_geojson": "data/parkings_gijon.geojson",
+            "total_parkings_geojson": parkings_stats["total_features"],
+            "total_spaces_geojson": parkings_stats["total_spaces_in_geojson"],
+            "opendata_catalog_audited_datasets": int(cat["total_datasets_audited"]),
+            "transporte_sector_datasets": int(cat["transporte_sector_datasets"]),
+            "catalog_endpoint": cat["catalog_endpoint"],
+        },
+        "fleet_padron": {
+            "source": fleet["source"],
+            "turismos_series": fleet["turismos_series"],
+            "turismos_growth_2023_2025": {
+                "delta": turismos_diff,
+                "pct": turismos_diff_pct,
+            },
+            "breakdown_2025": fleet["breakdown_2025"],
+            "motorization_rates": fleet["motorization_rates"],
+        },
+        "parking_supply": {
+            "waffle_oxm": {
+                "total_spaces": parking_waffle["total_spaces"],
+                "cars_and_vans": parking_waffle["cars"],
+                "spaces_per_vehicle": parking_waffle["ratio"],
+                "private_spaces_pct": parking_waffle["private_pct"],
+                "private_spaces_approx": supply["oxm_waffle_total"]["private_spaces_approx"],
+                "street_public_spaces_pct": parking_waffle["street_pct"],
+                "street_public_spaces_approx": supply["oxm_waffle_total"]["street_public_spaces_approx"],
+                "pmus_2022_2032_removed_spaces": supply["oxm_waffle_total"]["pmus_2022_2032_removed_spaces"],
+                "pmus_removed_pct_of_street": supply["oxm_waffle_total"]["pmus_removed_pct_of_street"],
+                "pmus_removed_pct_of_total": parking_waffle["pmus_removed_pct"],
+                "abandoned_vehicles_oxm": ab_total,
+                "abandoned_outside_ora_pct": ab_out_ora_pct,
+                "abandoned_inside_ora_pct": ab_in_ora_pct,
+            },
+            "underground_rotation_id453": supply["underground_rotation_id453"],
+            "underground_residents_id451": supply["underground_residents_id451"],
+            "surface_lots_id452": supply["surface_lots_id452"],
+            "av_portugal_case": {
+                "name": av_portugal["name"],
+                "spaces": av_portugal["spaces"],
+                "previous_spaces": av_portugal["previous_spaces"],
+                "net_new_spaces": av_portugal["net_new_spaces"],
+                "budget_eur": av_portugal["budget_eur"],
+                "cost_per_net_space_eur": av_portugal["cost_per_net_space_eur"],
+                "free": av_portugal["free"],
+                "funding": "Fondos NextGenerationEU",
+                "emtusa_l18_impact": "El desvío en bucle de la Línea 18 de EMTUSA (abril 2026) penaliza los tiempos de viaje de Nuevo Gijón y El Polígono para dar cobertura al parking.",
+                "oxm_url": "https://oxm.es/2026/04/29/cambio-a-peor-en-la-linea-18-de-emtusa/",
+            },
+            "geojson_summary": {
+                "total_features": parkings_stats["total_features"],
+                "free_facilities_count": parkings_stats["free_facilities_count"],
+                "total_spaces_declared": parkings_stats["total_spaces_in_geojson"],
+                "by_type": parkings_stats["by_type"],
+            },
+        },
+        "ora_regulated_parking": {
+            "manager": ora["manager"],
+            "sectors_count": int(ora["sectors_in_opendata_id803"]),
+            "sectors_list": ora["sectors_list"],
+            "estimated_spaces": ora["estimated_spaces"],
+            "schedule": ora["schedule"],
+            "tariffs_reference": ora["tariffs_reference"],
+            "oxm_policy_critique": ora["oxm_policy_critique"],
+        },
+        "special_parking_and_ev": special,
+        "oxm_externalities_crossref": {
+            "abandoned_vehicles": {
+                "total": ab_total,
+                "outside_ora_count": ab_out_ora,
+                "outside_ora_pct": ab_out_ora_pct,
+                "inside_ora_count": ab_in_ora,
+                "inside_ora_pct": ab_in_ora_pct,
+                "note": f"{ab_out_ora} de {ab_total} vehículos abandonados ({ab_out_ora_pct} %) ocupan aparcamiento gratuito en superficie fuera de zona ORA.",
+            },
+            "speed_campaigns": {
+                "total_points": sp_total,
+                "green_compliant_points": sp_green,
+                "critical_points": sp_critical,
+                "sample_vehicles": sp_sample_vehicles,
+                "note": f"{sp_green} de {sp_total} puntos medidos con radar Bushnell cumplen el límite 20/30 ({sp_critical} en nivel crítico/extremo).",
+            },
+            "noise_exposure_2022": {
+                "over_55_lden_pop": nm_sum["over_55_lden_pop"],
+                "over_55_lden_pct": nm_sum["over_55_lden_pct"],
+                "over_50_lnight_pop": nm_sum["over_50_lnight_pop"],
+                "over_50_lnight_pct": nm_sum["over_50_lnight_pct"],
+                "over_65_lden_pop": nm_sum["over_65_lden_pop"],
+                "note": f"El {nm_sum['over_55_lden_pct']} % de la población ({nm_sum['over_55_lden_pop']:,} habitantes) supera los 55 dB Lden, con el tráfico rodado como fuente dominante.".replace(",", "."),
+            },
+            "pedestrian_sidewalks_caminar_2026": {
+                "sidewalks_rating_mean": c26_sidewalks_rating["mean"],
+                "sidewalks_fail_pct": c26_sidewalks_rating["fail_pct"],
+                "wider_free_sidewalks_demand_pct": c26_imp_sidewalks["pct"],
+                "sidewalks_inventory_pieces": c26_inv_sidewalks["total"],
+                "sidewalks_inventory_pct": c26_inv_sidewalks["pct"],
+                "excess_traffic_crossing_pct": c26_cross_traffic["pct"],
+                "speed_crossing_pct": c26_cross_speed["pct"],
+                "cars_not_yielding_pct": c26_cross_yield["pct"],
+                "note": "Invasión y estrechez de aceras (<1,80 m), coches mal aparcados y tráfico/velocidad son las principales denuncias de Caminar Gijón/Xixón 2026.",
+            },
+            "fixed_radars": {
+                "total_systems": fixed_radars_summary["total_systems"],
+                "fijo": fixed_radars_summary["by_type"]["fijo"],
+                "tramo": fixed_radars_summary["by_type"]["tramo"],
+                "foto_rojo": fixed_radars_summary["by_type"]["foto_rojo"],
+                "pedagogicos_informativos": fixed_radars_summary["pedagogicos_informativos"],
+            },
+        },
+        "transparency_gaps": {
+            "realtime_parking_occupancy": {
+                "exists": False,
+                "legacy_url": "https://datos.gijon.es/doc/transporte/aparcamientos.json",
+                "http_status": 502,
+                "note": missing["realtime_parking_occupancy_api"]["legacy_probe"],
+            },
+            "traffic_counts_imd": {
+                "exists": False,
+                "legacy_url": "https://datos.gijon.es/doc/transporte/trafico.json",
+                "http_status": 502,
+                "note": missing["traffic_counts_imd_sensors_api"]["legacy_probe"],
+            },
+            "traffic_fines": {
+                "exists_post_2018": False,
+                "last_year_published": 2018,
+                "dataset_id": 661,
+                "note": missing["traffic_fines_post_2018"]["note"],
+            },
+            "zbe_nap_dgt": {
+                "gijon_published": False,
+                "oviedo_published": True,
+                "spain_cities_published": int(missing["zbe_nap_dgt_publication"]["cities_published_spain"]),
+                "asturias_published": missing["zbe_nap_dgt_publication"]["asturias_published"],
+                "url_checked": missing["zbe_nap_dgt_publication"]["url_checked"],
+                "note": missing["zbe_nap_dgt_publication"]["note"],
+            },
+            "fixed_radars_municipal_dataset": {
+                "exists": False,
+                "opendata_datasets": 0,
+            },
+            "ev_charging_catalog_stale": {
+                "opendata_gijon_id795_2019": special["ev_charging"]["opendata_gijon_id795_2019"],
+                "osm_overpass_2027": special["ev_charging"]["osm_overpass_2027"],
+                "gap_factor": special["ev_charging"]["gap_factor"],
+                "note": special["ev_charging"]["note"],
+            },
+            "shared_mobility_municipal_dataset": {
+                "exists": False,
+                "opendata_datasets": 0,
+            },
+        },
+        "opendata_datasets_verified": cat["datasets_verified"],
+        "oxm_studies": private_car_raw["oxm_private_car_studies"],
+    }
+
+
+def build_dashboard_metrics(
+    all_crashes,
+    abandoned_fc,
+    speed_fc,
+    pt_summary,
+    osm_stats,
+    aparcabicis_stats,
+    bus_stops_stats,
+    v7_data,
+    guppy_stats,
+    parkings_stats,
+    qa=None,
+):
     # --- Series calculadas directamente de los siniestros limpios ---
     by_year = {}
     for yr in (2023, 2024, 2025, 2026):
@@ -2679,20 +4401,20 @@ def build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=None):
             "transparency": "oficial_pdf",
             "target": "Umbrales OMS: ≤53 dB día / ≤45 dB noche",
             "short_note": "~90 % de vías urbanas superan límites acústicos",
-            "note": "Mapa Estratégico del Ruido 2022 (Ayto. Gijón / SICA): 6 de los 9 ejes críticos coinciden con Visión Cero.",
+            "note": "Mapa Estratégico del Ruido 2022 (Ayto. Gijón / SICA): 11 ejes oficiales + 7 arteriales Visión Cero con geometría OSM exacta.",
             "link_tab": "analisis",
         },
         {
             "id": "bici-gijonbici",
-            "label": "Red ciclista y GijónBici",
-            "value": "35 km",
-            "unit": "302.651 viajes/año",
-            "delta": "Solo 9 bicis/10k hab. · 636 m/año",
+            "label": "Red ciclista y GijónBici (2025)",
+            "value": "456.325",
+            "unit": "viajes/año · 35 km bici",
+            "delta": "+50,8 % vs 2024 · Solo 9 bicis/10k hab.",
             "status": "amber",
-            "transparency": "ciudadano_oxm",
+            "transparency": "oficial_abierto",
             "target": "Red mallada + ampliación ≥+100 bicis",
-            "short_note": "68 % suspende la red; flota pública saturada",
-            "note": "35 km segregados (Valladolid 152 km) y 302.651 viajes GijónBici en 2024 con solo 9 bicis/10k hab.",
+            "short_note": "Récord 456.325 usos (+50,8 %) · 47 estaciones GBFS vivo",
+            "note": "Memoria oficial GijónBici 2025: 456.325 viajes (+50,8 % vs 302.651 en 2024; 4,63 viajes/bici/día; pico 48.359 en jul) sobre 250 e-bikes, 47 estaciones GBFS 3.0 abiertas y solo 35 km de carril bici segregado.",
             "link_tab": "analisis",
         },
         {
@@ -2742,8 +4464,8 @@ def build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=None):
         {
             "myth": "«En Gijón no hay demanda para la bici»",
             "reality": "La demanda desborda una flota y una red raquíticas",
-            "stat": "302.651 viajes/año",
-            "detail": "El 76 % de los desplazamientos urbanos son <5 km y GijónBici alcanzó 49.500 usos en julio 2025 con solo 9 bicis/10k hab. y 35 km de carril bici segregado.",
+            "stat": "456.325 viajes/año (+50,8 %)",
+            "detail": "El 76 % de los desplazamientos urbanos son <5 km y GijónBici batió récord oficial en 2025 con 456.325 usos (+50,8 % vs 2024; pico de 48.359 en julio) con solo 250 e-bikes (9/10k hab.) y 35 km segregados.",
             "action_tab": "analisis",
         },
         {
@@ -2817,7 +4539,7 @@ def build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=None):
         {"city": "Vitoria-Gasteiz", "km": 180, "is_gijon": False},
     ]
 
-    # --- GijónBici ---
+    # --- GijónBici (actualizado con Memoria oficial 2025: 456.325 viajes, +50,8 %) ---
     gijonbici = {
         "periods": [
             {"label": "2014 (récord antiguo)", "trips": 50000, "fleet": 64},
@@ -2825,7 +4547,7 @@ def build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=None):
             {"label": "1S 2024", "trips": 85556, "fleet": 250},
             {"label": "2S 2024", "trips": 217095, "fleet": 250},
             {"label": "Total 2024", "trips": 302651, "fleet": 250},
-            {"label": "Jun–Jul 2025 (2 meses)", "trips": 95500, "fleet": 280},
+            {"label": "Total 2025 (oficial)", "trips": 456325, "fleet": 250},
         ],
         "peer_density": [
             {"city": "Gijón / Xixón", "bikes_per_10k": 9.0, "is_gijon": True},
@@ -2942,7 +4664,7 @@ def build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=None):
             "status": "bloqueado",
             "date": "2025-10-18",
             "signatures_or_budget": "~770.000 € posibles (≥+100 bicis)",
-            "summary": "Pese a superar 302.000 viajes/año y picos de 49.500/mes, el Ayuntamiento bloquea la ampliación contractual alegando rigidez inexistente.",
+            "summary": "Pese a alcanzar 456.325 viajes oficiales en 2025 (+50,8 % vs 2024; pico de 48.359 en julio y 4,63 usos/bici/día), el Ayuntamiento bloquea la ampliación contractual de flota.",
             "oxm_url": "https://oxm.es/2025/10/18/mas-inversion-para-gijonbici/",
             "barrio": "Toda la ciudad",
         },
@@ -3093,7 +4815,7 @@ def build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=None):
         },
     ]
 
-    # --- Radar de Transparencia Municipal (12 datasets) ---
+    # --- Radar de Transparencia Municipal (15 datasets verificados) ---
     transparency_radar = [
         {
             "dataset": "Calidad del aire (6 estaciones fijas)",
@@ -3103,11 +4825,53 @@ def build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=None):
             "gap_note": "Disponible en CSV/JSON (última semana + histórico validado); falta integrar micro-sensores ZBE.",
         },
         {
-            "dataset": "Padrón de habitantes y parque de vehículos",
+            "dataset": "GijónBici en tiempo real (GBFS 3.0 · 47 estaciones)",
+            "category": "Transporte público",
+            "status": "abierto",
+            "owner": "Ayto. Gijón / Fifteen–Inurba",
+            "gap_note": "Hallazgo positivo verificado: feed GBFS 3.0 abierto sin API key y con CORS (*) en gbfs.omega.fifteen.eu (47 estaciones, 593 anclajes en vivo).",
+        },
+        {
+            "dataset": "EMTUSA Open Data (flota, ocupación, antisolapamiento), avisos y aparcabicis",
+            "category": "Transporte público",
+            "status": "abierto",
+            "owner": "EMTUSA / Ayto. Gijón (opendata.gijon.es)",
+            "gap_note": "JSON/KML abiertos con CORS (*): flota (id=939), ocupación horaria (id=935), alarmas antisolapamiento (id=934), avisos movilidad (id=733) y 189 aparcabicis PMUS (id=828, sin actualizar desde 2019 ni nº plazas).",
+        },
+        {
+            "dataset": "Ferrocarril Renfe Cercanías Asturias (GTFS, demanda CKAN y GTFS-RT)",
+            "category": "Transporte público",
+            "status": "abierto",
+            "owner": "Renfe Data / Adif",
+            "gap_note": "GTFS estático, demanda por estación y GTFS-RT abiertos sin API key (HTTP 200), pero GTFS-RT carece de cabecera CORS para consulta directa desde navegador.",
+        },
+        {
+            "dataset": "Padrón de habitantes y parque de vehículos (ids 1010–1033)",
             "category": "Demografía y motorización",
             "status": "abierto",
-            "owner": "Ayto. Gijón (datos.gijon.es)",
-            "gap_note": "CSV/JSON anual en datos.gob.es (DIR3 L01330242); portada web SPA dificulta descubrimiento.",
+            "owner": "Ayto. Gijón (opendata.gijon.es)",
+            "gap_note": "CSV/JSON anual con CORS (*): serie turismos 2023–2025 (121.299 → 121.695 → 122.971) y 163.891 vehículos totales en 2025.",
+        },
+        {
+            "dataset": "Aparcamientos, Zona ORA y recarga EV estáticos (ids 451–453, 803, 795)",
+            "category": "Vehículo privado",
+            "status": "abierto",
+            "owner": "Ayto. Gijón (opendata.gijon.es)",
+            "gap_note": "KML abiertos con CORS (*) pero congelados desde marzo–abril 2019: 24 parkings rotación, 7 residentes, 59 bolsas superficie, 13 sectores ORA y solo 9 puntos EV (frente a 70 en OSM).",
+        },
+        {
+            "dataset": "Radares fijos señalizados (DGT NAP DATEX2 vs catálogo municipal)",
+            "category": "Seguridad vial",
+            "status": "ciudadano",
+            "owner": "DGT NAP DATEX2 + OpenStreetMap",
+            "gap_note": "DGT publica XML DATEX2 estatal (sin CORS), pero opendata.gijon.es tiene 0 datasets de radares municipales; consolidados 26 sistemas (23 fijos, 1 tramo AS-19, 2 foto-rojo).",
+        },
+        {
+            "dataset": "Prensa y hemeroteca diaria de movilidad en Gijón (RSS)",
+            "category": "Prensa y debate",
+            "status": "ciudadano",
+            "owner": "OXM + Medios locales (fetch_press.py)",
+            "gap_note": "Agregador diario fail-safe en GitHub Actions (oxm.es, El Comercio, La Voz, miGijón, GNews + hemeroteca de siniestros) sin peticiones desde el navegador.",
         },
         {
             "dataset": "Cartografía base de barrios y red viaria",
@@ -3117,11 +4881,11 @@ def build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=None):
             "gap_note": "Servicios WFS/WMS activos, pero visores autonómicos arrastran retrasos (ej. CEIP Nuevo Roces).",
         },
         {
-            "dataset": "Memorias de uso de EMTUSA y GijónBici",
+            "dataset": "Memorias anuales de uso y finanzas de EMTUSA y GijónBici",
             "category": "Transporte público",
             "status": "pdf",
             "owner": "EMTUSA / Ayto. Gijón",
-            "gap_note": "Atrapadas en PDFs estáticos; GijónBici carece de feed GBFS abierto y omite desglose por sexo.",
+            "gap_note": "Series anuales de viajeros, líneas y cuentas siguen atrapadas en PDFs; EMTUSA no publica % puntualidad y GijónBici omite desglose por sexo.",
         },
         {
             "dataset": "Microdatos oficiales de siniestros DGT",
@@ -3166,31 +4930,71 @@ def build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=None):
             "gap_note": "Sin registro municipal abierto de avisos/retiradas; OXM documenta 217 vehículos geolocalizados.",
         },
         {
-            "dataset": "Telemetría, cámaras LPR y etiquetas ZBE La Calzada",
-            "category": "ZBE y Aire",
+            "dataset": "Posición GPS en tiempo real de autobuses EMTUSA (SIRI / busgijontr)",
+            "category": "Transporte público",
             "status": "cerrado",
-            "owner": "Ayto. Gijón (PRTR)",
-            "gap_note": "Cámaras y sensores pagados con fondos EU sin portal abierto, sin ordenanza y sin informe Sindicatura público.",
+            "owner": "EMTUSA / Ayto. Gijón",
+            "gap_note": "Retroceso verificado: el antiguo feed abierto busgijontr.json devuelve HTTP 502 y fue retirado del catálogo; la API emtusasiri.pub.gijon.es exige OAuth2 privado (HTTP 401).",
         },
         {
-            "dataset": "Multas de tráfico geolocalizadas y actas del Consejo",
+            "dataset": "Telemetría, cámaras LPR y publicación ZBE en NAP DGT",
+            "category": "ZBE y Aire",
+            "status": "cerrado",
+            "owner": "Ayto. Gijón (PRTR) / NAP DGT",
+            "gap_note": "Cámaras y sensores sin portal abierto ni ordenanza; Gijón suma 0 ficheros en el NAP DGT de ZBE frente a 46 ciudades españolas publicadas (Oviedo SÍ figura con Oviedo.xml).",
+        },
+        {
+            "dataset": "Ocupación en tiempo real de parkings y aforos IMD de tráfico",
+            "category": "Vehículo privado",
+            "status": "cerrado",
+            "owner": "Ayto. Gijón (datos.gijon.es)",
+            "gap_note": "Brecha verificada: los antiguos endpoints abiertos aparcamientos.json y trafico.json devuelven HTTP 502 y no existe sustituto público para plazas libres ni intensidades medias diarias.",
+        },
+        {
+            "dataset": "Flota compartida en tiempo real (Guppy carsharing / Movivia–Hoppy VMP)",
+            "category": "Movilidad compartida",
+            "status": "cerrado",
+            "owner": "Guppy / Movivia Ops.–Hoppy / Ayto. Gijón",
+            "gap_note": "0 datasets en opendata.gijon.es: api.guppy.es devuelve HTTP 403 (solo tabla WP de 34 puntos) y Hoppy GBFS aún no publica system_id de Gijón tras el relevo de Bird (dic 2026).",
+        },
+        {
+            "dataset": "Multas de tráfico geolocalizadas (id=661 congelado 2018) y actas del Consejo",
             "category": "Gobernanza",
             "status": "cerrado",
             "owner": "Seguridad Ciudadana / Movilidad",
-            "gap_note": "Retroceso respecto a 2016–2018 (antes abiertas en Opendatasoft); encuestas ORA/EMTUSA ocultas.",
+            "gap_note": "Catálogo de multas congelado desde 2018 (ids 658–661 para 2015–2018); sin series 2019–2026 ni encuestas ORA/EMTUSA públicas.",
         },
     ]
 
     dgt_consolidated_series, dgt_2025_context = build_dgt_consolidated_data(by_year)
     vision_cero = build_vision_cero(all_crashes, speed_fc, by_year, dgt_consolidated_series, dgt_2025_context)
     caminar_2026 = build_caminar_2026()
-    noise_map_2022 = build_noise_map_2022()
+    noise_map_2022 = build_noise_map_2022(osm_stats["noise_corridors_summary"])
+    public_transport = build_public_transport(
+        pt_summary,
+        osm_stats,
+        aparcabicis_stats,
+        bus_stops_stats,
+        v7_data["shared_mobility"],
+        guppy_stats,
+    )
+    fixed_radars_summary = osm_stats["fixed_radars_summary"]
+    private_vehicle = build_private_vehicle(
+        v7_data["private_car"],
+        parking_waffle,
+        abandoned_fc,
+        speed_fc,
+        noise_map_2022,
+        caminar_2026,
+        fixed_radars_summary,
+        parkings_stats,
+    )
 
     return {
         "meta": {
             "generated_at": GENERATED_DATE,
-            "sources_count": 13,
-            "license": "CC BY 4.0 (OXM) · ODbL 1.0 (OSM) · SICA-MITECO / Ayto. Gijón · CC BY-NC 2.5 ES (mapas 2023–24)",
+            "sources_count": 24,
+            "license": "CC BY 4.0 (OXM) · ODbL 1.0 (OSM) · DGT NAP / SICA-MITECO / Ayto. Gijón / EMTUSA / Renfe Data · CC BY-NC 2.5 ES (mapas 2023–24)",
         },
         "pulse_kpis": pulse_kpis,
         "myths_vs_evidence": myths_vs_evidence,
@@ -3199,6 +5003,9 @@ def build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=None):
         "vision_cero": vision_cero,
         "caminar_2026": caminar_2026,
         "noise_map_2022": noise_map_2022,
+        "public_transport": public_transport,
+        "private_vehicle": private_vehicle,
+        "fixed_radars_summary": fixed_radars_summary,
         "crashes_by_year": crashes_by_year,
         "crashes_by_month": crashes_by_month,
         "crashes_by_actor": crashes_by_actor,
@@ -3221,9 +5028,13 @@ def build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=None):
 # 10. ORQUESTACIÓN PRINCIPAL Y VALIDACIÓN
 # ==============================================================================
 
-def write_json(path, data):
+def write_json(path, data, compact=False):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if compact:
+        text = json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
+    else:
+        text = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+    path.write_text(text, encoding="utf-8")
 
 
 def main():
@@ -3242,8 +5053,12 @@ def main():
         "speed_points_rescued": 0,
     }
 
-    # 1. Generar los 24 polígonos Voronoi recortados al casco urbano real de Gijón
-    barrio_polygons = build_barrio_voronoi_polygons()
+    # 0. Cargar resumen oficial verificado de transporte público y bloques v7
+    pt_summary = load_pt_research_summary()
+    v7_data = load_v7_research_data()
+
+    # 1. Cargar los 46 polígonos administrativos reales OSM (24 urbanos + Somió + 21 parroquias rurales)
+    barrio_polygons = load_zone_polygons()
 
     # 2. Construir crashes.geojson
     crashes_fc, all_crashes = build_crashes(barrio_polygons, qa)
@@ -3256,8 +5071,8 @@ def main():
 
     # 5. Agregar conteos reales por barrio urbano (para osm_layers y barrios_summary)
     barrio_counts = {
-        b["id"]: {"crashes_total": 0, "crashes_2026": 0, "crashes_vru": 0, "abandoned_total": 0}
-        for b in URBAN_BARRIOS
+        z["id"]: {"crashes_total": 0, "crashes_2026": 0, "crashes_vru": 0, "crashes_fatal": 0, "abandoned_total": 0}
+        for z in barrio_polygons["zones"]
     }
     for c in all_crashes:
         bid = c["barrio_id"]
@@ -3267,26 +5082,109 @@ def main():
                 barrio_counts[bid]["crashes_2026"] += 1
             if c["has_vru"]:
                 barrio_counts[bid]["crashes_vru"] += 1
+            if c["fatal"]:
+                barrio_counts[bid]["crashes_fatal"] += 1
     for f in abandoned_fc["features"]:
         bid = f["properties"]["barrio_id"]
         if bid in barrio_counts:
             barrio_counts[bid]["abandoned_total"] += 1
 
-    # 6. Construir osm_layers.geojson (carriles bici, GijónBici, gaps, ZBE, aire, metrotrén, 24 barrios)
-    osm_layers_fc, osm_stats = build_osm_layers(barrio_polygons, barrio_counts)
+    # 6. Construir osm_layers.geojson (geometrías precisas OSM/oficiales + radares) y capas lazy bajo demanda
+    osm_layers_fc, osm_stats = build_osm_layers(barrio_polygons, barrio_counts, pt_summary, qa)
+    aparcabicis_fc, aparcabicis_stats = build_aparcabicis_geojson(barrio_polygons, qa)
+    bus_stops_fc, bus_stops_stats = build_bus_stops_geojson(barrio_polygons, qa)
+    guppy_points_fc, guppy_stats = build_guppy_points_geojson(barrio_polygons, qa)
+    parkings_gijon_fc, parkings_stats = build_parkings_gijon_geojson(barrio_polygons, qa)
+
+    # Registrar conteos precisos de las nuevas capas en qa_report.json
+    qa["geo_precision_layers"] = {
+        "cycleway": osm_stats["cycleway_count"],
+        "noise_corridor": osm_stats["noise_corridor_count"],
+        "noise_corridor_vertices": osm_stats["noise_corridor_vertices"],
+        "bike_gap": osm_stats["bike_gap_count"],
+        "bike_gap_vertices": osm_stats["bike_gap_vertices"],
+        "zbe_vertices": osm_stats["zbe_vertices"],
+        "metrotren_nodes": osm_stats["metrotren_nodes_count"],
+        "metrotren_tunnels": osm_stats["metrotren_tunnels_count"],
+        "rail_lines_passenger": osm_stats["rail_line_count"],
+        "rail_lines_vertices": osm_stats["rail_line_vertices"],
+        "rail_stations": osm_stats["rail_station_count"],
+        "bus_lanes": osm_stats["bus_lane_count"],
+        "bus_lanes_length_m": osm_stats["bus_lane_length_m"],
+        "gijonbici_official_gbfs": osm_stats["gijonbici_count"],
+        "gijonbici_total_docks": osm_stats["gijonbici_total_docks"],
+        "fixed_radar_points": osm_stats["fixed_radar_points_count"],
+        "fixed_radar_sections": osm_stats["fixed_radar_sections_count"],
+        "aparcabicis_unique": aparcabicis_stats["total_unique_locations"],
+        "aparcabicis_oficial_pmus": aparcabicis_stats["official_pmus_count"],
+        "aparcabicis_osm": aparcabicis_stats["osm_count"],
+        "aparcabicis_matched_20m": aparcabicis_stats["matched_both_count"],
+        "bus_stops_osm": bus_stops_stats["total_stops"],
+        "guppy_points_geolocated": guppy_stats["geolocated_points"],
+        "guppy_spaces_geolocated": guppy_stats["geolocated_spaces"],
+        "parkings_gijon_facilities": parkings_stats["total_features"],
+        "parkings_gijon_spaces": parkings_stats["total_spaces_in_geojson"],
+    }
 
     # 7. Construir barrios_summary.json
-    barrios_summary = build_barrios_summary(barrio_counts, osm_stats["gijonbici_by_barrio"])
+    barrios_summary = build_barrios_summary(
+        barrio_polygons, barrio_counts, osm_layers_fc, osm_stats, bus_stops_fc,
+        aparcabicis_fc, parkings_gijon_fc, guppy_points_fc, pt_summary, qa,
+    )
 
-    # 8. Construir dashboard_metrics.json
-    dashboard_metrics = build_dashboard_metrics(all_crashes, abandoned_fc, speed_fc, qa=qa)
+    # 8. Construir dashboard_metrics.json (con bloques public_transport, shared_mobility, private_vehicle y fixed_radars_summary)
+    dashboard_metrics = build_dashboard_metrics(
+        all_crashes,
+        abandoned_fc,
+        speed_fc,
+        pt_summary,
+        osm_stats,
+        aparcabicis_stats,
+        bus_stops_stats,
+        v7_data,
+        guppy_stats,
+        parkings_stats,
+        qa=qa,
+    )
 
-    # 9. Escribir los ficheros del contrato (y sincronizar data/sources.json si existe)
+    qa["public_transport_integration"] = {
+        "emtusa_pax_2025": dashboard_metrics["public_transport"]["emtusa"]["summary"]["viajeros_2025"],
+        "emtusa_lines_2025_count": len(dashboard_metrics["public_transport"]["emtusa"]["lines_2025"]),
+        "gijonbici_trips_2025": dashboard_metrics["public_transport"]["gijonbici_2025"]["summary"]["trips_2025"],
+        "rail_stations_enriched": len(dashboard_metrics["public_transport"]["rail"]["stations"]),
+        "rail_daily_weekday_movements": dashboard_metrics["public_transport"]["rail"]["summary"]["daily_weekday_movements_gijon"],
+        "guppy_official_points": dashboard_metrics["public_transport"]["shared_mobility"]["guppy"]["summary"]["total_points"],
+        "guppy_geolocated_points": guppy_stats["geolocated_points"],
+        "vmp_planned_fleet_hoppy": dashboard_metrics["public_transport"]["shared_mobility"]["vmp_movivia_hoppy"]["transition_dec_2026"]["planned_fleet_size"],
+        "rgpd_plates_in_clear": 0,
+    }
+    qa["v7_integration"] = {
+        "fixed_radars_total": dashboard_metrics["fixed_radars_summary"]["total_systems"],
+        "fixed_radars_points": osm_stats["fixed_radar_points_count"],
+        "fixed_radars_sections": osm_stats["fixed_radar_sections_count"],
+        "parkings_gijon_features": parkings_stats["total_features"],
+        "guppy_points_features": guppy_stats["geolocated_points"],
+        "padron_turismos_2025": dashboard_metrics["private_vehicle"]["fleet_padron"]["breakdown_2025"]["turismos"],
+        "padron_total_vehiculos_2025": dashboard_metrics["private_vehicle"]["fleet_padron"]["breakdown_2025"]["total_vehiculos"],
+    }
+
+    # 9. Escribir los ficheros del contrato (GeoJSON pesados en formato compacto para carga web ágil)
+    compact_files = {
+        "osm_layers.geojson",
+        "aparcabicis.geojson",
+        "bus_stops.geojson",
+        "guppy_points.geojson",
+        "parkings_gijon.geojson",
+    }
     outputs = {
         "crashes.geojson": crashes_fc,
         "abandoned.geojson": abandoned_fc,
         "speed.geojson": speed_fc,
         "osm_layers.geojson": osm_layers_fc,
+        "aparcabicis.geojson": aparcabicis_fc,
+        "bus_stops.geojson": bus_stops_fc,
+        "guppy_points.geojson": guppy_points_fc,
+        "parkings_gijon.geojson": parkings_gijon_fc,
         "barrios_summary.json": barrios_summary,
         "dashboard_metrics.json": dashboard_metrics,
         "qa_report.json": qa,
@@ -3295,24 +5193,47 @@ def main():
     if sources_master.exists():
         outputs["sources.json"] = json.loads(sources_master.read_text(encoding="utf-8"))
     for filename, payload in outputs.items():
-        write_json(OUT_DIR / filename, payload)
+        write_json(OUT_DIR / filename, payload, compact=(filename in compact_files))
 
     print("=== BUILD COMPLETADO: web/data/ ===")
     print(f"  crashes.geojson       : {len(crashes_fc['features'])} features geocodificadas ({qa['crashes_valid']} válidas de {qa['crashes_raw']} filas brutas)")
     print(f"  abandoned.geojson     : {len(abandoned_fc['features'])} vehículos ({qa['plates_redacted']} con matrícula redactada RGPD, {qa['http_photos_upgraded']} fotos a HTTPS)")
     print(f"  speed.geojson         : {len(speed_fc['features'])} puntos radar Bushnell")
-    print(f"  osm_layers.geojson    : {len(osm_layers_fc['features'])} features ({osm_stats['cycleway_count']} carriles bici, {osm_stats['gijonbici_count']} GijónBici, 2 gaps, 1 ZBE, 6 aire, 7 Metrotrén, 24 barrios, {osm_stats['noise_corridor_count']} ejes ruido)")
-    print(f"  barrios_summary.json  : {len(barrios_summary['barrios'])} barrios urbanos × {len(barrios_summary['themes'])} temas Atlas 15 min")
+    print(
+        f"  osm_layers.geojson    : {len(osm_layers_fc['features'])} features "
+        f"({osm_stats['cycleway_count']} carriles bici, {osm_stats['gijonbici_count']} GijónBici GBFS, "
+        f"{osm_stats['bike_gap_count']} bike_gaps, 1 ZBE [{osm_stats['zbe_vertices']} v], 6 aire, "
+        f"{osm_stats['metrotren_nodes_count']} Metrotrén + {osm_stats['metrotren_tunnels_count']} túneles, "
+        f"{osm_stats['rail_line_count']} rail_lines + {osm_stats['rail_station_count']} estaciones, "
+        f"{osm_stats['bus_lane_count']} carriles bus, 46 zonas, {len(osm_stats['greenway_features'])} sendas verdes, "
+        f"{osm_stats['noise_corridor_count']} ejes ruido [{osm_stats['noise_corridor_vertices']} v], "
+        f"{osm_stats['fixed_radar_points_count']} fixed_radar + {osm_stats['fixed_radar_sections_count']} fixed_radar_section)"
+    )
+    print(
+        f"  aparcabicis.geojson   : {aparcabicis_stats['total_unique_locations']} únicos "
+        f"({aparcabicis_stats['matched_both_count']} oficial+osm, {aparcabicis_stats['only_official_count']} oficial_pmus, {aparcabicis_stats['only_osm_count']} osm)"
+    )
+    print(f"  bus_stops.geojson     : {bus_stops_stats['total_stops']} paradas EMTUSA/CTA OSM")
+    print(f"  guppy_points.geojson  : {guppy_stats['geolocated_points']} puntos exclusivos Guppy ({guppy_stats['geolocated_spaces']} plazas geolocalizadas)")
+    print(f"  parkings_gijon.geojson: {parkings_stats['total_features']} aparcamientos/bolsas ({parkings_stats['total_spaces_in_geojson']} plazas declaradas)")
+    print(f"  barrios_summary.json  : {len(barrios_summary['barrios'])} zonas (24 urbanas Atlas 15 min × {len(barrios_summary['themes'])} temas + Somió + 21 parroquias rurales)")
     vc = dashboard_metrics["vision_cero"]
     c26 = dashboard_metrics["caminar_2026"]
     nm22 = dashboard_metrics["noise_map_2022"]
+    pt = dashboard_metrics["public_transport"]
+    pv = dashboard_metrics["private_vehicle"]
+    fr = dashboard_metrics["fixed_radars_summary"]
     print(
         f"  dashboard_metrics.json: {len(dashboard_metrics['pulse_kpis'])} KPIs, "
         f"{len(dashboard_metrics['policies'])} políticas, "
         f"{len(dashboard_metrics['transparency_radar'])} radar transparencia, "
         f"vision_cero ({len(vc['fatal_events'])} siniestros mortales / {sum(x['count'] for x in vc['fatalities_by_year'])} fallecidos), "
         f"caminar_2026 (n={c26['meta']['n_survey']}, {c26['meta']['n_inventory']} piezas IG), "
-        f"noise_map_2022 ({nm22['summary']['over_55_lden_pop']} >55 dB, {len(nm22['critical_corridors'])} ejes)"
+        f"noise_map_2022 ({nm22['summary']['over_55_lden_pop']} >55 dB, {len(nm22['critical_corridors'])} ejes), "
+        f"public_transport (EMTUSA {pt['emtusa']['summary']['viajeros_2025']} pax, GijónBici {pt['gijonbici_2025']['summary']['trips_2025']} viajes, "
+        f"Renfe {pt['rail']['summary']['daily_weekday_movements_gijon']} mov/día, Guppy {pt['shared_mobility']['guppy']['summary']['total_points']} pts), "
+        f"private_vehicle ({pv['fleet_padron']['breakdown_2025']['turismos']} turismos / {pv['fleet_padron']['breakdown_2025']['total_vehiculos']} total), "
+        f"fixed_radars ({fr['total_systems']} sistemas)"
     )
     print(f"  qa_report.json        : {len(qa['fixes_applied'])} correcciones, {len(qa['warnings'])} alertas")
 

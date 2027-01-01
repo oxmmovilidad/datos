@@ -1,0 +1,3615 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "dataset_id": "aparcamiento_libre_bicicletas",
+    "opendata_id": 828,
+    "source_url": "https://opendata.gijon.es/descargar.php?id=828&tipo=KML",
+    "http_status": 200,
+    "cors_acao": "*",
+    "original_format": "KML",
+    "last_updated_catalog": "2019-03-14",
+    "total_locations": 189,
+    "has_capacity_or_racks": false,
+    "has_names_or_descriptions": false,
+    "style_breakdown": {
+      "msn_70x68_v1_Aparcbici20": 46,
+      "msn_40x39_v1_Aparcbici3": 106,
+      "msn_40x39_v1_Aparcbici30": 1,
+      "msn_70x68_v1_Aparcbici2": 36
+    },
+    "note": "El dataset municipal oficial contiene 189 puntos geolocalizados del PMUS sin nombres ni número de horquillas/plazas (última actualización en catálogo: marzo 2019). Complementa los 130 nodos OSM (97 con capacidad = 829 plazas)."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.64001,
+          43.547751
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-001",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.626182,
+          43.5503
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-002",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.640189,
+          43.547757
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-003",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.644939,
+          43.540134
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-004",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.660964,
+          43.54322
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-005",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661134,
+          43.541697
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-006",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66169,
+          43.544946
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-007",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6621,
+          43.545262
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-008",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663501,
+          43.544691
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-009",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici30",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.635439,
+          43.533182
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-010",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.640591,
+          43.537895
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-011",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.637891,
+          43.537842
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-012",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.633678,
+          43.536985
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-013",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.633694,
+          43.536571
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-014",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.635849,
+          43.537146
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-015",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.636029,
+          43.536588
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-016",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.63411,
+          43.534887
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-017",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.63326,
+          43.533304
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-018",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.633035,
+          43.53126
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-019",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.635039,
+          43.533506
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-020",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.638669,
+          43.533779
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-021",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.637591,
+          43.530104
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-022",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.64011,
+          43.528417
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-023",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.641013,
+          43.528455
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-024",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.635732,
+          43.524446
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-025",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.63551,
+          43.524224
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-026",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.641989,
+          43.525436
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-027",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.643578,
+          43.532196
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-028",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.643966,
+          43.529841
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-029",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.647017,
+          43.531301
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-030",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648638,
+          43.530241
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-031",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648752,
+          43.532707
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-032",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.649502,
+          43.533782
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-033",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.650847,
+          43.534211
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-034",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648339,
+          43.535718
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-035",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.650761,
+          43.53604
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-036",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.650376,
+          43.539345
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-037",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648896,
+          43.539281
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-038",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65409,
+          43.538033
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-039",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.655155,
+          43.538481
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-040",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.658012,
+          43.539766
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-041",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.656953,
+          43.541393
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-042",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.658887,
+          43.542151
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-043",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.659326,
+          43.54132
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-044",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65994,
+          43.539671
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-045",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661697,
+          43.539811
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-046",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661754,
+          43.541447
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-047",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662799,
+          43.541177
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-048",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici20",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662747,
+          43.544207
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-049",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663709,
+          43.54486
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-050",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663949,
+          43.543596
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-051",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663229,
+          43.545774
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-052",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666399,
+          43.547256
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-053",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665639,
+          43.548564
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-054",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.660709,
+          43.538762
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-055",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661361,
+          43.536882
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-056",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663829,
+          43.538528
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-057",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664308,
+          43.538772
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-058",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665963,
+          43.539925
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-059",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666393,
+          43.540335
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-060",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.66672,
+          43.540938
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-061",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666968,
+          43.542134
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-062",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666267,
+          43.53846
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-063",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.667289,
+          43.539511
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-064",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.668664,
+          43.539953
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-065",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670815,
+          43.537042
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-066",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675185,
+          43.537775
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-067",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67576,
+          43.537406
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-068",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.676839,
+          43.541846
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-069",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675649,
+          43.540435
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-070",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.678046,
+          43.538961
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-071",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675231,
+          43.534267
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-072",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675299,
+          43.530018
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-073",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.672993,
+          43.52676
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-074",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664824,
+          43.522736
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-075",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666075,
+          43.521252
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-076",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.669003,
+          43.520635
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-077",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663143,
+          43.517209
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-078",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663071,
+          43.518098
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-079",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664601,
+          43.517147
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-080",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.671369,
+          43.510173
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-081",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.678311,
+          43.520349
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-082",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.68213,
+          43.518691
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-083",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.683794,
+          43.519082
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-084",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.684648,
+          43.51923
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-085",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67238,
+          43.517947
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-086",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.678121,
+          43.524842
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-087",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.682341,
+          43.526126
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-088",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.680799,
+          43.52932
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-089",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.681091,
+          43.530139
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-090",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.681048,
+          43.53096
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-091",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.679516,
+          43.532184
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-092",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.685679,
+          43.536625
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-093",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.683474,
+          43.537581
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-094",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.695345,
+          43.544027
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-095",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.689989,
+          43.541684
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-096",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.694726,
+          43.539242
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-097",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.700777,
+          43.543037
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-098",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.700166,
+          43.549702
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-099",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.703282,
+          43.552896
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-100",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.709514,
+          43.552965
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-101",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.69737,
+          43.535517
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-102",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.699872,
+          43.536016
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-103",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.701445,
+          43.536776
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-104",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.700564,
+          43.537829
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-105",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.699683,
+          43.531828
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-106",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.650873,
+          43.486172
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-107",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.652291,
+          43.486686
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-108",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662263,
+          43.533041
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-109",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662505,
+          43.531499
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-110",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662389,
+          43.531429
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-111",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662353,
+          43.527409
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-112",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662674,
+          43.526266
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-113",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663444,
+          43.527205
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-114",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6583,
+          43.525234
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-115",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.654614,
+          43.527231
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-116",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653847,
+          43.527717
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-117",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.649305,
+          43.524392
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-118",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.669742,
+          43.53335
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-119",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.669335,
+          43.53246
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-120",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670275,
+          43.532903
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-121",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.704849,
+          43.543032
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-122",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.695252,
+          43.543989
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-123",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.693895,
+          43.542946
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-124",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.689982,
+          43.541648
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-125",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.697463,
+          43.540562
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-126",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.701257,
+          43.536614
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-127",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.700365,
+          43.536764
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-128",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.69764,
+          43.53675
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-129",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.697212,
+          43.531234
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-130",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.686899,
+          43.541113
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-131",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.686,
+          43.537252
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-132",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.689344,
+          43.536609
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-133",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.677361,
+          43.543798
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-134",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.676138,
+          43.54304
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-135",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674086,
+          43.542095
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-136",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.671815,
+          43.541949
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-137",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675086,
+          43.537735
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-138",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675695,
+          43.537358
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-139",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.677038,
+          43.535219
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-140",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.671955,
+          43.53489
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-141",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.669949,
+          43.532918
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-142",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.670782,
+          43.53148
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-143",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67699,
+          43.52954
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-144",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.679577,
+          43.532401
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-145",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67853,
+          43.528977
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-146",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675348,
+          43.527405
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-147",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.678054,
+          43.524802
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-148",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.684389,
+          43.527389
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-149",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.680538,
+          43.521295
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-150",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.674484,
+          43.51986
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-151",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.679182,
+          43.515695
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-152",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662553,
+          43.51319
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-153",
+        "name": "",
+        "description": "",
+        "style": "msn_40x39_v1_Aparcbici3",
+        "icon_group": "tipo_B_aparca3",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.671964,
+          43.528567
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-154",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673233,
+          43.523175
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-155",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665803,
+          43.519611
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-156",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.650185,
+          43.492034
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-157",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.660892,
+          43.5327
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-158",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.625777,
+          43.523415
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-159",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.627688,
+          43.522945
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-160",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.629082,
+          43.523082
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-161",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.628866,
+          43.525823
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-162",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.622432,
+          43.524785
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-163",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.642526,
+          43.547506
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-164",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.645725,
+          43.544126
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-165",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.646276,
+          43.543299
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-166",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.644436,
+          43.541302
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-167",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.645,
+          43.540137
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-168",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.647066,
+          43.540261
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-169",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.648306,
+          43.54038
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-170",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.649834,
+          43.540487
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-171",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.651448,
+          43.540614
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-172",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.653192,
+          43.540724
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-173",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.655488,
+          43.540993
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-174",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.657046,
+          43.541423
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-175",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.658972,
+          43.542176
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-176",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.660877,
+          43.543177
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-177",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.6617,
+          43.545008
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-178",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663331,
+          43.539228
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-179",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65654,
+          43.537015
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-180",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.645756,
+          43.535086
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-181",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.643933,
+          43.534386
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-182",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.645267,
+          43.531395
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-183",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.639388,
+          43.535473
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-184",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664792,
+          43.530976
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-185",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662922,
+          43.529661
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-186",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.593027,
+          43.547296
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-187",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.611857,
+          43.549958
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-188",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.623088,
+          43.514149
+        ]
+      },
+      "properties": {
+        "id": "ayto-aparcabici-189",
+        "name": "",
+        "description": "",
+        "style": "msn_70x68_v1_Aparcbici2",
+        "icon_group": "tipo_A_aparca2",
+        "capacity": null,
+        "source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML 2019)"
+      }
+    }
+  ]
+}

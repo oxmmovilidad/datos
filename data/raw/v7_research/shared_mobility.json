@@ -1,0 +1,341 @@
+{
+  "generated_at": "2027-01-01",
+  "city": "Gijón / Xixón",
+  "guppy": {
+    "operator": "Guppy (Guppy Mobility S.L.)",
+    "service_type": "Carsharing 100% eléctrico (free-floating en Zona Guppy + puntos exclusivos + interprovincial)",
+    "website": "https://www.guppy.es/carsharing/asturias/gijon/",
+    "coverage_asturias": [
+      "Gijón",
+      "Oviedo",
+      "Avilés",
+      "Aeropuerto de Asturias (Hotel Arias)",
+      "Parque Principado"
+    ],
+    "coverage_interprovincial": [
+      "Cantabria (Santander, Torrelavega, Aeropuerto)",
+      "País Vasco (Bilbao, San Sebastián)",
+      "Madrid (ciudad, Atocha, Chamartín, Aeropuerto)"
+    ],
+    "fleet_models": [
+      "Renault Zoe",
+      "Nissan Leaf",
+      "Dacia Spring",
+      "Tesla Model 3 (flota interprovincial/premium)"
+    ],
+    "gijon_exclusive_points": {
+      "total_points": 34,
+      "total_spaces": 108,
+      "available_snapshot": 54,
+      "geolocated_in_geojson": 29,
+      "osm_car_sharing_nodes_in_gijon": 12,
+      "ora_parking_rule": "Aparcamiento gratuito en zona azul (ORA) dentro de la Zona Guppy de Gijón sin tique (salvo normativa específica en vehículos Tesla o trayectos interprovinciales).",
+      "key_zones_included": [
+        "Casco urbano de Gijón",
+        "Hospital de Cabueñes",
+        "Parque Tecnológico de Gijón",
+        "Universidad Laboral / Milla del Conocimiento"
+      ],
+      "points_table": [
+        {
+          "name": "Acuario - Gijón",
+          "plazas_totales": 2,
+          "plazas_disponibles_snapshot": 1
+        },
+        {
+          "name": "Ateneo de La Calzada - Gijón",
+          "plazas_totales": 1,
+          "plazas_disponibles_snapshot": 1
+        },
+        {
+          "name": "Bellavista - Gijón",
+          "plazas_totales": 5,
+          "plazas_disponibles_snapshot": 4
+        },
+        {
+          "name": "Campo de Golf La Llorea - Gijón",
+          "plazas_totales": 1,
+          "plazas_disponibles_snapshot": 1
+        },
+        {
+          "name": "Casa Rosada Calle Alesón - Gijón",
+          "plazas_totales": 5,
+          "plazas_disponibles_snapshot": 4
+        },
+        {
+          "name": "Casa Rosada Calle Maternidad - Gijón",
+          "plazas_totales": 5,
+          "plazas_disponibles_snapshot": 2
+        },
+        {
+          "name": "CC Los Fresnos - 1ª Planta - Abierto de 9h a 24h - Gijón",
+          "plazas_totales": 6,
+          "plazas_disponibles_snapshot": 3
+        },
+        {
+          "name": "Cimadevilla Iglesia de San Pedro - Gijón",
+          "plazas_totales": 7,
+          "plazas_disponibles_snapshot": 0
+        },
+        {
+          "name": "CMI El Coto - Gijón",
+          "plazas_totales": 4,
+          "plazas_disponibles_snapshot": 4
+        },
+        {
+          "name": "CMI El Llano - Gijón",
+          "plazas_totales": 1,
+          "plazas_disponibles_snapshot": 1
+        },
+        {
+          "name": "CMI La Arena - Gijón",
+          "plazas_totales": 1,
+          "plazas_disponibles_snapshot": 1
+        },
+        {
+          "name": "CMI Pumarín Gijón Sur - Gijón",
+          "plazas_totales": 1,
+          "plazas_disponibles_snapshot": 0
+        },
+        {
+          "name": "Complejo Deportivo Moreda Natahoyo - Gijón",
+          "plazas_totales": 1,
+          "plazas_disponibles_snapshot": 0
+        },
+        {
+          "name": "Cámara de Comercio - Abierto Lunes - Viernes: 7-22h, Sábado: 7-15h - Gijón",
+          "plazas_totales": 2,
+          "plazas_disponibles_snapshot": 2
+        },
+        {
+          "name": "El Corte Inglés - 1ª Planta - Abierto de 10h a 22h de Lunes a Sábado - Gijón",
+          "plazas_totales": 3,
+          "plazas_disponibles_snapshot": 1
+        },
+        {
+          "name": "EPI Aulario Norte - Gijón",
+          "plazas_totales": 5,
+          "plazas_disponibles_snapshot": 2
+        },
+        {
+          "name": "EPI Ed.Polivalente - Gijón",
+          "plazas_totales": 5,
+          "plazas_disponibles_snapshot": 1
+        },
+        {
+          "name": "Escalera 12 Playa San Lorenzo - Gijón",
+          "plazas_totales": 1,
+          "plazas_disponibles_snapshot": 1
+        },
+        {
+          "name": "Estación de tren Sanz Crespo - Gijón",
+          "plazas_totales": 4,
+          "plazas_disponibles_snapshot": 4
+        },
+        {
+          "name": "Fundación Municipal de la Cultura Antiguo Instituto Jovellanos - Gijón",
+          "plazas_totales": 2,
+          "plazas_disponibles_snapshot": 1
+        },
+        {
+          "name": "Instalaciones Municipales Piti - Gijón",
+          "plazas_totales": 4,
+          "plazas_disponibles_snapshot": 0
+        },
+        {
+          "name": "Las Mestas RGCC CHAS Viesques - Gijón",
+          "plazas_totales": 5,
+          "plazas_disponibles_snapshot": 2
+        },
+        {
+          "name": "Milla del Conocimiento - Gijón",
+          "plazas_totales": 4,
+          "plazas_disponibles_snapshot": 1
+        },
+        {
+          "name": "Palacio de Deportes de La Guía - Gijón",
+          "plazas_totales": 5,
+          "plazas_disponibles_snapshot": 2
+        },
+        {
+          "name": "Parking Fábrica del gas – 1ª Planta – Gijón",
+          "plazas_totales": 4,
+          "plazas_disponibles_snapshot": 3
+        },
+        {
+          "name": "Parking Jovellanos (Plaza 6 Agosto) - 1ª Planta - Abierto 24h - Gijón",
+          "plazas_totales": 5,
+          "plazas_disponibles_snapshot": 5
+        },
+        {
+          "name": "Parking Público El Molinón - Gijón",
+          "plazas_totales": 1,
+          "plazas_disponibles_snapshot": 1
+        },
+        {
+          "name": "Parque Infantil de Tráfico - Gijón",
+          "plazas_totales": 1,
+          "plazas_disponibles_snapshot": 1
+        },
+        {
+          "name": "Piscinas de El Llano - Gijón",
+          "plazas_totales": 2,
+          "plazas_disponibles_snapshot": 0
+        },
+        {
+          "name": "Plaza de La Serena - Gijón",
+          "plazas_totales": 3,
+          "plazas_disponibles_snapshot": 0
+        },
+        {
+          "name": "Policía Local de Gijón - Gijón",
+          "plazas_totales": 1,
+          "plazas_disponibles_snapshot": 0
+        },
+        {
+          "name": "Puerto Deportivo 1 - Playa Poniente - Gijón",
+          "plazas_totales": 4,
+          "plazas_disponibles_snapshot": 3
+        },
+        {
+          "name": "Puerto Deportivo 2 - Playa Poniente - Gijón",
+          "plazas_totales": 3,
+          "plazas_disponibles_snapshot": 2
+        },
+        {
+          "name": "Puerto Deportivo 3 - Playa Poniente - Gijón",
+          "plazas_totales": 4,
+          "plazas_disponibles_snapshot": 0
+        }
+      ]
+    },
+    "tariffs_2026": {
+      "source_url": "https://www.guppy.es/tarifas/",
+      "pay_per_use": {
+        "first_10_km_eur_km": 1.0,
+        "remaining_km_eur_km": 0.3,
+        "standby_eur_min": 0.05,
+        "free_reservation_min": 20,
+        "night_standby_00_06_eur_min": 0.0,
+        "night_standby_condition": "Importe final del alquiler >= 20 €",
+        "daily_cap_eur": 60.0,
+        "interprovincial_surcharge_eur": 25.0
+      },
+      "bono_ahorro_100": {
+        "first_10_km_eur_km": 0.66,
+        "remaining_km_eur_km": 0.19,
+        "standby_eur_min": 0.03,
+        "daily_cap_eur": 40.0,
+        "interprovincial_surcharge_eur": 15.0
+      }
+    },
+    "api_audit": {
+      "public_vehicle_realtime_api": false,
+      "endpoints_tested": [
+        {
+          "url": "https://api.guppy.es/",
+          "http_status": 403,
+          "cors": null,
+          "note": "Backend privado de la app móvil (acceso denegado sin credenciales; no publica feed GBFS)."
+        },
+        {
+          "url": "https://www.guppy.es/wp-json/wp/v2/pages/5202",
+          "http_status": 200,
+          "cors": "dynamic (Access-Control-Allow-Origin: https://oxm.es)",
+          "bytes": 72052,
+          "note": "WordPress REST API de la página de Gijón: incluye en content.rendered la tabla HTML con los 34 puntos exclusivos, 108 plazas totales y disponibilidad por punto (actualizada en servidor)."
+        },
+        {
+          "url": "https://www.guppy.es/carsharing/asturias/gijon/",
+          "http_status": 200,
+          "cors": null,
+          "bytes": 415274,
+          "note": "Página oficial con tabla de 34 puntos exclusivos (108 plazas)."
+        }
+      ],
+      "opendata_gijon_datasets": 0
+    }
+  },
+  "vmp_movivia_hoppy": {
+    "local_operator": "Movivia Ops.",
+    "local_operator_web": "https://www.movivia.es/ (HTTP 200, 97 KB; foco corporativo/consultoría/venta micromovilidad)",
+    "platform_transition_dec_2026": {
+      "previous_partner": "Bird Rides, Inc.",
+      "new_partner": "Hoppy (compañía belga · https://behoppy.eu)",
+      "status": "Transición operativa iniciada en diciembre de 2026 tras el cese de actividad de Bird en España; despliegue progresivo previsto de ~300 patinetes eléctricos Hoppy (verde/blanco con intermitentes y batería intercambiable) operados localmente por Movivia Ops.",
+      "planned_fleet_size": 300,
+      "sources": [
+        "El Comercio (dic 2026)",
+        "miGijón (dic 2026)",
+        "ScootRadar (dic 2026)",
+        "behoppy.eu"
+      ]
+    },
+    "tariffs_reference": {
+      "status": "Tarifas exactas de Gijón gestionadas exclusivamente dentro de la app Hoppy (no publicadas en web ni en pricing_plans GBFS).",
+      "hoppy_spain_reference": "Desbloqueo ~1,00 € + 0,25–0,37 €/min según ciudad/modelo y pases temporales en app."
+    },
+    "municipal_regulation_gijon": {
+      "max_speed_kmh": 25,
+      "min_age_shared_app": 18,
+      "min_age_general_vmp": 15,
+      "helmet_mandatory": true,
+      "sidewalks_and_pedestrian_zones": "Prohibida circulación y estacionamiento en aceras, Muro de San Lorenzo y Cimadevilla.",
+      "centro_ban_june_2026": {
+        "signal": "R-118 (prohibición acceso VMP)",
+        "streets_affected": "Ejes centrales de alta densidad peatonal y bus (entorno C/ Uría, Capuchinos, Begoña, Plaza del Carmen).",
+        "oxm_critique": "OXM denunció el 29/05/2026 (https://oxm.es/2026/05/29/vmp-en-el-centro-una-restriccin-arbitraria-que-no-mejora-la-seguridad-vial/) que la ordenanza vigente es de 2002 (no contempla VMP), que se aplicó sin estadísticas oficiales ni paso por el Consejo Sectorial de Movilidad y que penaliza a repartidores precarios mientras el 90%+ de atropellos en el centro corresponden a coches y motos."
+      }
+    },
+    "api_and_gbfs_audit": {
+      "opendata_gijon_vmp_datasets": 0,
+      "osm_vmp_parking_nodes": 0,
+      "hoppy_gbfs_status": {
+        "platform": "ATOM Mobility (*.rideatom.com)",
+        "listed_in_mobilitydata_systems_csv": false,
+        "behoppy_cities_sitemap_spain": [
+          "almeria (única ciudad española publicada en behoppy.eu/related_city-sitemap.xml; Gijón aún no aparece)"
+        ],
+        "endpoints_tested": [
+          {
+            "url": "https://hoppy.rideatom.com/gbfs/gijon/v3.0/gbfs",
+            "http_status": 400,
+            "cors": "dynamic (https://oxm.es)",
+            "note": "El servidor ATOM Mobility existe y refleja CORS, pero exige system_id numérico (aún no publicado para Gijón)."
+          },
+          {
+            "url": "https://hoppy.rideatom.com/gbfs/gijon/v2.3/gbfs",
+            "http_status": 404,
+            "cors": "dynamic (https://oxm.es)",
+            "note": "No existe."
+          }
+        ]
+      },
+      "bird_legacy_gbfs_forensic_audit": {
+        "auto_discovery_url": "https://mds.bird.co/gbfs/v2/public/gijon/gbfs.json",
+        "listed_in_mobilitydata_systems_csv": true,
+        "http_status": 200,
+        "cors": "dynamic (Access-Control-Allow-Origin: https://oxm.es)",
+        "gbfs_version": "2.3",
+        "live_snapshot_findings": {
+          "vehicles_in_free_bike_status": 36,
+          "e_bikes": 20,
+          "e_scooters": 16,
+          "spatial_cluster_lat": [
+            43.53204,
+            43.53351
+          ],
+          "spatial_cluster_lon": [
+            -5.68731,
+            -5.68619
+          ],
+          "forensic_interpretation": "Los 36 vehículos remanentes (100%) están concentrados en una manzana de ~100 m en el Polígono Industrial de Mora Garay (nave/base logística de Movivia), confirmando empíricamente la retirada de la flota Bird de las calles de Gijón durante el relevo a Hoppy.",
+          "stations_in_station_information": 0,
+          "pricing_plans_count": 0,
+          "geofencing_zones_count": 4,
+          "geofencing_url": "https://mds.bird.co/gbfs/v2/public/gijon/geofencing_zones.json"
+        }
+      }
+    }
+  }
+}

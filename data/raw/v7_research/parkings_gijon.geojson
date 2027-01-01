@@ -1,0 +1,1316 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated_at": "2027-01-01",
+    "total_features": 61,
+    "by_type": {
+      "subterraneo_rotacion": 19,
+      "centro_comercial": 5,
+      "subterraneo_residentes": 7,
+      "disuasorio": 4,
+      "superficie_gran_bolsa": 13,
+      "superficie_campus": 12,
+      "superficie_ora": 1
+    },
+    "total_spaces_in_geojson": 14215,
+    "opendata_453_underground_count": 24,
+    "opendata_451_resident_count": 7,
+    "opendata_451_resident_spaces": 1647,
+    "opendata_452_all_surface_lots": 59,
+    "opendata_452_all_surface_spaces_2019": 9446,
+    "realtime_occupancy_api_available": false,
+    "sources": [
+      "OpenData Gijón id=453 (Aparcamientos Subterráneos en Rotación, HTTP 200, CORS=*)",
+      "OpenData Gijón id=451 (Aparcamientos para Residentes, HTTP 200, CORS=*)",
+      "OpenData Gijón id=452 (Aparcamientos en Superficie, HTTP 200, CORS=*)",
+      "OpenStreetMap way/99616648 (Parking Disuasorio Av. de Portugal, 486 plazas, 2026)"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.690789,
+          43.540611
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-01",
+        "name": "Parking Melás",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666622,
+          43.543332
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-02",
+        "name": "Parking Fomento",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": 493,
+        "plazas_rotacion": 250,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "493 plazas totales 250 plazas en rotación"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.672977,
+          43.541251
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-03",
+        "name": "Parking Poniente",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": 978,
+        "plazas_rotacion": 710,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "978 plazas totales 710 plazas en rotación"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.660323,
+          43.542269
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-04",
+        "name": "Parking Náutico",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": 452,
+        "plazas_rotacion": 110,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "452 plazas totales 110 plazas en rotación"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664132,
+          43.53849
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-05",
+        "name": "Parking Plaza de Europa",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": 202,
+        "plazas_rotacion": 202,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "202 plazas totales 202 plazas en rotación"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.660633,
+          43.538649
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-06",
+        "name": "Parking Begoña",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": 700,
+        "plazas_rotacion": 315,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "700 plazas totales 315 plazas en rotación"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65724,
+          43.537991
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-07",
+        "name": "Garaje Asturias",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": 100,
+        "plazas_rotacion": 20,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "100 plazas totales 20 plazas en rotación"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.656551,
+          43.537042
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-08",
+        "name": "Parking Zarracina",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": 225,
+        "plazas_rotacion": 100,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "225 plazas totales 100 plazas en rotación"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.65395,
+          43.53905
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-09",
+        "name": "Garaje PLEVA",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": 287,
+        "plazas_rotacion": 50,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "287 plazas totales 50 plazas en rotación"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.651117,
+          43.539499
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-10",
+        "name": "Parking Arenal",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": 621,
+        "plazas_rotacion": 300,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "621 plazas totales 300 plazas en rotación"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662904,
+          43.547123
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-11",
+        "name": "Parking Cimadevilla",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.659577,
+          43.540937
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-12",
+        "name": "Centro Comercial San Agustín",
+        "tipo": "centro_comercial",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.667395,
+          43.541269
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-13",
+        "name": "Parking Autosalón",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664687,
+          43.539648
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-14",
+        "name": "Parking Gijones",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663323,
+          43.539478
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-15",
+        "name": "Parking Jovellanos",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": 340,
+        "plazas_rotacion": null,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "340 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.664384,
+          43.53726
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-16",
+        "name": "Parking Robledo",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.663683,
+          43.538804
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-17",
+        "name": "Parking Mercado del Sur",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": 68,
+        "plazas_rotacion": null,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "68 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.678637,
+          43.524137
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-18",
+        "name": "Centro Comercial HIPERCOR",
+        "tipo": "centro_comercial",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661363,
+          43.532886
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-19",
+        "name": "Centro Comercial Los Fresnos",
+        "tipo": "centro_comercial",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.657604,
+          43.536407
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-20",
+        "name": "Garaje Cabrales",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.671831,
+          43.537598
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-21",
+        "name": "Centro Comercial MERCADONA",
+        "tipo": "centro_comercial",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.652955,
+          43.540435
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-22",
+        "name": "Garaje Playa",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.649878,
+          43.539641
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-23",
+        "name": "Garaje Príncipe de Asturias",
+        "tipo": "subterraneo_rotacion",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.644898,
+          43.53049
+        ]
+      },
+      "properties": {
+        "id": "pk-rot-24",
+        "name": "Centro Comercial SUPERCOR Viesques",
+        "tipo": "centro_comercial",
+        "plazas_totales": null,
+        "plazas_rotacion": null,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=453 (KML · PMUS 2019)",
+        "nota": "Sin capacidad declarada en KML oficial"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661572,
+          43.54146
+        ]
+      },
+      "properties": {
+        "id": "pk-res-01",
+        "name": "Parking Instituto",
+        "tipo": "subterraneo_residentes",
+        "plazas_totales": 240,
+        "plazas_rotacion": 0,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=451 (KML · PMUS 2019)",
+        "nota": "240 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.64513,
+          43.538855
+        ]
+      },
+      "properties": {
+        "id": "pk-res-02",
+        "name": "Parking Avenida Castilla",
+        "tipo": "subterraneo_residentes",
+        "plazas_totales": 159,
+        "plazas_rotacion": 0,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=451 (KML · PMUS 2019)",
+        "nota": "159 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.666507,
+          43.532398
+        ]
+      },
+      "properties": {
+        "id": "pk-res-03",
+        "name": "Garaje Compostela",
+        "tipo": "subterraneo_residentes",
+        "plazas_totales": 55,
+        "plazas_rotacion": 0,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=451 (KML · PMUS 2019)",
+        "nota": "55 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.661839,
+          43.527761
+        ]
+      },
+      "properties": {
+        "id": "pk-res-04",
+        "name": "Parking Avenida del Llano",
+        "tipo": "subterraneo_residentes",
+        "plazas_totales": 314,
+        "plazas_rotacion": 0,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=451 (KML · PMUS 2019)",
+        "nota": "314 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.668384,
+          43.524685
+        ]
+      },
+      "properties": {
+        "id": "pk-res-05",
+        "name": "Parking Ingeniero Orueta",
+        "tipo": "subterraneo_residentes",
+        "plazas_totales": 250,
+        "plazas_rotacion": 0,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=451 (KML · PMUS 2019)",
+        "nota": "250 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673038,
+          43.52864
+        ]
+      },
+      "properties": {
+        "id": "pk-res-06",
+        "name": "Parking Severo Ochoa",
+        "tipo": "subterraneo_residentes",
+        "plazas_totales": 382,
+        "plazas_rotacion": 0,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=451 (KML · PMUS 2019)",
+        "nota": "382 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.662865,
+          43.54721
+        ]
+      },
+      "properties": {
+        "id": "pk-res-07",
+        "name": "Parking Cimavilla",
+        "tipo": "subterraneo_residentes",
+        "plazas_totales": 247,
+        "plazas_rotacion": 0,
+        "gratuito": false,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=451 (KML · PMUS 2019)",
+        "nota": "247 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67915,
+          43.534544
+        ]
+      },
+      "properties": {
+        "id": "pk-dis-portugal",
+        "name": "Parking Disuasorio Avenida de Portugal (2 niveles · 2026)",
+        "tipo": "disuasorio",
+        "plazas_totales": 486,
+        "plazas_rotacion": 486,
+        "plazas_previas_solar": 278,
+        "plazas_netas_nuevas": 208,
+        "inversion_eur": 4500000,
+        "coste_por_plaza_neta_eur": 21635,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenStreetMap (way/99616648) + prensa/OXM 2026 (reemplaza solar PMUS id=452 de 278 pl.)",
+        "nota": "Financiado con 4,5 M€ fondos Next Generation; motivó el desvío de la línea 18 de EMTUSA (abril 2026)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.636711,
+          43.546868
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-01",
+        "name": "Aparcamiento El Rinconín / Providencia",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 130,
+        "plazas_rotacion": 130,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "130 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.642624,
+          43.542069
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-02",
+        "name": "Aparcamiento Playa San Lorenzo / Rinconín–Piles",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 220,
+        "plazas_rotacion": 220,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "220 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.645868,
+          43.5433
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-03",
+        "name": "Aparcamiento Playa San Lorenzo / Rinconín–Piles",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 127,
+        "plazas_rotacion": 127,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "127 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.632018,
+          43.536967
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-04",
+        "name": "Aparcamiento Disuasorio Palacio de Deportes / Feria de Muestras",
+        "tipo": "disuasorio",
+        "plazas_totales": 990,
+        "plazas_rotacion": 990,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "990 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.636522,
+          43.535453
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-05",
+        "name": "Aparcamiento Disuasorio El Molinón (Sur/Este)",
+        "tipo": "disuasorio",
+        "plazas_totales": 1050,
+        "plazas_rotacion": 1050,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "1.050 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.633478,
+          43.530957
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-06",
+        "name": "Aparcamiento en superficie (161 plazas)",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 161,
+        "plazas_rotacion": 161,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "161 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.636369,
+          43.52428
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-07",
+        "name": "Aparcamiento en superficie (132 plazas)",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 132,
+        "plazas_rotacion": 132,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "132 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.625928,
+          43.524546
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-08",
+        "name": "Bolsa de aparcamiento Milla del Conocimiento / Campus–Cabueñes",
+        "tipo": "superficie_campus",
+        "plazas_totales": 104,
+        "plazas_rotacion": 104,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "104 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.618575,
+          43.525285
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-09",
+        "name": "Bolsa de aparcamiento Milla del Conocimiento / Campus–Cabueñes",
+        "tipo": "superficie_campus",
+        "plazas_totales": 201,
+        "plazas_rotacion": 201,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "201 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.619921,
+          43.523863
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-10",
+        "name": "Bolsa de aparcamiento Milla del Conocimiento / Campus–Cabueñes",
+        "tipo": "superficie_campus",
+        "plazas_totales": 210,
+        "plazas_rotacion": 210,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "210 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.616091,
+          43.52168
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-11",
+        "name": "Bolsa de aparcamiento Milla del Conocimiento / Campus–Cabueñes",
+        "tipo": "superficie_campus",
+        "plazas_totales": 127,
+        "plazas_rotacion": 127,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "127 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.612769,
+          43.524377
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-12",
+        "name": "Bolsa de aparcamiento Milla del Conocimiento / Campus–Cabueñes",
+        "tipo": "superficie_campus",
+        "plazas_totales": 291,
+        "plazas_rotacion": 291,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "291 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.612873,
+          43.523557
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-13",
+        "name": "Bolsa de aparcamiento Milla del Conocimiento / Campus–Cabueñes",
+        "tipo": "superficie_campus",
+        "plazas_totales": 288,
+        "plazas_rotacion": 288,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "288 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.609584,
+          43.524973
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-14",
+        "name": "Bolsa de aparcamiento Milla del Conocimiento / Campus–Cabueñes",
+        "tipo": "superficie_campus",
+        "plazas_totales": 254,
+        "plazas_rotacion": 254,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "254 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.607574,
+          43.525976
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-15",
+        "name": "Bolsa de aparcamiento Milla del Conocimiento / Campus–Cabueñes",
+        "tipo": "superficie_campus",
+        "plazas_totales": 300,
+        "plazas_rotacion": 300,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "300 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.607826,
+          43.524297
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-16",
+        "name": "Bolsa de aparcamiento Milla del Conocimiento / Campus–Cabueñes",
+        "tipo": "superficie_campus",
+        "plazas_totales": 239,
+        "plazas_rotacion": 239,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "239 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.60673,
+          43.523979
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-17",
+        "name": "Bolsa de aparcamiento Milla del Conocimiento / Campus–Cabueñes",
+        "tipo": "superficie_campus",
+        "plazas_totales": 167,
+        "plazas_rotacion": 167,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "167 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.60832,
+          43.520578
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-18",
+        "name": "Bolsa de aparcamiento Milla del Conocimiento / Campus–Cabueñes",
+        "tipo": "superficie_campus",
+        "plazas_totales": 159,
+        "plazas_rotacion": 159,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "159 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.677149,
+          43.533479
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-19",
+        "name": "Aparcamiento en superficie (116 plazas)",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 116,
+        "plazas_rotacion": 116,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "116 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675262,
+          43.534318
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-20",
+        "name": "Aparcamiento en superficie (116 plazas)",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 116,
+        "plazas_rotacion": 116,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "116 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675112,
+          43.531095
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-21",
+        "name": "Aparcamiento en superficie (164 plazas)",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 164,
+        "plazas_rotacion": 164,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "164 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.673666,
+          43.532319
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-22",
+        "name": "Aparcamiento en superficie (164 plazas)",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 164,
+        "plazas_rotacion": 164,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "164 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.67424,
+          43.538237
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-23",
+        "name": "Aparcamiento Disuasorio Estación Sanz Crespo / Museo Ferrocarril",
+        "tipo": "disuasorio",
+        "plazas_totales": 140,
+        "plazas_rotacion": 140,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "140 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.688777,
+          43.541321
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-24",
+        "name": "Aparcamiento en superficie (120 plazas)",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 120,
+        "plazas_rotacion": 120,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "120 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.695418,
+          43.54429
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-25",
+        "name": "Aparcamiento Jove / El Arbeyal–El Musel",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 240,
+        "plazas_rotacion": 240,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "240 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.695205,
+          43.536509
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-26",
+        "name": "Bolsa de aparcamiento La Calzada / Cuatro Caminos",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 800,
+        "plazas_rotacion": 800,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "800 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.700578,
+          43.550468
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-27",
+        "name": "Aparcamiento Jove / El Arbeyal–El Musel",
+        "tipo": "superficie_gran_bolsa",
+        "plazas_totales": 250,
+        "plazas_rotacion": 250,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "250 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.628805,
+          43.526209
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-28",
+        "name": "Bolsa de aparcamiento Milla del Conocimiento / Campus–Cabueñes",
+        "tipo": "superficie_campus",
+        "plazas_totales": 104,
+        "plazas_rotacion": 104,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "104 plazas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.668163,
+          43.533724
+        ]
+      },
+      "properties": {
+        "id": "pk-sup-29",
+        "name": "Aparcamiento Superficie El Solarón / Zona ORA",
+        "tipo": "superficie_ora",
+        "plazas_totales": 252,
+        "plazas_rotacion": 252,
+        "gratuito": true,
+        "ocupacion_tiempo_real": false,
+        "fuente": "OpenData Gijón id=452 (centroide polígono KML · PMUS 2019)",
+        "nota": "252 plazas"
+      }
+    }
+  ]
+}

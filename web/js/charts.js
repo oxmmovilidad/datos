@@ -275,7 +275,13 @@ window.OXM = window.OXM || {};
       this.bindAnalysisControls();
       this.bindExportButtons();
 
-      window.addEventListener("resize", () => this.resizeAll());
+      let resizeTimer = null;
+      window.addEventListener("resize", () => {
+        if (resizeTimer) clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+          this.resizeAll();
+        }, 180);
+      });
     },
 
     mountChart(key, elementId, option) {
@@ -587,9 +593,9 @@ window.OXM = window.OXM || {};
       );
 
       // Home Atlas 15 min contrast (top 4 + bottom 4 barrios)
-      const barriosSorted = [...(this.datasets.barrios.barrios || [])].sort(
-        (a, b) => b.atlas_score - a.atlas_score
-      );
+      const barriosSorted = [...(this.datasets.barrios.barrios || [])]
+        .filter((b) => typeof b.atlas_score === "number")
+        .sort((a, b) => b.atlas_score - a.atlas_score);
       const featured = [
         ...barriosSorted.slice(0, 4),
         ...barriosSorted.slice(-4)
@@ -1677,9 +1683,9 @@ window.OXM = window.OXM || {};
 
     renderAtlasMatrix() {
       const themes = this.datasets.barrios.themes || [];
-      const barrios = [...(this.datasets.barrios.barrios || [])].sort(
-        (a, b) => b.atlas_score - a.atlas_score
-      );
+      const barrios = [...(this.datasets.barrios.barrios || [])]
+        .filter((b) => typeof b.atlas_score === "number")
+        .sort((a, b) => b.atlas_score - a.atlas_score);
 
       this.csvStore["atlas-matrix"] = {
         headers: ["barrio", "distrito", "puntuacion_15m", ...themes.map((t) => t.label)],
@@ -2119,7 +2125,9 @@ window.OXM = window.OXM || {};
 
     resizeAll() {
       Object.values(this.instances).forEach((chart) => {
-        if (chart && !chart.isDisposed()) {
+        if (!chart || chart.isDisposed()) return;
+        const dom = typeof chart.getDom === "function" ? chart.getDom() : null;
+        if (dom && dom.offsetParent !== null) {
           chart.resize();
         }
       });

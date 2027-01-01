@@ -1,0 +1,8457 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2027-01-01T19:20:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 103191362,
+  "lat": 43.5381199,
+  "lon": -5.7120533,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Estación de Servicio Campa",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 315489155,
+  "lat": 43.5341938,
+  "lon": -5.6359469,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "El Molinón",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 315489452,
+  "lat": 43.5343909,
+  "lon": -5.6385768,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Las Mestas",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 315489684,
+  "lat": 43.5350264,
+  "lon": -5.6422412,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "El Parque",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 315489781,
+  "lat": 43.5360056,
+  "lon": -5.6448148,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "realtime",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Plaza de Toros",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "95",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 315489982,
+  "lat": 43.5374917,
+  "lon": -5.6481312,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Marques de Urquijo",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 315490350,
+  "lat": 43.5388087,
+  "lon": -5.6511783,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Fábrica de Gas",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 483574189,
+  "lat": 43.5377113,
+  "lon": -5.6533587,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Capuchinos",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 483574692,
+  "lat": 43.5375250,
+  "lon": -5.6536364,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Los Campos",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056810,
+  "lat": 43.5313181,
+  "lon": -5.6335383,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Dionisio de la Huerta",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056812,
+  "lat": 43.5363749,
+  "lon": -5.6477245,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Parque Las Cocheras",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056814,
+  "lat": 43.5372296,
+  "lon": -5.6502105,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Continental",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056816,
+  "lat": 43.5371296,
+  "lon": -5.6611747,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Begoña",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 500056818,
+  "lat": 43.5370320,
+  "lon": -5.6608274,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Begoña",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 500056830,
+  "lat": 43.5240947,
+  "lon": -5.6130226,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Universidad Laboral",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056832,
+  "lat": 43.5219142,
+  "lon": -5.6157512,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Jardín Botánico",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056834,
+  "lat": 43.5248410,
+  "lon": -5.6238991,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "INTRA",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056836,
+  "lat": 43.5289161,
+  "lon": -5.6306417,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Chalets",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056838,
+  "lat": 43.5230668,
+  "lon": -5.6135354,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Parque Tecnologico",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056839,
+  "lat": 43.5243145,
+  "lon": -5.6096527,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Tanatorio",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056841,
+  "lat": 43.5248201,
+  "lon": -5.6081360,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Hospital de Cabueñes",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056843,
+  "lat": 43.5248580,
+  "lon": -5.6084533,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Hospital de Cabueñes",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056845,
+  "lat": 43.5243725,
+  "lon": -5.6099580,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "Tanatorio",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "35",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 500056847,
+  "lat": 43.5287626,
+  "lon": -5.6305890,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Chalets",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 500056848,
+  "lat": 43.5264227,
+  "lon": -5.6272587,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Ctra. Villaviciosa (Escuela de Marina)",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056849,
+  "lat": 43.5246504,
+  "lon": -5.6237869,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "INTRA",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056851,
+  "lat": 43.5217128,
+  "lon": -5.6155576,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Jardín Botánico",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056858,
+  "lat": 43.5341815,
+  "lon": -5.6434204,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "La Asunción",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056860,
+  "lat": 43.5340419,
+  "lon": -5.6384053,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Las Mestas",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 500056861,
+  "lat": 43.5323586,
+  "lon": -5.6330300,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Guia",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 500056872,
+  "lat": 43.5350044,
+  "lon": -5.6461980,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "yes",
+    "highway": "bus_stop",
+    "name": "Plaza de Toros",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "83",
+    "shelter": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 500056878,
+  "lat": 43.5357457,
+  "lon": -5.6555121,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Reconquista",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "20",
+    "shelter": "no",
+    "tactile_paving": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 500056880,
+  "lat": 43.5354386,
+  "lon": -5.6526342,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Ramón y Cajal",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 500056882,
+  "lat": 43.5353014,
+  "lon": -5.6489702,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Codema",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 619746631,
+  "lat": 43.5403850,
+  "lon": -5.6844114,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Móstoles",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 949050909,
+  "lat": 43.5376529,
+  "lon": -5.6843503,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Plaza de La Habana",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 949098007,
+  "lat": 43.5405316,
+  "lon": -5.6752431,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Acuario",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "55"
+  }
+},
+{
+  "type": "node",
+  "id": 996165439,
+  "lat": 43.5387855,
+  "lon": -5.6847518,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cortes de Cádiz",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 996165464,
+  "lat": 43.5390030,
+  "lon": -5.6796923,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Comisaría",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 996165548,
+  "lat": 43.5377751,
+  "lon": -5.6832554,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Plaza de La Habana",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 998853294,
+  "lat": 43.5394888,
+  "lon": -5.6766335,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Acuario",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "13",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1016260527,
+  "lat": 43.5417971,
+  "lon": -5.7009255,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Florez Estrada",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1029614886,
+  "lat": 43.5414174,
+  "lon": -5.6586768,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Capua",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1029793148,
+  "lat": 43.5416257,
+  "lon": -5.6616838,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "El Parchís",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1029794517,
+  "lat": 43.5413767,
+  "lon": -5.6612819,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Parchís",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1032481565,
+  "lat": 43.5427331,
+  "lon": -5.6672889,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Pedro Duro",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1032498861,
+  "lat": 43.5419509,
+  "lon": -5.6643589,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:bench": "2023-04-24",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "Plaza del Carmen",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1032498917,
+  "lat": 43.5421910,
+  "lon": -5.6644907,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "Plaza del Carmen",
+    "public_transport": "platform",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1032499022,
+  "lat": 43.5416896,
+  "lon": -5.6652536,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Alvarez Garaya",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1044250126,
+  "lat": 43.5434407,
+  "lon": -5.6651222,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Jardines de la Reina",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1175610658,
+  "lat": 43.5402970,
+  "lon": -5.6817627,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2025-03-06",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Plaza de La Luz",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "11",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1175610812,
+  "lat": 43.5403434,
+  "lon": -5.6806738,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2025-03-06",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Revillagigedo",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "56",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1175611405,
+  "lat": 43.5405729,
+  "lon": -5.6835004,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2025-03-06",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Avenida de Galicia (Dirección El Cerillero)",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "route_ref": "5;12",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1175611432,
+  "lat": 43.5401013,
+  "lon": -5.6789802,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Revillagigedo",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "12",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1176148364,
+  "lat": 43.5392230,
+  "lon": -5.7007067,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Fátima",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1224766205,
+  "lat": 43.5416347,
+  "lon": -5.6947562,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Casa del Mar",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1224766216,
+  "lat": 43.5397913,
+  "lon": -5.6920133,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Cuatro Caminos",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "59",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1224766322,
+  "lat": 43.5426002,
+  "lon": -5.6951946,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Casa del Mar",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1224766678,
+  "lat": 43.5394822,
+  "lon": -5.7049214,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "INEM",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1224766754,
+  "lat": 43.5398315,
+  "lon": -5.6909600,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cuatro Caminos",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "9"
+  }
+},
+{
+  "type": "node",
+  "id": 1224766866,
+  "lat": 43.5394909,
+  "lon": -5.7070152,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camin del Rubin",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1224777573,
+  "lat": 43.5398793,
+  "lon": -5.7017136,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Gran Capitán",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1224777575,
+  "lat": 43.5404543,
+  "lon": -5.6994630,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Prao del Cubano",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1224870353,
+  "lat": 43.5394764,
+  "lon": -5.6659931,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:bench": "2022-09-11",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Humedal (Lado Semaforo)",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "51",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1224870368,
+  "lat": 43.5391703,
+  "lon": -5.6974083,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Uruguay",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "594"
+  }
+},
+{
+  "type": "node",
+  "id": 1224870412,
+  "lat": 43.5410408,
+  "lon": -5.6664407,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Iglesia de San José",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "16",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1224870504,
+  "lat": 43.5383380,
+  "lon": -5.6653698,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2026-08-27",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Plaza Europa",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "131",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1224870556,
+  "lat": 43.5394550,
+  "lon": -5.6949884,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ateneo",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "132",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1224870596,
+  "lat": 43.5392253,
+  "lon": -5.6663472,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Gota de Leche (Lado Magnus Blikstad)",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1224870716,
+  "lat": 43.5413853,
+  "lon": -5.6969104,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Peru",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1224870771,
+  "lat": 43.5384303,
+  "lon": -5.6854973,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Dos de Mayo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1224870809,
+  "lat": 43.5416318,
+  "lon": -5.6709470,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Playa de Poniente",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "54",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1224870863,
+  "lat": 43.5411276,
+  "lon": -5.7057730,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Barros",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1224870887,
+  "lat": 43.5418694,
+  "lon": -5.6676890,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Pedro Duro",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "15",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1224870932,
+  "lat": 43.5414912,
+  "lon": -5.7026046,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Martin",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1226251901,
+  "lat": 43.5402420,
+  "lon": -5.6875092,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Santa Olaya",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "10",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1226251902,
+  "lat": 43.5403106,
+  "lon": -5.6875950,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Santa Olaya",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "58",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1228171740,
+  "lat": 43.5233834,
+  "lon": -5.6793412,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Corte Inglés (C./ Velázquez)",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1228171824,
+  "lat": 43.5221674,
+  "lon": -5.6774169,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Parque Antonio Ortega",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1228171894,
+  "lat": 43.5214977,
+  "lon": -5.6769566,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Parque Antonio Ortega",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1228171964,
+  "lat": 43.5200832,
+  "lon": -5.6741240,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Montevil Oeste",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1228231428,
+  "lat": 43.5196414,
+  "lon": -5.6740218,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Montevil Oeste",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1229430876,
+  "lat": 43.5181025,
+  "lon": -5.6697198,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "General Gutiérrez Mellado",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "124"
+  }
+},
+{
+  "type": "node",
+  "id": 1229431720,
+  "lat": 43.5177575,
+  "lon": -5.6684244,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Eduardo Varela",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "399"
+  }
+},
+{
+  "type": "node",
+  "id": 1229432092,
+  "lat": 43.5179824,
+  "lon": -5.6712914,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Antonio Machado",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "393"
+  }
+},
+{
+  "type": "node",
+  "id": 1229623266,
+  "lat": 43.5186785,
+  "lon": -5.6699631,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Calle Azorín",
+    "name:ast": "Cai Azorín",
+    "name:es": "Calle Azorín",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1229668379,
+  "lat": 43.5186449,
+  "lon": -5.6658675,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ronda Exterior",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "121",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1229668427,
+  "lat": 43.5198647,
+  "lon": -5.6652940,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Río Narcea",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "220"
+  }
+},
+{
+  "type": "node",
+  "id": 1229668467,
+  "lat": 43.5218359,
+  "lon": -5.6653273,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:shelter": "2026-12-01",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Río Nalon",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1229684059,
+  "lat": 43.5236127,
+  "lon": -5.6671446,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Dolores",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1229684077,
+  "lat": 43.5196362,
+  "lon": -5.6656159,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Río Cares",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1229684100,
+  "lat": 43.5209772,
+  "lon": -5.6647272,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Iglesia de Contrueces",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1229684126,
+  "lat": 43.5234272,
+  "lon": -5.6670795,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Dolores",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1233785707,
+  "lat": 43.5425319,
+  "lon": -5.7095099,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Residencia Geriatrica",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1235385938,
+  "lat": 43.5318749,
+  "lon": -5.6660918,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:shelter": "2025-06-19",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Pérez de Ayala",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1235385941,
+  "lat": 43.5315441,
+  "lon": -5.6660694,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:shelter": "2025-04-03",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Eleuterio Quintanilla",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "129",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1236167408,
+  "lat": 43.5323704,
+  "lon": -5.6561193,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hermanos Felgueroso",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1236167484,
+  "lat": 43.5316878,
+  "lon": -5.6554535,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hermanos Felgueroso",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1236167515,
+  "lat": 43.5322452,
+  "lon": -5.6528055,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Leopoldo Alas",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1236167789,
+  "lat": 43.5293894,
+  "lon": -5.6441600,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Viesques",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1236305529,
+  "lat": 43.5261660,
+  "lon": -5.6423997,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Viñao",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1236305712,
+  "lat": 43.5254450,
+  "lon": -5.6422553,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Cruce Viñao",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1236507743,
+  "lat": 43.5234665,
+  "lon": -5.6341382,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Escuela Politecnica de Ingenieria",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1236508238,
+  "lat": 43.5244906,
+  "lon": -5.6368536,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Escuela Politecnica de Ingenieria",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1236564630,
+  "lat": 43.5256067,
+  "lon": -5.6283370,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Escuela de Marina",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1236564634,
+  "lat": 43.5256578,
+  "lon": -5.6288296,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Escuela de Marina",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1236564644,
+  "lat": 43.5229467,
+  "lon": -5.6260859,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Aulario",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1236564682,
+  "lat": 43.5246450,
+  "lon": -5.6266643,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Aulario",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1236633015,
+  "lat": 43.5232245,
+  "lon": -5.6231365,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Edificio de Energia",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1236633267,
+  "lat": 43.5230466,
+  "lon": -5.6230136,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Edificio de Energia",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1237960673,
+  "lat": 43.5275068,
+  "lon": -5.6670085,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2022-08-17",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Valencia",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "127",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1237960677,
+  "lat": 43.5288783,
+  "lon": -5.6668024,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Marcelino",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1237960703,
+  "lat": 43.5291561,
+  "lon": -5.6666282,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2026-12-27",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Marcelino",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "128",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1237960722,
+  "lat": 43.5319484,
+  "lon": -5.6631119,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Los Fresnos",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1237960760,
+  "lat": 43.5315089,
+  "lon": -5.6597834,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Alfonso Camín",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1237960770,
+  "lat": 43.5318322,
+  "lon": -5.6629803,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Los Fresnos",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1237960819,
+  "lat": 43.5269818,
+  "lon": -5.6672412,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ana María",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1237960845,
+  "lat": 43.5318684,
+  "lon": -5.6567357,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Fuente del Real",
+    "public_transport": "platform",
+    "ref": "187",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1237982616,
+  "lat": 43.5272006,
+  "lon": -5.6720990,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Iglesia de San Miguel",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1237982684,
+  "lat": 43.5274617,
+  "lon": -5.6722316,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Iglesia de San Miguel",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1238742820,
+  "lat": 43.5315436,
+  "lon": -5.6520776,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Maria Cristina",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1238743128,
+  "lat": 43.5313127,
+  "lon": -5.6467006,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Usandizaga",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1239254788,
+  "lat": 43.5341786,
+  "lon": -5.6461070,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Estación de Servicio Viesques",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1239254796,
+  "lat": 43.5439340,
+  "lon": -5.6633502,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Instituto",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1239254830,
+  "lat": 43.5428500,
+  "lon": -5.7082675,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Residencia Geriatrica",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1239254869,
+  "lat": 43.5410235,
+  "lon": -5.7081873,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rubín",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1239288290,
+  "lat": 43.5399290,
+  "lon": -5.6579016,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:shelter": "2023-04-29",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "La Plazuela",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1239288339,
+  "lat": 43.5324489,
+  "lon": -5.6458930,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Feijoo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1239288353,
+  "lat": 43.5355133,
+  "lon": -5.6468099,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Pintor Marola",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1239288381,
+  "lat": 43.5326253,
+  "lon": -5.6457679,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Feijoo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1239288391,
+  "lat": 43.5386221,
+  "lon": -5.6554394,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Cruz Roja",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1251652373,
+  "lat": 43.5377813,
+  "lon": -5.7094720,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Carretera de Avilés (El Cerilleru)",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1257531353,
+  "lat": 43.5247997,
+  "lon": -5.6798571,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Corte Inglés",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1269907450,
+  "lat": 43.5314260,
+  "lon": -5.6494917,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "General Suarez Valdes",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1269931489,
+  "lat": 43.5583006,
+  "lon": -5.7036391,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Muselín",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1269931490,
+  "lat": 43.5498678,
+  "lon": -5.7001658,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hospital de Jove",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 1269931493,
+  "lat": 43.5523466,
+  "lon": -5.7009864,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Portuarios",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1269931505,
+  "lat": 43.5475260,
+  "lon": -5.6994478,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camín de la Iglesia",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1269931527,
+  "lat": 43.5584959,
+  "lon": -5.7035668,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Muselín",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1272276212,
+  "lat": 43.5417419,
+  "lon": -5.6956622,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Daniel Cerra",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1272276230,
+  "lat": 43.5425405,
+  "lon": -5.6984944,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Federica Montseny",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1272334869,
+  "lat": 43.5370372,
+  "lon": -5.6738111,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Estación del ferrocarril (Oeste)",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1272334936,
+  "lat": 43.5375064,
+  "lon": -5.6752121,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Estacion del ferrocarril (E.P.)",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1272334985,
+  "lat": 43.5372498,
+  "lon": -5.6735230,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Estación del ferrocarril (Este)",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1273487845,
+  "lat": 43.5388341,
+  "lon": -5.6718372,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Teodoro Cuesta",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1274494610,
+  "lat": 43.5398676,
+  "lon": -5.6716801,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Sanz Crespo",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1274494630,
+  "lat": 43.5486261,
+  "lon": -5.6991569,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Casas JOP",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1274494640,
+  "lat": 43.5399018,
+  "lon": -5.6722542,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Sanz Crespo",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1274494644,
+  "lat": 43.5569416,
+  "lon": -5.7023213,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Control",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1274494652,
+  "lat": 43.5656368,
+  "lon": -5.7023349,
+  "tags": {
+    "bench": "yes",
+    "highway": "bus_stop",
+    "name": "El Musel",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1274494660,
+  "lat": 43.5565675,
+  "lon": -5.7022949,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Control",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567722,
+  "lat": 43.5314353,
+  "lon": -5.6720421,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2026-12-27",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Colegio Rey Pelayo",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567724,
+  "lat": 43.5251822,
+  "lon": -5.6765073,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Álava",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567733,
+  "lat": 43.5295749,
+  "lon": -5.6715542,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Soria",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567761,
+  "lat": 43.5301795,
+  "lon": -5.6715780,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2025-03-26",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Soria",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567771,
+  "lat": 43.5364271,
+  "lon": -5.6662369,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2024-03-27",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Prendes Pando",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567773,
+  "lat": 43.5342920,
+  "lon": -5.6690213,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Llaranes",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567777,
+  "lat": 43.5383315,
+  "lon": -5.6673960,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Estación de Autobuses",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567782,
+  "lat": 43.5322916,
+  "lon": -5.6714301,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Poligono de Pumarin",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567784,
+  "lat": 43.5320562,
+  "lon": -5.6700751,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Severo Ochoa (Rey Pelayo)",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567792,
+  "lat": 43.5341490,
+  "lon": -5.6703823,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2023-07-04",
+    "highway": "bus_stop",
+    "name": "Carlos Marx",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567800,
+  "lat": 43.5235796,
+  "lon": -5.6727941,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "La Mancha",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567806,
+  "lat": 43.5245083,
+  "lon": -5.6749134,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Río Eo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567870,
+  "lat": 43.5364674,
+  "lon": -5.6687305,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "L'Infiestu",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567879,
+  "lat": 43.5245482,
+  "lon": -5.6752529,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Rio Eo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567887,
+  "lat": 43.5347366,
+  "lon": -5.6682390,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2023-02-04",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Manuel Llaneza",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567937,
+  "lat": 43.5252339,
+  "lon": -5.6781678,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "C.M.I. Gijón Sur",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567949,
+  "lat": 43.5258207,
+  "lon": -5.6726125,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Gaspar García Laviana",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1277567958,
+  "lat": 43.5259110,
+  "lon": -5.6724015,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Gaspar García Laviana",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1279858118,
+  "lat": 43.5335174,
+  "lon": -5.6326183,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Guía",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1279858385,
+  "lat": 43.5342706,
+  "lon": -5.6206718,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Plaza Villamanín",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1279858454,
+  "lat": 43.5288190,
+  "lon": -5.6131472,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Candenal",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1279858463,
+  "lat": 43.5335359,
+  "lon": -5.6333047,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Campu La Guía",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1279858525,
+  "lat": 43.5340893,
+  "lon": -5.6210394,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Plaza Villamanín",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1283168102,
+  "lat": 43.5355171,
+  "lon": -5.6232138,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Iglesia de San Julián",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1283168122,
+  "lat": 43.5356029,
+  "lon": -5.6230042,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Dionisio Cifuentes",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1283168293,
+  "lat": 43.5316804,
+  "lon": -5.6135322,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camín de Bérbora",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1283168337,
+  "lat": 43.5334840,
+  "lon": -5.6171595,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Museo Evaristo Valle",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1283168586,
+  "lat": 43.5330738,
+  "lon": -5.6278054,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Profesor Pérez Pimentel",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1283168672,
+  "lat": 43.5330416,
+  "lon": -5.6276685,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Profesor Pérez Pimentel",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1283168743,
+  "lat": 43.5313771,
+  "lon": -5.6131569,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camín de Bérbora",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1285547180,
+  "lat": 43.5312966,
+  "lon": -5.6738234,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puerto de Tarna",
+    "public_transport": "platform",
+    "shelter": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1285547189,
+  "lat": 43.5338248,
+  "lon": -5.6760857,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Puerto de San Isidro",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1285547204,
+  "lat": 43.5317995,
+  "lon": -5.6766629,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puerto del Pontón",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1285547209,
+  "lat": 43.5336347,
+  "lon": -5.6761239,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Puerto Tarna",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1285547215,
+  "lat": 43.5328709,
+  "lon": -5.6744323,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Puerto de Somiedo",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1285547226,
+  "lat": 43.5314846,
+  "lon": -5.6737933,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puerto de Tarna",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1397834902,
+  "lat": 43.5335701,
+  "lon": -5.6485666,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Calderon de la Barca",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1769002588,
+  "lat": 43.5389283,
+  "lon": -5.6454438,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Avenida de Castilla",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1801574211,
+  "lat": 43.5388696,
+  "lon": -5.6794934,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Comisaría",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1867489734,
+  "lat": 43.5385524,
+  "lon": -5.6531722,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Luciano Castañón",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1889052268,
+  "lat": 43.5392592,
+  "lon": -5.6516403,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Fabrica de Gas",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2675751605,
+  "lat": 43.5363526,
+  "lon": -5.6437417,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Carreño Miranda",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2675751606,
+  "lat": 43.5381245,
+  "lon": -5.6475609,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Marques de Urquijo",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2675837846,
+  "lat": 43.5284332,
+  "lon": -5.6128780,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Candenal",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2675837851,
+  "lat": 43.5263661,
+  "lon": -5.6139738,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Crisantemos",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2675837855,
+  "lat": 43.5265629,
+  "lon": -5.6137023,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Crisantemos",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2675837860,
+  "lat": 43.5240167,
+  "lon": -5.6728604,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "La Mancha",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473978,
+  "lat": 43.5280224,
+  "lon": -5.6416766,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Albert Einstein",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473979,
+  "lat": 43.5280438,
+  "lon": -5.6419991,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Albert Einstein",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473980,
+  "lat": 43.5251071,
+  "lon": -5.6799590,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Corte Inglés",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473981,
+  "lat": 43.5330429,
+  "lon": -5.6538218,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Avelino G. Mallada",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473982,
+  "lat": 43.5189389,
+  "lon": -5.6836391,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Biblioteca",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473983,
+  "lat": 43.5156463,
+  "lon": -5.6782447,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:shelter": "2023-02-02",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Bomberos",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473984,
+  "lat": 43.5155393,
+  "lon": -5.6781385,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Bomberos",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473985,
+  "lat": 43.5168556,
+  "lon": -5.6779396,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2024-06-13",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Campo de Futbol",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473987,
+  "lat": 43.5359687,
+  "lon": -5.6670617,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Cangas de Onis",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473988,
+  "lat": 43.5095203,
+  "lon": -5.6789243,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Centro Nuevas Tecnologias",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473989,
+  "lat": 43.5273196,
+  "lon": -5.6441163,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Corin Tellado",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473990,
+  "lat": 43.5273589,
+  "lon": -5.6444458,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Corin Tellado",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473991,
+  "lat": 43.5188013,
+  "lon": -5.6836548,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Hogar",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473992,
+  "lat": 43.5271960,
+  "lon": -5.6299856,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Escuela de Marina",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473993,
+  "lat": 43.5273736,
+  "lon": -5.6299545,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Escuela de Marina",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473994,
+  "lat": 43.5321362,
+  "lon": -5.6506233,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Maria Cristina",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473995,
+  "lat": 43.5270621,
+  "lon": -5.6210395,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:bench": "2023-04-29",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Intra",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473996,
+  "lat": 43.5272607,
+  "lon": -5.6211960,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Intra",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473997,
+  "lat": 43.5089695,
+  "lon": -5.6748369,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Jenaro Suárez P.",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473998,
+  "lat": 43.5119424,
+  "lon": -5.6782922,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Carbayera",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677473999,
+  "lat": 43.5114536,
+  "lon": -5.6786003,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Carbayera",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677474000,
+  "lat": 43.5273505,
+  "lon": -5.6461767,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Muros de Galicia",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2677474001,
+  "lat": 43.5278269,
+  "lon": -5.6478160,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Muros de Galicia",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2677474002,
+  "lat": 43.5358279,
+  "lon": -5.6530310,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Pablo Iglesias",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2677474003,
+  "lat": 43.5179301,
+  "lon": -5.6817807,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "check_date:shelter": "2025-04-23",
+    "highway": "bus_stop",
+    "name": "Parque Roces",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677474004,
+  "lat": 43.5180555,
+  "lon": -5.6817914,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Parque Roces",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2677474005,
+  "lat": 43.5117586,
+  "lon": -5.6666912,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Plaza de La Braña",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677474006,
+  "lat": 43.5275514,
+  "lon": -5.6770561,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puerta del Sol",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2677474007,
+  "lat": 43.5313384,
+  "lon": -5.6496887,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Esperanto",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677474009,
+  "lat": 43.5099610,
+  "lon": -5.6719160,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "Ramón G. Lozana",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677474010,
+  "lat": 43.5210311,
+  "lon": -5.6845099,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Santa Barbara",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677589615,
+  "lat": 43.5092052,
+  "lon": -5.6779448,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Centro Nuevas Tecnologias",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677589621,
+  "lat": 43.5269986,
+  "lon": -5.6772877,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Estación Servicio Foro",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677589626,
+  "lat": 43.5321640,
+  "lon": -5.6486540,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "General Suarez Valdes (Feijoo)",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677589628,
+  "lat": 43.5103520,
+  "lon": -5.6745922,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2024-04-22",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Jenaro Suarez P.",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677589629,
+  "lat": 43.5113075,
+  "lon": -5.6718364,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2026-01-13",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Ramón G. Lozana",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677589634,
+  "lat": 43.5304571,
+  "lon": -5.6487829,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hospital Covadonga",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2677589640,
+  "lat": 43.5213715,
+  "lon": -5.6838737,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Santa Barbara",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540345,
+  "lat": 43.5254430,
+  "lon": -5.7168589,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Agricultura",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540346,
+  "lat": 43.5254048,
+  "lon": -5.7170393,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Agricultura",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540347,
+  "lat": 43.5304357,
+  "lon": -5.6961557,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ambulatorio",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540348,
+  "lat": 43.5304651,
+  "lon": -5.6965695,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ambulatorio",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540349,
+  "lat": 43.5249622,
+  "lon": -5.7124943,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Avda. Lloreda",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540350,
+  "lat": 43.5250268,
+  "lon": -5.7128537,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Avda. Lloreda",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540352,
+  "lat": 43.5253837,
+  "lon": -5.7120364,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bankunion 2 (Control)",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540353,
+  "lat": 43.5140398,
+  "lon": -5.5864674,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camin de Deva",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540354,
+  "lat": 43.5139028,
+  "lon": -5.5866351,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camin de Deva",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540355,
+  "lat": 43.5315885,
+  "lon": -5.5977408,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camino Playa de la Ñora",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540356,
+  "lat": 43.5316590,
+  "lon": -5.5975940,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camino Playa de la Ñora",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540357,
+  "lat": 43.5357544,
+  "lon": -5.6023993,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camino de los Avellanos",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540358,
+  "lat": 43.5359016,
+  "lon": -5.6022748,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camino de los Avellanos",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540363,
+  "lat": 43.5462819,
+  "lon": -5.6105736,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camino de los Olivos",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540369,
+  "lat": 43.5464240,
+  "lon": -5.6104919,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camino de los Olivos",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540374,
+  "lat": 43.5462835,
+  "lon": -5.6363009,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camping",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540379,
+  "lat": 43.5465191,
+  "lon": -5.6365375,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camping",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540384,
+  "lat": 43.5294512,
+  "lon": -5.7013305,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Campones 142",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540390,
+  "lat": 43.5294844,
+  "lon": -5.7004209,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Campones 142",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540395,
+  "lat": 43.5049430,
+  "lon": -5.5850510,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Casa El Faque",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540402,
+  "lat": 43.5050604,
+  "lon": -5.5850373,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Casa El Faque",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540407,
+  "lat": 43.5205374,
+  "lon": -5.5886486,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cruce Carretera General",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540413,
+  "lat": 43.5206343,
+  "lon": -5.5887335,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cruce Carretera General",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540418,
+  "lat": 43.5278211,
+  "lon": -5.5937525,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cruce Infanzon",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540423,
+  "lat": 43.5279924,
+  "lon": -5.5937568,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cruce Infanzon",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540428,
+  "lat": 43.5225038,
+  "lon": -5.5890060,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Infanzon",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540434,
+  "lat": 43.5226800,
+  "lon": -5.5891504,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Infanzon",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540439,
+  "lat": 43.5112007,
+  "lon": -5.5872760,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Mirador",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540445,
+  "lat": 43.5111221,
+  "lon": -5.5874606,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Mirador",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540451,
+  "lat": 43.5183727,
+  "lon": -5.5883293,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Pinal 2",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540454,
+  "lat": 43.5183115,
+  "lon": -5.5884640,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Pinal 2",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540459,
+  "lat": 43.5263939,
+  "lon": -5.5911852,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "El Tasqueru",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540464,
+  "lat": 43.5264152,
+  "lon": -5.5909769,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Tasqueru",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540469,
+  "lat": 43.5347181,
+  "lon": -5.6899577,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Estacion de Servicios Poligono Bankunion 1",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540474,
+  "lat": 43.5348422,
+  "lon": -5.6908848,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Estacion de Servicios Pol Bankunion 1",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540479,
+  "lat": 43.5482255,
+  "lon": -5.6125918,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Finca Potros",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540484,
+  "lat": 43.5483647,
+  "lon": -5.6128160,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Finca Potros",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540489,
+  "lat": 43.5461974,
+  "lon": -5.6389110,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Hotel",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540493,
+  "lat": 43.5252149,
+  "lon": -5.7105163,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Juvería",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540499,
+  "lat": 43.5258390,
+  "lon": -5.7089820,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Juvería",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540504,
+  "lat": 43.5463553,
+  "lon": -5.6303634,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Granja (Providencia)",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540509,
+  "lat": 43.5465077,
+  "lon": -5.6303687,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "La Granja (Providencia)",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540514,
+  "lat": 43.5405374,
+  "lon": -5.6056414,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Peñuca",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540519,
+  "lat": 43.5405795,
+  "lon": -5.6053457,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "La Peñuca",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540524,
+  "lat": 43.5435423,
+  "lon": -5.6111149,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Los Madroños",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540529,
+  "lat": 43.5437082,
+  "lon": -5.6109708,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Los Madroños",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540534,
+  "lat": 43.5394242,
+  "lon": -5.6480133,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Manso",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540540,
+  "lat": 43.5402577,
+  "lon": -5.6509828,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Menendez Pelayo",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540545,
+  "lat": 43.5270981,
+  "lon": -5.7127576,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Metalurgia",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540549,
+  "lat": 43.5272837,
+  "lon": -5.7127730,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Metalurgia",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540554,
+  "lat": 43.5449224,
+  "lon": -5.6088853,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Monteviento",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540560,
+  "lat": 43.5450203,
+  "lon": -5.6091173,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Monteviento",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540566,
+  "lat": 43.5454186,
+  "lon": -5.6259663,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Navalon",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540571,
+  "lat": 43.5455288,
+  "lon": -5.6260253,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Navalon",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540577,
+  "lat": 43.5423598,
+  "lon": -5.6419294,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Oasis",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540581,
+  "lat": 43.5460280,
+  "lon": -5.6219000,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Peñarrubia",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540582,
+  "lat": 43.5460254,
+  "lon": -5.6221515,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Peñarrubia",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540585,
+  "lat": 43.5285620,
+  "lon": -5.7153374,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Poligono Bankunion 2",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540591,
+  "lat": 43.5287601,
+  "lon": -5.7153333,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Poligono Bankunion 2",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540596,
+  "lat": 43.5333340,
+  "lon": -5.6920584,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Poligono de Bankunion 1",
+    "public_transport": "platform",
+    "ref": "295"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540602,
+  "lat": 43.5330373,
+  "lon": -5.6926672,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Poligono de Bankunion",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540608,
+  "lat": 43.5319445,
+  "lon": -5.6721824,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2022-11-19",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Polígono de Pumarín",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540613,
+  "lat": 43.5489294,
+  "lon": -5.6165861,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Providencia",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540618,
+  "lat": 43.5489005,
+  "lon": -5.6169399,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Providencia",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540623,
+  "lat": 43.5277884,
+  "lon": -5.7055719,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puente Ronda",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540651,
+  "lat": 43.5278534,
+  "lon": -5.7057738,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puente Ronda",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540656,
+  "lat": 43.5477089,
+  "lon": -5.6180789,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Recreo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540661,
+  "lat": 43.5477174,
+  "lon": -5.6182856,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Recreo",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540666,
+  "lat": 43.5444952,
+  "lon": -5.6411858,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Sanatorio Maritimo",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540672,
+  "lat": 43.5446885,
+  "lon": -5.6412027,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Sanatorio Maritimo",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2679540676,
+  "lat": 43.5464186,
+  "lon": -5.6387882,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Urbanizacion el Rinconin",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2681065303,
+  "lat": 43.4990618,
+  "lon": -5.5840150,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementeriu de Deva",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2683326101,
+  "lat": 43.5372472,
+  "lon": -5.6994567,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "L'Algodonera",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2683326102,
+  "lat": 43.5385899,
+  "lon": -5.7014503,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Parque Julián Besteiro",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2683326115,
+  "lat": 43.5219632,
+  "lon": -5.6685421,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2026-12-08",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Carretera Carbonera 36",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2683326124,
+  "lat": 43.5382453,
+  "lon": -5.7046894,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Centro Municipal de Empresas",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2683326126,
+  "lat": 43.5383099,
+  "lon": -5.7063077,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cerilleru",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "110",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2683326129,
+  "lat": 43.5390653,
+  "lon": -5.6663585,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "La Gota de Leche",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "50",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2683326130,
+  "lat": 43.5236073,
+  "lon": -5.6680326,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:shelter": "2026-12-08",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Hogar del Llano",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2683326131,
+  "lat": 43.5369979,
+  "lon": -5.6649082,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Avenida Schulz (La Puerta La Villa)",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2683326132,
+  "lat": 43.5410675,
+  "lon": -5.6712641,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Museo del Ferrocarril",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "14",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2683326135,
+  "lat": 43.5196451,
+  "lon": -5.6719187,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Plaza Juan A. Rubio",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2683326137,
+  "lat": 43.5344038,
+  "lon": -5.6655048,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:shelter": "2025-06-19",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "San José",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2688838112,
+  "lat": 43.5237847,
+  "lon": -5.6678668,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:shelter": "2026-12-08",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Carretera Carbonera 11",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "126",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2688838115,
+  "lat": 43.5383170,
+  "lon": -5.7048577,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Centro Municipal de Empresas",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2688838118,
+  "lat": 43.5218527,
+  "lon": -5.6684693,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:shelter": "2026-12-08",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Estación de Servicio Contrueces",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "125",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2688838119,
+  "lat": 43.5405622,
+  "lon": -5.6836735,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Natahoyo",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "57"
+  }
+},
+{
+  "type": "node",
+  "id": 2688838120,
+  "lat": 43.5387063,
+  "lon": -5.7015444,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Fátima",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2688838123,
+  "lat": 43.5391032,
+  "lon": -5.6660085,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:bench": "2023-08-03",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Humedal (Lado Cabina)",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "76",
+    "shelter": "yes",
+    "tactile_paving": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2688838131,
+  "lat": 43.5367567,
+  "lon": -5.6648571,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2023-06-07",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Mieres",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2688838142,
+  "lat": 43.5193173,
+  "lon": -5.6720601,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Plaza Juan A. Rubio",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2688838148,
+  "lat": 43.5211277,
+  "lon": -5.6661910,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Río Nalon",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "123",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2688838149,
+  "lat": 43.5344649,
+  "lon": -5.6653989,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2025-06-19",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "San José",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026199,
+  "lat": 43.5066794,
+  "lon": -5.6894924,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "APTA",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026222,
+  "lat": 43.5066934,
+  "lon": -5.6896997,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "APTA",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026229,
+  "lat": 43.5051634,
+  "lon": -5.6927642,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Benjamin Franklin",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026230,
+  "lat": 43.5460582,
+  "lon": -5.6980333,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camino de la Iglesia",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026231,
+  "lat": 43.5187037,
+  "lon": -5.6862210,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Central Electrica",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026232,
+  "lat": 43.5179178,
+  "lon": -5.6864148,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Central Electrica",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026233,
+  "lat": 43.5082154,
+  "lon": -5.6899468,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Decathlon",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026234,
+  "lat": 43.5088671,
+  "lon": -5.6898838,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Decathlon",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026235,
+  "lat": 43.5113905,
+  "lon": -5.6873798,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Desguace",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026237,
+  "lat": 43.5120203,
+  "lon": -5.6870867,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Desguace",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026238,
+  "lat": 43.4999104,
+  "lon": -5.7047486,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Entrada de AS-18",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026239,
+  "lat": 43.5038860,
+  "lon": -5.6970838,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Pañeda",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026240,
+  "lat": 43.5039586,
+  "lon": -5.6964358,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Pañeda",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026241,
+  "lat": 43.4983231,
+  "lon": -5.7022644,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Poligono de Porceyo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026242,
+  "lat": 43.4991702,
+  "lon": -5.7034048,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Poligono de Porceyo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026243,
+  "lat": 43.5102805,
+  "lon": -5.6920122,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Alcampo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026244,
+  "lat": 43.5012658,
+  "lon": -5.7045524,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Porceyo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026246,
+  "lat": 43.5009660,
+  "lon": -5.6980529,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "SUZUKI",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026247,
+  "lat": 43.5009988,
+  "lon": -5.6977884,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "SUZUKI",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026248,
+  "lat": 43.5000198,
+  "lon": -5.7045402,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Salida a AS-18",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026249,
+  "lat": 43.4997047,
+  "lon": -5.6997575,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "VICASA",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2691026250,
+  "lat": 43.4996796,
+  "lon": -5.6999980,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "VICASA",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3365776511,
+  "lat": 43.4844620,
+  "lon": -5.6553870,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Vega",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3365913867,
+  "lat": 43.4923016,
+  "lon": -5.6497725,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Centro de Salud de Vega",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3365913868,
+  "lat": 43.4859629,
+  "lon": -5.6538577,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Transformador",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3365913869,
+  "lat": 43.4870163,
+  "lon": -5.6517159,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mercado",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366219651,
+  "lat": 43.4937319,
+  "lon": -5.6475930,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Avenida La Camocha",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366219652,
+  "lat": 43.5143769,
+  "lon": -5.6587635,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Contrueces",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3366219653,
+  "lat": 43.5274327,
+  "lon": -5.6505713,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Daniel Palacio",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366219654,
+  "lat": 43.4972361,
+  "lon": -5.6557411,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Escuelas de Granda",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366219655,
+  "lat": 43.5000777,
+  "lon": -5.6581728,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Granda",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366219656,
+  "lat": 43.5218545,
+  "lon": -5.6550714,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Coría",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366219657,
+  "lat": 43.5103517,
+  "lon": -5.6596293,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Cuesta La Piedra",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366219658,
+  "lat": 43.5050274,
+  "lon": -5.6574130,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Flor de Granda",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366219659,
+  "lat": 43.4944122,
+  "lon": -5.6503539,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Los Puyos",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366219660,
+  "lat": 43.5245453,
+  "lon": -5.6519083,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mar Cantábrico",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366340237,
+  "lat": 43.5329239,
+  "lon": -5.6523767,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Avelino G. Mallada",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3366340238,
+  "lat": 43.5357572,
+  "lon": -5.6586851,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cabrales",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366340239,
+  "lat": 43.5308887,
+  "lon": -5.6525278,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Conde de Toreno",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366340241,
+  "lat": 43.5295801,
+  "lon": -5.6526496,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Teyerona",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366340242,
+  "lat": 43.5350587,
+  "lon": -5.6536896,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Residencia El Carmen",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534015,
+  "lat": 43.4935126,
+  "lon": -5.6477318,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Avenida La Camocha",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534016,
+  "lat": 43.4922660,
+  "lon": -5.6499548,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Centro de Salud de Vega",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534017,
+  "lat": 43.5143677,
+  "lon": -5.6589063,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Contrueces",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534018,
+  "lat": 43.5272493,
+  "lon": -5.6505990,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Daniel Palacio",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534019,
+  "lat": 43.4871260,
+  "lon": -5.6518317,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Roble",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534020,
+  "lat": 43.4861118,
+  "lon": -5.6537132,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Transformador",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534021,
+  "lat": 43.4969483,
+  "lon": -5.6555432,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Escuelas de Granda",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534022,
+  "lat": 43.5358428,
+  "lon": -5.6591137,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Francisco de Paula",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534023,
+  "lat": 43.4998716,
+  "lon": -5.6582476,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Granda",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534025,
+  "lat": 43.5048123,
+  "lon": -5.6575630,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Flor de Granda",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534026,
+  "lat": 43.5102710,
+  "lon": -5.6597400,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Cuesta La Piedra",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534027,
+  "lat": 43.5311769,
+  "lon": -5.6554315,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Paz",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534028,
+  "lat": 43.5293256,
+  "lon": -5.6530829,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Teyerona",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534029,
+  "lat": 43.5202519,
+  "lon": -5.6587562,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Las Quintanas",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534030,
+  "lat": 43.4943537,
+  "lon": -5.6501857,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Los Puyos",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534031,
+  "lat": 43.5243305,
+  "lon": -5.6525433,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Mar Cantábrico",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3366534032,
+  "lat": 43.5334611,
+  "lon": -5.6572462,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Patronato",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3378437781,
+  "lat": 43.5259327,
+  "lon": -5.6834775,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Dolores Ibárruri",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3378437782,
+  "lat": 43.5384177,
+  "lon": -5.6746497,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Nuevos Juzgados",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3378437784,
+  "lat": 43.5356328,
+  "lon": -5.6755780,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puerto Pajares",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3378437786,
+  "lat": 43.5308206,
+  "lon": -5.6725026,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "check_date:shelter": "2025-03-26",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Urgisa",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3378514239,
+  "lat": 43.5299500,
+  "lon": -5.6444000,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Viesques",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3385399261,
+  "lat": 43.5287568,
+  "lon": -5.6781518,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Centro de Salud de Pumarín",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3385399263,
+  "lat": 43.5352825,
+  "lon": -5.6749227,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Puerto Pajares",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3661181065,
+  "lat": 43.5526803,
+  "lon": -5.7010251,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Portuarios",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4440621272,
+  "lat": 43.5256119,
+  "lon": -5.6643670,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "covered": "no",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Luis Heredia",
+    "network": "CTA",
+    "network:wikidata": "Q5784322",
+    "operator": "CTA",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4461448105,
+  "lat": 43.5367906,
+  "lon": -5.6603503,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "covered": "no",
+    "highway": "bus_stop",
+    "network": "Centrobus (Gijón - Oviedo)",
+    "operator": "CTA",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4931383809,
+  "lat": 43.5359249,
+  "lon": -5.6568873,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Rendueles Llanos",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4931574639,
+  "lat": 43.5405311,
+  "lon": -5.7010454,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hernán Cortés",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4932035543,
+  "lat": 43.5437534,
+  "lon": -5.7049303,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Avd. Lauredal",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4932035544,
+  "lat": 43.5437854,
+  "lon": -5.7053557,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Avd. Lauredal",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703480,
+  "lat": 43.5219455,
+  "lon": -5.7153086,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Lloreda",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703482,
+  "lat": 43.5220049,
+  "lon": -5.7151640,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Lloreda",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703483,
+  "lat": 43.5146146,
+  "lon": -5.7266616,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Jose Llama",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703484,
+  "lat": 43.5145244,
+  "lon": -5.7259222,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Jose Llama",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703485,
+  "lat": 43.5107405,
+  "lon": -5.7272824,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Luis Infiesta",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703488,
+  "lat": 43.5106469,
+  "lon": -5.7275359,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Luis Infiesta",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703490,
+  "lat": 43.5065701,
+  "lon": -5.7291584,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Luis Vereterra",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703492,
+  "lat": 43.5064356,
+  "lon": -5.7290027,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Luis Vereterra",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703494,
+  "lat": 43.5046350,
+  "lon": -5.7283551,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Curva",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703496,
+  "lat": 43.5044162,
+  "lon": -5.7277810,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Curva",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703497,
+  "lat": 43.5034288,
+  "lon": -5.7287495,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Tejera de Sotiello",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703499,
+  "lat": 43.5033583,
+  "lon": -5.7294033,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Tejera de Sotiello",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4948703500,
+  "lat": 43.5007461,
+  "lon": -5.7337871,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Iglesia de Cenero",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4950583385,
+  "lat": 43.5294064,
+  "lon": -5.6744856,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2022-12-10",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Sedes",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4950673554,
+  "lat": 43.5294153,
+  "lon": -5.6748367,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2022-12-10",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Sedes",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4952391891,
+  "lat": 43.5285174,
+  "lon": -5.6634325,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Río de Oro",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4952391893,
+  "lat": 43.5267309,
+  "lon": -5.6663357,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ana Maria",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4952391895,
+  "lat": 43.5197719,
+  "lon": -5.6682125,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Irene Fernández",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4952391897,
+  "lat": 43.5197929,
+  "lon": -5.6684350,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Irene Fernández",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "120"
+  }
+},
+{
+  "type": "node",
+  "id": 4952391902,
+  "lat": 43.5180466,
+  "lon": -5.6742914,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Los Caleros",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4952391903,
+  "lat": 43.5179830,
+  "lon": -5.6748217,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Los Caleros",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4954434703,
+  "lat": 43.5313689,
+  "lon": -5.6611692,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2023-01-20",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Perez de Ayala",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485759,
+  "lat": 43.5379583,
+  "lon": -5.6126937,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Pison",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485762,
+  "lat": 43.5363602,
+  "lon": -5.6145778,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camino de la Pipa",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485764,
+  "lat": 43.5364795,
+  "lon": -5.6143078,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camino de la Pipa",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485766,
+  "lat": 43.5361402,
+  "lon": -5.6159408,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Torre Florida",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485768,
+  "lat": 43.5361916,
+  "lon": -5.6164769,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Torre Florida",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485769,
+  "lat": 43.5365705,
+  "lon": -5.6197273,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "La Corolla",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485772,
+  "lat": 43.5365391,
+  "lon": -5.6203437,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "La Corolla",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485774,
+  "lat": 43.5368960,
+  "lon": -5.6217773,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "El Fielato",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485776,
+  "lat": 43.5373215,
+  "lon": -5.6220159,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Fielato",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485777,
+  "lat": 43.5386166,
+  "lon": -5.6249922,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Residencia",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485780,
+  "lat": 43.5388199,
+  "lon": -5.6250726,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Residencia",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485782,
+  "lat": 43.5396013,
+  "lon": -5.6271271,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Alto del Pison",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485784,
+  "lat": 43.5397173,
+  "lon": -5.6271965,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Alto del Pison",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485786,
+  "lat": 43.5411862,
+  "lon": -5.6309468,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Pison",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485788,
+  "lat": 43.5412261,
+  "lon": -5.6306325,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Pison",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485791,
+  "lat": 43.5421037,
+  "lon": -5.6337769,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Colonia del Piles",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485793,
+  "lat": 43.5419973,
+  "lon": -5.6338853,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Colonia del Piles",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485795,
+  "lat": 43.5418847,
+  "lon": -5.6415932,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Oasis",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4955485797,
+  "lat": 43.5345516,
+  "lon": -5.6602987,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "San Jose",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4955537610,
+  "lat": 43.5297784,
+  "lon": -5.6644499,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Juan Alvargonzález",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4955537612,
+  "lat": 43.5301537,
+  "lon": -5.6618120,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Eleuterio Quintanilla",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4955537614,
+  "lat": 43.5342227,
+  "lon": -5.6606962,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "San Jose",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4955537616,
+  "lat": 43.5421758,
+  "lon": -5.6403571,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Oasis",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4956386566,
+  "lat": 43.5377866,
+  "lon": -5.6948571,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2023-04-11",
+    "highway": "bus_stop",
+    "name": "Ecuador",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4956413650,
+  "lat": 43.5393772,
+  "lon": -5.7084304,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Espinosa",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "748"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788334,
+  "lat": 43.5394835,
+  "lon": -5.7210035,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Veriña",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788336,
+  "lat": 43.5391958,
+  "lon": -5.7212253,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Estacion de servicio Veriña",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788338,
+  "lat": 43.5414590,
+  "lon": -5.7256895,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Paso a nivel",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788339,
+  "lat": 43.5414674,
+  "lon": -5.7252521,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Paso a nivel",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788341,
+  "lat": 43.5390283,
+  "lon": -5.7292007,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puao",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788343,
+  "lat": 43.5395061,
+  "lon": -5.7289464,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puao",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788346,
+  "lat": 43.5381460,
+  "lon": -5.7303600,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puao Alto",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788348,
+  "lat": 43.5380085,
+  "lon": -5.7302573,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Puao Alto",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788352,
+  "lat": 43.5336024,
+  "lon": -5.7334025,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Las Cruces",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788354,
+  "lat": 43.5333929,
+  "lon": -5.7331237,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Las Cruces",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788356,
+  "lat": 43.5292272,
+  "lon": -5.7364790,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Fragua",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788358,
+  "lat": 43.5290559,
+  "lon": -5.7367115,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Fragua",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788360,
+  "lat": 43.5250413,
+  "lon": -5.7430358,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Granja (Montiana)",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788362,
+  "lat": 43.5251655,
+  "lon": -5.7427354,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Granja (Montiana)",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788364,
+  "lat": 43.5227040,
+  "lon": -5.7439483,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio de Montiana",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788366,
+  "lat": 43.5225162,
+  "lon": -5.7440166,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio de Montiana",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788369,
+  "lat": 43.5207125,
+  "lon": -5.7479046,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Montiana",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788370,
+  "lat": 43.5209090,
+  "lon": -5.7477198,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Montiana",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788373,
+  "lat": 43.5200271,
+  "lon": -5.7494347,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Cañaveral",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4961788374,
+  "lat": 43.5200834,
+  "lon": -5.7496227,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Cañaveral",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165155,
+  "lat": 43.4897771,
+  "lon": -5.6975654,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Iglesia de La Pedrera",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165158,
+  "lat": 43.4895631,
+  "lon": -5.6980122,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Iglesia de La Pedrera",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165159,
+  "lat": 43.4915532,
+  "lon": -5.6955970,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Alto",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165162,
+  "lat": 43.4916009,
+  "lon": -5.6957946,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Alto",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165164,
+  "lat": 43.4929854,
+  "lon": -5.6908926,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Estacion de Servicio Mareo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165166,
+  "lat": 43.4930374,
+  "lon": -5.6906091,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Estacion de Servicio Mareo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165167,
+  "lat": 43.4989168,
+  "lon": -5.6869915,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "L'Estancu",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165170,
+  "lat": 43.4998799,
+  "lon": -5.6860561,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Leorio de Abajo",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165172,
+  "lat": 43.5000239,
+  "lon": -5.6860323,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Cruce",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165174,
+  "lat": 43.5002382,
+  "lon": -5.6861520,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "L'Estancu",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165176,
+  "lat": 43.5072464,
+  "lon": -5.6788792,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Polígono de Roces",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165178,
+  "lat": 43.5073353,
+  "lon": -5.6786711,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Polígono de Roces",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165180,
+  "lat": 43.5375005,
+  "lon": -5.6649748,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "check_date:shelter": "2023-08-03",
+    "highway": "bus_stop",
+    "name": "La Puerta La Villa",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165181,
+  "lat": 43.5379025,
+  "lon": -5.6916539,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Principe de Asturias",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165184,
+  "lat": 43.5377553,
+  "lon": -5.6911539,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Principe de Asturias",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165187,
+  "lat": 43.5377097,
+  "lon": -5.7092149,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Carretera de Avilés (El Cerilleru)",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165188,
+  "lat": 43.5374957,
+  "lon": -5.7117814,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "L'Alto El Cerilleru",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165191,
+  "lat": 43.5374239,
+  "lon": -5.7114355,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "L'Alto El Cerilleru",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165193,
+  "lat": 43.5363576,
+  "lon": -5.7170462,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Puente Secu",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962165195,
+  "lat": 43.5360619,
+  "lon": -5.7175958,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Puente Secu",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 4962242460,
+  "lat": 43.4880684,
+  "lon": -5.6991955,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Pedrera",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5057296631,
+  "lat": 43.5390905,
+  "lon": -5.6455021,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Avenida de Castilla",
+    "network": "Gijón",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5301102790,
+  "lat": 43.5412979,
+  "lon": -5.7236615,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Báscula",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5302496617,
+  "lat": 43.5206141,
+  "lon": -5.7602665,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Falcún",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5302496663,
+  "lat": 43.5105264,
+  "lon": -5.7703848,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Iglesia de San Andrés",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5302496665,
+  "lat": 43.5162099,
+  "lon": -5.7574679,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camín de la Blaguera",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5302496672,
+  "lat": 43.5203445,
+  "lon": -5.7602870,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Falcún",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5302639752,
+  "lat": 43.4952877,
+  "lon": -5.6796659,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Centro Cultural",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5302639753,
+  "lat": 43.4929628,
+  "lon": -5.6799132,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Casona",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5302639754,
+  "lat": 43.4905825,
+  "lon": -5.6788108,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Llorio de Riba",
+    "name:es": "Leorio de Arriba",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5302639756,
+  "lat": 43.4918546,
+  "lon": -5.6750596,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cruce de la Piti",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5302639757,
+  "lat": 43.4935766,
+  "lon": -5.6730421,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cruce a Granda",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5302639759,
+  "lat": 43.4955251,
+  "lon": -5.6802255,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Centro Cultural",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5302639762,
+  "lat": 43.4967597,
+  "lon": -5.6839099,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Centro Asturiano",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5302639763,
+  "lat": 43.4965951,
+  "lon": -5.6839088,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Centro Asturiano",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5355456213,
+  "lat": 43.5410294,
+  "lon": -5.6654711,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Álvarez Garaya",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "386"
+  }
+},
+{
+  "type": "node",
+  "id": 5446733050,
+  "lat": 43.5267122,
+  "lon": -5.7076586,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Poblado Inuesa",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5446733052,
+  "lat": 43.5368674,
+  "lon": -5.6979836,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Industrias",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5446733054,
+  "lat": 43.5380130,
+  "lon": -5.6980960,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Industrias",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5643665851,
+  "lat": 43.5142898,
+  "lon": -5.5987571,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5643667621,
+  "lat": 43.5142239,
+  "lon": -5.5989695,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5734101056,
+  "lat": 43.5402417,
+  "lon": -5.7152464,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Cementerio La Campa",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5734482070,
+  "lat": 43.5505364,
+  "lon": -5.7011752,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hospital de Jove - Consultas Externas",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5736951145,
+  "lat": 43.5262752,
+  "lon": -5.6489621,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Parque Fluvial",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "591",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5736951147,
+  "lat": 43.5267276,
+  "lon": -5.6484734,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Parque Fluvial",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "592"
+  }
+},
+{
+  "type": "node",
+  "id": 5736951148,
+  "lat": 43.5125948,
+  "lon": -5.6646237,
+  "tags": {
+    "bus": "yes",
+    "check_date:shelter": "2025-04-05",
+    "highway": "bus_stop",
+    "name": "Avenida de Roces (Campo Fútbol)",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "741",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5736951149,
+  "lat": 43.5125669,
+  "lon": -5.6643183,
+  "tags": {
+    "bus": "yes",
+    "check_date:shelter": "2025-04-05",
+    "highway": "bus_stop",
+    "name": "Avenida de Roces (Campo Fútbol)",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "741",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5781855164,
+  "lat": 43.5695211,
+  "lon": -5.8046705,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Raitán",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5781855165,
+  "lat": 43.5704340,
+  "lon": -5.8001221,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Raitán",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5781966825,
+  "lat": 43.5727242,
+  "lon": -5.7964320,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Raitán 2",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5781966828,
+  "lat": 43.5726518,
+  "lon": -5.7963596,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Raitán 2",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5805357355,
+  "lat": 43.5191033,
+  "lon": -5.5780667,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5805384455,
+  "lat": 43.5192044,
+  "lon": -5.5781934,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5805607189,
+  "lat": 43.5050890,
+  "lon": -5.6927000,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "operator": "EMTUSA",
+    "public_transport": "platform",
+    "ref": "513"
+  }
+},
+{
+  "type": "node",
+  "id": 10937780990,
+  "lat": 43.5284228,
+  "lon": -5.6824859,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Peña Ubiña",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10937780993,
+  "lat": 43.5242908,
+  "lon": -5.6843289,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Naranjo de Bulnes",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10937780994,
+  "lat": 43.5224217,
+  "lon": -5.6848818,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Concha Espina",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10937881591,
+  "lat": 43.5247500,
+  "lon": -5.6853897,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Peña Mea",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10937881593,
+  "lat": 43.5262190,
+  "lon": -5.6836386,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Torre Bermeja",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 10937881595,
+  "lat": 43.5278939,
+  "lon": -5.6808518,
+  "tags": {
+    "bench": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Monsacro",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12169648101,
+  "lat": 43.5247087,
+  "lon": -5.6854134,
+  "tags": {
+    "bench": "no",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Parada de Monsacro",
+    "public_transport": "platform",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12175416950,
+  "lat": 43.5397972,
+  "lon": -5.7791991,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13912008939,
+  "lat": 43.4713315,
+  "lon": -5.6928666,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "[LLANTONES] Cuatrovientos [CTA 00913]",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13912190521,
+  "lat": 43.4854494,
+  "lon": -5.6626421,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Vaticano",
+    "public_transport": "platform",
+    "ref": "728"
+  }
+},
+{
+  "type": "node",
+  "id": 13912190522,
+  "lat": 43.4847919,
+  "lon": -5.6657022,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Mina",
+    "public_transport": "platform",
+    "ref": "411"
+  }
+},
+{
+  "type": "node",
+  "id": 13912190523,
+  "lat": 43.4824751,
+  "lon": -5.6688190,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Casa Bautista",
+    "public_transport": "platform",
+    "ref": "410",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13912190524,
+  "lat": 43.4806890,
+  "lon": -5.6735631,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Iglesia de San Martín",
+    "public_transport": "platform",
+    "ref": "317",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13912190525,
+  "lat": 43.4825509,
+  "lon": -5.6688993,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "Casa Bautista",
+    "public_transport": "platform",
+    "ref": "409",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13912190526,
+  "lat": 43.4847156,
+  "lon": -5.6659579,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "La Mina",
+    "public_transport": "platform",
+    "ref": "408"
+  }
+},
+{
+  "type": "node",
+  "id": 13912190527,
+  "lat": 43.4854115,
+  "lon": -5.6627900,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "El Vaticano",
+    "public_transport": "platform",
+    "ref": "727"
+  }
+},
+{
+  "type": "node",
+  "id": 13912190528,
+  "lat": 43.4857061,
+  "lon": -5.6551940,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Camín del Lunes",
+    "public_transport": "platform",
+    "ref": "726"
+  }
+},
+{
+  "type": "node",
+  "id": 13930499283,
+  "lat": 43.4545096,
+  "lon": -5.6844637,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "no",
+    "name": "La Madera",
+    "public_transport": "platform",
+    "ref": "908",
+    "shelter": "no",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14059883411,
+  "lat": 43.5398621,
+  "lon": -5.6561650,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ruiz Gomez",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 14060121101,
+  "lat": 43.5390300,
+  "lon": -5.6455339,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Avenida de Castilla",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 73381933,
+  "bounds": {
+    "minlat": 43.5226756,
+    "minlon": -5.6825223,
+    "maxlat": 43.5240424,
+    "maxlon": -5.6808906
+  },
+  "nodes": [
+    130511313,
+    2970904234,
+    4400953994,
+    4400953993,
+    119748024,
+    28340379
+  ],
+  "geometry": [
+    { "lat": 43.5226756, "lon": -5.6825223 },
+    { "lat": 43.5227986, "lon": -5.6823757 },
+    { "lat": 43.5233046, "lon": -5.6817726 },
+    { "lat": 43.5233930, "lon": -5.6816673 },
+    { "lat": 43.5239818, "lon": -5.6809655 },
+    { "lat": 43.5240424, "lon": -5.6808906 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida de Oviedo",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 73382140,
+  "bounds": {
+    "minlat": 43.5279329,
+    "minlon": -5.6763094,
+    "maxlat": 43.5280535,
+    "maxlon": -5.6760723
+  },
+  "nodes": [
+    28340372,
+    3447466805,
+    28340369
+  ],
+  "geometry": [
+    { "lat": 43.5279329, "lon": -5.6763094 },
+    { "lat": 43.5279857, "lon": -5.6762244 },
+    { "lat": 43.5280535, "lon": -5.6760723 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida de la Constitución",
+    "name:etymology:wikidata": "Q847664",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96702328,
+  "bounds": {
+    "minlat": 43.5341848,
+    "minlon": -5.6655161,
+    "maxlat": 43.5357826,
+    "maxlon": -5.6651401
+  },
+  "nodes": [
+    30992527,
+    1230003548,
+    29717737,
+    1230003631,
+    4956386562,
+    4956386563,
+    3303330482,
+    30992544
+  ],
+  "geometry": [
+    { "lat": 43.5357826, "lon": -5.6651401 },
+    { "lat": 43.5351449, "lon": -5.6652934 },
+    { "lat": 43.5350602, "lon": -5.6653138 },
+    { "lat": 43.5349856, "lon": -5.6653310 },
+    { "lat": 43.5344684, "lon": -5.6654506 },
+    { "lat": 43.5344009, "lon": -5.6654662 },
+    { "lat": 43.5342821, "lon": -5.6654953 },
+    { "lat": 43.5341848, "lon": -5.6655161 }
+  ],
+  "tags": {
+    "access": "no",
+    "bicycle": "yes",
+    "bus": "yes",
+    "cycleway": "share_busway",
+    "foot": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lanes:psv": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Schulz",
+    "oneway": "no",
+    "parking:both": "no",
+    "psv": "yes",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "asphalt",
+    "taxi": "yes",
+    "tourist_bus": "yes",
+    "vehicle": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 106475388,
+  "bounds": {
+    "minlat": 43.5382733,
+    "minlon": -5.6657888,
+    "maxlat": 43.5384447,
+    "maxlon": -5.6654020
+  },
+  "nodes": [
+    28234607,
+    3028517177,
+    3028517179
+  ],
+  "geometry": [
+    { "lat": 43.5382733, "lon": -5.6654020 },
+    { "lat": 43.5383672, "lon": -5.6656138 },
+    { "lat": 43.5384447, "lon": -5.6657888 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:bus": "1",
+    "lit": "yes",
+    "name": "Avenida de la Costa",
+    "oneway": "yes",
+    "ref": "N-632",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 109967438,
+  "bounds": {
+    "minlat": 43.5241509,
+    "minlon": -5.6807786,
+    "maxlat": 43.5248531,
+    "maxlon": -5.6799370
+  },
+  "nodes": [
+    28976247,
+    1228171769,
+    1257531652,
+    4597836722,
+    1257531396
+  ],
+  "geometry": [
+    { "lat": 43.5241509, "lon": -5.6807786 },
+    { "lat": 43.5242430, "lon": -5.6806717 },
+    { "lat": 43.5242642, "lon": -5.6806461 },
+    { "lat": 43.5242901, "lon": -5.6806149 },
+    { "lat": 43.5248531, "lon": -5.6799370 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida de la Constitución",
+    "name:etymology:wikidata": "Q847664",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 109967441,
+  "bounds": {
+    "minlat": 43.5253735,
+    "minlon": -5.6793103,
+    "maxlat": 43.5264914,
+    "maxlon": -5.6780255
+  },
+  "nodes": [
+    28340370,
+    6258881173,
+    4043010266,
+    114593221
+  ],
+  "geometry": [
+    { "lat": 43.5253735, "lon": -5.6793103 },
+    { "lat": 43.5261365, "lon": -5.6784335 },
+    { "lat": 43.5263603, "lon": -5.6781762 },
+    { "lat": 43.5264914, "lon": -5.6780255 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida de la Constitución",
+    "name:etymology:wikidata": "Q847664",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source:maxspeed": "sign",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 109967446,
+  "bounds": {
+    "minlat": 43.5248531,
+    "minlon": -5.6799370,
+    "maxlat": 43.5253735,
+    "maxlon": -5.6793103
+  },
+  "nodes": [
+    1257531396,
+    1257531455,
+    4043010261,
+    28340370
+  ],
+  "geometry": [
+    { "lat": 43.5248531, "lon": -5.6799370 },
+    { "lat": 43.5252002, "lon": -5.6795190 },
+    { "lat": 43.5252439, "lon": -5.6794664 },
+    { "lat": 43.5253735, "lon": -5.6793103 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida de la Constitución",
+    "name:etymology:wikidata": "Q847664",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 112396723,
+  "bounds": {
+    "minlat": 43.5243289,
+    "minlon": -5.6776439,
+    "maxlat": 43.5252277,
+    "maxlon": -5.6765835
+  },
+  "nodes": [
+    1277567885,
+    119931475,
+    4963580137,
+    103249485
+  ],
+  "geometry": [
+    { "lat": 43.5252277, "lon": -5.6765835 },
+    { "lat": 43.5249216, "lon": -5.6769449 },
+    { "lat": 43.5244103, "lon": -5.6775479 },
+    { "lat": 43.5243289, "lon": -5.6776439 }
+  ],
+  "tags": {
+    "busway": "opposite_lane",
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "sign",
+    "name": "Calle Álava",
+    "name:ast": "Cai Álava",
+    "name:es": "Calle Álava",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 112396773,
+  "bounds": {
+    "minlat": 43.5252277,
+    "minlon": -5.6765835,
+    "maxlat": 43.5253909,
+    "maxlon": -5.6763908
+  },
+  "nodes": [
+    119931369,
+    4597811432,
+    1277567885
+  ],
+  "geometry": [
+    { "lat": 43.5253909, "lon": -5.6763908 },
+    { "lat": 43.5253277, "lon": -5.6764654 },
+    { "lat": 43.5252277, "lon": -5.6765835 }
+  ],
+  "tags": {
+    "busway": "opposite_lane",
+    "highway": "residential",
+    "lanes": "2",
+    "maxspeed": "50",
+    "maxspeed:type": "sign",
+    "name": "Calle Álava",
+    "name:ast": "Cai Álava",
+    "name:es": "Calle Álava",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 260186749,
+  "bounds": {
+    "minlat": 43.5240424,
+    "minlon": -5.6808906,
+    "maxlat": 43.5241509,
+    "maxlon": -5.6807786
+  },
+  "nodes": [
+    28340379,
+    28976247
+  ],
+  "geometry": [
+    { "lat": 43.5240424, "lon": -5.6808906 },
+    { "lat": 43.5241509, "lon": -5.6807786 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "foot": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed:type": "ES:urban",
+    "name": "Avenida de Oviedo",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 260186760,
+  "bounds": {
+    "minlat": 43.5264914,
+    "minlon": -5.6780255,
+    "maxlat": 43.5279329,
+    "maxlon": -5.6763094
+  },
+  "nodes": [
+    114593221,
+    119931570,
+    4956266018,
+    2574585421,
+    2574585429,
+    9384011670,
+    9384011654,
+    28340374,
+    28340372
+  ],
+  "geometry": [
+    { "lat": 43.5264914, "lon": -5.6780255 },
+    { "lat": 43.5266115, "lon": -5.6778825 },
+    { "lat": 43.5270075, "lon": -5.6774111 },
+    { "lat": 43.5273694, "lon": -5.6769803 },
+    { "lat": 43.5275199, "lon": -5.6767923 },
+    { "lat": 43.5275476, "lon": -5.6767611 },
+    { "lat": 43.5275766, "lon": -5.6767283 },
+    { "lat": 43.5276424, "lon": -5.6766505 },
+    { "lat": 43.5279329, "lon": -5.6763094 }
+  ],
+  "tags": {
+    "busway:right": "lane",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "sign",
+    "name": "Avenida de la Constitución",
+    "name:etymology:wikidata": "Q847664",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 393281335,
+  "bounds": {
+    "minlat": 43.5338403,
+    "minlon": -5.6655957,
+    "maxlat": 43.5341848,
+    "maxlon": -5.6655161
+  },
+  "nodes": [
+    30992544,
+    34695001
+  ],
+  "geometry": [
+    { "lat": 43.5341848, "lon": -5.6655161 },
+    { "lat": 43.5338403, "lon": -5.6655957 }
+  ],
+  "tags": {
+    "access": "no",
+    "bicycle": "yes",
+    "bus": "yes",
+    "cycleway": "share_busway",
+    "foot": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lanes:psv": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Schulz",
+    "oneway": "no",
+    "parking:both": "no",
+    "psv": "yes",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "asphalt",
+    "taxi": "yes",
+    "tourist_bus": "yes",
+    "vehicle": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 393281336,
+  "bounds": {
+    "minlat": 43.5322274,
+    "minlon": -5.6659685,
+    "maxlat": 43.5328306,
+    "maxlon": -5.6658291
+  },
+  "nodes": [
+    31337120,
+    1230003564,
+    29717735
+  ],
+  "geometry": [
+    { "lat": 43.5328306, "lon": -5.6658291 },
+    { "lat": 43.5323510, "lon": -5.6659399 },
+    { "lat": 43.5322274, "lon": -5.6659685 }
+  ],
+  "tags": {
+    "access": "no",
+    "bicycle": "yes",
+    "bus": "yes",
+    "cycleway": "share_busway",
+    "foot": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lanes:psv": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Schulz",
+    "oneway": "no",
+    "parking:both": "no",
+    "psv": "yes",
+    "shoulder": "no",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "asphalt",
+    "taxi": "yes",
+    "tourist_bus": "yes",
+    "vehicle": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 393281337,
+  "bounds": {
+    "minlat": 43.5328306,
+    "minlon": -5.6658291,
+    "maxlat": 43.5338403,
+    "maxlon": -5.6655957
+  },
+  "nodes": [
+    34695001,
+    34695016,
+    5329127571,
+    31337120
+  ],
+  "geometry": [
+    { "lat": 43.5338403, "lon": -5.6655957 },
+    { "lat": 43.5334233, "lon": -5.6656921 },
+    { "lat": 43.5330060, "lon": -5.6657882 },
+    { "lat": 43.5328306, "lon": -5.6658291 }
+  ],
+  "tags": {
+    "access": "no",
+    "bicycle": "yes",
+    "bus": "yes",
+    "cycleway": "share_busway",
+    "foot": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lanes:psv": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Schulz",
+    "oneway": "no",
+    "parking:both": "no",
+    "psv": "yes",
+    "shoulder": "no",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "asphalt",
+    "taxi": "yes",
+    "tourist_bus": "yes",
+    "vehicle": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 408990134,
+  "bounds": {
+    "minlat": 43.5357826,
+    "minlon": -5.6651401,
+    "maxlat": 43.5364334,
+    "maxlon": -5.6649887
+  },
+  "nodes": [
+    30992523,
+    30992527
+  ],
+  "geometry": [
+    { "lat": 43.5364334, "lon": -5.6649887 },
+    { "lat": 43.5357826, "lon": -5.6651401 }
+  ],
+  "tags": {
+    "access": "no",
+    "bicycle": "yes",
+    "bus": "yes",
+    "cycleway": "share_busway",
+    "foot": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lanes:psv": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Schulz",
+    "oneway": "no",
+    "parking:both": "no",
+    "psv": "yes",
+    "smoothness": "excellent",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "asphalt",
+    "taxi": "yes",
+    "tourist_bus": "yes",
+    "vehicle": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 408990139,
+  "bounds": {
+    "minlat": 43.5364334,
+    "minlon": -5.6649887,
+    "maxlat": 43.5374997,
+    "maxlon": -5.6647631
+  },
+  "nodes": [
+    1119881761,
+    13677230576,
+    4956386565,
+    30992529,
+    4956386564,
+    4748687006,
+    30992523
+  ],
+  "geometry": [
+    { "lat": 43.5374997, "lon": -5.6647631 },
+    { "lat": 43.5374686, "lon": -5.6647692 },
+    { "lat": 43.5369966, "lon": -5.6648618 },
+    { "lat": 43.5368673, "lon": -5.6648878 },
+    { "lat": 43.5367606, "lon": -5.6649126 },
+    { "lat": 43.5365427, "lon": -5.6649633 },
+    { "lat": 43.5364334, "lon": -5.6649887 }
+  ],
+  "tags": {
+    "access": "no",
+    "bicycle": "yes",
+    "bus": "yes",
+    "cycleway": "share_busway",
+    "foot": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lanes:psv": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Schulz",
+    "oneway": "no",
+    "parking:both": "no",
+    "psv": "yes",
+    "smoothness": "excellent",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "asphalt",
+    "taxi": "yes",
+    "tourist_bus": "yes",
+    "vehicle": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 545321470,
+  "bounds": {
+    "minlat": 43.5380352,
+    "minlon": -5.6654020,
+    "maxlat": 43.5382733,
+    "maxlon": -5.6648514
+  },
+  "nodes": [
+    1119881863,
+    28234607
+  ],
+  "geometry": [
+    { "lat": 43.5380352, "lon": -5.6648514 },
+    { "lat": 43.5382733, "lon": -5.6654020 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lanes:bus": "1",
+    "lit": "yes",
+    "name": "Avenida de la Costa",
+    "oneway": "yes",
+    "ref": "N-632",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+}
+
+  ]
+}

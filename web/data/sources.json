@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.0",
-  "updated_at": "2026-12-31",
+  "schema_version": "1.1",
+  "updated_at": "2027-01-01",
   "city": "Gijón / Xixón",
   "maintainer": "Observatorio Xixón por la Movilidad (OXM)",
   "workflow": {
@@ -18,7 +18,7 @@
       "label": "Tiempo real (en navegador)",
       "frequency": "Cada 5–15 minutos",
       "mode": "Consulta directa CORS desde el navegador con fallback silencioso offline",
-      "description": "Lecturas meteorológicas y de calidad del aire ciudadana actualizadas en vivo cada vez que se abre el dashboard, sin necesidad de servidor propio ni claves privadas."
+      "description": "Lecturas meteorológicas, calidad del aire ciudadana, disponibilidad de GijónBici (GBFS 3.0) y avisos de movilidad actualizados en vivo cada vez que se abre el dashboard, sin necesidad de servidor propio ni claves privadas."
     },
     {
       "id": "frequent_auto",
@@ -81,6 +81,43 @@
       "license": "CC BY 4.0",
       "status": "activo",
       "how_to_update": "Consulta en vivo directa desde el navegador sin API key para contextualizar lluvia, viento y movilidad activa."
+    },
+    {
+      "id": "gijonbici-gbfs-live",
+      "name": "GijónBici — Disponibilidad en tiempo real (GBFS 3.0 · 47 estaciones)",
+      "provider": "Ayuntamiento de Gijón / Fifteen–Inurba",
+      "tier": "realtime",
+      "frequency": "Tiempo real (1–5 min)",
+      "method": "client_fetch",
+      "cors_open": true,
+      "endpoint": "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/station_status.json",
+      "station_information_endpoint": "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/station_information.json",
+      "metrics": [
+        "Bicis disponibles por estación",
+        "Anclajes libres",
+        "Estaciones vacías / llenas (47 bases · 593 anclajes)"
+      ],
+      "license": "Datos Abiertos / GBFS 3.0",
+      "status": "activo",
+      "how_to_update": "Consulta directa CORS (*) desde el navegador cruzando 1-a-1 por `station_id` con las 47 estaciones oficiales integradas en `osm_layers.geojson`."
+    },
+    {
+      "id": "gijon-avisos-movilidad",
+      "name": "Ayuntamiento de Gijón — Avisos e incidencias de movilidad (id=733)",
+      "provider": "Ayuntamiento de Gijón (opendata.gijon.es)",
+      "tier": "realtime",
+      "frequency": "Cada hora",
+      "method": "client_fetch",
+      "cors_open": true,
+      "endpoint": "https://opendata.gijon.es/descargar.php?id=733&tipo=JSON",
+      "metrics": [
+        "Cortes de tráfico",
+        "Obras viarias",
+        "Afecciones al transporte público"
+      ],
+      "license": "Datos Abiertos Ayto. Gijón",
+      "status": "activo",
+      "how_to_update": "Endpoint JSON abierto con CORS (*) consultable desde navegador o sincronización periódica."
     }
   ],
   "frequent_auto": [
@@ -166,6 +203,96 @@
       "license": "Datos Abiertos Ayto. Gijón",
       "status": "activo",
       "how_to_update": "Descargado automáticamente por pipeline/sync_live.py en modo fail-safe; si el portal municipal no responde, se conservan las lecturas de referencia sin romper el despliegue."
+    },
+    {
+      "id": "emtusa-opendata-feeds",
+      "name": "EMTUSA Open Data — Flota (id=939), Ocupación (id=935) y Antisolapamiento (id=934)",
+      "provider": "EMTUSA / Ayuntamiento de Gijón (opendata.gijon.es)",
+      "tier": "frequent_auto",
+      "frequency": "Horaria (ocupación y antisolapamiento) · Anual (flota)",
+      "method": "opendata_json_cors",
+      "cors_open": true,
+      "endpoint": "https://opendata.gijon.es/descargar.php?id=939&tipo=JSON",
+      "extra_endpoints": {
+        "ocupacion_id935": "https://opendata.gijon.es/descargar.php?id=935&tipo=JSON",
+        "antisolapamiento_id934": "https://opendata.gijon.es/descargar.php?id=934&tipo=JSON",
+        "siri_realtime_blocked_401": "https://emtusasiri.pub.gijon.es/emtusasiri/",
+        "legacy_busgijontr_502": "https://datos.gijon.es/doc/transporte/busgijontr.json"
+      },
+      "raw_files": [
+        "data/raw/pt_research/pt_research_summary.json",
+        "data/raw/pt_research/emtusa_flota_official.json"
+      ],
+      "outputs": [
+        "web/data/dashboard_metrics.json"
+      ],
+      "license": "Datos Abiertos Ayto. Gijón",
+      "status": "activo",
+      "how_to_update": "Feeds abiertos con CORS (*) verificados. El GPS en tiempo real (SIRI) exige OAuth2 privado (HTTP 401) y el antiguo busgijontr.json devuelve HTTP 502."
+    },
+    {
+      "id": "renfe-gtfs-rt-asturias",
+      "name": "Renfe Cercanías Asturias — GTFS, Demanda CKAN y GTFS-RT",
+      "provider": "Renfe Data / Adif",
+      "tier": "frequent_auto",
+      "frequency": "Tiempo real (GTFS-RT sin CORS) · Periódica (CKAN demanda)",
+      "method": "server_or_curated",
+      "cors_open": false,
+      "endpoint": "https://gtfsrt.renfe.com/vehicle_positions.json",
+      "ckan_endpoints": [
+        "https://data.renfe.com/dataset/88d8eb68-fbe6-432f-9d53-1d22b62da0a2/resource/15b2600b-8a0f-4540-a010-481fbdff5341/download/asturias_viajeros_por_franja_csv.csv",
+        "https://data.renfe.com/dataset/a614817e-b722-4ca3-bfd5-7bc4911ea07f/resource/fccc67c5-b06a-49af-a745-f1aed4665c1b/download/asturias-am_viajeros_por_franja_csv.csv"
+      ],
+      "raw_files": [
+        "data/raw/pt_research/pt_research_summary.json"
+      ],
+      "outputs": [
+        "web/data/dashboard_metrics.json",
+        "web/data/osm_layers.geojson"
+      ],
+      "license": "Datos Abiertos Renfe Data",
+      "status": "sin_cors_navegador",
+      "how_to_update": "GTFS-RT devuelve HTTP 200 sin API key pero sin cabecera CORS; demanda oficial por estación integrada en `dashboard_metrics.json` y `osm_layers.geojson`."
+    },
+    {
+      "id": "oxm-press-rss-daily",
+      "name": "Prensa y Hemeroteca de Movilidad en Gijón (RSS diario + Siniestros)",
+      "provider": "OXM (oxm.es) · El Comercio · La Voz de Asturias · miGijón · Google News ES",
+      "tier": "frequent_auto",
+      "frequency": "Diario (06:15 UTC) vía GitHub Actions",
+      "method": "github_actions_rss",
+      "cors_open": false,
+      "endpoint": "https://oxm.es/feed/",
+      "sync_script": "pipeline/fetch_press.py",
+      "outputs": [
+        "web/data/press_news.json"
+      ],
+      "license": "Titulares y enlaces a medios originales · CC BY 4.0 (OXM)",
+      "status": "activo",
+      "how_to_update": "Actualizado automáticamente cada día por `pipeline/fetch_press.py` (4 RSS directos + 4 consultas GNews + hemeroteca local de siniestros) con preservación LKG y 0 peticiones desde navegadores."
+    },
+    {
+      "id": "guppy-carsharing-gijon",
+      "name": "Guppy — Carsharing 100 % eléctrico (34 puntos exclusivos / 108 plazas)",
+      "provider": "Guppy Mobility S.L. (WP REST API + OpenStreetMap)",
+      "tier": "frequent_auto",
+      "frequency": "Periódica (tabla de puntos) · Sin API pública de flota",
+      "method": "wp_rest_and_osm",
+      "cors_open": false,
+      "endpoint": "https://www.guppy.es/wp-json/wp/v2/pages/5202",
+      "public_page": "https://www.guppy.es/carsharing/asturias/gijon/",
+      "blocked_api": "https://api.guppy.es/ (HTTP 403 privado, sin GBFS)",
+      "raw_files": [
+        "data/raw/v7_research/shared_mobility.json",
+        "data/raw/v7_research/guppy_points.geojson"
+      ],
+      "outputs": [
+        "web/data/dashboard_metrics.json",
+        "web/data/guppy_points.geojson"
+      ],
+      "license": "Información pública del operador · ODbL 1.0 (OSM)",
+      "status": "parcial_sin_api_flota",
+      "how_to_update": "Tabla oficial de 34 puntos (108 plazas, 29 geolocalizados / 94 plazas en GeoJSON) y tarifas 2026 verificadas; 0 datasets en opendata.gijon.es y `api.guppy.es` cerrada (HTTP 403)."
     }
   ],
   "curated_periodic": [
@@ -274,7 +401,269 @@
       ],
       "license": "Datos Públicos / SICA-MITECO",
       "status": "curado",
-      "how_to_update": "Memoria oficial del Ayuntamiento de Gijón y capas SICA Shapefile; actualización prevista en el siguiente ciclo quinquenal."
+      "how_to_update": "Memoria oficial del Ayuntamiento de Gijón y 18 ejes con geometría viaria exacta OSM (`noise_corridors_osm.geojson`); actualización prevista en el siguiente ciclo quinquenal."
+    },
+    {
+      "id": "emtusa-gijonbici-memorias-2025",
+      "name": "Memorias Oficiales EMTUSA (2019–2025) y GijónBici (2024–2025)",
+      "provider": "EMTUSA / Ayuntamiento de Gijón",
+      "tier": "curated_periodic",
+      "frequency": "Anual",
+      "method": "official_pdf_curated",
+      "endpoint": "https://drupal.gijon.es/sites/default/files/2026-10/Memoria%20EMTUSA%202025.pdf",
+      "gijonbici_endpoint": "https://drupal.gijon.es/sites/default/files/2026-04/GIJ%C3%93N%20BICI_MEMORIA%202025-REVISADA.pdf",
+      "raw_files": [
+        "data/raw/pt_research/pt_research_summary.json"
+      ],
+      "outputs": [
+        "web/data/dashboard_metrics.json"
+      ],
+      "license": "Datos Públicos Ayto. Gijón / EMTUSA",
+      "status": "curado",
+      "how_to_update": "Series anuales de viajeros, líneas, flota, finanzas, salto ConeCTA y uso mensual de GijónBici (456.325 viajes en 2025) verificadas desde las Memorias oficiales."
+    },
+    {
+      "id": "gijon-aparcabicis-pmus-osm",
+      "name": "Aparcabicis de Gijón — PMUS Oficial (id=828) + OpenStreetMap",
+      "provider": "Ayuntamiento de Gijón (opendata.gijon.es id=828) + OpenStreetMap",
+      "tier": "curated_periodic",
+      "frequency": "Periódica (PMUS 2019 + OSM continuo)",
+      "method": "spatial_dedup_20m",
+      "endpoint": "https://opendata.gijon.es/descargar.php?id=828&tipo=KML",
+      "raw_files": [
+        "data/raw/pt_research/aparcabicis_official.json",
+        "data/raw/geo_precision/bicycle_parking_osm.geojson"
+      ],
+      "outputs": [
+        "web/data/aparcabicis.geojson",
+        "web/data/dashboard_metrics.json"
+      ],
+      "license": "Datos Abiertos Ayto. Gijón · ODbL 1.0 (OSM)",
+      "status": "activo",
+      "how_to_update": "Fusión con deduplicación espacial (<20 m) entre los 189 puntos PMUS oficiales y los 130 nodos OSM (829 plazas conocidas)."
+    },
+    {
+      "id": "geo-precision-osm-layers",
+      "name": "Cartografía Viaria y Ferroviaria de Precisión (OSM + Plan de Vías)",
+      "provider": "OpenStreetMap (Overpass API) · Adif/Renfe · OXM",
+      "tier": "curated_periodic",
+      "frequency": "Periódica / Semanal",
+      "method": "overpass_precision_snapshot",
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "raw_files": [
+        "data/raw/geo_precision/noise_corridors_osm.geojson",
+        "data/raw/geo_precision/bike_gaps_osm.geojson",
+        "data/raw/geo_precision/zbe_la_calzada_osm.geojson",
+        "data/raw/geo_precision/metrotren_verified.geojson",
+        "data/raw/geo_precision/rail_osm.geojson",
+        "data/raw/geo_precision/bus_lanes_osm.geojson",
+        "data/raw/geo_precision/bus_stops_osm.geojson"
+      ],
+      "outputs": [
+        "web/data/osm_layers.geojson",
+        "web/data/bus_stops.geojson"
+      ],
+      "license": "ODbL 1.0 (OSM) · CC BY 4.0 (OXM)",
+      "status": "activo",
+      "how_to_update": "Capas geométricas de precisión verificadas por QA espacial (0 vértices fuera de bbox): 18 ejes de ruido, 4 peticiones ciclistas, ZBE 103 vértices, 7 nodos + 2 túneles Metrotrén, red férrea pasajeros + 11 estaciones, 5 carriles bus y 537 paradas EMTUSA."
+    },
+    {
+      "id": "dgt-nap-radars-osm",
+      "name": "Radares Señalizados — DGT NAP DATEX2 + OpenStreetMap (26 sistemas)",
+      "provider": "DGT (Punto de Acceso Nacional DATEX2) · OpenStreetMap · Policía Local (sin dataset abierto)",
+      "tier": "curated_periodic",
+      "frequency": "Periódica (DGT DATEX2 + OSM)",
+      "method": "datex2_and_osm",
+      "cors_open": false,
+      "endpoint": "https://nap.dgt.es/datex2/v3/dgt/PredefinedLocationsPublication/radares/content.xml",
+      "raw_files": [
+        "data/raw/v7_research/fixed_radars.geojson"
+      ],
+      "outputs": [
+        "web/data/osm_layers.geojson",
+        "web/data/dashboard_metrics.json"
+      ],
+      "license": "Datos Públicos DGT NAP · ODbL 1.0 (OSM)",
+      "status": "activo",
+      "how_to_update": "26 sistemas geolocalizados (23 fijos — 9 DGT + 14 Policía Local/Puerto, 1 tramo AS-19 de 1.059 m y 2 foto-rojo) + nota de 14 pedagógicos y 2 cabinas anunciadas; opendata.gijon.es tiene 0 datasets de radares."
+    },
+    {
+      "id": "gijon-padron-vehiculos",
+      "name": "Padrón Municipal de Vehículos de Gijón 2023–2025 (ids 1010–1033)",
+      "provider": "Ayuntamiento de Gijón (opendata.gijon.es)",
+      "tier": "curated_periodic",
+      "frequency": "Anual (actualizado abril 2025)",
+      "method": "opendata_csv_json_cors",
+      "cors_open": true,
+      "endpoint": "https://opendata.gijon.es/descargar.php?id=1026&tipo=CSV",
+      "extra_endpoints": {
+        "turismos_2023_id1010": "https://opendata.gijon.es/descargar.php?id=1010&tipo=CSV",
+        "turismos_2024_id1018": "https://opendata.gijon.es/descargar.php?id=1018&tipo=CSV",
+        "turismos_2025_id1026": "https://opendata.gijon.es/descargar.php?id=1026&tipo=CSV"
+      },
+      "raw_files": [
+        "data/raw/v7_research/private_car_data.json"
+      ],
+      "outputs": [
+        "web/data/dashboard_metrics.json"
+      ],
+      "license": "Datos Abiertos Ayto. Gijón",
+      "status": "activo",
+      "how_to_update": "Serie verificada de turismos 2023–2025 (121.299 → 121.695 → 122.971) y desglose completo 2025 (163.891 vehículos totales, ids 1026–1033)."
+    },
+    {
+      "id": "gijon-parkings-ora-ev",
+      "name": "Aparcamientos, Zona ORA, Recarga EV y Brechas de Transparencia (ids 451–453, 803, 795)",
+      "provider": "Ayuntamiento de Gijón (opendata.gijon.es) · OpenStreetMap · NAP DGT",
+      "tier": "curated_periodic",
+      "frequency": "Congelado desde 2019 (KML) · Continuo (OSM)",
+      "method": "opendata_kml_and_osm",
+      "cors_open": true,
+      "endpoint": "https://opendata.gijon.es/descargar.php?id=453&tipo=KML",
+      "extra_endpoints": {
+        "residentes_id451": "https://opendata.gijon.es/descargar.php?id=451&tipo=KML",
+        "superficie_id452": "https://opendata.gijon.es/descargar.php?id=452&tipo=KML",
+        "ora_13_sectores_id803": "https://opendata.gijon.es/descargar.php?id=803&tipo=KML",
+        "recarga_ev_id795": "https://opendata.gijon.es/descargar.php?id=795&tipo=KML",
+        "multas_2018_id661": "https://opendata.gijon.es/descargar.php?id=661&tipo=CSV",
+        "parkings_tr_roto_502": "https://datos.gijon.es/doc/transporte/aparcamientos.json",
+        "trafico_imd_roto_502": "https://datos.gijon.es/doc/transporte/trafico.json",
+        "zbe_nap_dgt_gijon_0": "https://nap.dgt.es/datex2/v3/dgt/zbe/ControledZonePublication/"
+      },
+      "raw_files": [
+        "data/raw/v7_research/private_car_data.json",
+        "data/raw/v7_research/parkings_gijon.geojson"
+      ],
+      "outputs": [
+        "web/data/parkings_gijon.geojson",
+        "web/data/dashboard_metrics.json"
+      ],
+      "license": "Datos Abiertos Ayto. Gijón · ODbL 1.0 (OSM)",
+      "status": "parcial_brechas_abiertas",
+      "how_to_update": "61 parkings/bolsas geolocalizados (14.215 plazas, incl. Av. Portugal 486 pl.), 13 sectores ORA, 70 estaciones EV OSM vs 9 en id=795 (2019). Brechas verificadas: parkings TR (502), aforos IMD (502), multas congeladas en 2018 y ZBE Gijón ausente en NAP DGT (Oviedo SÍ)."
+    },
+    {
+      "id": "vmp-movivia-hoppy-gijon",
+      "name": "Patinetes Eléctricos Compartidos (Movivia Ops. / Hoppy · Relevo dic 2026)",
+      "provider": "Movivia Ops. · Hoppy (ATOM Mobility) · Bird legacy GBFS",
+      "tier": "curated_periodic",
+      "frequency": "Periódica · Auditoría GBFS",
+      "method": "gbfs_audit_and_press",
+      "cors_open": false,
+      "endpoint": "https://mds.bird.co/gbfs/v2/public/gijon/gbfs.json",
+      "hoppy_probe": "https://hoppy.rideatom.com/gbfs/gijon/v3.0/gbfs",
+      "raw_files": [
+        "data/raw/v7_research/shared_mobility.json"
+      ],
+      "outputs": [
+        "web/data/dashboard_metrics.json"
+      ],
+      "license": "Datos públicos GBFS / Prensa local · CC BY 4.0 (OXM)",
+      "status": "en_transicion_sin_gbfs_gijon",
+      "how_to_update": "Transición dic 2026 tras el cese de Bird (~300 VMP Hoppy previstos, regulación R-118 centro). Auditoría forense Bird GBFS confirma 36 vehículos retirados en nave Mora Garay; Hoppy aún sin system_id público para Gijón y 0 datasets OpenData."
+    },
+    {
+      "id": "gijon-padron-urbano-rural",
+      "name": "Padrón municipal de habitantes por barrio urbano y parroquia rural (ids 153–154)",
+      "provider": "Ayuntamiento de Gijón (opendata.gijon.es)",
+      "tier": "curated_periodic",
+      "frequency": "Continua (Padrón vigente) · se refresca con fetch_periurban.py --fetch",
+      "method": "opendata_csv",
+      "cors_open": true,
+      "endpoint": "https://opendata.gijon.es/descargar.php?id=153&tipo=CSV",
+      "extra_endpoints": {
+        "padron_rural_parroquias_id154": "https://opendata.gijon.es/descargar.php?id=154&tipo=CSV",
+        "padron_urbana_rural_id155": "https://opendata.gijon.es/descargar.php?id=155&tipo=CSV"
+      },
+      "raw_files": [
+        "data/raw/periurban/padron_urbano.csv",
+        "data/raw/periurban/padron_rural.csv"
+      ],
+      "outputs": [
+        "web/data/barrios_summary.json",
+        "web/data/osm_layers.geojson"
+      ],
+      "license": "Datos Abiertos Ayto. Gijón",
+      "status": "ok",
+      "how_to_update": "24 barrios del Padrón (incl. Somió 6.216; Roces y Nuevo Roces agregados en 10.020) + 21 parroquias rurales (Vega 3.466) = 266.530 hab. Script: pipeline/fetch_periurban.py --fetch."
+    },
+    {
+      "id": "osm-gijon-admin-parroquias",
+      "name": "Polígonos administrativos reales del concejo: 24 barrios + Somió (admin_level=10) y 21 parroquias rurales (admin_level=9)",
+      "provider": "OpenStreetMap (Overpass API, rel/345576 Gijón)",
+      "tier": "curated_periodic",
+      "frequency": "Bajo demanda (límites estables)",
+      "method": "overpass_relations",
+      "cors_open": false,
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "extra_endpoints": {
+        "concejo": "https://www.openstreetmap.org/relation/345576",
+        "somio": "https://www.openstreetmap.org/relation/19660238",
+        "vega": "https://www.openstreetmap.org/relation/19651525",
+        "parroquia_urbana": "https://www.openstreetmap.org/relation/19651516"
+      },
+      "raw_files": [
+        "data/raw/periurban/admin_raw.json",
+        "data/raw/periurban/zones.geojson",
+        "data/raw/periurban/places.json"
+      ],
+      "outputs": [
+        "web/data/osm_layers.geojson",
+        "web/data/barrios_summary.json"
+      ],
+      "license": "ODbL 1.0 (OpenStreetMap contributors)",
+      "status": "ok",
+      "how_to_update": "python3 pipeline/fetch_periurban.py (fetch + build): 46 polígonos simplificados (Douglas-Peucker ~0,00018° ≈ 20 m, 0 auto-intersecciones). El Musel se absorbe en Jove; Roces Urbano + Roces Periurbano se fusionan en `roces`. Asignación de todas las capas por point-in-polygon exacto."
+    },
+    {
+      "id": "osm-sendas-verdes-periurbanas",
+      "name": "Sendas verdes periurbanas ciclables (6 relaciones route=bicycle, 36,43 km)",
+      "provider": "OpenStreetMap (Overpass API)",
+      "tier": "curated_periodic",
+      "frequency": "Bajo demanda",
+      "method": "overpass_relations",
+      "cors_open": false,
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "extra_endpoints": {
+        "via_verde_la_camocha_rel1269095": "https://www.openstreetmap.org/relation/1269095",
+        "paseo_fluvial_piles_rel1266724": "https://www.openstreetmap.org/relation/1266724",
+        "litoral_costa_este_rel1272217": "https://www.openstreetmap.org/relation/1272217",
+        "senda_penafrancia_rel1266682": "https://www.openstreetmap.org/relation/1266682",
+        "senda_rio_llantones_rel2182407": "https://www.openstreetmap.org/relation/2182407",
+        "senda_canal_del_molin_rel2304399": "https://www.openstreetmap.org/relation/2304399",
+        "kml_oficial_sendas_verdes_id840": "https://opendata.gijon.es/descargar.php?id=840&tipo=KML"
+      },
+      "raw_files": [
+        "data/raw/periurban/greenways_raw.json",
+        "data/raw/periurban/greenways_osm.geojson"
+      ],
+      "outputs": [
+        "web/data/osm_layers.geojson",
+        "web/data/barrios_summary.json"
+      ],
+      "license": "ODbL 1.0 (OpenStreetMap contributors)",
+      "status": "ok",
+      "how_to_update": "Trazado vértice a vértice y longitud real (`length_km`) calculada con haversine. OXM las distingue de los 35 km de carril bici urbano segregado. Contraste: KML oficial opendata id=840 (53,23 km, 25 tramos sin nombre)."
+    },
+    {
+      "id": "osm-emtusa-rutas-bus",
+      "name": "Relaciones route=bus de EMTUSA en OSM (18 líneas) para asignar líneas a parroquias",
+      "provider": "OpenStreetMap (Overpass API) + Memoria EMTUSA 2025",
+      "tier": "curated_periodic",
+      "frequency": "Bajo demanda",
+      "method": "overpass_relations",
+      "cors_open": false,
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "raw_files": [
+        "data/raw/periurban/bus_routes_raw.json",
+        "data/raw/periurban/bus_routes_stops.json"
+      ],
+      "outputs": [
+        "web/data/barrios_summary.json"
+      ],
+      "license": "ODbL 1.0 (OSM) · Memoria EMTUSA 2025",
+      "status": "parcial_18_de_27_lineas",
+      "how_to_update": "OSM cubre 18 de las 27 líneas; B4 (Vega), B6 (Somió), E71 (Cabueñes) y L26 (Deva) se asignan por el nombre oficial de la línea. Líneas CTA interurbanas no integradas."
     }
   ]
 }

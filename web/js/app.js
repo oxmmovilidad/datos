@@ -5,7 +5,20 @@
 window.OXM = window.OXM || {};
 
 (function () {
-  const VALID_TABS = ["pulso", "vision-cero", "mapa", "analisis", "barrios", "politicas"];
+  const VALID_TABS = [
+    "pulso",
+    "vision-cero",
+    "transporte",
+    "coche",
+    "mapa",
+    "analisis",
+    "barrios",
+    "prensa",
+    "politicas"
+  ];
+  const DATA_VER = "20270101d";
+  const DEFAULT_GBFS_STATUS_URL =
+    "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/station_status.json";
 
   const LIVE_ENDPOINTS = {
     openMeteo:
@@ -63,7 +76,7 @@ window.OXM = window.OXM || {};
   }
 
   async function fetchJson(path) {
-    const res = await fetch(path, { cache: "no-store" });
+    const res = await fetch(path);
     if (!res.ok) {
       throw new Error(`HTTP ${res.status} al cargar ${path}`);
     }
@@ -87,6 +100,76 @@ window.OXM = window.OXM || {};
     }
   }
 
+  // Shared 60s cached & deduplicated GijónBici GBFS 3.0 live fetcher (used by transporte.js & map.js)
+  let gbfsSharedCache = null;
+  let gbfsSharedInflight = null;
+
+  window.OXM.fetchGijonBiciLive = function fetchGijonBiciLive(opts) {
+    const forceRefresh = Boolean(opts && opts.forceRefresh);
+    const url = (opts && opts.url) || DEFAULT_GBFS_STATUS_URL;
+    const now = Date.now();
+
+    if (!forceRefresh && gbfsSharedCache && now - gbfsSharedCache.fetchedAtMs < 60000) {
+      return Promise.resolve(gbfsSharedCache);
+    }
+    if (!forceRefresh && gbfsSharedInflight) {
+      return gbfsSharedInflight;
+    }
+
+    const req = fetchJsonWithTimeout(url, 5000)
+      .then((json) => {
+        const stations =
+          (json && json.data && Array.isArray(json.data.stations)
+            ? json.data.stations
+            : null) || [];
+        if (!stations.length) {
+          throw new Error("Respuesta GBFS vacía");
+        }
+        const statusById = {};
+        stations.forEach((s) => {
+          const sid = String(s.station_id || "");
+          if (!sid) return;
+          const bikes = Number(
+            s.num_vehicles_available !== undefined
+              ? s.num_vehicles_available
+              : s.num_bikes_available !== undefined
+                ? s.num_bikes_available
+                : 0
+          );
+          const docks = Number(
+            s.num_docks_available !== undefined ? s.num_docks_available : 0
+          );
+          statusById[sid] = {
+            station_id: sid,
+            bikes: Number.isFinite(bikes) ? bikes : 0,
+            docks: Number.isFinite(docks) ? docks : 0,
+            is_renting: s.is_renting !== false && s.is_renting !== 0,
+            is_returning: s.is_returning !== false && s.is_returning !== 0,
+            is_installed: s.is_installed !== false && s.is_installed !== 0,
+            last_reported: s.last_reported || null
+          };
+        });
+        const updatedAt = new Date().toLocaleTimeString("es-ES", {
+          hour: "2-digit",
+          minute: "2-digit"
+        });
+        gbfsSharedCache = {
+          statusById,
+          updatedAt,
+          fetchedAtMs: Date.now()
+        };
+        return gbfsSharedCache;
+      })
+      .finally(() => {
+        if (gbfsSharedInflight === req) {
+          gbfsSharedInflight = null;
+        }
+      });
+
+    gbfsSharedInflight = req;
+    return req;
+  };
+
   const App = {
     datasets: null,
     activeTab: "pulso",
@@ -103,15 +186,15 @@ window.OXM = window.OXM || {};
 
       try {
         const [crashes, abandoned, speed, osm, barrios, metrics, qa, sources, syncStatus] = await Promise.all([
-          fetchJson("./data/crashes.geojson"),
-          fetchJson("./data/abandoned.geojson"),
-          fetchJson("./data/speed.geojson"),
-          fetchJson("./data/osm_layers.geojson"),
-          fetchJson("./data/barrios_summary.json"),
-          fetchJson("./data/dashboard_metrics.json"),
-          fetchJson("./data/qa_report.json"),
-          fetchJson("./data/sources.json").catch(() => null),
-          fetchJson("./data/sync_status.json").catch(() => null)
+          fetchJson(`./data/crashes.geojson?v=${DATA_VER}`),
+          fetchJson(`./data/abandoned.geojson?v=${DATA_VER}`),
+          fetchJson(`./data/speed.geojson?v=${DATA_VER}`),
+          fetchJson(`./data/osm_layers.geojson?v=${DATA_VER}`),
+          fetchJson(`./data/barrios_summary.json?v=${DATA_VER}`),
+          fetchJson(`./data/dashboard_metrics.json?v=${DATA_VER}`),
+          fetchJson(`./data/qa_report.json?v=${DATA_VER}`).catch(() => null),
+          fetchJson(`./data/sources.json?v=${DATA_VER}`).catch(() => null),
+          fetchJson(`./data/sync_status.json?v=${DATA_VER}`).catch(() => null)
         ]);
 
         this.datasets = { crashes, abandoned, speed, osm, barrios, metrics, qa, sources, syncStatus };
@@ -157,8 +240,17 @@ window.OXM = window.OXM || {};
       safeInit("VisionCeroController", () => {
         if (window.OXM.VisionCeroController) window.OXM.VisionCeroController.init(this.datasets);
       });
+      safeInit("TransporteController", () => {
+        if (window.OXM.TransporteController) window.OXM.TransporteController.init(this.datasets);
+      });
+      safeInit("CocheController", () => {
+        if (window.OXM.CocheController) window.OXM.CocheController.init(this.datasets);
+      });
       safeInit("BarriosController", () => {
         if (window.OXM.BarriosController) window.OXM.BarriosController.init(this.datasets);
+      });
+      safeInit("PrensaController", () => {
+        if (window.OXM.PrensaController) window.OXM.PrensaController.init();
       });
 
       this.hideLoader();
@@ -248,6 +340,10 @@ window.OXM = window.OXM || {};
 
       window.scrollTo({ top: 0, behavior: "instant" });
 
+      if (window.OXM.Analytics && typeof window.OXM.Analytics.trackTab === "function") {
+        window.OXM.Analytics.trackTab(tab, param);
+      }
+
       if (!this.datasets) return;
 
       if (tab === "pulso") {
@@ -260,11 +356,23 @@ window.OXM = window.OXM || {};
           window.OXM.VisionCeroController.ensureCharts();
         }
         setTimeout(() => window.OXM.ChartsController.resizeAll(), 60);
+      } else if (tab === "transporte") {
+        if (window.OXM.TransporteController) {
+          window.OXM.TransporteController.ensureActivated(param);
+        }
+        setTimeout(() => window.OXM.ChartsController.resizeAll(), 60);
+      } else if (tab === "coche") {
+        if (window.OXM.CocheController) {
+          window.OXM.CocheController.ensureCharts();
+        }
+        setTimeout(() => window.OXM.ChartsController.resizeAll(), 60);
       } else if (tab === "mapa") {
         window.OXM.MapController.ensureMainMap();
         if (param) {
           if (param.startsWith("barrio:")) {
             window.OXM.MapController.focusBarrio(param.slice(7));
+          } else if (param.startsWith("gijonbici:")) {
+            window.OXM.MapController.focusGijonBici(param.slice(10));
           } else {
             window.OXM.MapController.setPreset(param);
           }
@@ -281,6 +389,10 @@ window.OXM = window.OXM || {};
           window.OXM.BarriosController.selectBarrio(param, false);
         }
         setTimeout(() => window.OXM.BarriosController.resizeChart(), 60);
+      } else if (tab === "prensa") {
+        if (window.OXM.PrensaController) {
+          window.OXM.PrensaController.ensureLoaded();
+        }
       }
     },
 

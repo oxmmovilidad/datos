@@ -1,5 +1,33 @@
 {
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
+  "summary_counts": {
+    "total_zones": 46,
+    "urban_count": 24,
+    "periurban_rural_count": 22,
+    "population_total": 266530,
+    "population_urban": 244695,
+    "population_periurban_rural": 21835,
+    "greenways_total_km": 36.43,
+    "greenways_count": 6
+  },
+  "la_camocha_marker": {
+    "id": "la-camocha",
+    "name": "La Camocha",
+    "lat": 43.4868,
+    "lng": -5.6636,
+    "zone_id": "vega-la-camocha",
+    "osm": "node/2996014538",
+    "population_ine_sadei": 1233,
+    "radius_600m": {
+      "bus_stops_by_zone": {
+        "vega-la-camocha": 2,
+        "samartin-guerces": 2
+      },
+      "aparcabicis_by_zone": {},
+      "note": "Las paradas La Mina / Casa Bautista del Poblado minero caen justo al oeste del límite OSM de Vega, en Samartín de Güerces."
+    }
+  },
+  "emtusa_lines_note": "Líneas EMTUSA por zona: paradas de las 18 líneas con relación route=bus en OpenStreetMap asignadas por point-in-polygon, más B4/B6/E71/L26 por el nombre oficial de la línea (Memoria EMTUSA 2025). Viajeros 2025 oficiales por línea (no por zona).",
   "themes": [
     {
       "id": "parques",
@@ -97,440 +125,1243 @@
       "id": "el-natahoyo",
       "name": "El Natahoyo",
       "district": "Oeste",
+      "zone_type": "urbano",
       "lat": 43.53916,
       "lng": -5.68296,
       "in_ora": false,
       "atlas_score": 14,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Colíder en proximidad urbana (14/15). Solo queda fuera el hospital público a ≤15 min a pie.",
-      "crashes_total": 7,
-      "crashes_2026": 1,
-      "crashes_vru": 3,
-      "abandoned_total": 13,
-      "gijonbici_stations": 1,
+      "theme_access": {
+        "parques": 1,
+        "colegios": 1,
+        "paradas_bus": 1,
+        "farmacias": 1,
+        "alimentacion": 1,
+        "escuelas_infantiles": 1,
+        "deporte": 1,
+        "institutos": 1,
+        "cuidados": 1,
+        "centros_salud": 1,
+        "cmi": 1,
+        "metrotren": 1,
+        "fp": 1,
+        "tren": 1,
+        "hospital": 0
+      },
+      "population": 15327,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 17,
+      "crashes_2026": 6,
+      "crashes_vru": 9,
+      "crashes_fatal": 0,
+      "abandoned_total": 22,
+      "gijonbici_stations": 4,
+      "bus_stops_count": 17,
+      "bus_stops_per_1k": 1.11,
+      "emtusa_lines": [
+        {
+          "code": "L1",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "stops_in_zone": 20,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L12",
+          "nombre": "Cerillero – Contrueces",
+          "viajeros_2025": 3757792,
+          "stops_in_zone": 20,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 20,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 20,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L16",
+          "nombre": "Estación Ferrocarril – Vega",
+          "viajeros_2025": 910967,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B1",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "stops_in_zone": 18,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L34",
+          "nombre": "Humedal/Fátima – Musel",
+          "viajeros_2025": 36320,
+          "stops_in_zone": 10,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 15,
+      "parkings_count": 3,
+      "guppy_points_count": 2,
+      "radars_count": 2,
       "key_issues": [
         "Concentración elevada de vehículos abandonados (efecto frontera ORA)",
         "Barreras ferroviarias y discontinuidad ciclista hacia Poniente y La Calzada",
         "Tráfico pesado de acceso al puerto y ejes rápidos en Av. Galicia / Mariano Pola"
       ],
-      "theme_access": {
-        "parques": 1,
-        "colegios": 1,
-        "paradas_bus": 1,
-        "farmacias": 1,
-        "alimentacion": 1,
-        "escuelas_infantiles": 1,
-        "deporte": 1,
-        "institutos": 1,
-        "cuidados": 1,
-        "centros_salud": 1,
-        "cmi": 1,
-        "metrotren": 1,
-        "fp": 1,
-        "tren": 1,
-        "hospital": 0
-      }
+      "cta_interurban_note": null
     },
     {
       "id": "la-calzada",
       "name": "La Calzada",
       "district": "Oeste",
+      "zone_type": "urbano",
       "lat": 43.5403,
       "lng": -5.69757,
       "in_ora": false,
       "atlas_score": 14,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Colíder en proximidad urbana (14/15) con Hospital de Jove, Ateneo y tren cerca; falta nodo FP específico.",
-      "crashes_total": 25,
-      "crashes_2026": 6,
-      "crashes_vru": 18,
-      "abandoned_total": 22,
-      "gijonbici_stations": 5,
+      "theme_access": {
+        "parques": 1,
+        "colegios": 1,
+        "paradas_bus": 1,
+        "farmacias": 1,
+        "alimentacion": 1,
+        "escuelas_infantiles": 1,
+        "deporte": 1,
+        "institutos": 1,
+        "cuidados": 1,
+        "centros_salud": 1,
+        "cmi": 1,
+        "metrotren": 1,
+        "fp": 0,
+        "tren": 1,
+        "hospital": 1
+      },
+      "population": 25142,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 16,
+      "crashes_2026": 4,
+      "crashes_vru": 13,
+      "crashes_fatal": 1,
+      "abandoned_total": 20,
+      "gijonbici_stations": 3,
+      "bus_stops_count": 24,
+      "bus_stops_per_1k": 0.95,
+      "emtusa_lines": [
+        {
+          "code": "L1",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "stops_in_zone": 21,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L12",
+          "nombre": "Cerillero – Contrueces",
+          "viajeros_2025": 3757792,
+          "stops_in_zone": 17,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 14,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 18,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B1",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "stops_in_zone": 21,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L34",
+          "nombre": "Humedal/Fátima – Musel",
+          "viajeros_2025": 36320,
+          "stops_in_zone": 10,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L21",
+          "nombre": "Centro de Empresas – Campa Torres",
+          "viajeros_2025": 3237,
+          "stops_in_zone": 15,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L36",
+          "nombre": "Juvería – Casa del Mar",
+          "viajeros_2025": 3060,
+          "stops_in_zone": 18,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [
+        {
+          "name": "Calzada de Asturias",
+          "lines": [
+            "C1"
+          ],
+          "viajeros_dia_laborable": 1672,
+          "trenes_dia": 82
+        }
+      ],
+      "greenways": [],
+      "aparcabicis_count": 15,
+      "parkings_count": 2,
+      "guppy_points_count": 1,
+      "radars_count": 1,
       "key_issues": [
         "ZBE de La Calzada instalada con fondos PRTR pero sin ordenanza ni activación real",
         "Alta contaminación atmosférica en Av. Argentina y entorno industrial Oeste",
         "Punto negro recurrente en Cuatro Caminos / Av. Príncipe de Asturias"
       ],
-      "theme_access": {
-        "parques": 1,
-        "colegios": 1,
-        "paradas_bus": 1,
-        "farmacias": 1,
-        "alimentacion": 1,
-        "escuelas_infantiles": 1,
-        "deporte": 1,
-        "institutos": 1,
-        "cuidados": 1,
-        "centros_salud": 1,
-        "cmi": 1,
-        "metrotren": 1,
-        "fp": 0,
-        "tren": 1,
-        "hospital": 1
-      }
+      "cta_interurban_note": null
     },
     {
       "id": "el-poligono",
       "name": "El Polígono",
       "district": "Sur",
+      "zone_type": "urbano",
       "lat": 43.53269,
       "lng": -5.67591,
       "in_ora": false,
       "atlas_score": 13,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Nivel alto de proximidad cotidiana (13/15), con acceso a tren (Sanz Crespo) y CMI Pumarín.",
-      "crashes_total": 4,
-      "crashes_2026": 3,
+      "theme_access": {
+        "parques": 1,
+        "colegios": 1,
+        "paradas_bus": 1,
+        "farmacias": 1,
+        "alimentacion": 1,
+        "escuelas_infantiles": 1,
+        "deporte": 1,
+        "institutos": 1,
+        "cuidados": 1,
+        "centros_salud": 1,
+        "cmi": 1,
+        "metrotren": 1,
+        "fp": 0,
+        "tren": 1,
+        "hospital": 0
+      },
+      "population": 9428,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 9,
+      "crashes_2026": 2,
       "crashes_vru": 2,
-      "abandoned_total": 29,
-      "gijonbici_stations": 3,
+      "crashes_fatal": 1,
+      "abandoned_total": 23,
+      "gijonbici_stations": 4,
+      "bus_stops_count": 13,
+      "bus_stops_per_1k": 1.38,
+      "emtusa_lines": [
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 18,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L16",
+          "nombre": "Estación Ferrocarril – Vega",
+          "viajeros_2025": 910967,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L25",
+          "nombre": "Tremañes – Infanzón",
+          "viajeros_2025": 415594,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [
+        {
+          "name": "Gijón / Xixón Sanz Crespo",
+          "lines": [
+            "C1",
+            "C4",
+            "C5",
+            "C5a",
+            "AVE/AVLO/IC",
+            "MD"
+          ],
+          "viajeros_dia_laborable": 4429,
+          "trenes_dia": 210
+        }
+      ],
+      "greenways": [],
+      "aparcabicis_count": 15,
+      "parkings_count": 6,
+      "guppy_points_count": 2,
+      "radars_count": 0,
       "key_issues": [
         "Foco principal de vehículos abandonados en el eje Puerto Ventana–Pumarín",
         "Perjudicado por el desvío de la Línea 18 de EMTUSA hacia el parking de Av. Portugal",
         "Cruce conflictivo Av. Portugal / Carlos Marx con semáforo en ámbar"
       ],
-      "theme_access": {
-        "parques": 1,
-        "colegios": 1,
-        "paradas_bus": 1,
-        "farmacias": 1,
-        "alimentacion": 1,
-        "escuelas_infantiles": 1,
-        "deporte": 1,
-        "institutos": 1,
-        "cuidados": 1,
-        "centros_salud": 1,
-        "cmi": 1,
-        "metrotren": 1,
-        "fp": 0,
-        "tren": 1,
-        "hospital": 0
-      }
+      "cta_interurban_note": null
     },
     {
       "id": "el-coto",
       "name": "El Coto",
       "district": "Este",
+      "zone_type": "urbano",
       "lat": 43.53362,
       "lng": -5.65026,
       "in_ora": false,
       "atlas_score": 13,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Nivel alto (13/15) con CMI El Coto, centro de salud y cercanía al Hospital Cruz Roja.",
-      "crashes_total": 14,
+      "theme_access": {
+        "parques": 1,
+        "colegios": 1,
+        "paradas_bus": 1,
+        "farmacias": 1,
+        "alimentacion": 1,
+        "escuelas_infantiles": 1,
+        "deporte": 1,
+        "institutos": 1,
+        "cuidados": 1,
+        "centros_salud": 1,
+        "cmi": 1,
+        "metrotren": 1,
+        "fp": 0,
+        "tren": 0,
+        "hospital": 1
+      },
+      "population": 9111,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 6,
       "crashes_2026": 2,
-      "crashes_vru": 6,
-      "abandoned_total": 13,
-      "gijonbici_stations": 2,
+      "crashes_vru": 2,
+      "crashes_fatal": 0,
+      "abandoned_total": 10,
+      "gijonbici_stations": 1,
+      "bus_stops_count": 17,
+      "bus_stops_per_1k": 1.87,
+      "emtusa_lines": [
+        {
+          "code": "L1",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 16,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 5,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 5,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L16",
+          "nombre": "Estación Ferrocarril – Vega",
+          "viajeros_2025": 910967,
+          "stops_in_zone": 6,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L2",
+          "nombre": "El Corte Inglés – Hospital de Cabueñes",
+          "viajeros_2025": 771455,
+          "stops_in_zone": 10,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 11,
+      "parkings_count": 1,
+      "guppy_points_count": 1,
+      "radars_count": 0,
       "key_issues": [
         "Efecto frontera ORA: macro-cluster de vehículos abandonados en borde sin rotación",
         "Siniestralidad recurrente en Av. Pablo Iglesias (cruces sin daylighting)",
         "Aceras estrechas (<1,8 m) y escasa continuidad hacia Ceares"
       ],
-      "theme_access": {
-        "parques": 1,
-        "colegios": 1,
-        "paradas_bus": 1,
-        "farmacias": 1,
-        "alimentacion": 1,
-        "escuelas_infantiles": 1,
-        "deporte": 1,
-        "institutos": 1,
-        "cuidados": 1,
-        "centros_salud": 1,
-        "cmi": 1,
-        "metrotren": 1,
-        "fp": 0,
-        "tren": 0,
-        "hospital": 1
-      }
+      "cta_interurban_note": null
     },
     {
       "id": "perchera-la-brana",
       "name": "Perchera-La Braña",
       "district": "Sur",
+      "zone_type": "urbano",
       "lat": 43.53113,
       "lng": -5.68193,
       "in_ora": false,
       "atlas_score": 13,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Nivel alto (13/15) gracias a proximidad a red ferroviaria oeste, centros educativos y CMI.",
-      "crashes_total": 7,
-      "crashes_2026": 0,
-      "crashes_vru": 2,
-      "abandoned_total": 3,
+      "theme_access": {
+        "parques": 1,
+        "colegios": 1,
+        "paradas_bus": 1,
+        "farmacias": 1,
+        "alimentacion": 1,
+        "escuelas_infantiles": 1,
+        "deporte": 1,
+        "institutos": 1,
+        "cuidados": 1,
+        "centros_salud": 1,
+        "cmi": 1,
+        "metrotren": 0,
+        "fp": 1,
+        "tren": 1,
+        "hospital": 0
+      },
+      "population": 2835,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 5,
+      "crashes_2026": 1,
+      "crashes_vru": 3,
+      "crashes_fatal": 2,
+      "abandoned_total": 14,
       "gijonbici_stations": 1,
+      "bus_stops_count": 3,
+      "bus_stops_per_1k": 1.06,
+      "emtusa_lines": [
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "via-verde-la-camocha",
+          "name": "Vía Verde de La Camocha",
+          "length_km": 7.43,
+          "km_in_zone": 0.0,
+          "relation": "bordea"
+        }
+      ],
+      "aparcabicis_count": 5,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 1,
       "key_issues": [
         "Deficiencias graves denunciadas en el carril bici del Camino de Santiago (>500.000 €)",
         "Falta de rotación de estacionamiento en calle",
         "Conexión peatonal fragmentada hacia polígonos industriales"
       ],
-      "theme_access": {
-        "parques": 1,
-        "colegios": 1,
-        "paradas_bus": 1,
-        "farmacias": 1,
-        "alimentacion": 1,
-        "escuelas_infantiles": 1,
-        "deporte": 1,
-        "institutos": 1,
-        "cuidados": 1,
-        "centros_salud": 1,
-        "cmi": 1,
-        "metrotren": 0,
-        "fp": 1,
-        "tren": 1,
-        "hospital": 0
-      }
+      "cta_interurban_note": null
     },
     {
       "id": "nuevo-gijon",
       "name": "Nuevo Gijón-La Peral",
       "district": "Sur",
+      "zone_type": "urbano",
       "lat": 43.52552,
       "lng": -5.68254,
       "in_ora": false,
       "atlas_score": 13,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Nivel alto (13/15) en tejido compacto conectado a Pumarín y red ferroviaria.",
-      "crashes_total": 8,
-      "crashes_2026": 3,
-      "crashes_vru": 4,
-      "abandoned_total": 9,
-      "gijonbici_stations": 1,
+      "theme_access": {
+        "parques": 1,
+        "colegios": 1,
+        "paradas_bus": 1,
+        "farmacias": 1,
+        "alimentacion": 1,
+        "escuelas_infantiles": 1,
+        "deporte": 1,
+        "institutos": 1,
+        "cuidados": 1,
+        "centros_salud": 1,
+        "cmi": 1,
+        "metrotren": 0,
+        "fp": 1,
+        "tren": 1,
+        "hospital": 0
+      },
+      "population": 3086,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 2,
+      "crashes_2026": 0,
+      "crashes_vru": 1,
+      "crashes_fatal": 0,
+      "abandoned_total": 4,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 8,
+      "bus_stops_per_1k": 2.59,
+      "emtusa_lines": [
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 14,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B1",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 3,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 1,
       "key_issues": [
         "Peor servicio en Línea 18 de EMTUSA tras el bucle de abril 2026",
         "Escasez de estaciones GijónBici y carriles bici segregados",
         "Aparcamiento permanente de vehículos sin ITV"
       ],
-      "theme_access": {
-        "parques": 1,
-        "colegios": 1,
-        "paradas_bus": 1,
-        "farmacias": 1,
-        "alimentacion": 1,
-        "escuelas_infantiles": 1,
-        "deporte": 1,
-        "institutos": 1,
-        "cuidados": 1,
-        "centros_salud": 1,
-        "cmi": 1,
-        "metrotren": 0,
-        "fp": 1,
-        "tren": 1,
-        "hospital": 0
-      }
+      "cta_interurban_note": null
     },
     {
       "id": "moreda",
       "name": "Moreda",
       "district": "Oeste",
+      "zone_type": "urbano",
       "lat": 43.53654,
       "lng": -5.68347,
       "in_ora": false,
       "atlas_score": 13,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Nivel alto (13/15) junto a Estación Intermodal provisional y parque de Moreda.",
-      "crashes_total": 1,
-      "crashes_2026": 1,
-      "crashes_vru": 1,
-      "abandoned_total": 7,
+      "theme_access": {
+        "parques": 1,
+        "colegios": 1,
+        "paradas_bus": 1,
+        "farmacias": 1,
+        "alimentacion": 1,
+        "escuelas_infantiles": 1,
+        "deporte": 1,
+        "institutos": 1,
+        "cuidados": 1,
+        "centros_salud": 1,
+        "cmi": 1,
+        "metrotren": 1,
+        "fp": 0,
+        "tren": 1,
+        "hospital": 0
+      },
+      "population": 2302,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 2,
+      "crashes_2026": 0,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 2,
       "gijonbici_stations": 1,
+      "bus_stops_count": 2,
+      "bus_stops_per_1k": 0.87,
+      "emtusa_lines": [
+        {
+          "code": "L1",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B1",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L34",
+          "nombre": "Humedal/Fátima – Musel",
+          "viajeros_2025": 36320,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 3,
+      "parkings_count": 0,
+      "guppy_points_count": 1,
+      "radars_count": 1,
       "key_issues": [
         "Incertidumbre sobre la Estación Intermodal y conexión con el Metrotrén",
         "Presencia de vehículos abandonados en bolsa de aparcamiento gratuito",
         "Cruces de alta velocidad en Av. Príncipe de Asturias y Carlos Marx"
       ],
-      "theme_access": {
-        "parques": 1,
-        "colegios": 1,
-        "paradas_bus": 1,
-        "farmacias": 1,
-        "alimentacion": 1,
-        "escuelas_infantiles": 1,
-        "deporte": 1,
-        "institutos": 1,
-        "cuidados": 1,
-        "centros_salud": 1,
-        "cmi": 1,
-        "metrotren": 1,
-        "fp": 0,
-        "tren": 1,
-        "hospital": 0
-      }
+      "cta_interurban_note": null
     },
     {
       "id": "la-arena",
       "name": "L'Arena",
       "district": "Este",
+      "zone_type": "urbano",
       "lat": 43.53958,
       "lng": -5.65255,
       "in_ora": true,
       "atlas_score": 13,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Nivel alto (13/15) con CMI, proximidad al Muro y nodo Metrotrén previsto; sin tren actual ni FP.",
-      "crashes_total": 21,
-      "crashes_2026": 4,
-      "crashes_vru": 17,
-      "abandoned_total": 3,
-      "gijonbici_stations": 3,
+      "theme_access": {
+        "parques": 1,
+        "colegios": 1,
+        "paradas_bus": 1,
+        "farmacias": 1,
+        "alimentacion": 1,
+        "escuelas_infantiles": 1,
+        "deporte": 1,
+        "institutos": 1,
+        "cuidados": 1,
+        "centros_salud": 1,
+        "cmi": 1,
+        "metrotren": 1,
+        "fp": 0,
+        "tren": 0,
+        "hospital": 1
+      },
+      "population": 15760,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 16,
+      "crashes_2026": 1,
+      "crashes_vru": 11,
+      "crashes_fatal": 0,
+      "abandoned_total": 2,
+      "gijonbici_stations": 2,
+      "bus_stops_count": 11,
+      "bus_stops_per_1k": 0.7,
+      "emtusa_lines": [
+        {
+          "code": "L1",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "stops_in_zone": 5,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L10",
+          "nombre": "Pumarín – Hospital de Cabueñes",
+          "viajeros_2025": 2968124,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L20",
+          "nombre": "Nuevo Roces – Somió (La Pipa)",
+          "viajeros_2025": 1094610,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "stops_in_zone": 9,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L25",
+          "nombre": "Tremañes – Infanzón",
+          "viajeros_2025": 415594,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "paseo-fluvial-piles",
+          "name": "Paseo Fluvial del Río Piles",
+          "length_km": 8.92,
+          "km_in_zone": 0.0,
+          "relation": "bordea"
+        },
+        {
+          "id": "sendero-litoral-costa-este",
+          "name": "Sendero Litoral Costa Este (Cervigón–La Ñora)",
+          "length_km": 8.73,
+          "km_in_zone": 0.2,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 22,
+      "parkings_count": 4,
+      "guppy_points_count": 2,
+      "radars_count": 0,
       "key_issues": [
         "Muro de San Lorenzo en alerta roja de velocidad (3/3 puntos radar ≥2× límite)",
         "Alta densidad de atropellos en Av. de la Costa y cruces hacia la playa",
         "Zona ORA limita vehículos abandonados (solo 1,8 % combinado con El Bibio)"
       ],
-      "theme_access": {
-        "parques": 1,
-        "colegios": 1,
-        "paradas_bus": 1,
-        "farmacias": 1,
-        "alimentacion": 1,
-        "escuelas_infantiles": 1,
-        "deporte": 1,
-        "institutos": 1,
-        "cuidados": 1,
-        "centros_salud": 1,
-        "cmi": 1,
-        "metrotren": 1,
-        "fp": 0,
-        "tren": 0,
-        "hospital": 1
-      }
+      "cta_interurban_note": null
     },
     {
       "id": "centro",
       "name": "Centro",
       "district": "Centro",
+      "zone_type": "urbano",
       "lat": 43.54069,
       "lng": -5.66316,
       "in_ora": true,
       "atlas_score": 12,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Buena cobertura cotidiana (12/15) y nodo Humedal/Plaza Europa, pero lejos de hospitales y FP.",
-      "crashes_total": 51,
-      "crashes_2026": 21,
-      "crashes_vru": 29,
+      "theme_access": {
+        "parques": 1,
+        "colegios": 1,
+        "paradas_bus": 1,
+        "farmacias": 1,
+        "alimentacion": 1,
+        "escuelas_infantiles": 1,
+        "deporte": 1,
+        "institutos": 1,
+        "cuidados": 1,
+        "centros_salud": 1,
+        "cmi": 0,
+        "metrotren": 1,
+        "fp": 0,
+        "tren": 1,
+        "hospital": 0
+      },
+      "population": 32860,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 65,
+      "crashes_2026": 24,
+      "crashes_vru": 43,
+      "crashes_fatal": 0,
       "abandoned_total": 1,
-      "gijonbici_stations": 5,
+      "gijonbici_stations": 7,
+      "bus_stops_count": 35,
+      "bus_stops_per_1k": 1.07,
+      "emtusa_lines": [
+        {
+          "code": "L1",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "stops_in_zone": 22,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L12",
+          "nombre": "Cerillero – Contrueces",
+          "viajeros_2025": 3757792,
+          "stops_in_zone": 20,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 13,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L10",
+          "nombre": "Pumarín – Hospital de Cabueñes",
+          "viajeros_2025": 2968124,
+          "stops_in_zone": 25,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 30,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 23,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 12,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L20",
+          "nombre": "Nuevo Roces – Somió (La Pipa)",
+          "viajeros_2025": 1094610,
+          "stops_in_zone": 26,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L16",
+          "nombre": "Estación Ferrocarril – Vega",
+          "viajeros_2025": 910967,
+          "stops_in_zone": 20,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "stops_in_zone": 25,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 11,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L25",
+          "nombre": "Tremañes – Infanzón",
+          "viajeros_2025": 415594,
+          "stops_in_zone": 25,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B1",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "stops_in_zone": 14,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L34",
+          "nombre": "Humedal/Fátima – Musel",
+          "viajeros_2025": 36320,
+          "stops_in_zone": 7,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 44,
+      "parkings_count": 14,
+      "guppy_points_count": 6,
+      "radars_count": 0,
       "key_issues": [
         "Macro-cluster de siniestralidad (71 siniestros Centro–Begoña–Carmen–Náutico)",
         "Carpetazo municipal a la pacificación de C/ Munuza y prohibición arbitraria de VMP",
         "Descarte presupuestario del Intercambiador de El Humedal (-2,5 M€ EU)"
       ],
-      "theme_access": {
-        "parques": 1,
-        "colegios": 1,
-        "paradas_bus": 1,
-        "farmacias": 1,
-        "alimentacion": 1,
-        "escuelas_infantiles": 1,
-        "deporte": 1,
-        "institutos": 1,
-        "cuidados": 1,
-        "centros_salud": 1,
-        "cmi": 0,
-        "metrotren": 1,
-        "fp": 0,
-        "tren": 1,
-        "hospital": 0
-      }
+      "cta_interurban_note": null
     },
     {
       "id": "laviada",
       "name": "Laviada",
       "district": "Centro",
+      "zone_type": "urbano",
       "lat": 43.53616,
       "lng": -5.67052,
       "in_ora": false,
       "atlas_score": 12,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Alta accesibilidad cotidiana (12/15) con tren cercano y estación intermodal; sin hospital ni CMI propio.",
-      "crashes_total": 24,
-      "crashes_2026": 8,
-      "crashes_vru": 15,
-      "abandoned_total": 10,
-      "gijonbici_stations": 3,
+      "theme_access": {
+        "parques": 1,
+        "colegios": 1,
+        "paradas_bus": 1,
+        "farmacias": 1,
+        "alimentacion": 1,
+        "escuelas_infantiles": 1,
+        "deporte": 1,
+        "institutos": 1,
+        "cuidados": 1,
+        "centros_salud": 1,
+        "cmi": 0,
+        "metrotren": 1,
+        "fp": 0,
+        "tren": 1,
+        "hospital": 0
+      },
+      "population": 11241,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 10,
+      "crashes_2026": 2,
+      "crashes_vru": 6,
+      "crashes_fatal": 0,
+      "abandoned_total": 3,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 8,
+      "bus_stops_per_1k": 0.71,
+      "emtusa_lines": [
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 5,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L10",
+          "nombre": "Pumarín – Hospital de Cabueñes",
+          "viajeros_2025": 2968124,
+          "stops_in_zone": 7,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 5,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "stops_in_zone": 7,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 7,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L25",
+          "nombre": "Tremañes – Infanzón",
+          "viajeros_2025": 415594,
+          "stops_in_zone": 7,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B1",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "stops_in_zone": 3,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 2,
+      "parkings_count": 1,
+      "guppy_points_count": 0,
+      "radars_count": 0,
       "key_issues": [
         "Mayor concentración de vehículos abandonados en borde ORA (Poniente–Carlos Marx)",
         "Siniestralidad grave en Av. de la Constitución y Av. Portugal",
         "Parking Av. Portugal (4,5 M€) priorizado frente a ampliación de GijónBici"
       ],
-      "theme_access": {
-        "parques": 1,
-        "colegios": 1,
-        "paradas_bus": 1,
-        "farmacias": 1,
-        "alimentacion": 1,
-        "escuelas_infantiles": 1,
-        "deporte": 1,
-        "institutos": 1,
-        "cuidados": 1,
-        "centros_salud": 1,
-        "cmi": 0,
-        "metrotren": 1,
-        "fp": 0,
-        "tren": 1,
-        "hospital": 0
-      }
+      "cta_interurban_note": null
     },
     {
       "id": "el-llano",
       "name": "El Llano",
       "district": "El Llano",
+      "zone_type": "urbano",
       "lat": 43.52854,
       "lng": -5.66246,
       "in_ora": false,
       "atlas_score": 12,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Barrio más poblado con CMI y servicios diarios (12/15), pero desconectado de tren, metrotrén y hospital.",
-      "crashes_total": 18,
-      "crashes_2026": 4,
-      "crashes_vru": 10,
-      "abandoned_total": 13,
-      "gijonbici_stations": 3,
+      "theme_access": {
+        "parques": 1,
+        "colegios": 1,
+        "paradas_bus": 1,
+        "farmacias": 1,
+        "alimentacion": 1,
+        "escuelas_infantiles": 1,
+        "deporte": 1,
+        "institutos": 1,
+        "cuidados": 1,
+        "centros_salud": 1,
+        "cmi": 1,
+        "metrotren": 0,
+        "fp": 1,
+        "tren": 0,
+        "hospital": 0
+      },
+      "population": 38833,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 36,
+      "crashes_2026": 14,
+      "crashes_vru": 20,
+      "crashes_fatal": 2,
+      "abandoned_total": 26,
+      "gijonbici_stations": 5,
+      "bus_stops_count": 27,
+      "bus_stops_per_1k": 0.7,
+      "emtusa_lines": [
+        {
+          "code": "L12",
+          "nombre": "Cerillero – Contrueces",
+          "viajeros_2025": 3757792,
+          "stops_in_zone": 24,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L10",
+          "nombre": "Pumarín – Hospital de Cabueñes",
+          "viajeros_2025": 2968124,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L20",
+          "nombre": "Nuevo Roces – Somió (La Pipa)",
+          "viajeros_2025": 1094610,
+          "stops_in_zone": 21,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L2",
+          "nombre": "El Corte Inglés – Hospital de Cabueñes",
+          "viajeros_2025": 771455,
+          "stops_in_zone": 22,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 26,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L25",
+          "nombre": "Tremañes – Infanzón",
+          "viajeros_2025": 415594,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B1",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 23,
+      "parkings_count": 4,
+      "guppy_points_count": 3,
+      "radars_count": 0,
       "key_issues": [
         "Cluster de siniestralidad en Av. del Llano y Av. Gaspar García Laviana",
         "Falta de ejes ciclistas seguros que conecten el sur con el centro",
         "Abandonados recurrentes en calles residenciales sin rotación"
       ],
-      "theme_access": {
-        "parques": 1,
-        "colegios": 1,
-        "paradas_bus": 1,
-        "farmacias": 1,
-        "alimentacion": 1,
-        "escuelas_infantiles": 1,
-        "deporte": 1,
-        "institutos": 1,
-        "cuidados": 1,
-        "centros_salud": 1,
-        "cmi": 1,
-        "metrotren": 0,
-        "fp": 1,
-        "tren": 0,
-        "hospital": 0
-      }
+      "cta_interurban_note": null
     },
     {
       "id": "pumarin",
       "name": "Pumarín",
       "district": "Sur",
+      "zone_type": "urbano",
       "lat": 43.52582,
       "lng": -5.67317,
       "in_ora": false,
       "atlas_score": 12,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Cobertura sólida de servicios básicos y CMI Pumarín Gijón Sur (12/15); sin hospital ni metrotrén.",
-      "crashes_total": 17,
-      "crashes_2026": 5,
-      "crashes_vru": 13,
-      "abandoned_total": 19,
-      "gijonbici_stations": 2,
-      "key_issues": [
-        "Eje Av. de la Constitución: excesos de velocidad medidos (hasta 110 km/h citados) y siniestros mortales",
-        "Parte del mayor macro-cluster de vehículos abandonados de Gijón",
-        "Necesidad de pacificación en pasos de peatones y entornos escolares"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -547,28 +1378,109 @@
         "fp": 1,
         "tren": 0,
         "hospital": 0
-      }
+      },
+      "population": 16856,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 19,
+      "crashes_2026": 6,
+      "crashes_vru": 16,
+      "crashes_fatal": 1,
+      "abandoned_total": 20,
+      "gijonbici_stations": 4,
+      "bus_stops_count": 17,
+      "bus_stops_per_1k": 1.01,
+      "emtusa_lines": [
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 6,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L10",
+          "nombre": "Pumarín – Hospital de Cabueñes",
+          "viajeros_2025": 2968124,
+          "stops_in_zone": 24,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 6,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 6,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L2",
+          "nombre": "El Corte Inglés – Hospital de Cabueñes",
+          "viajeros_2025": 771455,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L25",
+          "nombre": "Tremañes – Infanzón",
+          "viajeros_2025": 415594,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B1",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "stops_in_zone": 10,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 9,
+      "parkings_count": 3,
+      "guppy_points_count": 2,
+      "radars_count": 1,
+      "key_issues": [
+        "Eje Av. de la Constitución: excesos de velocidad medidos (hasta 110 km/h citados) y siniestros mortales",
+        "Parte del mayor macro-cluster de vehículos abandonados de Gijón",
+        "Necesidad de pacificación en pasos de peatones y entornos escolares"
+      ],
+      "cta_interurban_note": null
     },
     {
       "id": "el-bibio",
       "name": "El Bibio",
       "district": "Este",
+      "zone_type": "urbano",
       "lat": 43.53594,
       "lng": -5.64289,
       "in_ora": true,
       "atlas_score": 12,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Buena cobertura (12/15) con Hospital Cruz Roja y futura parada Metrotrén (~33.500 hab. en entorno).",
-      "crashes_total": 9,
-      "crashes_2026": 2,
-      "crashes_vru": 6,
-      "abandoned_total": 2,
-      "gijonbici_stations": 1,
-      "key_issues": [
-        "Estación del Metrotrén construida bajo tierra pero aún cerrada al público",
-        "Conexión ciclista cortada entre Av. Castilla y Ctra. Villaviciosa (105 firmas)",
-        "Deficiencias técnicas en el nuevo carril bici del entorno de El Molinón"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -585,28 +1497,117 @@
         "fp": 0,
         "tren": 0,
         "hospital": 1
-      }
+      },
+      "population": 3935,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 7,
+      "crashes_2026": 1,
+      "crashes_vru": 5,
+      "crashes_fatal": 0,
+      "abandoned_total": 9,
+      "gijonbici_stations": 1,
+      "bus_stops_count": 7,
+      "bus_stops_per_1k": 1.78,
+      "emtusa_lines": [
+        {
+          "code": "L1",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "stops_in_zone": 9,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L10",
+          "nombre": "Pumarín – Hospital de Cabueñes",
+          "viajeros_2025": 2968124,
+          "stops_in_zone": 10,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L20",
+          "nombre": "Nuevo Roces – Somió (La Pipa)",
+          "viajeros_2025": 1094610,
+          "stops_in_zone": 1,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L25",
+          "nombre": "Tremañes – Infanzón",
+          "viajeros_2025": 415594,
+          "stops_in_zone": 1,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "paseo-fluvial-piles",
+          "name": "Paseo Fluvial del Río Piles",
+          "length_km": 8.92,
+          "km_in_zone": 1.2,
+          "relation": "atraviesa"
+        },
+        {
+          "id": "sendero-litoral-costa-este",
+          "name": "Sendero Litoral Costa Este (Cervigón–La Ñora)",
+          "length_km": 8.73,
+          "km_in_zone": 0.0,
+          "relation": "bordea"
+        },
+        {
+          "id": "senda-penafrancia",
+          "name": "Senda de Peñafrancia",
+          "length_km": 6.42,
+          "km_in_zone": 0.0,
+          "relation": "bordea"
+        }
+      ],
+      "aparcabicis_count": 9,
+      "parkings_count": 2,
+      "guppy_points_count": 1,
+      "radars_count": 1,
+      "key_issues": [
+        "Estación del Metrotrén construida bajo tierra pero aún cerrada al público",
+        "Conexión ciclista cortada entre Av. Castilla y Ctra. Villaviciosa (105 firmas)",
+        "Deficiencias técnicas en el nuevo carril bici del entorno de El Molinón"
+      ],
+      "cta_interurban_note": null
     },
     {
       "id": "ceares",
       "name": "Ceares",
       "district": "Este",
+      "zone_type": "urbano",
       "lat": 43.53038,
       "lng": -5.65529,
       "in_ora": false,
       "atlas_score": 11,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Servicios cotidianos resueltos (11/15) con Hospital Cruz Roja cercano, pero sin ferrocarril ni FP.",
-      "crashes_total": 6,
-      "crashes_2026": 3,
-      "crashes_vru": 4,
-      "abandoned_total": 15,
-      "gijonbici_stations": 2,
-      "key_issues": [
-        "Cluster de siniestralidad en Ctra. Carbonera / La Coría y Av. de Oviedo",
-        "Fuerte presión de aparcamiento disuasorio informal y coches abandonados (borde ORA)",
-        "Aceras estrechas en vías históricas del barrio"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -623,28 +1624,96 @@
         "fp": 0,
         "tren": 0,
         "hospital": 1
-      }
+      },
+      "population": 14593,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 13,
+      "crashes_2026": 4,
+      "crashes_vru": 7,
+      "crashes_fatal": 0,
+      "abandoned_total": 17,
+      "gijonbici_stations": 2,
+      "bus_stops_count": 14,
+      "bus_stops_per_1k": 0.96,
+      "emtusa_lines": [
+        {
+          "code": "L1",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L16",
+          "nombre": "Estación Ferrocarril – Vega",
+          "viajeros_2025": 910967,
+          "stops_in_zone": 19,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L2",
+          "nombre": "El Corte Inglés – Hospital de Cabueñes",
+          "viajeros_2025": 771455,
+          "stops_in_zone": 6,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L35",
+          "nombre": "DRT Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 11634,
+          "stops_in_zone": 3,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "paseo-fluvial-piles",
+          "name": "Paseo Fluvial del Río Piles",
+          "length_km": 8.92,
+          "km_in_zone": 0.59,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 8,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 1,
+      "key_issues": [
+        "Cluster de siniestralidad en Ctra. Carbonera / La Coría y Av. de Oviedo",
+        "Fuerte presión de aparcamiento disuasorio informal y coches abandonados (borde ORA)",
+        "Aceras estrechas en vías históricas del barrio"
+      ],
+      "cta_interurban_note": null
     },
     {
       "id": "las-mestas",
       "name": "Les Mestes",
       "district": "Este",
+      "zone_type": "urbano",
       "lat": 43.53252,
       "lng": -5.64046,
       "in_ora": false,
       "atlas_score": 11,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Dotación deportiva y verde destacada (11/15) y nodo Metrotrén cercano; déficit en tren actual y CMI.",
-      "crashes_total": 9,
-      "crashes_2026": 2,
-      "crashes_vru": 5,
-      "abandoned_total": 10,
-      "gijonbici_stations": 6,
-      "key_issues": [
-        "Corte abrupto del carril bici en Pintor Carreño Miranda junto a colegios Las Mestas y Clarín",
-        "Saturación viaria y aparcamiento ilegal en días de partido o eventos",
-        "Petición OXM comprometida en presupuestos pendiente de obra efectiva"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -661,28 +1730,89 @@
         "fp": 0,
         "tren": 0,
         "hospital": 1
-      }
+      },
+      "population": 3328,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 3,
+      "crashes_2026": 0,
+      "crashes_vru": 2,
+      "crashes_fatal": 0,
+      "abandoned_total": 1,
+      "gijonbici_stations": 1,
+      "bus_stops_count": 4,
+      "bus_stops_per_1k": 1.2,
+      "emtusa_lines": [
+        {
+          "code": "L1",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "stops_in_zone": 6,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L10",
+          "nombre": "Pumarín – Hospital de Cabueñes",
+          "viajeros_2025": 2968124,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 3,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 3,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "paseo-fluvial-piles",
+          "name": "Paseo Fluvial del Río Piles",
+          "length_km": 8.92,
+          "km_in_zone": 0.8,
+          "relation": "atraviesa"
+        },
+        {
+          "id": "senda-penafrancia",
+          "name": "Senda de Peñafrancia",
+          "length_km": 6.42,
+          "km_in_zone": 0.71,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 6,
+      "parkings_count": 0,
+      "guppy_points_count": 1,
+      "radars_count": 0,
+      "key_issues": [
+        "Corte abrupto del carril bici en Pintor Carreño Miranda junto a colegios Las Mestas y Clarín",
+        "Saturación viaria y aparcamiento ilegal en días de partido o eventos",
+        "Petición OXM comprometida en presupuestos pendiente de obra efectiva"
+      ],
+      "cta_interurban_note": null
     },
     {
       "id": "viesques",
       "name": "Viesques",
       "district": "Este",
+      "zone_type": "urbano",
       "lat": 43.52832,
       "lng": -5.64567,
       "in_ora": false,
       "atlas_score": 11,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Buena proximidad verde y nodo Metrotrén previsto (11/15), pero faltan equipamientos comarcales.",
-      "crashes_total": 8,
-      "crashes_2026": 2,
-      "crashes_vru": 5,
-      "abandoned_total": 6,
-      "gijonbici_stations": 1,
-      "key_issues": [
-        "Campaña radar Bushnell OXM (12/01/2024): 0/5 puntos en verde, 2 en naranja",
-        "Ausencia de conexión ciclista segura hacia la Milla del Conocimiento (C/ Albert Einstein)",
-        "Dos clusters de vehículos abandonados en bolsa libre"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -699,28 +1829,103 @@
         "fp": 0,
         "tren": 0,
         "hospital": 0
-      }
+      },
+      "population": 5299,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 10,
+      "crashes_2026": 2,
+      "crashes_vru": 5,
+      "crashes_fatal": 0,
+      "abandoned_total": 5,
+      "gijonbici_stations": 1,
+      "bus_stops_count": 15,
+      "bus_stops_per_1k": 2.83,
+      "emtusa_lines": [
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 12,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 7,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L16",
+          "nombre": "Estación Ferrocarril – Vega",
+          "viajeros_2025": 910967,
+          "stops_in_zone": 7,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L2",
+          "nombre": "El Corte Inglés – Hospital de Cabueñes",
+          "viajeros_2025": 771455,
+          "stops_in_zone": 6,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L35",
+          "nombre": "DRT Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 11634,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "paseo-fluvial-piles",
+          "name": "Paseo Fluvial del Río Piles",
+          "length_km": 8.92,
+          "km_in_zone": 1.47,
+          "relation": "atraviesa"
+        },
+        {
+          "id": "senda-penafrancia",
+          "name": "Senda de Peñafrancia",
+          "length_km": 6.42,
+          "km_in_zone": 0.1,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 8,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "Campaña radar Bushnell OXM (12/01/2024): 0/5 puntos en verde, 2 en naranja",
+        "Ausencia de conexión ciclista segura hacia la Milla del Conocimiento (C/ Albert Einstein)",
+        "Dos clusters de vehículos abandonados en bolsa libre"
+      ],
+      "cta_interurban_note": null
     },
     {
       "id": "montevil",
       "name": "Montevil",
       "district": "Sur",
+      "zone_type": "urbano",
       "lat": 43.52137,
       "lng": -5.67625,
       "in_ora": false,
       "atlas_score": 11,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Cobertura básica alta (11/15) con CMI cercano, pero alejado de hospital, tren, metrotrén y FP.",
-      "crashes_total": 9,
-      "crashes_2026": 3,
-      "crashes_vru": 7,
-      "abandoned_total": 7,
-      "gijonbici_stations": 2,
-      "key_issues": [
-        "Tráfico rápido en rondas y enlaces con Av. Constitución y Av. Oviedo",
-        "Escasa cobertura de estaciones GijónBici en la franja sur",
-        "Presencia sostenida de vehículos abandonados"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -737,28 +1942,74 @@
         "fp": 0,
         "tren": 0,
         "hospital": 0
-      }
+      },
+      "population": 8454,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 7,
+      "crashes_2026": 4,
+      "crashes_vru": 5,
+      "crashes_fatal": 0,
+      "abandoned_total": 6,
+      "gijonbici_stations": 1,
+      "bus_stops_count": 11,
+      "bus_stops_per_1k": 1.3,
+      "emtusa_lines": [
+        {
+          "code": "L12",
+          "nombre": "Cerillero – Contrueces",
+          "viajeros_2025": 3757792,
+          "stops_in_zone": 10,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L20",
+          "nombre": "Nuevo Roces – Somió (La Pipa)",
+          "viajeros_2025": 1094610,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L2",
+          "nombre": "El Corte Inglés – Hospital de Cabueñes",
+          "viajeros_2025": 771455,
+          "stops_in_zone": 12,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 1,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 1,
+      "key_issues": [
+        "Tráfico rápido en rondas y enlaces con Av. Constitución y Av. Oviedo",
+        "Escasa cobertura de estaciones GijónBici en la franja sur",
+        "Presencia sostenida de vehículos abandonados"
+      ],
+      "cta_interurban_note": null
     },
     {
       "id": "contrueces",
       "name": "Contrueces",
       "district": "Sur",
+      "zone_type": "urbano",
       "lat": 43.51971,
       "lng": -5.66423,
       "in_ora": false,
       "atlas_score": 10,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Servicios básicos resueltos (10/15), pero con carencias en equipamientos comarcales y ferrocarril.",
-      "crashes_total": 21,
-      "crashes_2026": 5,
-      "crashes_vru": 6,
-      "abandoned_total": 7,
-      "gijonbici_stations": 1,
-      "key_issues": [
-        "Modificación ineficiente de la Línea E71 de EMTUSA (+8 giros, +5–6 min)",
-        "Déficit de red ciclista segregada hacia El Llano y Roces",
-        "Siniestralidad en Ctra. Carbonera y accesos a la Ronda Sur"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -775,28 +2026,75 @@
         "fp": 0,
         "tren": 0,
         "hospital": 0
-      }
+      },
+      "population": 6447,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 7,
+      "crashes_2026": 3,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 2,
+      "gijonbici_stations": 1,
+      "bus_stops_count": 8,
+      "bus_stops_per_1k": 1.24,
+      "emtusa_lines": [
+        {
+          "code": "L12",
+          "nombre": "Cerillero – Contrueces",
+          "viajeros_2025": 3757792,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L20",
+          "nombre": "Nuevo Roces – Somió (La Pipa)",
+          "viajeros_2025": 1094610,
+          "stops_in_zone": 14,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L2",
+          "nombre": "El Corte Inglés – Hospital de Cabueñes",
+          "viajeros_2025": 771455,
+          "stops_in_zone": 10,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "paseo-fluvial-piles",
+          "name": "Paseo Fluvial del Río Piles",
+          "length_km": 8.92,
+          "km_in_zone": 0.0,
+          "relation": "bordea"
+        }
+      ],
+      "aparcabicis_count": 8,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 1,
+      "key_issues": [
+        "Modificación ineficiente de la Línea E71 de EMTUSA (+8 giros, +5–6 min)",
+        "Déficit de red ciclista segregada hacia El Llano y Roces",
+        "Siniestralidad en Ctra. Carbonera y accesos a la Ronda Sur"
+      ],
+      "cta_interurban_note": null
     },
     {
       "id": "santa-barbara",
       "name": "Santa Bárbara",
       "district": "Sur",
+      "zone_type": "urbano",
       "lat": 43.52284,
       "lng": -5.68791,
       "in_ora": false,
       "atlas_score": 10,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Cobertura intermedia (10/15) en borde sur-oeste, sin ferrocarril cercano ni hospital.",
-      "crashes_total": 1,
-      "crashes_2026": 1,
-      "crashes_vru": 0,
-      "abandoned_total": 3,
-      "gijonbici_stations": 0,
-      "key_issues": [
-        "Estación de calidad del aire expuesta a tráfico e industria oeste",
-        "Desconexión peatonal y ciclista hacia Tremañes y Nuevo Gijón",
-        "Sin estaciones GijónBici en el barrio"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -813,28 +2111,75 @@
         "fp": 0,
         "tren": 1,
         "hospital": 0
-      }
+      },
+      "population": 2310,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 2,
+      "crashes_2026": 1,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 1,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 2,
+      "bus_stops_per_1k": 0.87,
+      "emtusa_lines": [
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B1",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "via-verde-la-camocha",
+          "name": "Vía Verde de La Camocha",
+          "length_km": 7.43,
+          "km_in_zone": 0.96,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "Estación de calidad del aire expuesta a tráfico e industria oeste",
+        "Desconexión peatonal y ciclista hacia Tremañes y Nuevo Gijón",
+        "Sin estaciones GijónBici en el barrio"
+      ],
+      "cta_interurban_note": null
     },
     {
       "id": "jove",
       "name": "Jove",
       "district": "Oeste",
+      "zone_type": "urbano",
       "lat": 43.54677,
       "lng": -5.70263,
       "in_ora": false,
       "atlas_score": 10,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Cuenta con Hospital de Jove (10/15), pero penalizado en comercio denso, CMI, metrotrén y FP.",
-      "crashes_total": 3,
-      "crashes_2026": 2,
-      "crashes_vru": 2,
-      "abandoned_total": 2,
-      "gijonbici_stations": 0,
-      "key_issues": [
-        "Estación El Lauredal registra picos elevados de PM10 en zona industrial-portuaria",
-        "Dependencia viaria y falta de acceso ciclista seguro al Hospital de Jove",
-        "Aislamiento por infraestructuras portuarias de El Musel"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -851,28 +2196,95 @@
         "fp": 0,
         "tren": 0,
         "hospital": 1
-      }
+      },
+      "population": 3651,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 2,
+      "crashes_2026": 1,
+      "crashes_vru": 1,
+      "crashes_fatal": 0,
+      "abandoned_total": 2,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 19,
+      "bus_stops_per_1k": 5.2,
+      "emtusa_lines": [
+        {
+          "code": "L1",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "stops_in_zone": 1,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L12",
+          "nombre": "Cerillero – Contrueces",
+          "viajeros_2025": 3757792,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 10,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 22,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B1",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "stops_in_zone": 1,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L34",
+          "nombre": "Humedal/Fátima – Musel",
+          "viajeros_2025": 36320,
+          "stops_in_zone": 9,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L21",
+          "nombre": "Centro de Empresas – Campa Torres",
+          "viajeros_2025": 3237,
+          "stops_in_zone": 12,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 5,
+      "parkings_count": 1,
+      "guppy_points_count": 0,
+      "radars_count": 1,
+      "key_issues": [
+        "Estación El Lauredal registra picos elevados de PM10 en zona industrial-portuaria",
+        "Dependencia viaria y falta de acceso ciclista seguro al Hospital de Jove",
+        "Aislamiento por infraestructuras portuarias de El Musel"
+      ],
+      "cta_interurban_note": null
     },
     {
       "id": "roces",
       "name": "Roces",
       "district": "Sur",
+      "zone_type": "urbano",
       "lat": 43.51738,
       "lng": -5.68117,
       "in_ora": false,
       "atlas_score": 9,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Cobertura periférica media-baja (9/15); fuerte dependencia del coche hacia el centro y polígonos.",
-      "crashes_total": 8,
-      "crashes_2026": 3,
-      "crashes_vru": 2,
-      "abandoned_total": 8,
-      "gijonbici_stations": 1,
-      "key_issues": [
-        "Alegaciones formales de OXM al Enlace de Roces (AS-II/A-8) por omitir acera y carril bici",
-        "Desconexión con la Vía Verde de La Camocha y Nuevo Roces",
-        "Alta concentración de vehículos abandonados en bolsas sin rotación"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -889,28 +2301,124 @@
         "fp": 0,
         "tren": 0,
         "hospital": 0
-      }
+      },
+      "population": 10020,
+      "population_note": "El Padrón municipal (opendata.gijon.es id=153) agrega Roces y Nuevo Roces: 10.020 hab. en total.",
+      "population_shared_with": "nuevo-roces",
+      "subnucleo_note": null,
+      "crashes_total": 12,
+      "crashes_2026": 3,
+      "crashes_vru": 5,
+      "crashes_fatal": 2,
+      "abandoned_total": 13,
+      "gijonbici_stations": 1,
+      "bus_stops_count": 30,
+      "bus_stops_per_1k": 2.99,
+      "emtusa_lines": [
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 19,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 14,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L20",
+          "nombre": "Nuevo Roces – Somió (La Pipa)",
+          "viajeros_2025": 1094610,
+          "stops_in_zone": 7,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L16",
+          "nombre": "Estación Ferrocarril – Vega",
+          "viajeros_2025": 910967,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L2",
+          "nombre": "El Corte Inglés – Hospital de Cabueñes",
+          "viajeros_2025": 771455,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 9,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B1",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "stops_in_zone": 11,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L35",
+          "nombre": "DRT Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 11634,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "via-verde-la-camocha",
+          "name": "Vía Verde de La Camocha",
+          "length_km": 7.43,
+          "km_in_zone": 1.54,
+          "relation": "atraviesa"
+        },
+        {
+          "id": "paseo-fluvial-piles",
+          "name": "Paseo Fluvial del Río Piles",
+          "length_km": 8.92,
+          "km_in_zone": 0.0,
+          "relation": "bordea"
+        },
+        {
+          "id": "senda-canal-del-molin",
+          "name": "Senda de la Canal del Molín",
+          "length_km": 1.52,
+          "km_in_zone": 0.0,
+          "relation": "bordea"
+        }
+      ],
+      "aparcabicis_count": 10,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "Alegaciones formales de OXM al Enlace de Roces (AS-II/A-8) por omitir acera y carril bici",
+        "Desconexión con la Vía Verde de La Camocha y Nuevo Roces",
+        "Alta concentración de vehículos abandonados en bolsas sin rotación"
+      ],
+      "cta_interurban_note": null
     },
     {
       "id": "tremanes",
       "name": "Tremañes",
       "district": "Oeste",
+      "zone_type": "urbano",
       "lat": 43.5267,
       "lng": -5.69482,
       "in_ora": false,
       "atlas_score": 9,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Cuenta con apeadero ferroviario (9/15), pero fuerte fragmentación industrial y carencia de servicios.",
-      "crashes_total": 6,
-      "crashes_2026": 4,
-      "crashes_vru": 2,
-      "abandoned_total": 3,
-      "gijonbici_stations": 0,
-      "key_issues": [
-        "Entorno fuertemente industrial con barreras peatonales y tráfico pesado",
-        "Carril bici del Camino de Santiago con deficiencias técnicas graves",
-        "Baja cobertura de transporte urbano nocturno y GijónBici"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -927,28 +2435,100 @@
         "fp": 0,
         "tren": 1,
         "hospital": 0
-      }
+      },
+      "population": 1450,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 7,
+      "crashes_2026": 4,
+      "crashes_vru": 2,
+      "crashes_fatal": 0,
+      "abandoned_total": 3,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 24,
+      "bus_stops_per_1k": 16.55,
+      "emtusa_lines": [
+        {
+          "code": "L14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "stops_in_zone": 34,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L25",
+          "nombre": "Tremañes – Infanzón",
+          "viajeros_2025": 415594,
+          "stops_in_zone": 42,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L36",
+          "nombre": "Juvería – Casa del Mar",
+          "viajeros_2025": 3060,
+          "stops_in_zone": 22,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [
+        {
+          "name": "Tremañes - Carreño",
+          "lines": [
+            "C4"
+          ],
+          "viajeros_dia_laborable": 50,
+          "trenes_dia": 65
+        },
+        {
+          "name": "Tremañes - Langreo",
+          "lines": [
+            "C5"
+          ],
+          "viajeros_dia_laborable": 67,
+          "trenes_dia": 22
+        },
+        {
+          "name": "Centro de Transportes",
+          "lines": [
+            "C4"
+          ],
+          "viajeros_dia_laborable": 5,
+          "trenes_dia": 16
+        }
+      ],
+      "greenways": [
+        {
+          "id": "via-verde-la-camocha",
+          "name": "Vía Verde de La Camocha",
+          "length_km": 7.43,
+          "km_in_zone": 1.01,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 2,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 2,
+      "key_issues": [
+        "Entorno fuertemente industrial con barreras peatonales y tráfico pesado",
+        "Carril bici del Camino de Santiago con deficiencias técnicas graves",
+        "Baja cobertura de transporte urbano nocturno y GijónBici"
+      ],
+      "cta_interurban_note": null
     },
     {
       "id": "cimavilla",
       "name": "Cimavilla",
       "district": "Centro",
+      "zone_type": "urbano",
       "lat": 43.54712,
       "lng": -5.66308,
       "in_ora": true,
       "atlas_score": 7,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Segundo barrio más rezagado del Atlas 15 min (7/15): efecto península, pendientes y lejanía a equipamientos comarcales.",
-      "crashes_total": 5,
-      "crashes_2026": 1,
-      "crashes_vru": 5,
-      "abandoned_total": 0,
-      "gijonbici_stations": 1,
-      "key_issues": [
-        "Efecto península + fuertes pendientes (no penalizadas en el Atlas, lo que agrava la brecha real)",
-        "Solo 7/15 temas a ≤15 min a pie pese a estar junto al centro histórico",
-        "Presión turística y conflictos en accesos motorizados al casco antiguo"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -965,28 +2545,45 @@
         "fp": 0,
         "tren": 0,
         "hospital": 0
-      }
+      },
+      "population": 2427,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 2,
+      "crashes_2026": 0,
+      "crashes_vru": 2,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 1,
+      "bus_stops_count": 0,
+      "bus_stops_per_1k": 0.0,
+      "emtusa_lines": [],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 9,
+      "parkings_count": 2,
+      "guppy_points_count": 1,
+      "radars_count": 0,
+      "key_issues": [
+        "Efecto península + fuertes pendientes (no penalizadas en el Atlas, lo que agrava la brecha real)",
+        "Solo 7/15 temas a ≤15 min a pie pese a estar junto al centro histórico",
+        "Presión turística y conflictos en accesos motorizados al casco antiguo"
+      ],
+      "cta_interurban_note": null
     },
     {
       "id": "nuevo-roces",
       "name": "Nuevo Roces",
       "district": "Sur",
+      "zone_type": "urbano",
       "lat": 43.5102,
       "lng": -5.67187,
       "in_ora": false,
       "atlas_score": 5,
       "atlas_max": 15,
+      "atlas_scope": "atlas_oxm_urbano",
       "atlas_note": "Barrio urbano más rezagado (5/15). Sube de 4 a 5 al incorporar el CEIP Xosefa de Xovellanos (sep 2026: cobertura escolar 39,0 % → 100,0 %).",
-      "crashes_total": 9,
-      "crashes_2026": 5,
-      "crashes_vru": 2,
-      "abandoned_total": 6,
-      "gijonbici_stations": 1,
-      "key_issues": [
-        "Mayor brecha de la ciudad de 15 minutos en Gijón (solo 5/15 servicios a pie)",
-        "Aislado por la A-8 / AS-II: proyecto del Enlace de Roces sin acera ni carril bici seguro",
-        "Foco creciente de coches abandonados y dependencia forzada del vehículo privado"
-      ],
       "theme_access": {
         "parques": 1,
         "colegios": 1,
@@ -1003,7 +2600,1418 @@
         "fp": 0,
         "tren": 0,
         "hospital": 0
-      }
+      },
+      "population": 10020,
+      "population_note": "El Padrón municipal (opendata.gijon.es id=153) agrega Roces y Nuevo Roces: 10.020 hab. en total.",
+      "population_shared_with": "roces",
+      "subnucleo_note": null,
+      "crashes_total": 4,
+      "crashes_2026": 2,
+      "crashes_vru": 1,
+      "crashes_fatal": 0,
+      "abandoned_total": 1,
+      "gijonbici_stations": 1,
+      "bus_stops_count": 30,
+      "bus_stops_per_1k": 2.99,
+      "emtusa_lines": [
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 15,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L20",
+          "nombre": "Nuevo Roces – Somió (La Pipa)",
+          "viajeros_2025": 1094610,
+          "stops_in_zone": 15,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 3,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B1",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "stops_in_zone": 7,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L35",
+          "nombre": "DRT Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 11634,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 1,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 2,
+      "key_issues": [
+        "Mayor brecha de la ciudad de 15 minutos en Gijón (solo 5/15 servicios a pie)",
+        "Aislado por la A-8 / AS-II: proyecto del Enlace de Roces sin acera ni carril bici seguro",
+        "Foco creciente de coches abandonados y dependencia forzada del vehículo privado"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "somio",
+      "name": "Somió",
+      "district": "Periurbano",
+      "zone_type": "periurbano",
+      "lat": 43.53966,
+      "lng": -5.61794,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 6216,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 18,
+      "crashes_2026": 6,
+      "crashes_vru": 9,
+      "crashes_fatal": 1,
+      "abandoned_total": 3,
+      "gijonbici_stations": 3,
+      "bus_stops_count": 77,
+      "bus_stops_per_1k": 12.39,
+      "emtusa_lines": [
+        {
+          "code": "L1",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "stops_in_zone": 14,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 12,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L10",
+          "nombre": "Pumarín – Hospital de Cabueñes",
+          "viajeros_2025": 2968124,
+          "stops_in_zone": 29,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 6,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 6,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L20",
+          "nombre": "Nuevo Roces – Somió (La Pipa)",
+          "viajeros_2025": 1094610,
+          "stops_in_zone": 38,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L2",
+          "nombre": "El Corte Inglés – Hospital de Cabueñes",
+          "viajeros_2025": 771455,
+          "stops_in_zone": 6,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "stops_in_zone": 56,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L25",
+          "nombre": "Tremañes – Infanzón",
+          "viajeros_2025": 415594,
+          "stops_in_zone": 56,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L35",
+          "nombre": "DRT Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 11634,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B6",
+          "nombre": "Búho 6 (Somió – Humedal)",
+          "viajeros_2025": 4128,
+          "stops_in_zone": null,
+          "source": "Nombre oficial de la línea (Memoria EMTUSA 2025)"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "paseo-fluvial-piles",
+          "name": "Paseo Fluvial del Río Piles",
+          "length_km": 8.92,
+          "km_in_zone": 0.0,
+          "relation": "bordea"
+        },
+        {
+          "id": "sendero-litoral-costa-este",
+          "name": "Sendero Litoral Costa Este (Cervigón–La Ñora)",
+          "length_km": 8.73,
+          "km_in_zone": 8.49,
+          "relation": "atraviesa"
+        },
+        {
+          "id": "senda-penafrancia",
+          "name": "Senda de Peñafrancia",
+          "length_km": 6.42,
+          "km_in_zone": 1.07,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 30,
+      "parkings_count": 7,
+      "guppy_points_count": 4,
+      "radars_count": 2,
+      "key_issues": [
+        "18 siniestros geolocalizados (prensa/OXM), 1 mortal(es)",
+        "77 paradas OSM (12.4 por 1.000 hab.)",
+        "Senda verde: Paseo Fluvial del Río Piles, Senda de Peñafrancia, Sendero Litoral Costa Este (Cervigón–La Ñora)",
+        "3 vehículo(s) abandonado(s) denunciados en OXM"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "vega-la-camocha",
+      "name": "Vega – La Camocha",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.48973,
+      "lng": -5.64771,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 3466,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": "Incluye el Poblado de La Camocha (~1.233 hab. INE/SADEI) y la parroquia de Vega (3.466 hab. Padrón municipal).",
+      "crashes_total": 1,
+      "crashes_2026": 0,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 14,
+      "bus_stops_per_1k": 4.04,
+      "emtusa_lines": [
+        {
+          "code": "L16",
+          "nombre": "Estación Ferrocarril – Vega",
+          "viajeros_2025": 910967,
+          "stops_in_zone": 25,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "B4",
+          "nombre": "Búho 4 (Vega/Viesques/Arena – Humedal)",
+          "viajeros_2025": 32244,
+          "stops_in_zone": null,
+          "source": "Nombre oficial de la línea (Memoria EMTUSA 2025)"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "paseo-fluvial-piles",
+          "name": "Paseo Fluvial del Río Piles",
+          "length_km": 8.92,
+          "km_in_zone": 2.15,
+          "relation": "atraviesa"
+        },
+        {
+          "id": "senda-rio-llantones",
+          "name": "Senda Fluvial del Río Llantones",
+          "length_km": 3.41,
+          "km_in_zone": 0.26,
+          "relation": "atraviesa"
+        },
+        {
+          "id": "via-verde-la-camocha",
+          "name": "Vía Verde de La Camocha",
+          "length_km": 7.43,
+          "km_in_zone": 0.0,
+          "relation": "termina_en_nucleo_la_camocha"
+        }
+      ],
+      "aparcabicis_count": 4,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "1 siniestros geolocalizados (prensa/OXM)",
+        "14 paradas OSM (4.0 por 1.000 hab.)",
+        "Senda verde: Paseo Fluvial del Río Piles, Senda Fluvial del Río Llantones, Vía Verde de La Camocha"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "cabuenes",
+      "name": "Cabueñes",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.52198,
+      "lng": -5.60069,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 1651,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 8,
+      "crashes_2026": 3,
+      "crashes_vru": 3,
+      "crashes_fatal": 0,
+      "abandoned_total": 1,
+      "gijonbici_stations": 2,
+      "bus_stops_count": 27,
+      "bus_stops_per_1k": 16.35,
+      "emtusa_lines": [
+        {
+          "code": "L1",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "stops_in_zone": 16,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L10",
+          "nombre": "Pumarín – Hospital de Cabueñes",
+          "viajeros_2025": 2968124,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 2,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 22,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L2",
+          "nombre": "El Corte Inglés – Hospital de Cabueñes",
+          "viajeros_2025": 771455,
+          "stops_in_zone": 22,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "stops_in_zone": 16,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L25",
+          "nombre": "Tremañes – Infanzón",
+          "viajeros_2025": 415594,
+          "stops_in_zone": 28,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "E71",
+          "nombre": "Gran Capitán – Hospital de Cabueñes (Exprés)",
+          "viajeros_2025": 414179,
+          "stops_in_zone": null,
+          "source": "Nombre oficial de la línea (Memoria EMTUSA 2025)"
+        },
+        {
+          "code": "L35",
+          "nombre": "DRT Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 11634,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "senda-penafrancia",
+          "name": "Senda de Peñafrancia",
+          "length_km": 6.42,
+          "km_in_zone": 2.84,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 5,
+      "parkings_count": 10,
+      "guppy_points_count": 1,
+      "radars_count": 1,
+      "key_issues": [
+        "8 siniestros geolocalizados (prensa/OXM)",
+        "27 paradas OSM (16.4 por 1.000 hab.)",
+        "Senda verde: Senda de Peñafrancia",
+        "1 vehículo(s) abandonado(s) denunciados en OXM"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "cenero",
+      "name": "L'Abadía Cenero",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.479,
+      "lng": -5.74686,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 1608,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 8,
+      "crashes_2026": 2,
+      "crashes_vru": 1,
+      "crashes_fatal": 2,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 9,
+      "bus_stops_per_1k": 5.6,
+      "emtusa_lines": [
+        {
+          "code": "L14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "stops_in_zone": 18,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [
+        {
+          "name": "Sotiello",
+          "lines": [
+            "C5"
+          ],
+          "viajeros_dia_laborable": 6,
+          "trenes_dia": 22
+        },
+        {
+          "name": "Pinzales",
+          "lines": [
+            "C5"
+          ],
+          "viajeros_dia_laborable": 49,
+          "trenes_dia": 22
+        },
+        {
+          "name": "Aguda",
+          "lines": [
+            "C5"
+          ],
+          "viajeros_dia_laborable": 11,
+          "trenes_dia": 22
+        }
+      ],
+      "greenways": [],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "8 siniestros geolocalizados (prensa/OXM), 2 mortal(es)",
+        "9 paradas OSM (5.6 por 1.000 hab.)",
+        "Estación/apeadero de tren: Sotiello, Pinzales, Aguda"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "castiello-bernueces",
+      "name": "Castiello de Bernueces",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.51247,
+      "lng": -5.63457,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 1217,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 3,
+      "crashes_2026": 0,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 1,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 2,
+      "bus_stops_per_1k": 1.64,
+      "emtusa_lines": [
+        {
+          "code": "L4",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L2",
+          "nombre": "El Corte Inglés – Hospital de Cabueñes",
+          "viajeros_2025": 771455,
+          "stops_in_zone": 4,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L35",
+          "nombre": "DRT Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 11634,
+          "stops_in_zone": 1,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "senda-penafrancia",
+          "name": "Senda de Peñafrancia",
+          "length_km": 6.42,
+          "km_in_zone": 0.83,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 3,
+      "parkings_count": 1,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "3 siniestros geolocalizados (prensa/OXM)",
+        "2 paradas OSM (1.6 por 1.000 hab.)",
+        "Senda verde: Senda de Peñafrancia",
+        "1 vehículo(s) abandonado(s) denunciados en OXM"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "la-pedrera",
+      "name": "La Pedrera",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.48322,
+      "lng": -5.70111,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 924,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 1,
+      "crashes_2026": 1,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 12,
+      "bus_stops_per_1k": 12.99,
+      "emtusa_lines": [
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 25,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "via-verde-la-camocha",
+          "name": "Vía Verde de La Camocha",
+          "length_km": 7.43,
+          "km_in_zone": 1.42,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "1 siniestros geolocalizados (prensa/OXM)",
+        "12 paradas OSM (13.0 por 1.000 hab.)",
+        "Senda verde: Vía Verde de La Camocha"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "granda",
+      "name": "Granda",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.50352,
+      "lng": -5.65787,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 689,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 3,
+      "crashes_2026": 0,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 2,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 8,
+      "bus_stops_per_1k": 11.61,
+      "emtusa_lines": [
+        {
+          "code": "L16",
+          "nombre": "Estación Ferrocarril – Vega",
+          "viajeros_2025": 910967,
+          "stops_in_zone": 16,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "paseo-fluvial-piles",
+          "name": "Paseo Fluvial del Río Piles",
+          "length_km": 8.92,
+          "km_in_zone": 2.7,
+          "relation": "atraviesa"
+        },
+        {
+          "id": "senda-rio-llantones",
+          "name": "Senda Fluvial del Río Llantones",
+          "length_km": 3.41,
+          "km_in_zone": 2.28,
+          "relation": "atraviesa"
+        },
+        {
+          "id": "senda-canal-del-molin",
+          "name": "Senda de la Canal del Molín",
+          "length_km": 1.52,
+          "km_in_zone": 1.52,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 1,
+      "key_issues": [
+        "3 siniestros geolocalizados (prensa/OXM)",
+        "8 paradas OSM (11.6 por 1.000 hab.)",
+        "Senda verde: Paseo Fluvial del Río Piles, Senda Fluvial del Río Llantones, Senda de la Canal del Molín",
+        "2 vehículo(s) abandonado(s) denunciados en OXM"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "porceyo",
+      "name": "Porceyo",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.50127,
+      "lng": -5.70861,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 802,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 4,
+      "crashes_2026": 2,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 1,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 15,
+      "bus_stops_per_1k": 18.7,
+      "emtusa_lines": [
+        {
+          "code": "L6",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "stops_in_zone": 30,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "via-verde-la-camocha",
+          "name": "Vía Verde de La Camocha",
+          "length_km": 7.43,
+          "km_in_zone": 0.62,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 1,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "4 siniestros geolocalizados (prensa/OXM)",
+        "15 paradas OSM (18.7 por 1.000 hab.)",
+        "Senda verde: Vía Verde de La Camocha",
+        "1 vehículo(s) abandonado(s) denunciados en OXM"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "deva",
+      "name": "Deva",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.50267,
+      "lng": -5.59009,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 760,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 1,
+      "crashes_2026": 0,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 7,
+      "bus_stops_per_1k": 9.21,
+      "emtusa_lines": [
+        {
+          "code": "L25",
+          "nombre": "Tremañes – Infanzón",
+          "viajeros_2025": 415594,
+          "stops_in_zone": 10,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L26",
+          "nombre": "Gijón – Deva",
+          "viajeros_2025": 9984,
+          "stops_in_zone": null,
+          "source": "Nombre oficial de la línea (Memoria EMTUSA 2025)"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "senda-penafrancia",
+          "name": "Senda de Peñafrancia",
+          "length_km": 6.42,
+          "km_in_zone": 0.88,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 1,
+      "radars_count": 2,
+      "key_issues": [
+        "1 siniestros geolocalizados (prensa/OXM)",
+        "7 paradas OSM (9.2 por 1.000 hab.)",
+        "Senda verde: Senda de Peñafrancia"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "verina",
+      "name": "Veriña",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.54019,
+      "lng": -5.71829,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 744,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 2,
+      "crashes_2026": 1,
+      "crashes_vru": 1,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 12,
+      "bus_stops_per_1k": 16.13,
+      "emtusa_lines": [
+        {
+          "code": "L12",
+          "nombre": "Cerillero – Contrueces",
+          "viajeros_2025": 3757792,
+          "stops_in_zone": 1,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 18,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L21",
+          "nombre": "Centro de Empresas – Campa Torres",
+          "viajeros_2025": 3237,
+          "stops_in_zone": 11,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [
+        {
+          "name": "Veriña",
+          "lines": [
+            "C1",
+            "C4"
+          ],
+          "viajeros_dia_laborable": 89,
+          "trenes_dia": 132
+        }
+      ],
+      "greenways": [],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "2 siniestros geolocalizados (prensa/OXM)",
+        "12 paradas OSM (16.1 por 1.000 hab.)",
+        "Estación/apeadero de tren: Veriña"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "serin",
+      "name": "Serín",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.49704,
+      "lng": -5.79256,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 307,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 3,
+      "crashes_2026": 3,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 0,
+      "bus_stops_per_1k": 0.0,
+      "emtusa_lines": [],
+      "rail_stations": [
+        {
+          "name": "Serín",
+          "lines": [
+            "C1"
+          ],
+          "viajeros_dia_laborable": 106,
+          "trenes_dia": 67
+        }
+      ],
+      "greenways": [],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 2,
+      "key_issues": [
+        "3 siniestros geolocalizados (prensa/OXM)",
+        "Sin línea EMTUSA con parada en la parroquia: depende de transporte interurbano CTA/escolar",
+        "Estación/apeadero de tren: Serín"
+      ],
+      "cta_interurban_note": "Sin línea EMTUSA regular diurna con parada en la parroquia (según OSM + Memoria EMTUSA 2025): depende de líneas interurbanas del Consorcio de Transportes de Asturias (CTA), transporte escolar o a demanda. Las líneas CTA aún no están integradas en este dashboard."
+    },
+    {
+      "id": "santurio",
+      "name": "Santurio",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.49681,
+      "lng": -5.61991,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 296,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 0,
+      "crashes_2026": 0,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 0,
+      "bus_stops_per_1k": 0.0,
+      "emtusa_lines": [],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "Sin línea EMTUSA con parada en la parroquia: depende de transporte interurbano CTA/escolar"
+      ],
+      "cta_interurban_note": "Sin línea EMTUSA regular diurna con parada en la parroquia (según OSM + Memoria EMTUSA 2025): depende de líneas interurbanas del Consorcio de Transportes de Asturias (CTA), transporte escolar o a demanda. Las líneas CTA aún no están integradas en este dashboard."
+    },
+    {
+      "id": "leorio",
+      "name": "Leorio",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.47804,
+      "lng": -5.68366,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 459,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 6,
+      "crashes_2026": 2,
+      "crashes_vru": 2,
+      "crashes_fatal": 3,
+      "abandoned_total": 1,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 8,
+      "bus_stops_per_1k": 17.43,
+      "emtusa_lines": [
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 13,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "via-verde-la-camocha",
+          "name": "Vía Verde de La Camocha",
+          "length_km": 7.43,
+          "km_in_zone": 0.86,
+          "relation": "atraviesa"
+        },
+        {
+          "id": "senda-rio-llantones",
+          "name": "Senda Fluvial del Río Llantones",
+          "length_km": 3.41,
+          "km_in_zone": 0.22,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 1,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "6 siniestros geolocalizados (prensa/OXM), 3 mortal(es)",
+        "8 paradas OSM (17.4 por 1.000 hab.)",
+        "Senda verde: Senda Fluvial del Río Llantones, Vía Verde de La Camocha",
+        "1 vehículo(s) abandonado(s) denunciados en OXM"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "samartin-guerces",
+      "name": "Samartín de Güerces",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.47215,
+      "lng": -5.66995,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 383,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 0,
+      "crashes_2026": 0,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 5,
+      "bus_stops_per_1k": 13.05,
+      "emtusa_lines": [
+        {
+          "code": "L16",
+          "nombre": "Estación Ferrocarril – Vega",
+          "viajeros_2025": 910967,
+          "stops_in_zone": 3,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [
+        {
+          "id": "via-verde-la-camocha",
+          "name": "Vía Verde de La Camocha",
+          "length_km": 7.43,
+          "km_in_zone": 0.87,
+          "relation": "atraviesa"
+        },
+        {
+          "id": "senda-rio-llantones",
+          "name": "Senda Fluvial del Río Llantones",
+          "length_km": 3.41,
+          "km_in_zone": 0.54,
+          "relation": "atraviesa"
+        }
+      ],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "5 paradas OSM (13.1 por 1.000 hab.)",
+        "Senda verde: Senda Fluvial del Río Llantones, Vía Verde de La Camocha"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "caldones",
+      "name": "Caldones",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.4785,
+      "lng": -5.60923,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 481,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 1,
+      "crashes_2026": 1,
+      "crashes_vru": 1,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 0,
+      "bus_stops_per_1k": 0.0,
+      "emtusa_lines": [],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "1 siniestros geolocalizados (prensa/OXM)",
+        "Sin línea EMTUSA con parada en la parroquia: depende de transporte interurbano CTA/escolar"
+      ],
+      "cta_interurban_note": "Sin línea EMTUSA regular diurna con parada en la parroquia (según OSM + Memoria EMTUSA 2025): depende de líneas interurbanas del Consorcio de Transportes de Asturias (CTA), transporte escolar o a demanda. Las líneas CTA aún no están integradas en este dashboard."
+    },
+    {
+      "id": "llavandera",
+      "name": "Llavandera",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.46689,
+      "lng": -5.64506,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 378,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 0,
+      "crashes_2026": 0,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 0,
+      "bus_stops_per_1k": 0.0,
+      "emtusa_lines": [],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "Sin línea EMTUSA con parada en la parroquia: depende de transporte interurbano CTA/escolar"
+      ],
+      "cta_interurban_note": "Sin línea EMTUSA regular diurna con parada en la parroquia (según OSM + Memoria EMTUSA 2025): depende de líneas interurbanas del Consorcio de Transportes de Asturias (CTA), transporte escolar o a demanda. Las líneas CTA aún no están integradas en este dashboard."
+    },
+    {
+      "id": "valdornon",
+      "name": "Valdornón",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.45468,
+      "lng": -5.60202,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 206,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 1,
+      "crashes_2026": 0,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 0,
+      "bus_stops_per_1k": 0.0,
+      "emtusa_lines": [],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "1 siniestros geolocalizados (prensa/OXM)",
+        "Sin línea EMTUSA con parada en la parroquia: depende de transporte interurbano CTA/escolar"
+      ],
+      "cta_interurban_note": "Sin línea EMTUSA regular diurna con parada en la parroquia (según OSM + Memoria EMTUSA 2025): depende de líneas interurbanas del Consorcio de Transportes de Asturias (CTA), transporte escolar o a demanda. Las líneas CTA aún no están integradas en este dashboard."
+    },
+    {
+      "id": "fano",
+      "name": "Fano",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.4582,
+      "lng": -5.62609,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 247,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 0,
+      "crashes_2026": 0,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 0,
+      "bus_stops_per_1k": 0.0,
+      "emtusa_lines": [],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "Sin línea EMTUSA con parada en la parroquia: depende de transporte interurbano CTA/escolar"
+      ],
+      "cta_interurban_note": "Sin línea EMTUSA regular diurna con parada en la parroquia (según OSM + Memoria EMTUSA 2025): depende de líneas interurbanas del Consorcio de Transportes de Asturias (CTA), transporte escolar o a demanda. Las líneas CTA aún no están integradas en este dashboard."
+    },
+    {
+      "id": "fresno",
+      "name": "Fresno",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.5195,
+      "lng": -5.74076,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 533,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 2,
+      "crashes_2026": 2,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 1,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 10,
+      "bus_stops_per_1k": 18.76,
+      "emtusa_lines": [
+        {
+          "code": "L14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "stops_in_zone": 7,
+          "source": "OpenStreetMap route=bus"
+        },
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 16,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [
+        {
+          "name": "Monteana",
+          "lines": [
+            "C1"
+          ],
+          "viajeros_dia_laborable": 111,
+          "trenes_dia": 67
+        }
+      ],
+      "greenways": [],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 2,
+      "key_issues": [
+        "2 siniestros geolocalizados (prensa/OXM)",
+        "10 paradas OSM (18.8 por 1.000 hab.)",
+        "Estación/apeadero de tren: Monteana",
+        "1 vehículo(s) abandonado(s) denunciados en OXM"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "ruedes",
+      "name": "Ruedes",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.46316,
+      "lng": -5.71465,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 118,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 0,
+      "crashes_2026": 0,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 0,
+      "bus_stops_per_1k": 0.0,
+      "emtusa_lines": [],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "Sin línea EMTUSA con parada en la parroquia: depende de transporte interurbano CTA/escolar"
+      ],
+      "cta_interurban_note": "Sin línea EMTUSA regular diurna con parada en la parroquia (según OSM + Memoria EMTUSA 2025): depende de líneas interurbanas del Consorcio de Transportes de Asturias (CTA), transporte escolar o a demanda. Las líneas CTA aún no están integradas en este dashboard."
+    },
+    {
+      "id": "san-andres-tacones",
+      "name": "San Andrés de los Tacones",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.51266,
+      "lng": -5.76399,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 139,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 2,
+      "crashes_2026": 2,
+      "crashes_vru": 0,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 5,
+      "bus_stops_per_1k": 35.97,
+      "emtusa_lines": [
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 8,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "2 siniestros geolocalizados (prensa/OXM)",
+        "5 paradas OSM (36.0 por 1.000 hab.)"
+      ],
+      "cta_interurban_note": null
+    },
+    {
+      "id": "puao",
+      "name": "Puao",
+      "district": "Distrito Rural",
+      "zone_type": "rural",
+      "lat": 43.53455,
+      "lng": -5.73556,
+      "in_ora": false,
+      "atlas_score": null,
+      "atlas_max": null,
+      "atlas_scope": "fuera_ambito_urbano",
+      "atlas_note": "N/D · Fuera del ámbito urbano del Atlas 15 min de OXM: las puntuaciones por barrio solo cubren las 11.191 parcelas de los 24 barrios urbanos. No se inventa nota para esta zona.",
+      "theme_access": null,
+      "population": 211,
+      "population_note": null,
+      "population_shared_with": null,
+      "subnucleo_note": null,
+      "crashes_total": 1,
+      "crashes_2026": 0,
+      "crashes_vru": 1,
+      "crashes_fatal": 0,
+      "abandoned_total": 0,
+      "gijonbici_stations": 0,
+      "bus_stops_count": 10,
+      "bus_stops_per_1k": 47.39,
+      "emtusa_lines": [
+        {
+          "code": "L24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "stops_in_zone": 20,
+          "source": "OpenStreetMap route=bus"
+        }
+      ],
+      "rail_stations": [],
+      "greenways": [],
+      "aparcabicis_count": 0,
+      "parkings_count": 0,
+      "guppy_points_count": 0,
+      "radars_count": 0,
+      "key_issues": [
+        "1 siniestros geolocalizados (prensa/OXM)",
+        "10 paradas OSM (47.4 por 1.000 hab.)"
+      ],
+      "cta_interurban_note": null
     }
   ]
 }

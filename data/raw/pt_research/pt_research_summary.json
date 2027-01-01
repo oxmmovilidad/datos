@@ -1,0 +1,1499 @@
+{
+  "meta": {
+    "generated_at": "2027-01-01",
+    "scope": "Gijón / Xixón — Transporte público y datos abiertos (EMTUSA, GijónBici, Aparcabicis, Ferrocarril)",
+    "policy": "100 % datos reales verificados en fuentes oficiales (Memorias EMTUSA 2019–2025, Open Data Gijón, GBFS 3.0 Fifteen/Inurba, Renfe Data CKAN, GTFS y GTFS-RT)."
+  },
+  "emtusa_memorias": {
+    "sources": {
+      "memoria_2025": "https://drupal.gijon.es/sites/default/files/2026-10/Memoria%20EMTUSA%202025.pdf",
+      "memoria_2024": "https://drupal.gijon.es/sites/default/files/2025-12/Memoria%20EMTUSA%202024.pdf",
+      "memoria_2023": "https://drupal.gijon.es/sites/default/files/2024-11/Memoria%20EMTUSA%202023.pdf",
+      "memoria_2022": "https://drupal.gijon.es/sites/default/files/2023-10/GIJ%C3%93N%20MEMORIA%20SOSTENIBILIDAD%20WEB.pdf",
+      "memoria_2021": "https://drupal.gijon.es/sites/default/files/2022-11/EMTUSA%20memoria%202021_0.pdf",
+      "memoria_2020": "https://drupal.gijon.es/sites/default/files/2021-09/Memoria%20EMTUSA%202020.pdf",
+      "memoria_2019": "https://drupal.gijon.es/sites/default/files/2021-03/Memoria%20EMTUSA%202019.pdf",
+      "flota_opendata_id939": "https://opendata.gijon.es/descargar.php?id=939&tipo=JSON"
+    },
+    "annual_series": [
+      {
+        "year": 2018,
+        "passengers": 18622600,
+        "km": 4899379.52,
+        "trips": 456572,
+        "hours": 348110.4,
+        "commercial_speed_kmh": 14.07,
+        "occupancy_pct": 38.33,
+        "lines_total": 22,
+        "lines_day": 17,
+        "lines_night": 5,
+        "single_tickets": 3412814,
+        "pass_validations": 15209786,
+        "municipal_contribution_eur": 8950400
+      },
+      {
+        "year": 2019,
+        "passengers": 18913049,
+        "km": 4885146.52,
+        "trips": 455514,
+        "hours": 346854.22,
+        "commercial_speed_kmh": 14.08,
+        "occupancy_pct": 39.2,
+        "lines_total": 22,
+        "lines_day": 17,
+        "lines_night": 5,
+        "single_tickets": 3405791,
+        "pass_validations": 15507258,
+        "municipal_contribution_eur": 9250400
+      },
+      {
+        "year": 2020,
+        "passengers": 10902551,
+        "km": 4109533.06,
+        "trips": 374767,
+        "hours": 291297.73,
+        "commercial_speed_kmh": 14.11,
+        "occupancy_pct": 27.28,
+        "lines_total": 22,
+        "lines_day": 17,
+        "lines_night": 5,
+        "single_tickets": 2266367,
+        "pass_validations": 8636184,
+        "municipal_contribution_eur": 10750400
+      },
+      {
+        "year": 2021,
+        "passengers": 12822798,
+        "km": 4616151.65,
+        "trips": 423847,
+        "hours": 328806.71,
+        "commercial_speed_kmh": 14.04,
+        "occupancy_pct": 28.6,
+        "lines_total": 23,
+        "lines_day": 18,
+        "lines_night": 5,
+        "single_tickets": 2036801,
+        "pass_validations": 10785997,
+        "municipal_contribution_eur": 10750400
+      },
+      {
+        "year": 2022,
+        "passengers": 15589899,
+        "km": 4888520.67,
+        "trips": 453725,
+        "hours": 344881.84,
+        "commercial_speed_kmh": 14.17,
+        "occupancy_pct": 32.57,
+        "lines_total": 23,
+        "lines_day": 18,
+        "lines_night": 5,
+        "single_tickets": 1857692,
+        "pass_validations": 13732207,
+        "municipal_contribution_eur": 11211400
+      },
+      {
+        "year": 2023,
+        "passengers": 19770876,
+        "km": 4937628.54,
+        "trips": 458914,
+        "hours": 341689.0,
+        "commercial_speed_kmh": 14.45,
+        "occupancy_pct": 40.83,
+        "lines_total": 23,
+        "lines_day": 18,
+        "lines_night": 5,
+        "single_tickets": 1549232,
+        "pass_validations": 18215982,
+        "municipal_contribution_eur": 12491100
+      },
+      {
+        "year": 2024,
+        "passengers": 22276766,
+        "km": 5011116.19,
+        "trips": 465927,
+        "hours": 340104.98,
+        "commercial_speed_kmh": 14.73,
+        "occupancy_pct": 45.25,
+        "lines_total": 23,
+        "lines_day": 18,
+        "lines_night": 5,
+        "single_tickets": 1495487,
+        "pass_validations": 20781279,
+        "municipal_contribution_eur": 14666666.66
+      },
+      {
+        "year": 2025,
+        "passengers": 23526491,
+        "km": 5002416.85,
+        "trips": 461442,
+        "hours": 339129.63,
+        "commercial_speed_kmh": 14.75,
+        "occupancy_pct": 47.02,
+        "lines_total": 23,
+        "lines_day": 18,
+        "lines_night": 5,
+        "single_tickets": 1650057,
+        "pass_validations": 21876434,
+        "municipal_contribution_eur": 15062666.66
+      }
+    ],
+    "network": {
+      "regular_lines": 23,
+      "day_lines": 18,
+      "night_lines_regular": 5,
+      "note_night_expansion_2025": "En 2025 se incorporan además Búho 5 (Tremañes–Humedal, 7.079 usos) y Búho 6 (Somió–Humedal, 4.128 usos) junto a Búhos 1–4.",
+      "stops_official": 672,
+      "network_length_km": 224.6,
+      "places_offered_2025": 50036719,
+      "passengers_per_km_2025": 4.7,
+      "passengers_per_trip_2025": 50.98,
+      "passengers_per_hour_2025": 69.37,
+      "avg_trip_duration_min_2025": 44.1,
+      "staff_31_12_2025": 376,
+      "drivers_31_12_2025": 320
+    },
+    "ridership_by_line_2023_2025": [
+      {
+        "code": "L1",
+        "official_id": "EL01",
+        "route": "Cerillero – Hospital de Cabueñes",
+        "pax_2025": 3970498,
+        "pax_2024": 3854124,
+        "pax_2023": 3389285,
+        "yoy_24_25_pct": 3.02
+      },
+      {
+        "code": "L12",
+        "official_id": "EL12",
+        "route": "Cerillero – Contrueces",
+        "pax_2025": 3757792,
+        "pax_2024": 3657241,
+        "pax_2023": 3186417,
+        "yoy_24_25_pct": 2.75
+      },
+      {
+        "code": "L15",
+        "official_id": "EL15",
+        "route": "Nuevo Roces – Hospital de Cabueñes",
+        "pax_2025": 3484894,
+        "pax_2024": 3119863,
+        "pax_2023": 2722842,
+        "yoy_24_25_pct": 11.7
+      },
+      {
+        "code": "L10",
+        "official_id": "EL10",
+        "route": "Pumarín – Hospital de Cabueñes",
+        "pax_2025": 2968124,
+        "pax_2024": 2827137,
+        "pax_2023": 2538531,
+        "yoy_24_25_pct": 4.99
+      },
+      {
+        "code": "L4",
+        "official_id": "EL04",
+        "route": "El Lauredal – Campus Universitario (100 % eléctrica)",
+        "pax_2025": 1542359,
+        "pax_2024": 1465332,
+        "pax_2023": 1350225,
+        "yoy_24_25_pct": 5.26
+      },
+      {
+        "code": "L6",
+        "official_id": "EL06",
+        "route": "El Musel – Polígono de Porceyo",
+        "pax_2025": 1460001,
+        "pax_2024": 1311185,
+        "pax_2023": 1176096,
+        "yoy_24_25_pct": 11.35
+      },
+      {
+        "code": "L18",
+        "official_id": "EL18",
+        "route": "Nuevo Gijón – Hospital de Cabueñes",
+        "pax_2025": 1429996,
+        "pax_2024": 1388372,
+        "pax_2023": 1229913,
+        "yoy_24_25_pct": 3.0
+      },
+      {
+        "code": "L20",
+        "official_id": "EL20",
+        "route": "Nuevo Roces – Somió (La Pipa)",
+        "pax_2025": 1094610,
+        "pax_2024": 1068352,
+        "pax_2023": 953498,
+        "yoy_24_25_pct": 2.46
+      },
+      {
+        "code": "L16",
+        "official_id": "EL16",
+        "route": "Estación Ferrocarril – Vega",
+        "pax_2025": 910967,
+        "pax_2024": 870355,
+        "pax_2023": 781687,
+        "yoy_24_25_pct": 4.67
+      },
+      {
+        "code": "L2",
+        "official_id": "EL02",
+        "route": "El Corte Inglés – Hospital de Cabueñes",
+        "pax_2025": 771455,
+        "pax_2024": 734181,
+        "pax_2023": 661831,
+        "yoy_24_25_pct": 5.08
+      },
+      {
+        "code": "L14",
+        "official_id": "EL14",
+        "route": "Sotiello/P. Somonte – Infanzón",
+        "pax_2025": 502583,
+        "pax_2024": 458452,
+        "pax_2023": 420769,
+        "yoy_24_25_pct": 9.63
+      },
+      {
+        "code": "L24",
+        "official_id": "EL24",
+        "route": "San Andrés/Monteana – La Pedrera/Mareo",
+        "pax_2025": 459577,
+        "pax_2024": 416654,
+        "pax_2023": 385511,
+        "yoy_24_25_pct": 10.3
+      },
+      {
+        "code": "L25",
+        "official_id": "EL25",
+        "route": "Tremañes – Infanzón",
+        "pax_2025": 415594,
+        "pax_2024": 379025,
+        "pax_2023": 343676,
+        "yoy_24_25_pct": 9.65
+      },
+      {
+        "code": "E71",
+        "official_id": "EL71",
+        "route": "Gran Capitán – Hospital de Cabueñes (Exprés)",
+        "pax_2025": 414179,
+        "pax_2024": 412947,
+        "pax_2023": 366151,
+        "yoy_24_25_pct": 0.3
+      },
+      {
+        "code": "B1",
+        "official_id": "EL41",
+        "route": "Búho 1 (Cerillero – Humedal)",
+        "pax_2025": 49581,
+        "pax_2024": 46484,
+        "pax_2023": 39171,
+        "yoy_24_25_pct": 6.66
+      },
+      {
+        "code": "B2",
+        "official_id": "EL42",
+        "route": "Búho 2 (Nuevo Roces/Pumarín – Humedal)",
+        "pax_2025": 44577,
+        "pax_2024": 38091,
+        "pax_2023": 32997,
+        "yoy_24_25_pct": 17.03
+      },
+      {
+        "code": "L34",
+        "official_id": "EL34",
+        "route": "Humedal/Fátima – Musel",
+        "pax_2025": 36320,
+        "pax_2024": 33291,
+        "pax_2023": 26766,
+        "yoy_24_25_pct": 9.1
+      },
+      {
+        "code": "B3",
+        "official_id": "EL43",
+        "route": "Búho 3 (Contrueces/Llano/Coto – Humedal)",
+        "pax_2025": 33671,
+        "pax_2024": 31263,
+        "pax_2023": 23758,
+        "yoy_24_25_pct": 7.7
+      },
+      {
+        "code": "B4",
+        "official_id": "EL44",
+        "route": "Búho 4 (Vega/Viesques/Arena – Humedal)",
+        "pax_2025": 32244,
+        "pax_2024": 28622,
+        "pax_2023": 23452,
+        "yoy_24_25_pct": 12.65
+      },
+      {
+        "code": "L28",
+        "official_id": "EL28",
+        "route": "Humedal – El Molinón",
+        "pax_2025": 22397,
+        "pax_2024": 22160,
+        "pax_2023": 17949,
+        "yoy_24_25_pct": 1.07
+      },
+      {
+        "code": "L40",
+        "official_id": "EL40",
+        "route": "Servicios Especiales",
+        "pax_2025": 15228,
+        "pax_2024": 13227,
+        "pax_2023": 9481,
+        "yoy_24_25_pct": 15.13
+      },
+      {
+        "code": "L35",
+        "official_id": "EL35",
+        "route": "DRT Nuevo Roces – Hospital de Cabueñes",
+        "pax_2025": 11634,
+        "pax_2024": 10270,
+        "pax_2023": 9184,
+        "yoy_24_25_pct": 13.28
+      },
+      {
+        "code": "L26",
+        "official_id": "EL26",
+        "route": "Gijón – Deva",
+        "pax_2025": 9984,
+        "pax_2024": 9418,
+        "pax_2023": 5877,
+        "yoy_24_25_pct": 6.01
+      },
+      {
+        "code": "B5",
+        "official_id": "EL45",
+        "route": "Búho 5 (Tremañes – Humedal)",
+        "pax_2025": 7079,
+        "pax_2024": 0,
+        "pax_2023": 0,
+        "yoy_24_25_pct": null
+      },
+      {
+        "code": "B6",
+        "official_id": "EL46",
+        "route": "Búho 6 (Somió – Humedal)",
+        "pax_2025": 4128,
+        "pax_2024": 0,
+        "pax_2023": 0,
+        "yoy_24_25_pct": null
+      },
+      {
+        "code": "L21",
+        "official_id": "EL21",
+        "route": "Centro de Empresas – Campa Torres",
+        "pax_2025": 3237,
+        "pax_2024": 2702,
+        "pax_2023": 4882,
+        "yoy_24_25_pct": 19.78
+      },
+      {
+        "code": "L36",
+        "official_id": "EL36",
+        "route": "Juvería – Casa del Mar",
+        "pax_2025": 3060,
+        "pax_2024": 3401,
+        "pax_2023": 3671,
+        "yoy_24_25_pct": -10.02
+      }
+    ],
+    "fleet": {
+      "as_of_2025_12_31_memoria": {
+        "total": 90,
+        "standard": 62,
+        "articulated": 28,
+        "low_floor_pct": 100,
+        "ramp_pct": 100,
+        "mean_age_years": 7.86,
+        "mean_age_standard": 6.75,
+        "mean_age_articulated": 10.33,
+        "mean_age_2024": 8.8,
+        "electric_100pct": 10,
+        "hybrid_euro6": 23,
+        "diesel_euro6": 34,
+        "diesel_eev": 15,
+        "diesel_euro4": 8,
+        "age_0_5_years": 33,
+        "age_5_10_years": 27,
+        "age_over_10_years": 30,
+        "milestone": "Línea 4 primera línea 100 % eléctrica de Asturias; electrificación de cocheras finalizada en 2025."
+      },
+      "as_of_2026_12_21_opendata_id939": {
+        "total": 93,
+        "standard": 62,
+        "articulated": 28,
+        "microbus": 3,
+        "electric_100pct": 10,
+        "hybrid": 23,
+        "diesel": 60,
+        "mean_age_years": 8.49,
+        "total_places": 7862,
+        "note": "Incorpora 3 microbuses Indcar-Iveco Euro VI E matriculados el 31/08/2026."
+      }
+    },
+    "finances_eur": {
+      "2025": {
+        "total_revenue": 30649475,
+        "farebox_service_revenue": 11663249.44,
+        "other_operating_revenue": 682361.03,
+        "operating_subsidies_total": 17574274.21,
+        "municipal_ordinary_subsidy": 15062666.66,
+        "municipal_20pct_fare_discount_comp": 963862.78,
+        "state_mitma_30pct_fare_discount_comp": 1547744.77,
+        "operating_expenses": 27886176,
+        "staff_expenses": 19595809.13,
+        "fuel_expenses": 2721317,
+        "net_profit": 2545894.73,
+        "farebox_coverage_ratio_pct": 41.8,
+        "capex_investments": 5873474.15
+      },
+      "2024": {
+        "total_revenue": 30759310,
+        "farebox_service_revenue": 8301372.66,
+        "other_operating_revenue": 625776.52,
+        "operating_subsidies_total": 19821946.78,
+        "municipal_ordinary_subsidy": 14666666.66,
+        "municipal_20pct_fare_discount_comp": 1910926.75,
+        "state_mitma_30pct_fare_discount_comp": 3228153.36,
+        "operating_expenses": 28468693,
+        "staff_expenses": 20909119.59,
+        "fuel_expenses": 2988213,
+        "net_profit": 2136700.32,
+        "farebox_coverage_ratio_pct": 29.2
+      }
+    },
+    "quality_and_punctuality": {
+      "satisfaction_score_2025": 8.1,
+      "satisfaction_sample_n": 1300,
+      "very_satisfied_pct": 72.9,
+      "satisfied_pct": 23.8,
+      "unsatisfied_pct": 0.6,
+      "certified_lines_une13816": [
+        "L1",
+        "L4",
+        "L10",
+        "L12",
+        "L15"
+      ],
+      "iso_9001_2015": true,
+      "complaints_2025": 734,
+      "complaints_2024": 935,
+      "most_complained_line_2025": "L15 (horarios y paradas)",
+      "punctuality_pct_published": null,
+      "punctuality_note": "Las Memorias no publican un % numérico de puntualidad, pero EMTUSA publica en OpenData (id=934) las alarmas horarias de antisolapamiento (bus bunching): 86.348 alarmas entre jul y dic 2026, concentradas en L1 (24.441), L15 (19.638), L12 (17.306) y L10 (11.492)."
+    },
+    "fares_2024_vs_jul2025": {
+      "context": "Hasta el 30 jun 2025 rigió rebaja del 50 % (30 % MITMA + 20 % Ayto. Gijón, RDL 8/2023 y RDL 1/2025). El 1 jul 2025 EMTUSA volvió a tarifas oficiales sin bonificación al no activar la ZBE exigida por el Estado; la tarjeta ConeCTA del CTA quedó como único título con descuento estatal, disparándose del 12,17 % de viajes en junio 2025 al 54,13 % en noviembre 2025 (6.671.722 usos anuales, +234,4 % vs 2024).",
+      "titles": [
+        {
+          "title": "Billete Ordinario",
+          "until_2025_06_30_eur": 1.5,
+          "from_2025_07_01_eur": 1.5,
+          "delta_pct": 0.0
+        },
+        {
+          "title": "Bono Bus (Normal)",
+          "until_2025_06_30_eur": 0.38,
+          "from_2025_07_01_eur": 0.75,
+          "delta_pct": 97.4
+        },
+        {
+          "title": "Bono Menor 26 años",
+          "until_2025_06_30_eur": 0.35,
+          "from_2025_07_01_eur": 0.7,
+          "delta_pct": 100.0
+        },
+        {
+          "title": "Bono Mayor 65 años",
+          "until_2025_06_30_eur": 0.35,
+          "from_2025_07_01_eur": 0.7,
+          "delta_pct": 100.0
+        },
+        {
+          "title": "Bono Social Reducido",
+          "until_2025_06_30_eur": 0.16,
+          "from_2025_07_01_eur": 0.32,
+          "delta_pct": 100.0
+        },
+        {
+          "title": "Bono Social Gratuito",
+          "until_2025_06_30_eur": 0.0,
+          "from_2025_07_01_eur": 0.0,
+          "delta_pct": 0.0
+        },
+        {
+          "title": "Abono Mensual",
+          "until_2025_06_30_eur": 19.85,
+          "from_2025_07_01_eur": 39.7,
+          "delta_pct": 100.0
+        },
+        {
+          "title": "Abono Mensual <26 / >65 años",
+          "until_2025_06_30_eur": 15.25,
+          "from_2025_07_01_eur": 30.5,
+          "delta_pct": 100.0
+        },
+        {
+          "title": "Abono Semestral",
+          "until_2025_06_30_eur": 93.25,
+          "from_2025_07_01_eur": 186.5,
+          "delta_pct": 100.0
+        },
+        {
+          "title": "Abono Anual",
+          "until_2025_06_30_eur": 155.4,
+          "from_2025_07_01_eur": 310.8,
+          "delta_pct": 100.0
+        },
+        {
+          "title": "Menores de 17 años (Tarjeta Ciudadana)",
+          "until_2025_06_30_eur": 0.0,
+          "from_2025_07_01_eur": 0.0,
+          "delta_pct": 0.0
+        },
+        {
+          "title": "Tarjeta ConeCTA (CTA, tope 30 €/mes)",
+          "until_2025_06_30_eur": 0.45,
+          "from_2025_07_01_eur": 0.45,
+          "delta_pct": 0.0
+        }
+      ],
+      "conecta_monthly_shift_2025": [
+        {
+          "month": "Ene",
+          "total_pax": 1869751,
+          "cta_pax": 205023,
+          "cta_pct": 10.97
+        },
+        {
+          "month": "Feb",
+          "total_pax": 1822018,
+          "cta_pax": 214066,
+          "cta_pct": 11.75
+        },
+        {
+          "month": "Mar",
+          "total_pax": 1945507,
+          "cta_pax": 227806,
+          "cta_pct": 11.71
+        },
+        {
+          "month": "Abr",
+          "total_pax": 1913942,
+          "cta_pax": 220912,
+          "cta_pct": 11.54
+        },
+        {
+          "month": "May",
+          "total_pax": 2002938,
+          "cta_pax": 230615,
+          "cta_pct": 11.51
+        },
+        {
+          "month": "Jun",
+          "total_pax": 1938291,
+          "cta_pax": 235858,
+          "cta_pct": 12.17
+        },
+        {
+          "month": "Jul",
+          "total_pax": 2095747,
+          "cta_pax": 560377,
+          "cta_pct": 26.74
+        },
+        {
+          "month": "Ago",
+          "total_pax": 2102796,
+          "cta_pax": 778229,
+          "cta_pct": 37.01
+        },
+        {
+          "month": "Sep",
+          "total_pax": 1932178,
+          "cta_pax": 886429,
+          "cta_pct": 45.88
+        },
+        {
+          "month": "Oct",
+          "total_pax": 2062334,
+          "cta_pax": 1049223,
+          "cta_pct": 50.88
+        },
+        {
+          "month": "Nov",
+          "total_pax": 1927770,
+          "cta_pax": 1043538,
+          "cta_pct": 54.13
+        },
+        {
+          "month": "Dic",
+          "total_pax": 1913219,
+          "cta_pax": 1019646,
+          "cta_pct": 53.29
+        }
+      ]
+    }
+  },
+  "emtusa_realtime": {
+    "probe_date": "2027-01-01T19:25Z",
+    "legacy_open_realtime": {
+      "busgijontr_json": {
+        "url": "https://datos.gijon.es/doc/transporte/busgijontr.json",
+        "http_status": 502,
+        "error": "502 Bad Gateway (nginx)",
+        "cors_acao": null,
+        "in_official_catalog_id721": false
+      },
+      "busgijontr_xml": {
+        "url": "https://datos.gijon.es/doc/transporte/busgijontr.xml",
+        "http_status": 502,
+        "cors_acao": null
+      },
+      "static_files_legacy": {
+        "urls_tested": [
+          "https://datos.gijon.es/doc/transporte/lineas.json",
+          "https://datos.gijon.es/doc/transporte/paradas.json",
+          "https://datos.gijon.es/doc/transporte/trayectos.json",
+          "https://datos.gijon.es/doc/transporte/salidas.json",
+          "https://datos.gijon.es/doc/transporte/gtfs.zip"
+        ],
+        "http_status": 502,
+        "documentos_gijon_es_status": 404,
+        "note": "El servidor antiguo datos.gijon.es/doc/transporte/* devuelve 502 Bad Gateway y ha sido retirado del catálogo oficial de datos abiertos (784 datasets en opendata.gijon.es/descargar.php?id=721&tipo=JSON)."
+      }
+    },
+    "current_siri_realtime_api": {
+      "base_url": "https://emtusasiri.pub.gijon.es/emtusasiri/",
+      "tested_routes": [
+        "/",
+        "/vehicle-monitoring",
+        "/lines",
+        "/stops"
+      ],
+      "http_status": 401,
+      "response_body": {
+        "error": "unauthorized",
+        "error_description": "Full authentication is required to access this resource"
+      },
+      "cors_acao": "*",
+      "auth_required": "OAuth2 privado (clientId:clientSecret + usuario/contraseña); NO accesible públicamente desde navegador ni sin credenciales.",
+      "google_maps_gtfs_rt_note": "La Memoria EMTUSA 2025 (p. 74) confirma integración GTFS-RT con Google Maps y la Memoria 2024 (p. 55) despliegue de SIRI, pero no hay URL pública sin autenticación de posiciones GPS en tiempo real en datos abiertos municipales."
+    },
+    "open_cors_enabled_emtusa_datasets": {
+      "flota_id939": {
+        "url": "https://opendata.gijon.es/descargar.php?id=939&tipo=JSON",
+        "http_status": 200,
+        "cors_acao": "*",
+        "frequency": "Anual (actualizado 2026-12-21)",
+        "buses_count": 93,
+        "mean_age_years": 8.49,
+        "total_capacity_seats_standing": 7862
+      },
+      "ocupacion_id935": {
+        "url": "https://opendata.gijon.es/descargar.php?id=935&tipo=JSON",
+        "http_status": 200,
+        "cors_acao": "*",
+        "frequency": "Cada hora",
+        "records_in_snapshot": 35009,
+        "unique_buses_active": 80,
+        "unique_stops_observed": 555,
+        "time_range": [
+          "2026-12-31T00:01:47",
+          "2026-12-31T20:52:43"
+        ],
+        "top_lines_records": [
+          {
+            "line": 15,
+            "records": 4336
+          },
+          {
+            "line": 1,
+            "records": 4160
+          },
+          {
+            "line": 10,
+            "records": 3823
+          },
+          {
+            "line": 12,
+            "records": 3803
+          },
+          {
+            "line": 18,
+            "records": 3110
+          },
+          {
+            "line": 6,
+            "records": 3062
+          },
+          {
+            "line": 4,
+            "records": 2121
+          },
+          {
+            "line": 16,
+            "records": 2038
+          },
+          {
+            "line": 20,
+            "records": 1858
+          },
+          {
+            "line": 2,
+            "records": 1419
+          }
+        ],
+        "sample_records": [
+          {
+            "idlinea": 2,
+            "idtrayecto": 42,
+            "trayecto": "L-2. HOSPITAL DE CABUEÑES - EL CORTE INGLES",
+            "idparada": 597,
+            "parada": "VIÑAO",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 375,
+            "horadepaso": "2026-12-31T19:51:32+01:00",
+            "pasajerossubidos": 3,
+            "pasajerosbajados": 0,
+            "pasajerosalsalir": 3
+          },
+          {
+            "idlinea": 2,
+            "idtrayecto": 31,
+            "trayecto": "L-2. EL CORTE INGLES - HOSPITAL DE CABUEÑES",
+            "idparada": 221,
+            "parada": "RIO NALÓN",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 375,
+            "horadepaso": "2026-12-31T13:14:03+01:00",
+            "pasajerossubidos": 1,
+            "pasajerosbajados": 3,
+            "pasajerosalsalir": 14
+          },
+          {
+            "idlinea": 2,
+            "idtrayecto": 31,
+            "trayecto": "L-2. EL CORTE INGLES - HOSPITAL DE CABUEÑES",
+            "idparada": 221,
+            "parada": "RIO NALÓN",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 375,
+            "horadepaso": "2026-12-31T14:43:41+01:00",
+            "pasajerossubidos": 2,
+            "pasajerosbajados": 0,
+            "pasajerosalsalir": 17
+          },
+          {
+            "idlinea": 2,
+            "idtrayecto": 42,
+            "trayecto": "L-2. HOSPITAL DE CABUEÑES - EL CORTE INGLES",
+            "idparada": 43,
+            "parada": "VIESQUES",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 375,
+            "horadepaso": "2026-12-31T18:23:53+01:00",
+            "pasajerossubidos": 4,
+            "pasajerosbajados": 0,
+            "pasajerosalsalir": 9
+          },
+          {
+            "idlinea": 2,
+            "idtrayecto": 31,
+            "trayecto": "L-2. EL CORTE INGLES - HOSPITAL DE CABUEÑES",
+            "idparada": 222,
+            "parada": "DOLORES",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 375,
+            "horadepaso": "2026-12-31T19:15:48+01:00",
+            "pasajerossubidos": 10,
+            "pasajerosbajados": 3,
+            "pasajerosalsalir": 20
+          },
+          {
+            "idlinea": 2,
+            "idtrayecto": 42,
+            "trayecto": "L-2. HOSPITAL DE CABUEÑES - EL CORTE INGLES",
+            "idparada": 532,
+            "parada": "MARIA CRISTINA",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 375,
+            "horadepaso": "2026-12-31T16:59:14+01:00",
+            "pasajerossubidos": 2,
+            "pasajerosbajados": 0,
+            "pasajerosalsalir": 13
+          },
+          {
+            "idlinea": 2,
+            "idtrayecto": 31,
+            "trayecto": "L-2. EL CORTE INGLES - HOSPITAL DE CABUEÑES",
+            "idparada": 127,
+            "parada": "VALENCIA",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 375,
+            "horadepaso": "2026-12-31T08:47:30+01:00",
+            "pasajerossubidos": 4,
+            "pasajerosbajados": 0,
+            "pasajerosalsalir": 17
+          },
+          {
+            "idlinea": 2,
+            "idtrayecto": 42,
+            "trayecto": "L-2. HOSPITAL DE CABUEÑES - EL CORTE INGLES",
+            "idparada": 533,
+            "parada": "LEOPOLDO ALAS",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 375,
+            "horadepaso": "2026-12-31T15:28:02+01:00",
+            "pasajerossubidos": 1,
+            "pasajerosbajados": 0,
+            "pasajerosalsalir": 21
+          },
+          {
+            "idlinea": 2,
+            "idtrayecto": 31,
+            "trayecto": "L-2. EL CORTE INGLES - HOSPITAL DE CABUEÑES",
+            "idparada": 128,
+            "parada": "MARCELINO",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 375,
+            "horadepaso": "2026-12-31T13:20:20+01:00",
+            "pasajerossubidos": 2,
+            "pasajerosbajados": 1,
+            "pasajerosalsalir": 21
+          },
+          {
+            "idlinea": 2,
+            "idtrayecto": 42,
+            "trayecto": "L-2. HOSPITAL DE CABUEÑES - EL CORTE INGLES",
+            "idparada": 186,
+            "parada": "HNOS. FELGUEROSO",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 375,
+            "horadepaso": "2026-12-31T13:57:42+01:00",
+            "pasajerossubidos": 2,
+            "pasajerosbajados": 0,
+            "pasajerosalsalir": 9
+          },
+          {
+            "idlinea": 71,
+            "idtrayecto": 152,
+            "trayecto": "L-71. EXPRÉS HOSPITAL DE CABUEÑES - GRAN CAPITÁN",
+            "idparada": 134,
+            "parada": "FÁTIMA",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 383,
+            "horadepaso": "2026-12-31T08:42:43+01:00",
+            "pasajerossubidos": 0,
+            "pasajerosbajados": 6,
+            "pasajerosalsalir": 1
+          },
+          {
+            "idlinea": 71,
+            "idtrayecto": 152,
+            "trayecto": "L-71. EXPRÉS HOSPITAL DE CABUEÑES - GRAN CAPITÁN",
+            "idparada": 494,
+            "parada": "CENTRO DE EMPRESAS",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 383,
+            "horadepaso": "2026-12-31T14:47:48+01:00",
+            "pasajerossubidos": 0,
+            "pasajerosbajados": 2,
+            "pasajerosalsalir": 0
+          },
+          {
+            "idlinea": 71,
+            "idtrayecto": 141,
+            "trayecto": "L-71. EXPRÉS GRAN CAPITÁN - HOSPITAL DE CABUEÑES ",
+            "idparada": 34,
+            "parada": "HOSPITAL DE CABUEÑES",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 383,
+            "horadepaso": "2026-12-31T16:56:42+01:00",
+            "pasajerossubidos": 0,
+            "pasajerosbajados": 2,
+            "pasajerosalsalir": 0
+          },
+          {
+            "idlinea": 71,
+            "idtrayecto": 152,
+            "trayecto": "L-71. EXPRÉS HOSPITAL DE CABUEÑES - GRAN CAPITÁN",
+            "idparada": 181,
+            "parada": "INEM",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 383,
+            "horadepaso": "2026-12-31T17:47:48+01:00",
+            "pasajerossubidos": 0,
+            "pasajerosbajados": 0,
+            "pasajerosalsalir": 0
+          },
+          {
+            "idlinea": 1,
+            "idtrayecto": 11,
+            "trayecto": "L-1. CERILLERO - HOSPITAL DE CABUEÑES",
+            "idparada": 180,
+            "parada": "CAMÍN DE RUBÍN",
+            "fecha": "2026-12-31T00:00:00+01:00",
+            "autobus": 330,
+            "horadepaso": "2026-12-31T17:19:34+01:00",
+            "pasajerossubidos": 2,
+            "pasajerosbajados": 0,
+            "pasajerosalsalir": 2
+          }
+        ]
+      },
+      "antisolapamiento_id934": {
+        "url": "https://opendata.gijon.es/descargar.php?id=934&tipo=JSON",
+        "http_status": 200,
+        "cors_acao": "*",
+        "frequency": "Cada hora",
+        "alarms_in_snapshot": 86348,
+        "time_range": [
+          "2026-07-29T06:30:39",
+          "2026-12-31T20:02:56"
+        ],
+        "top_lines_bunching_alarms": [
+          {
+            "line": 1,
+            "alarms": 24441
+          },
+          {
+            "line": 15,
+            "alarms": 19638
+          },
+          {
+            "line": 12,
+            "alarms": 17306
+          },
+          {
+            "line": 10,
+            "alarms": 11492
+          },
+          {
+            "line": 18,
+            "alarms": 4194
+          },
+          {
+            "line": 4,
+            "alarms": 2652
+          },
+          {
+            "line": 16,
+            "alarms": 2298
+          },
+          {
+            "line": 2,
+            "alarms": 1844
+          },
+          {
+            "line": 6,
+            "alarms": 1308
+          },
+          {
+            "line": 30,
+            "alarms": 769
+          }
+        ],
+        "sample_records": [
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 353,
+            "timestampalarma": "2026-08-21T18:25:06+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 353,
+            "timestampalarma": "2026-08-21T18:25:17+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 353,
+            "timestampalarma": "2026-08-21T18:25:28+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 353,
+            "timestampalarma": "2026-08-21T18:25:38+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 353,
+            "timestampalarma": "2026-08-21T18:25:48+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 353,
+            "timestampalarma": "2026-08-21T18:26:03+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 353,
+            "timestampalarma": "2026-08-21T08:00:20+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 352,
+            "timestampalarma": "2026-08-21T16:33:10+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 349,
+            "timestampalarma": "2026-08-21T18:40:43+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 348,
+            "timestampalarma": "2026-08-21T09:55:19+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 349,
+            "timestampalarma": "2026-08-21T12:37:50+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 349,
+            "timestampalarma": "2026-08-21T14:03:05+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 349,
+            "timestampalarma": "2026-08-21T16:56:09+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 347,
+            "timestampalarma": "2026-08-21T07:57:47+02:00"
+          },
+          {
+            "linea": 12,
+            "trayecto": "L-12. CONTRUECES - CERILLERO",
+            "autobus": 347,
+            "timestampalarma": "2026-08-21T07:57:56+02:00"
+          }
+        ]
+      },
+      "equipos_ubicaciones_id941": {
+        "url": "https://opendata.gijon.es/descargar.php?id=941&tipo=JSON",
+        "http_status": 200,
+        "cors_acao": "*",
+        "frequency": "Cada hora",
+        "records_count": 104
+      },
+      "avisos_movilidad_id733": {
+        "url": "https://opendata.gijon.es/descargar.php?id=733&tipo=JSON",
+        "http_status": 200,
+        "cors_acao": "*",
+        "frequency": "Cada hora"
+      },
+      "line_pdfs_base": "https://documentos.gijon.es/doc/LineasBus/l1.pdf"
+    }
+  },
+  "gijonbici_realtime": {
+    "official_memoria_2025_pdf": "https://drupal.gijon.es/sites/default/files/2026-04/GIJ%C3%93N%20BICI_MEMORIA%202025-REVISADA.pdf",
+    "official_memoria_2024_pdf": "https://drupal.gijon.es/sites/default/files/2025-04/Memoria%20anual%20Gij%C3%B3n%20Bici%202024.pdf",
+    "trips_2024": 302651,
+    "trips_2025": 456325,
+    "yoy_24_25_pct": 50.8,
+    "fleet_ebikes": 250,
+    "stations_total": 47,
+    "stations_with_charging": 31,
+    "endpoints": {
+      "discovery": "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/gbfs.json",
+      "station_information": "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/station_information.json",
+      "station_status": "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/station_status.json",
+      "system_information": "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/system_information.json",
+      "vehicle_types": "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/vehicle_types.json",
+      "vehicle_status": "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/vehicle_status.json",
+      "gbfs_2_3_station_status": "https://gbfs.omega.fifteen.eu/gbfs/2.3/gijon/en/station_status.json",
+      "http_status": 200,
+      "cors_acao": "*",
+      "browser_direct_fetch_ok": true,
+      "important_caveat": "El manifiesto gbfs.json lista URLs en api.omega.fifteen.eu (devuelven HTTP 401); sustituyendo el host por gbfs.omega.fifteen.eu todas las rutas devuelven HTTP 200 sin autenticación y con Access-Control-Allow-Origin: *.",
+      "citybikes_mirror": {
+        "url": "https://api.citybik.es/v2/networks/gijon",
+        "http_status": 200,
+        "cors_acao": "*",
+        "caveat": "Reporta 47 estaciones y free_bikes correctos, pero empty_slots aparece siempre a 0 por un fallo de mapeo de CityBik.es; usar GBFS 3.0 oficial en gbfs.omega.fifteen.eu."
+      }
+    },
+    "live_snapshot_totals": {
+      "stations_count": 47,
+      "total_capacity": 593,
+      "vehicles_available": 95,
+      "docks_available": 402,
+      "empty_stations_zero_bikes": 12,
+      "full_stations_zero_docks": 0
+    },
+    "legacy_opendata_kml_id827": {
+      "url": "https://opendata.gijon.es/descargar.php?id=827&tipo=KML",
+      "http_status": 200,
+      "cors_acao": "*",
+      "stations_count": 8,
+      "note": "Obsoleto (2019, sistema antiguo de 8 bases); usar GBFS 3.0 en gbfs.omega.fifteen.eu (47 estaciones activas)."
+    },
+    "monthly_trips_2025": [
+      {
+        "month": "Ene",
+        "trips": 30106
+      },
+      {
+        "month": "Feb",
+        "trips": 29139
+      },
+      {
+        "month": "Mar",
+        "trips": 33743
+      },
+      {
+        "month": "Abr",
+        "trips": 35388
+      },
+      {
+        "month": "May",
+        "trips": 39701
+      },
+      {
+        "month": "Jun",
+        "trips": 46632
+      },
+      {
+        "month": "Jul",
+        "trips": 48359
+      },
+      {
+        "month": "Ago",
+        "trips": 46188
+      },
+      {
+        "month": "Sep",
+        "trips": 40375
+      },
+      {
+        "month": "Oct",
+        "trips": 42188
+      },
+      {
+        "month": "Nov",
+        "trips": 32984
+      },
+      {
+        "month": "Dic",
+        "trips": 31522
+      }
+    ],
+    "monthly_avg_2025": 38027,
+    "monthly_avg_2024": 25221,
+    "avg_trips_per_bike_day_2025": 4.63,
+    "peak_trips_per_bike_day_jul2025": 5.8,
+    "top_15_stations_2025": [
+      "Plaza Mayor",
+      "Playa de Poniente",
+      "Plaza Humedal",
+      "Fábrica del Gas",
+      "Cuatro Caminos",
+      "Las Mestas",
+      "Los Fresnos",
+      "Gloria Fuertes",
+      "Codema",
+      "Juan Botas",
+      "Carretera del Obispo",
+      "Estación Sanz Crespo",
+      "La Escalerona",
+      "Cristasa",
+      "Velázquez"
+    ]
+  },
+  "aparcabicis_official": {
+    "dataset_id": "aparcamiento_libre_bicicletas",
+    "opendata_id": 828,
+    "source_url": "https://opendata.gijon.es/descargar.php?id=828&tipo=KML",
+    "http_status": 200,
+    "cors_acao": "*",
+    "original_format": "KML",
+    "last_updated_catalog": "2019-03-14",
+    "total_locations": 189,
+    "has_capacity_or_racks": false,
+    "has_names_or_descriptions": false,
+    "style_breakdown": {
+      "msn_70x68_v1_Aparcbici20": 46,
+      "msn_40x39_v1_Aparcbici3": 106,
+      "msn_40x39_v1_Aparcbici30": 1,
+      "msn_70x68_v1_Aparcbici2": 36
+    },
+    "note": "El dataset municipal oficial contiene 189 puntos geolocalizados del PMUS sin nombres ni número de horquillas/plazas (última actualización en catálogo: marzo 2019). Complementa los 130 nodos OSM (97 con capacidad = 829 plazas)."
+  },
+  "rail_gijon": {
+    "sources": {
+      "renfe_gtfs_cercanias": "https://ssl.renfe.com/ftransit/Fichero_CER_FOMENTO/fomento_transit.zip",
+      "renfe_gtfs_av_ld": "https://ssl.renfe.com/gtransit/Fichero_AV_LD/google_transit.zip",
+      "renfe_estaciones_asturias_csv": "https://data.renfe.com/dataset/a94a67b4-c353-417c-b471-284998bc257d/resource/6b73014a-e5bd-4b0e-b17b-1f8abe47a90f/download/listado-estaciones-cercanias-asturias.csv",
+      "renfe_viajeros_franja_iberian_csv": "https://data.renfe.com/dataset/88d8eb68-fbe6-432f-9d53-1d22b62da0a2/resource/15b2600b-8a0f-4540-a010-481fbdff5341/download/asturias_viajeros_por_franja_csv.csv",
+      "renfe_viajeros_franja_am_csv": "https://data.renfe.com/dataset/a614817e-b722-4ca3-bfd5-7bc4911ea07f/resource/fccc67c5-b06a-49af-a745-f1aed4665c1b/download/asturias-am_viajeros_por_franja_csv.csv"
+    },
+    "realtime_gtfs_rt": {
+      "vehicle_positions": {
+        "url": "https://gtfsrt.renfe.com/vehicle_positions.json",
+        "pb_url": "https://gtfsrt.renfe.com/vehicle_positions.pb",
+        "http_status": 200,
+        "cors_acao": null,
+        "browser_direct_fetch_ok": false,
+        "live_trains_spain": 345,
+        "live_trains_asturias_bbox": 26
+      },
+      "trip_updates": {
+        "url": "https://gtfsrt.renfe.com/trip_updates.json",
+        "http_status": 200,
+        "cors_acao": null,
+        "browser_direct_fetch_ok": false
+      },
+      "alerts": {
+        "url": "https://gtfsrt.renfe.com/alerts.json",
+        "http_status": 200,
+        "cors_acao": null,
+        "browser_direct_fetch_ok": false
+      },
+      "integration_note": "Los feeds GTFS-RT oficiales de Renfe son abiertos sin API key (HTTP 200), pero NO envían Access-Control-Allow-Origin, por lo que no pueden consultarse directamente desde el navegador (requieren snapshot en GitHub Actions o proxy)."
+    },
+    "lines_serving_gijon": [
+      {
+        "line": "C1",
+        "gauge": "Ancho Ibérico (1.668 mm)",
+        "corridor": "Gijón-Sanz Crespo – Oviedo – Mieres – Pola de Lena – Puente de los Fierros",
+        "weekday_trains_per_dir_from_gijon": 41,
+        "sunday_trains_per_dir": 20,
+        "duration_gijon_oviedo_min": "25–33 (med 32)",
+        "headway_weekday_min": "~27 (30–60 valle / 60 dom)",
+        "duration_gijon_pola_lena_min": "57–73 (med 71; 33 trenes/sentido)",
+        "duration_gijon_fierros_min": "78–93 (med 85; 9 trenes/sentido)"
+      },
+      {
+        "line": "C4",
+        "gauge": "Ancho Métrico / FEVE (1.000 mm)",
+        "corridor": "Gijón-Sanz Crespo – Candás – Avilés – Pravia – Cudillero",
+        "weekday_trains_per_dir_from_gijon": 32,
+        "sunday_trains_per_dir": 31,
+        "duration_gijon_aviles_min": "44–49 (med 47; 30 trenes/sentido)",
+        "headway_weekday_min": "~33 (Avilés) / ~60 (Cudillero)",
+        "duration_gijon_cudillero_min": "106–110 (10 trenes lab / 3 dom)"
+      },
+      {
+        "line": "C5",
+        "gauge": "Ancho Métrico / FEVE (1.000 mm)",
+        "corridor": "Gijón-Sanz Crespo – El Berrón – Langreo – Pola de Laviana",
+        "weekday_trains_per_dir_from_gijon": 17,
+        "sunday_trains_per_dir": 16,
+        "duration_gijon_berron_min": "25–32 (med 32)",
+        "duration_gijon_laviana_min": "68–83 (med 83)",
+        "headway_weekday_min": "60"
+      },
+      {
+        "line": "C5a",
+        "gauge": "Ancho Métrico / FEVE (1.000 mm)",
+        "corridor": "Gijón-Sanz Crespo – El Berrón – Oviedo (semidirecto AM)",
+        "weekday_trains_per_dir_from_gijon": 14,
+        "sunday_trains_per_dir": 0,
+        "duration_gijon_oviedo_min": "53",
+        "headway_weekday_min": "60 (solo laborables)"
+      },
+      {
+        "line": "AVE / AVLO / Intercity",
+        "gauge": "Alta Velocidad / Ibérico (Variante de Pajares)",
+        "corridor": "Gijón-Sanz Crespo – Oviedo – León – Madrid-Chamartín (1 prolongado a Alicante)",
+        "weekday_trains_per_dir_from_gijon": 6,
+        "duration_gijon_madrid_min": "219–242 (3h39m–4h02m)",
+        "breakdown_weekday": "3 AVE + 1 AVLO + 2 Intercity (+ 4 Regional/IC a León/Valladolid)"
+      }
+    ],
+    "gijon_concejo_stations": [
+      {
+        "code": "15410",
+        "name": "Gijón-Sanz Crespo",
+        "gauge": "ibérico + métrico",
+        "lines": [
+          "C1",
+          "C4",
+          "C5",
+          "C5a",
+          "AVE/AVLO/IC",
+          "MD"
+        ],
+        "lat": 43.537743,
+        "lon": -5.675904,
+        "weekday_cercanias_trains_both_dirs": 210,
+        "daily_pax_iberian": 2784,
+        "daily_pax_metric": 1645,
+        "daily_pax_total": 4429
+      },
+      {
+        "code": "15401",
+        "name": "Calzada de Asturias",
+        "gauge": "ibérico",
+        "lines": [
+          "C1"
+        ],
+        "lat": 43.53542,
+        "lon": -5.702095,
+        "weekday_cercanias_trains_both_dirs": 82,
+        "daily_pax_iberian": 1672,
+        "daily_pax_metric": 0,
+        "daily_pax_total": 1672
+      },
+      {
+        "code": "15303",
+        "name": "Monteana",
+        "gauge": "ibérico",
+        "lines": [
+          "C1"
+        ],
+        "lat": 43.520827,
+        "lon": -5.746368,
+        "weekday_cercanias_trains_both_dirs": 67,
+        "daily_pax_iberian": 111,
+        "daily_pax_metric": 0,
+        "daily_pax_total": 111
+      },
+      {
+        "code": "15302",
+        "name": "Serín",
+        "gauge": "ibérico",
+        "lines": [
+          "C1"
+        ],
+        "lat": 43.504836,
+        "lon": -5.781918,
+        "weekday_cercanias_trains_both_dirs": 67,
+        "daily_pax_iberian": 106,
+        "daily_pax_metric": 0,
+        "daily_pax_total": 106
+      },
+      {
+        "code": "15400",
+        "name": "Veriña",
+        "gauge": "ibérico + métrico",
+        "lines": [
+          "C1",
+          "C4"
+        ],
+        "lat": 43.541561,
+        "lon": -5.722783,
+        "weekday_cercanias_trains_both_dirs": 132,
+        "daily_pax_iberian": 61,
+        "daily_pax_metric": 28,
+        "daily_pax_total": 89
+      },
+      {
+        "code": "05403",
+        "name": "Tremañes-Langreo",
+        "gauge": "métrico",
+        "lines": [
+          "C5"
+        ],
+        "lat": 43.5305,
+        "lon": -5.7082,
+        "weekday_cercanias_trains_both_dirs": 22,
+        "daily_pax_iberian": 0,
+        "daily_pax_metric": 67,
+        "daily_pax_total": 67
+      },
+      {
+        "code": "05203",
+        "name": "Tremañes-Carreño",
+        "gauge": "métrico",
+        "lines": [
+          "C4"
+        ],
+        "lat": 43.5349,
+        "lon": -5.7135,
+        "weekday_cercanias_trains_both_dirs": 65,
+        "daily_pax_iberian": 0,
+        "daily_pax_metric": 50,
+        "daily_pax_total": 50
+      },
+      {
+        "code": "05407",
+        "name": "Pinzales",
+        "gauge": "métrico",
+        "lines": [
+          "C5"
+        ],
+        "lat": 43.5024,
+        "lon": -5.7145,
+        "weekday_cercanias_trains_both_dirs": 22,
+        "daily_pax_iberian": 0,
+        "daily_pax_metric": 49,
+        "daily_pax_total": 49
+      },
+      {
+        "code": "05409",
+        "name": "Aguda",
+        "gauge": "métrico",
+        "lines": [
+          "C5"
+        ],
+        "lat": 43.4892,
+        "lon": -5.7136,
+        "weekday_cercanias_trains_both_dirs": 22,
+        "daily_pax_iberian": 0,
+        "daily_pax_metric": 11,
+        "daily_pax_total": 11
+      },
+      {
+        "code": "05405",
+        "name": "Sotiello",
+        "gauge": "métrico",
+        "lines": [
+          "C5"
+        ],
+        "lat": 43.5162,
+        "lon": -5.7136,
+        "weekday_cercanias_trains_both_dirs": 22,
+        "daily_pax_iberian": 0,
+        "daily_pax_metric": 6,
+        "daily_pax_total": 6
+      },
+      {
+        "code": "05204",
+        "name": "Centro de Transportes",
+        "gauge": "métrico",
+        "lines": [
+          "C4"
+        ],
+        "lat": 43.5378,
+        "lon": -5.7204,
+        "weekday_cercanias_trains_both_dirs": 16,
+        "daily_pax_iberian": 0,
+        "daily_pax_metric": 5,
+        "daily_pax_total": 5
+      }
+    ],
+    "ridership_asturias_context": {
+      "ckan_typical_weekday_asturias_iberian_boardings": 17623,
+      "ckan_typical_weekday_asturias_metric_boardings": 7408,
+      "ckan_typical_weekday_gijon_concejo_movements": 6595,
+      "ckan_gijon_share_of_asturias_movements_pct": 13.2,
+      "annual_cercanias_asturias_2023": ">9.000.000 viajeros (+36 % interanual tras abonos gratuitos e integración FEVE en jul 2023)",
+      "annual_cercanias_asturias_2024": "~8.400.000 viajeros (ligero descenso por obras integrales de vía en Gijón–El Berrón–Laviana e incidencias de puntualidad)",
+      "annual_av_ld_pajares": ">1.000.000 viajeros anuales tras la apertura de la Variante de Pajares",
+      "reliability_note": "Incidencias recurrentes en infraestructura Adif, material rodante limitado y obras de renovación integral en ancho métrico (Gijón–El Berrón–Laviana) penalizan la puntualidad y generan supresiones en hora punta."
+    },
+    "intermodal_and_metrotren_status": {
+      "current_terminal": "Estación provisional Gijón-Sanz Crespo (en servicio desde 2011; alejada del centro histórico).",
+      "metrotren_tunnel": "Túnel ferroviario excavado entre 2003 y 2006 (3,86 km hasta El Bibio/Viesques, sin servicio comercial tras >20 años); ampliación proyectada de 2,57 km hasta Campus y Hospital de Cabueñes.",
+      "intermodal_moreda_phase1_2025_2026": "Convenio tripartito (MITMA/Adif, Principado de Asturias y Ayto. de Gijón) formalizado y publicado en BOE (primavera 2026) para la Fase 1 (>50 M€): demolición del viaducto de Carlos Marx, reordenación de viales/colectores y pozo de cruce subterráneo para enlazar el túnel del Metrotrén con la futura Estación Intermodal de Moreda. Puesta en servicio completa proyectada para la próxima década."
+    }
+  }
+}

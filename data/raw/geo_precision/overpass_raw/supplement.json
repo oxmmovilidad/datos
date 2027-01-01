@@ -1,0 +1,6173 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2027-01-01T19:22:44Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 28634304,
+  "lat": 43.5352895,
+  "lon": -5.6977884,
+  "tags": {
+    "name": "La Calzada",
+    "operator": "Renfe",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 28976214,
+  "lat": 43.5310985,
+  "lon": -5.7067193,
+  "tags": {
+    "name": "Centro de Transportes",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wikidata": "Q17993657"
+  }
+},
+{
+  "type": "node",
+  "id": 28976223,
+  "lat": 43.5285610,
+  "lon": -5.6947515,
+  "tags": {
+    "name": "Tremañes - Carreño",
+    "network": "Cercanías Asturias",
+    "network:wikidata": "Q1054739",
+    "operator": "Renfe",
+    "operator:wikidata": "Q2476154",
+    "owner": "Adif",
+    "owner:wikidata": "Q358752",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q18286515"
+  }
+},
+{
+  "type": "node",
+  "id": 28976520,
+  "lat": 43.5417855,
+  "lon": -5.7222994,
+  "tags": {
+    "name": "Veriña",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q18286712"
+  }
+},
+{
+  "type": "node",
+  "id": 29545406,
+  "lat": 43.5074576,
+  "lon": -5.7263894,
+  "tags": {
+    "name": "Sotiello",
+    "operator": "Renfe",
+    "operator:wikidata": "Q2476154",
+    "owner": "Adif",
+    "owner:wikidata": "Q358752",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wikidata": "Q18225009",
+    "wikipedia": "es:Estación de Sotiello"
+  }
+},
+{
+  "type": "node",
+  "id": 30515684,
+  "lat": 43.5417808,
+  "lon": -5.7231448,
+  "tags": {
+    "name": "Veriña",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q5847441"
+  }
+},
+{
+  "type": "node",
+  "id": 30515735,
+  "lat": 43.5550533,
+  "lon": -5.7235080,
+  "tags": {
+    "name": "Aboño",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wikidata": "Q17993278"
+  }
+},
+{
+  "type": "node",
+  "id": 30548853,
+  "lat": 43.5272063,
+  "lon": -5.6905597,
+  "tags": {
+    "name": "Tremañes-Langreo",
+    "operator": "Renfe",
+    "operator:wikidata": "Q2476154",
+    "owner": "Adif",
+    "owner:wikidata": "Q358752",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "05403",
+    "ref:EU:PLC": "ES05403",
+    "train": "yes",
+    "uic_ref": "7105403",
+    "wikidata": "Q18286519",
+    "wikipedia": "es:Estación de Tremañes-Langreo"
+  }
+},
+{
+  "type": "node",
+  "id": 1625248209,
+  "lat": 43.5552368,
+  "lon": -5.7177209,
+  "tags": {
+    "name": "Aboño/Musel",
+    "operator": "Renfe",
+    "operator:wikidata": "Q2476154",
+    "owner": "Adif",
+    "owner:wikidata": "Q358752",
+    "public_transport": "station",
+    "railway": "station",
+    "source": "Adif",
+    "source:url": "http://www.iderail.es/2012/02/06/posicion-de-las-estaciones-de-feve-ii/"
+  }
+},
+{
+  "type": "node",
+  "id": 3246986208,
+  "lat": 43.5374476,
+  "lon": -5.6760721,
+  "tags": {
+    "name": "Gijón / Xixón",
+    "name:fr": "Gijón",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3246986209,
+  "lat": 43.5374889,
+  "lon": -5.6761272,
+  "tags": {
+    "name": "Gijón / Xixón",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3246986210,
+  "lat": 43.5375122,
+  "lon": -5.6761610,
+  "tags": {
+    "maxspeed": "80",
+    "name": "Gijón / Xixón",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3246986211,
+  "lat": 43.5375667,
+  "lon": -5.6762251,
+  "tags": {
+    "name": "Gijón / Xixón",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3246986212,
+  "lat": 43.5375953,
+  "lon": -5.6762679,
+  "tags": {
+    "name": "Gijón / Xixón",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3246986213,
+  "lat": 43.5376467,
+  "lon": -5.6763262,
+  "tags": {
+    "name": "Gijón / Xixón",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3692365687,
+  "lat": 43.5352453,
+  "lon": -5.6977914,
+  "tags": {
+    "name": "La Calzada",
+    "operator": "Renfe",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3692365748,
+  "lat": 43.5417532,
+  "lon": -5.7231533,
+  "tags": {
+    "name": "Veriña",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q5847441"
+  }
+},
+{
+  "type": "node",
+  "id": 9729331544,
+  "lat": 43.5272258,
+  "lon": -5.6350438
+},
+{
+  "type": "node",
+  "id": 9729331545,
+  "lat": 43.5265024,
+  "lon": -5.6348636
+},
+{
+  "type": "node",
+  "id": 9729331546,
+  "lat": 43.5260645,
+  "lon": -5.6346500
+},
+{
+  "type": "node",
+  "id": 9729331547,
+  "lat": 43.5256968,
+  "lon": -5.6344365
+},
+{
+  "type": "node",
+  "id": 9729331548,
+  "lat": 43.5254161,
+  "lon": -5.6341996
+},
+{
+  "type": "node",
+  "id": 9729331549,
+  "lat": 43.5251548,
+  "lon": -5.6338959
+},
+{
+  "type": "node",
+  "id": 9729331550,
+  "lat": 43.5249492,
+  "lon": -5.6336523
+},
+{
+  "type": "node",
+  "id": 9729331551,
+  "lat": 43.5247411,
+  "lon": -5.6333720
+},
+{
+  "type": "node",
+  "id": 9729331552,
+  "lat": 43.5245306,
+  "lon": -5.6329483
+},
+{
+  "type": "node",
+  "id": 9729331553,
+  "lat": 43.5243685,
+  "lon": -5.6326146
+},
+{
+  "type": "node",
+  "id": 9729331554,
+  "lat": 43.5242233,
+  "lon": -5.6321942
+},
+{
+  "type": "node",
+  "id": 9729331555,
+  "lat": 43.5241120,
+  "lon": -5.6317804
+},
+{
+  "type": "node",
+  "id": 9729331556,
+  "lat": 43.5239993,
+  "lon": -5.6312888
+},
+{
+  "type": "node",
+  "id": 9729331557,
+  "lat": 43.5239099,
+  "lon": -5.6305205
+},
+{
+  "type": "node",
+  "id": 9729331558,
+  "lat": 43.5237423,
+  "lon": -5.6288518
+},
+{
+  "type": "node",
+  "id": 9729331559,
+  "lat": 43.5235667,
+  "lon": -5.6271060
+},
+{
+  "type": "node",
+  "id": 9729331560,
+  "lat": 43.5234166,
+  "lon": -5.6255914
+},
+{
+  "type": "node",
+  "id": 9729331561,
+  "lat": 43.5232889,
+  "lon": -5.6243102
+},
+{
+  "type": "node",
+  "id": 9729331562,
+  "lat": 43.5232522,
+  "lon": -5.6239073
+},
+{
+  "type": "node",
+  "id": 9729331563,
+  "lat": 43.5232235,
+  "lon": -5.6235947
+},
+{
+  "type": "node",
+  "id": 9729331564,
+  "lat": 43.5232219,
+  "lon": -5.6232909
+},
+{
+  "type": "node",
+  "id": 9729331565,
+  "lat": 43.5232299,
+  "lon": -5.6229343
+},
+{
+  "type": "node",
+  "id": 9729331566,
+  "lat": 43.5232953,
+  "lon": -5.6223839
+},
+{
+  "type": "node",
+  "id": 9729331567,
+  "lat": 43.5234390,
+  "lon": -5.6217389
+},
+{
+  "type": "node",
+  "id": 9729331568,
+  "lat": 43.5235140,
+  "lon": -5.6214835
+},
+{
+  "type": "node",
+  "id": 9729331569,
+  "lat": 43.5236848,
+  "lon": -5.6210432
+},
+{
+  "type": "node",
+  "id": 9729331570,
+  "lat": 43.5239083,
+  "lon": -5.6206095
+},
+{
+  "type": "node",
+  "id": 9729331571,
+  "lat": 43.5241110,
+  "lon": -5.6202705
+},
+{
+  "type": "node",
+  "id": 9729331572,
+  "lat": 43.5243600,
+  "lon": -5.6199359
+},
+{
+  "type": "node",
+  "id": 9729331573,
+  "lat": 43.5245133,
+  "lon": -5.6197135
+},
+{
+  "type": "node",
+  "id": 9729331574,
+  "lat": 43.5249043,
+  "lon": -5.6192622
+},
+{
+  "type": "node",
+  "id": 9729331575,
+  "lat": 43.5251406,
+  "lon": -5.6189452
+},
+{
+  "type": "node",
+  "id": 9729331576,
+  "lat": 43.5253848,
+  "lon": -5.6185732
+},
+{
+  "type": "node",
+  "id": 9729331577,
+  "lat": 43.5256769,
+  "lon": -5.6180470
+},
+{
+  "type": "node",
+  "id": 9729331578,
+  "lat": 43.5258605,
+  "lon": -5.6176596
+},
+{
+  "type": "node",
+  "id": 9729331579,
+  "lat": 43.5260712,
+  "lon": -5.6171466
+},
+{
+  "type": "node",
+  "id": 9729331580,
+  "lat": 43.5262196,
+  "lon": -5.6166183
+},
+{
+  "type": "node",
+  "id": 9729331581,
+  "lat": 43.5263473,
+  "lon": -5.6161208
+},
+{
+  "type": "node",
+  "id": 9729331582,
+  "lat": 43.5264447,
+  "lon": -5.6156320
+},
+{
+  "type": "node",
+  "id": 9729331583,
+  "lat": 43.5264894,
+  "lon": -5.6152049
+},
+{
+  "type": "node",
+  "id": 9729331584,
+  "lat": 43.5265389,
+  "lon": -5.6147382
+},
+{
+  "type": "node",
+  "id": 9729331585,
+  "lat": 43.5265612,
+  "lon": -5.6139567
+},
+{
+  "type": "node",
+  "id": 9729331586,
+  "lat": 43.5265229,
+  "lon": -5.6134020
+},
+{
+  "type": "node",
+  "id": 9729331587,
+  "lat": 43.5264638,
+  "lon": -5.6128450
+},
+{
+  "type": "node",
+  "id": 9729331588,
+  "lat": 43.5263489,
+  "lon": -5.6119292
+},
+{
+  "type": "node",
+  "id": 9729331589,
+  "lat": 43.5262228,
+  "lon": -5.6110706
+},
+{
+  "type": "node",
+  "id": 9729331590,
+  "lat": 43.5260249,
+  "lon": -5.6095208
+},
+{
+  "type": "node",
+  "id": 9729331592,
+  "lat": 43.5349072,
+  "lon": -5.6454335,
+  "tags": {
+    "name": "El Bibio (sin ejecutar)",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9729331593,
+  "lat": 43.5383480,
+  "lon": -5.6654972,
+  "tags": {
+    "name": "Plaza de Europa (sin ejecutar)",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9729331594,
+  "lat": 43.5236095,
+  "lon": -5.6275319,
+  "tags": {
+    "name": "Universidad (sin ejecutar)",
+    "network": "Metrotren de Gijón",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9729331596,
+  "lat": 43.5257488,
+  "lon": -5.6075280
+},
+{
+  "type": "node",
+  "id": 9729331597,
+  "lat": 43.5259532,
+  "lon": -5.6090037,
+  "tags": {
+    "name": "Cabueñes (Sin ejecutar)",
+    "network": "Metrotren de Gijón",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11375506360,
+  "lat": 43.5232612,
+  "lon": -5.6240064
+},
+{
+  "type": "node",
+  "id": 11375529092,
+  "lat": 43.5232400,
+  "lon": -5.6237637
+},
+{
+  "type": "node",
+  "id": 11375529104,
+  "lat": 43.5232238,
+  "lon": -5.6235002
+},
+{
+  "type": "node",
+  "id": 13533523654,
+  "lat": 43.5418168,
+  "lon": -5.7222890,
+  "tags": {
+    "name": "Veriña",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q18286712"
+  }
+},
+{
+  "type": "node",
+  "id": 13533523655,
+  "lat": 43.5417617,
+  "lon": -5.7226053,
+  "tags": {
+    "name": "Veriña",
+    "network": "Cercanías Asturias",
+    "network:wikidata": "Q1054739",
+    "operator": "Renfe",
+    "operator:wikidata": "Q2476154",
+    "owner": "Adif",
+    "owner:wikidata": "Q358752",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q5847441"
+  }
+},
+{
+  "type": "node",
+  "id": 14165013619,
+  "lat": 43.5311006,
+  "lon": -5.7067316,
+  "tags": {
+    "name": "Centro de Transportes",
+    "network": "Cercanías Asturias",
+    "network:wikidata": "Q1054739",
+    "operator": "Renfe",
+    "operator:wikidata": "Q2476154",
+    "owner": "Adif",
+    "owner:wikidata": "Q358752",
+    "railway": "halt",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14422474206,
+  "lat": 43.5272283,
+  "lon": -5.6906116,
+  "tags": {
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14540054888,
+  "lat": 43.5072117,
+  "lon": -5.7264538,
+  "tags": {
+    "name": "Sotiello",
+    "network": "Cercanías Asturias",
+    "network:wikidata": "Q1054739",
+    "operator": "Renfe",
+    "operator:wikidata": "Q2476154",
+    "owner": "Adif",
+    "owner:wikidata": "Q358752",
+    "public_transport": "station",
+    "railway": "station",
+    "train": "yes",
+    "wikidata": "Q18225009",
+    "wikipedia": "es:Estación de Sotiello"
+  }
+},
+{
+  "type": "way",
+  "id": 4307289,
+  "bounds": {
+    "minlat": 43.5249084,
+    "minlon": -5.6393887,
+    "maxlat": 43.5269591,
+    "maxlon": -5.6357203
+  },
+  "nodes": [
+    25694475,
+    1741990268,
+    1741990267,
+    25607513,
+    3684810452,
+    5896187575,
+    25607515,
+    3684810451,
+    25607544,
+    12111132303,
+    25607518
+  ],
+  "geometry": [
+    { "lat": 43.5269591, "lon": -5.6357203 },
+    { "lat": 43.5266372, "lon": -5.6360704 },
+    { "lat": 43.5263488, "lon": -5.6364681 },
+    { "lat": 43.5261117, "lon": -5.6368778 },
+    { "lat": 43.5259051, "lon": -5.6373178 },
+    { "lat": 43.5255304, "lon": -5.6382228 },
+    { "lat": 43.5254441, "lon": -5.6384313 },
+    { "lat": 43.5252587, "lon": -5.6387810 },
+    { "lat": 43.5250556, "lon": -5.6391110 },
+    { "lat": 43.5249537, "lon": -5.6393032 },
+    { "lat": 43.5249084, "lon": -5.6393887 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Justo del Castillo",
+    "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "street_side",
+    "parking:right:orientation": "parallel",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4307290,
+  "bounds": {
+    "minlat": 43.5248249,
+    "minlon": -5.6390254,
+    "maxlat": 43.5269171,
+    "maxlon": -5.6356040
+  },
+  "nodes": [
+    25607525,
+    1103236499,
+    4750443626,
+    25607517,
+    3684810450,
+    25607516,
+    315488730,
+    25607514,
+    315488731,
+    3684810453,
+    25694477
+  ],
+  "geometry": [
+    { "lat": 43.5248249, "lon": -5.6390254 },
+    { "lat": 43.5249746, "lon": -5.6390161 },
+    { "lat": 43.5249838, "lon": -5.6390057 },
+    { "lat": 43.5250202, "lon": -5.6389646 },
+    { "lat": 43.5251909, "lon": -5.6386961 },
+    { "lat": 43.5253682, "lon": -5.6383579 },
+    { "lat": 43.5258241, "lon": -5.6372308 },
+    { "lat": 43.5260373, "lon": -5.6367851 },
+    { "lat": 43.5262810, "lon": -5.6363719 },
+    { "lat": 43.5265822, "lon": -5.6359607 },
+    { "lat": 43.5269171, "lon": -5.6356040 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Justo del Castillo",
+    "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "street_side",
+    "parking:right:orientation": "parallel",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4307291,
+  "bounds": {
+    "minlat": 43.5334163,
+    "minlon": -5.6348175,
+    "maxlat": 43.5336527,
+    "maxlon": -5.6346715
+  },
+  "nodes": [
+    25607460,
+    256928828,
+    256928821
+  ],
+  "geometry": [
+    { "lat": 43.5336527, "lon": -5.6348175 },
+    { "lat": 43.5335455, "lon": -5.6347296 },
+    { "lat": 43.5334163, "lon": -5.6346715 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "Avenida Justo del Castillo",
+    "oneway": "yes",
+    "ref": "N-632",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4307292,
+  "bounds": {
+    "minlat": 43.5279008,
+    "minlon": -5.6348574,
+    "maxlat": 43.5283362,
+    "maxlon": -5.6347791
+  },
+  "nodes": [
+    25607509,
+    25607469,
+    4597799254,
+    256928816
+  ],
+  "geometry": [
+    { "lat": 43.5279008, "lon": -5.6348426 },
+    { "lat": 43.5280573, "lon": -5.6348574 },
+    { "lat": 43.5281470, "lon": -5.6348432 },
+    { "lat": 43.5283362, "lon": -5.6347791 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Justo del Castillo y Quitana",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "N-632",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4307295,
+  "bounds": {
+    "minlat": 43.5353705,
+    "minlon": -5.6392129,
+    "maxlat": 43.5359087,
+    "maxlon": -5.6389326
+  },
+  "nodes": [
+    25607452,
+    3666408293,
+    6711177761,
+    1297363412,
+    1006055877,
+    1006055399,
+    1006055580,
+    1006056087
+  ],
+  "geometry": [
+    { "lat": 43.5353705, "lon": -5.6392129 },
+    { "lat": 43.5354182, "lon": -5.6391880 },
+    { "lat": 43.5354440, "lon": -5.6391746 },
+    { "lat": 43.5354711, "lon": -5.6391605 },
+    { "lat": 43.5356184, "lon": -5.6390838 },
+    { "lat": 43.5356774, "lon": -5.6390530 },
+    { "lat": 43.5357493, "lon": -5.6390156 },
+    { "lat": 43.5359087, "lon": -5.6389326 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "name": "Calle Luis Adaro Ruiz-Falcó",
+    "name:ast": "Cai Luis Adaro Ruiz-Falcó",
+    "name:es": "Calle Luis Adaro Ruiz-Falcó",
+    "sidewalk": "left",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4353921,
+  "bounds": {
+    "minlat": 43.5373277,
+    "minlon": -5.6739411,
+    "maxlat": 43.5374736,
+    "maxlon": -5.6739069
+  },
+  "nodes": [
+    28976287,
+    28976280
+  ],
+  "geometry": [
+    { "lat": 43.5374736, "lon": -5.6739411 },
+    { "lat": 43.5373277, "lon": -5.6739069 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "foot": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "oneway": "yes",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4353922,
+  "bounds": {
+    "minlat": 43.5334124,
+    "minlon": -5.6708214,
+    "maxlat": 43.5340368,
+    "maxlon": -5.6702752
+  },
+  "nodes": [
+    27878479,
+    1122939115,
+    1122939089,
+    27679334,
+    1122938538,
+    11393160995,
+    1122938928
+  ],
+  "geometry": [
+    { "lat": 43.5334124, "lon": -5.6702752 },
+    { "lat": 43.5334887, "lon": -5.6703390 },
+    { "lat": 43.5336492, "lon": -5.6704784 },
+    { "lat": 43.5337661, "lon": -5.6705800 },
+    { "lat": 43.5338301, "lon": -5.6706238 },
+    { "lat": 43.5338624, "lon": -5.6706549 },
+    { "lat": 43.5340368, "lon": -5.6708214 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Carlos Marx",
+    "name:ast": "Cai Carlos Marx",
+    "name:es": "Calle Carlos Marx",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4353923,
+  "bounds": {
+    "minlat": 43.5356681,
+    "minlon": -5.6726002,
+    "maxlat": 43.5371785,
+    "maxlon": -5.6717871
+  },
+  "nodes": [
+    619746624,
+    1272335015,
+    1286938530,
+    1286938502,
+    12954442608,
+    2776545400,
+    11777766784,
+    26519411
+  ],
+  "geometry": [
+    { "lat": 43.5371785, "lon": -5.6726002 },
+    { "lat": 43.5371062, "lon": -5.6725631 },
+    { "lat": 43.5369120, "lon": -5.6724557 },
+    { "lat": 43.5367135, "lon": -5.6723490 },
+    { "lat": 43.5361431, "lon": -5.6720424 },
+    { "lat": 43.5361258, "lon": -5.6720331 },
+    { "lat": 43.5357737, "lon": -5.6718437 },
+    { "lat": 43.5356681, "lon": -5.6717871 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Carlos Marx",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4505781,
+  "bounds": {
+    "minlat": 43.5405632,
+    "minlon": -5.6559266,
+    "maxlat": 43.5409120,
+    "maxlon": -5.6534264
+  },
+  "nodes": [
+    25607823,
+    1025794134,
+    866588859,
+    26035578,
+    4752641873,
+    3049823045,
+    25721948
+  ],
+  "geometry": [
+    { "lat": 43.5409120, "lon": -5.6559266 },
+    { "lat": 43.5408507, "lon": -5.6556165 },
+    { "lat": 43.5408320, "lon": -5.6555263 },
+    { "lat": 43.5406981, "lon": -5.6547140 },
+    { "lat": 43.5406228, "lon": -5.6541767 },
+    { "lat": 43.5405798, "lon": -5.6536081 },
+    { "lat": 43.5405632, "lon": -5.6534264 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4523266,
+  "bounds": {
+    "minlat": 43.5419751,
+    "minlon": -5.6603823,
+    "maxlat": 43.5422125,
+    "maxlon": -5.6586188
+  },
+  "nodes": [
+    1119810485,
+    2922236618,
+    25627163,
+    2922236631,
+    2922236634,
+    2922236635,
+    6811526324,
+    13196241529,
+    2922236630,
+    2922236621,
+    11375607754,
+    2922236619
+  ],
+  "geometry": [
+    { "lat": 43.5419751, "lon": -5.6586188 },
+    { "lat": 43.5420554, "lon": -5.6587982 },
+    { "lat": 43.5421332, "lon": -5.6590370 },
+    { "lat": 43.5421854, "lon": -5.6592418 },
+    { "lat": 43.5422092, "lon": -5.6594064 },
+    { "lat": 43.5422125, "lon": -5.6596287 },
+    { "lat": 43.5422034, "lon": -5.6597391 },
+    { "lat": 43.5421939, "lon": -5.6598129 },
+    { "lat": 43.5421819, "lon": -5.6598942 },
+    { "lat": 43.5421032, "lon": -5.6602457 },
+    { "lat": 43.5420890, "lon": -5.6603151 },
+    { "lat": 43.5420834, "lon": -5.6603823 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "source:maxspeed": "ES:urban",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4540468,
+  "bounds": {
+    "minlat": 43.5410123,
+    "minlon": -5.6571449,
+    "maxlat": 43.5413559,
+    "maxlon": -5.6559341
+  },
+  "nodes": [
+    25627200,
+    9883852183,
+    25810175
+  ],
+  "geometry": [
+    { "lat": 43.5410123, "lon": -5.6559341 },
+    { "lat": 43.5413347, "lon": -5.6570688 },
+    { "lat": 43.5413559, "lon": -5.6571449 }
+  ],
+  "tags": {
+    "cycleway:right": "track",
+    "foot": "no",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "sidewalk": "no",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "source:maxspeed": "ES:urban",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4545171,
+  "bounds": {
+    "minlat": 43.5418937,
+    "minlon": -5.6596554,
+    "maxlat": 43.5421599,
+    "maxlon": -5.6587884
+  },
+  "nodes": [
+    25810185,
+    2922236628,
+    1029720775,
+    866607063,
+    2922236616,
+    25810177,
+    866606906
+  ],
+  "geometry": [
+    { "lat": 43.5421599, "lon": -5.6596554 },
+    { "lat": 43.5421584, "lon": -5.6594699 },
+    { "lat": 43.5421365, "lon": -5.6592866 },
+    { "lat": 43.5420590, "lon": -5.6590243 },
+    { "lat": 43.5419995, "lon": -5.6589201 },
+    { "lat": 43.5419395, "lon": -5.6588454 },
+    { "lat": 43.5418937, "lon": -5.6587884 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "foot": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "source:maxspeed": "ES:urban",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4545190,
+  "bounds": {
+    "minlat": 43.5401511,
+    "minlon": -5.6494603,
+    "maxlat": 43.5403732,
+    "maxlon": -5.6465516
+  },
+  "nodes": [
+    1262026086,
+    6652412697,
+    4651075191,
+    1229979268,
+    1229979465,
+    28326921
+  ],
+  "geometry": [
+    { "lat": 43.5401511, "lon": -5.6465516 },
+    { "lat": 43.5401637, "lon": -5.6467118 },
+    { "lat": 43.5401876, "lon": -5.6470318 },
+    { "lat": 43.5403369, "lon": -5.6490304 },
+    { "lat": 43.5403595, "lon": -5.6492733 },
+    { "lat": 43.5403732, "lon": -5.6494603 }
+  ],
+  "tags": {
+    "cycleway:right": "track",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4567111,
+  "bounds": {
+    "minlat": 43.5385077,
+    "minlon": -5.6659449,
+    "maxlat": 43.5385303,
+    "maxlon": -5.6659171
+  },
+  "nodes": [
+    27879166,
+    1273487819
+  ],
+  "geometry": [
+    { "lat": 43.5385077, "lon": -5.6659171 },
+    { "lat": 43.5385303, "lon": -5.6659449 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lit": "yes",
+    "maxspeed:type": "ES:urban",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4582893,
+  "bounds": {
+    "minlat": 43.5402741,
+    "minlon": -5.6661281,
+    "maxlat": 43.5404039,
+    "maxlon": -5.6660855
+  },
+  "nodes": [
+    3725908769,
+    27607161
+  ],
+  "geometry": [
+    { "lat": 43.5404039, "lon": -5.6660855 },
+    { "lat": 43.5402741, "lon": -5.6661281 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4582909,
+  "bounds": {
+    "minlat": 43.5381872,
+    "minlon": -5.7055724,
+    "maxlat": 43.5382509,
+    "maxlon": -5.7050247
+  },
+  "nodes": [
+    28599845,
+    4605782807,
+    102910959
+  ],
+  "geometry": [
+    { "lat": 43.5381872, "lon": -5.7055724 },
+    { "lat": 43.5382416, "lon": -5.7051089 },
+    { "lat": 43.5382509, "lon": -5.7050247 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4582930,
+  "bounds": {
+    "minlat": 43.5374736,
+    "minlon": -5.6740295,
+    "maxlat": 43.5375506,
+    "maxlon": -5.6739411
+  },
+  "nodes": [
+    28976287,
+    28976291
+  ],
+  "geometry": [
+    { "lat": 43.5374736, "lon": -5.6739411 },
+    { "lat": 43.5375506, "lon": -5.6740295 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "secondary",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4582932,
+  "bounds": {
+    "minlat": 43.5390214,
+    "minlon": -5.6779369,
+    "maxlat": 43.5392373,
+    "maxlon": -5.6776243
+  },
+  "nodes": [
+    1278118521,
+    28979062,
+    1278118503,
+    256763567,
+    256763574
+  ],
+  "geometry": [
+    { "lat": 43.5392373, "lon": -5.6779369 },
+    { "lat": 43.5391322, "lon": -5.6777978 },
+    { "lat": 43.5391112, "lon": -5.6777529 },
+    { "lat": 43.5390893, "lon": -5.6777175 },
+    { "lat": 43.5390214, "lon": -5.6776243 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4582936,
+  "bounds": {
+    "minlat": 43.5375506,
+    "minlon": -5.6773492,
+    "maxlat": 43.5387909,
+    "maxlon": -5.6740295
+  },
+  "nodes": [
+    28976291,
+    983416794,
+    29020679,
+    28976288
+  ],
+  "geometry": [
+    { "lat": 43.5375506, "lon": -5.6740295 },
+    { "lat": 43.5376673, "lon": -5.6742399 },
+    { "lat": 43.5379165, "lon": -5.6749650 },
+    { "lat": 43.5387909, "lon": -5.6773492 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "check_date:cycleway": "2025-01-04",
+    "cycleway:both": "no",
+    "highway": "secondary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "sign",
+    "maxweight:signed": "no",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4584595,
+  "bounds": {
+    "minlat": 43.5272455,
+    "minlon": -5.6354770,
+    "maxlat": 43.5275086,
+    "maxlon": -5.6353795
+  },
+  "nodes": [
+    25607506,
+    1741990273,
+    1741990271,
+    25607511
+  ],
+  "geometry": [
+    { "lat": 43.5275086, "lon": -5.6353795 },
+    { "lat": 43.5274148, "lon": -5.6353912 },
+    { "lat": 43.5273328, "lon": -5.6354229 },
+    { "lat": 43.5272455, "lon": -5.6354770 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Justo del Castillo",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4584596,
+  "bounds": {
+    "minlat": 43.5269171,
+    "minlon": -5.6356040,
+    "maxlat": 43.5271940,
+    "maxlon": -5.6353639
+  },
+  "nodes": [
+    25694477,
+    25607512
+  ],
+  "geometry": [
+    { "lat": 43.5269171, "lon": -5.6356040 },
+    { "lat": 43.5271940, "lon": -5.6353639 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "Avenida Justo del Castillo",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4584597,
+  "bounds": {
+    "minlat": 43.5269591,
+    "minlon": -5.6357203,
+    "maxlat": 43.5272455,
+    "maxlon": -5.6354770
+  },
+  "nodes": [
+    25607511,
+    10081390630,
+    25694475
+  ],
+  "geometry": [
+    { "lat": 43.5272455, "lon": -5.6354770 },
+    { "lat": 43.5269670, "lon": -5.6357136 },
+    { "lat": 43.5269591, "lon": -5.6357203 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "50",
+    "name": "Avenida Justo del Castillo",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4584598,
+  "bounds": {
+    "minlat": 43.5271940,
+    "minlon": -5.6353639,
+    "maxlat": 43.5274257,
+    "maxlon": -5.6351570
+  },
+  "nodes": [
+    25607512,
+    1741990269,
+    4750436996,
+    25607504
+  ],
+  "geometry": [
+    { "lat": 43.5271940, "lon": -5.6353639 },
+    { "lat": 43.5273156, "lon": -5.6352762 },
+    { "lat": 43.5273645, "lon": -5.6352232 },
+    { "lat": 43.5274257, "lon": -5.6351570 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida Justo del Castillo",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4601120,
+  "bounds": {
+    "minlat": 43.5287232,
+    "minlon": -5.6412671,
+    "maxlat": 43.5289127,
+    "maxlon": -5.6410211
+  },
+  "nodes": [
+    1236305535,
+    1021435427,
+    125774479
+  ],
+  "geometry": [
+    { "lat": 43.5287232, "lon": -5.6410211 },
+    { "lat": 43.5287660, "lon": -5.6410786 },
+    { "lat": 43.5289127, "lon": -5.6412671 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "sidewalk": "both",
+    "sidewalk:both:surface": "paving_stones",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4601122,
+  "bounds": {
+    "minlat": 43.5284988,
+    "minlon": -5.6410211,
+    "maxlat": 43.5287232,
+    "maxlon": -5.6409545
+  },
+  "nodes": [
+    1236305535,
+    5319788283,
+    25694281
+  ],
+  "geometry": [
+    { "lat": 43.5287232, "lon": -5.6410211 },
+    { "lat": 43.5285835, "lon": -5.6409545 },
+    { "lat": 43.5284988, "lon": -5.6409577 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:right": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 4682705,
+  "bounds": {
+    "minlat": 43.5366943,
+    "minlon": -5.6663515,
+    "maxlat": 43.5379381,
+    "maxlon": -5.6660680
+  },
+  "nodes": [
+    470401,
+    1119881995,
+    25722939,
+    1277567745,
+    470674
+  ],
+  "geometry": [
+    { "lat": 43.5379381, "lon": -5.6663515 },
+    { "lat": 43.5378569, "lon": -5.6663365 },
+    { "lat": 43.5373372, "lon": -5.6662168 },
+    { "lat": 43.5368292, "lon": -5.6660992 },
+    { "lat": 43.5366943, "lon": -5.6660680 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle del Decano Prendes Pando",
+    "name:ast": "Cai del Decanu Priendes Pando",
+    "name:es": "Calle del Decano Prendes Pando",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "turn:lanes": "left;through;right|right"
+  }
+},
+{
+  "type": "way",
+  "id": 4751983,
+  "bounds": {
+    "minlat": 43.5459902,
+    "minlon": -5.6604204,
+    "maxlat": 43.5460476,
+    "maxlon": -5.6603364
+  },
+  "nodes": [
+    30313003,
+    30313006,
+    2961496542
+  ],
+  "geometry": [
+    { "lat": 43.5460034, "lon": -5.6603364 },
+    { "lat": 43.5459902, "lon": -5.6603666 },
+    { "lat": 43.5460476, "lon": -5.6604204 }
+  ],
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "incline": "up",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "name:ast": "Paséu del Muro de San Llorienzu",
+    "name:es": "Paseo del Muro de San Lorenzo",
+    "ramp": "no",
+    "segregated": "no",
+    "source": "PNOA",
+    "source:date": "2009",
+    "step_count": "18",
+    "surface": "paving_stones",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 5089985,
+  "bounds": {
+    "minlat": 43.5419014,
+    "minlon": -5.6608049,
+    "maxlat": 43.5421381,
+    "maxlon": -5.6606737
+  },
+  "nodes": [
+    4540356409,
+    1029720898,
+    1029721087,
+    3030707855,
+    25810182
+  ],
+  "geometry": [
+    { "lat": 43.5421381, "lon": -5.6606737 },
+    { "lat": 43.5421249, "lon": -5.6607173 },
+    { "lat": 43.5420738, "lon": -5.6607647 },
+    { "lat": 43.5419953, "lon": -5.6607831 },
+    { "lat": 43.5419014, "lon": -5.6608049 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2009",
+    "source:maxspeed": "ES:urban",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 11573506,
+  "bounds": {
+    "minlat": 43.5379642,
+    "minlon": -5.7081617,
+    "maxlat": 43.5382019,
+    "maxlon": -5.7061159
+  },
+  "nodes": [
+    103191313,
+    11377882757,
+    4815542558,
+    6827077770,
+    103191311
+  ],
+  "geometry": [
+    { "lat": 43.5382019, "lon": -5.7061159 },
+    { "lat": 43.5381861, "lon": -5.7062535 },
+    { "lat": 43.5381315, "lon": -5.7067272 },
+    { "lat": 43.5379795, "lon": -5.7080327 },
+    { "lat": 43.5379642, "lon": -5.7081617 }
+  ],
+  "tags": {
+    "highway": "service",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2009"
+  }
+},
+{
+  "type": "way",
+  "id": 23474347,
+  "bounds": {
+    "minlat": 43.5285628,
+    "minlon": -5.6408779,
+    "maxlat": 43.5286417,
+    "maxlon": -5.6407558
+  },
+  "nodes": [
+    25694277,
+    5319788284
+  ],
+  "geometry": [
+    { "lat": 43.5285628, "lon": -5.6407558 },
+    { "lat": 43.5286417, "lon": -5.6408779 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 23725872,
+  "bounds": {
+    "minlat": 43.5283376,
+    "minlon": -5.6349193,
+    "maxlat": 43.5334163,
+    "maxlon": -5.6343501
+  },
+  "nodes": [
+    256928821,
+    28990155,
+    25607463,
+    983847025,
+    25607466,
+    25607464,
+    983847095,
+    2521963654,
+    256928818
+  ],
+  "geometry": [
+    { "lat": 43.5334163, "lon": -5.6346715 },
+    { "lat": 43.5333183, "lon": -5.6346311 },
+    { "lat": 43.5327998, "lon": -5.6344175 },
+    { "lat": 43.5325704, "lon": -5.6343692 },
+    { "lat": 43.5324605, "lon": -5.6343501 },
+    { "lat": 43.5319896, "lon": -5.6343760 },
+    { "lat": 43.5298759, "lon": -5.6346844 },
+    { "lat": 43.5287402, "lon": -5.6348503 },
+    { "lat": 43.5283376, "lon": -5.6349193 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Justo del Castillo y Quintana",
+    "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "street_side",
+    "parking:right:orientation": "parallel",
+    "ref": "N-632",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "good",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 24238081,
+  "bounds": {
+    "minlat": 43.5380425,
+    "minlon": -5.6750196,
+    "maxlat": 43.5382706,
+    "maxlon": -5.6749085
+  },
+  "nodes": [
+    262431211,
+    1122807037,
+    1122806708,
+    28976294
+  ],
+  "geometry": [
+    { "lat": 43.5380425, "lon": -5.6749085 },
+    { "lat": 43.5381041, "lon": -5.6749783 },
+    { "lat": 43.5381923, "lon": -5.6750196 },
+    { "lat": 43.5382706, "lon": -5.6749862 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Carlos Marx",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 28698438,
+  "bounds": {
+    "minlat": 43.5311365,
+    "minlon": -5.6344406,
+    "maxlat": 43.5331683,
+    "maxlon": -5.6342174
+  },
+  "nodes": [
+    34007245,
+    2876468790,
+    25607465,
+    25607467,
+    2876468795,
+    25607462,
+    315489153
+  ],
+  "geometry": [
+    { "lat": 43.5311365, "lon": -5.6343570 },
+    { "lat": 43.5317674, "lon": -5.6342631 },
+    { "lat": 43.5319855, "lon": -5.6342306 },
+    { "lat": 43.5324816, "lon": -5.6342174 },
+    { "lat": 43.5327136, "lon": -5.6342537 },
+    { "lat": 43.5328360, "lon": -5.6342908 },
+    { "lat": 43.5331683, "lon": -5.6344406 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Justo del Castillo y Quintana",
+    "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "street_side",
+    "parking:right:orientation": "parallel",
+    "ref": "N-632",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 28698439,
+  "bounds": {
+    "minlat": 43.5279756,
+    "minlon": -5.6351174,
+    "maxlat": 43.5283376,
+    "maxlon": -5.6349193
+  },
+  "nodes": [
+    256928818,
+    4597799253,
+    25607468,
+    4750436997,
+    25607508
+  ],
+  "geometry": [
+    { "lat": 43.5283376, "lon": -5.6349193 },
+    { "lat": 43.5281653, "lon": -5.6349727 },
+    { "lat": 43.5281222, "lon": -5.6349891 },
+    { "lat": 43.5280565, "lon": -5.6350466 },
+    { "lat": 43.5279756, "lon": -5.6351174 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Justo del Castillo y Quintana",
+    "oneway": "yes",
+    "parking:both": "no",
+    "ref": "N-632",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 28698464,
+  "bounds": {
+    "minlat": 43.5331683,
+    "minlon": -5.6346104,
+    "maxlat": 43.5337098,
+    "maxlon": -5.6344406
+  },
+  "nodes": [
+    315489153,
+    315489154,
+    4597803398,
+    256928824,
+    256928826,
+    25607461
+  ],
+  "geometry": [
+    { "lat": 43.5331683, "lon": -5.6344406 },
+    { "lat": 43.5332843, "lon": -5.6344927 },
+    { "lat": 43.5333452, "lon": -5.6345227 },
+    { "lat": 43.5334458, "lon": -5.6345724 },
+    { "lat": 43.5336091, "lon": -5.6346104 },
+    { "lat": 43.5337098, "lon": -5.6345712 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida Justo del Castillo y Quintana",
+    "oneway": "yes",
+    "ref": "N-632",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 48491509,
+  "bounds": {
+    "minlat": 43.5336034,
+    "minlon": -5.6733348,
+    "maxlat": 43.5366063,
+    "maxlon": -5.6706953
+  },
+  "nodes": [
+    616117361,
+    978047697,
+    1122938787,
+    1122938509,
+    26519983,
+    1122938784,
+    29755384,
+    1122938490,
+    31337144,
+    1122938735,
+    4043016191,
+    27679336
+  ],
+  "geometry": [
+    { "lat": 43.5366063, "lon": -5.6733348 },
+    { "lat": 43.5364803, "lon": -5.6731964 },
+    { "lat": 43.5355489, "lon": -5.6723835 },
+    { "lat": 43.5349967, "lon": -5.6719003 },
+    { "lat": 43.5348494, "lon": -5.6717713 },
+    { "lat": 43.5347253, "lon": -5.6716609 },
+    { "lat": 43.5345014, "lon": -5.6714668 },
+    { "lat": 43.5339959, "lon": -5.6710247 },
+    { "lat": 43.5337368, "lon": -5.6708008 },
+    { "lat": 43.5336690, "lon": -5.6707467 },
+    { "lat": 43.5336359, "lon": -5.6707208 },
+    { "lat": 43.5336034, "lon": -5.6706953 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "sign",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "oneway": "yes",
+    "parking:right": "yes",
+    "parking:right:orientation": "parallel",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 48491512,
+  "bounds": {
+    "minlat": 43.5369273,
+    "minlon": -5.6735981,
+    "maxlat": 43.5371961,
+    "maxlon": -5.6733589
+  },
+  "nodes": [
+    1119774882,
+    1122938709,
+    1272334965
+  ],
+  "geometry": [
+    { "lat": 43.5369273, "lon": -5.6733589 },
+    { "lat": 43.5370303, "lon": -5.6734491 },
+    { "lat": 43.5371961, "lon": -5.6735981 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 73016303,
+  "bounds": {
+    "minlat": 43.5404539,
+    "minlon": -5.6559341,
+    "maxlat": 43.5410123,
+    "maxlon": -5.6505927
+  },
+  "nodes": [
+    27612004,
+    25627199,
+    1229979441,
+    3049823046,
+    4752641875,
+    4752641874,
+    5902551248,
+    26035579,
+    866588776,
+    1025794121,
+    25627200
+  ],
+  "geometry": [
+    { "lat": 43.5404539, "lon": -5.6505927 },
+    { "lat": 43.5404726, "lon": -5.6508509 },
+    { "lat": 43.5404915, "lon": -5.6510968 },
+    { "lat": 43.5406668, "lon": -5.6535322 },
+    { "lat": 43.5406891, "lon": -5.6538217 },
+    { "lat": 43.5407117, "lon": -5.6541182 },
+    { "lat": 43.5407430, "lon": -5.6544625 },
+    { "lat": 43.5408129, "lon": -5.6549501 },
+    { "lat": 43.5409093, "lon": -5.6554513 },
+    { "lat": 43.5409630, "lon": -5.6557051 },
+    { "lat": 43.5410123, "lon": -5.6559341 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "source:maxspeed": "ES:urban",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 73017591,
+  "bounds": {
+    "minlat": 43.5413559,
+    "minlon": -5.6585282,
+    "maxlat": 43.5419368,
+    "maxlon": -5.6571449
+  },
+  "nodes": [
+    25810175,
+    9883852182,
+    3030707852
+  ],
+  "geometry": [
+    { "lat": 43.5413559, "lon": -5.6571449 },
+    { "lat": 43.5415894, "lon": -5.6577289 },
+    { "lat": 43.5419368, "lon": -5.6585282 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "source:maxspeed": "ES:urban",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 73020156,
+  "bounds": {
+    "minlat": 43.5349553,
+    "minlon": -5.6659659,
+    "maxlat": 43.5362303,
+    "maxlon": -5.6657261
+  },
+  "nodes": [
+    30992516,
+    6048427865,
+    4108838519,
+    30992517,
+    1230003563,
+    1230003598
+  ],
+  "geometry": [
+    { "lat": 43.5362303, "lon": -5.6659659 },
+    { "lat": 43.5361409, "lon": -5.6659500 },
+    { "lat": 43.5361122, "lon": -5.6659443 },
+    { "lat": 43.5357566, "lon": -5.6658821 },
+    { "lat": 43.5350398, "lon": -5.6657442 },
+    { "lat": 43.5349553, "lon": -5.6657261 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Calle del Decano Prendes Pando",
+    "name:ast": "Cai del Decanu Priendes Pando",
+    "name:es": "Calle del Decano Prendes Pando",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 73207895,
+  "bounds": {
+    "minlat": 43.5394173,
+    "minlon": -5.6949866,
+    "maxlat": 43.5396098,
+    "maxlon": -5.6933222
+  },
+  "nodes": [
+    1867582374,
+    29999816,
+    11387479193,
+    29892578,
+    29984366,
+    2699342818,
+    29892557,
+    2699342816,
+    29984365,
+    5008996125,
+    1224870610
+  ],
+  "geometry": [
+    { "lat": 43.5396098, "lon": -5.6933222 },
+    { "lat": 43.5396051, "lon": -5.6933629 },
+    { "lat": 43.5396015, "lon": -5.6934023 },
+    { "lat": 43.5395922, "lon": -5.6934868 },
+    { "lat": 43.5395257, "lon": -5.6940222 },
+    { "lat": 43.5395041, "lon": -5.6941958 },
+    { "lat": 43.5394943, "lon": -5.6942854 },
+    { "lat": 43.5394453, "lon": -5.6947195 },
+    { "lat": 43.5394431, "lon": -5.6947517 },
+    { "lat": 43.5394390, "lon": -5.6947894 },
+    { "lat": 43.5394173, "lon": -5.6949866 }
+  ],
+  "tags": {
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 82576457,
+  "bounds": {
+    "minlat": 43.5377977,
+    "minlon": -5.6753410,
+    "maxlat": 43.5379598,
+    "maxlon": -5.6749254
+  },
+  "nodes": [
+    1122807138,
+    257171071,
+    5751111535,
+    961014385
+  ],
+  "geometry": [
+    { "lat": 43.5379598, "lon": -5.6753410 },
+    { "lat": 43.5378527, "lon": -5.6750609 },
+    { "lat": 43.5378244, "lon": -5.6749861 },
+    { "lat": 43.5377977, "lon": -5.6749254 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Carlos Marx",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 82608701,
+  "bounds": {
+    "minlat": 43.5363862,
+    "minlon": -5.6734328,
+    "maxlat": 43.5365043,
+    "maxlon": -5.6730025
+  },
+  "nodes": [
+    961425617,
+    1272334894,
+    1272334949,
+    12954442611,
+    13165506634,
+    978047697,
+    1272334928,
+    1272334922,
+    961425570,
+    1272334974
+  ],
+  "geometry": [
+    { "lat": 43.5363927, "lon": -5.6734328 },
+    { "lat": 43.5363862, "lon": -5.6734026 },
+    { "lat": 43.5363959, "lon": -5.6733711 },
+    { "lat": 43.5364177, "lon": -5.6733259 },
+    { "lat": 43.5364363, "lon": -5.6732874 },
+    { "lat": 43.5364803, "lon": -5.6731964 },
+    { "lat": 43.5365043, "lon": -5.6731418 },
+    { "lat": 43.5364991, "lon": -5.6730731 },
+    { "lat": 43.5364697, "lon": -5.6730446 },
+    { "lat": 43.5363875, "lon": -5.6730025 }
+  ],
+  "tags": {
+    "highway": "cycleway",
+    "name": "Carril Bici Av. de Carlos Marx",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 83886344,
+  "bounds": {
+    "minlat": 43.5366631,
+    "minlon": -5.6385088,
+    "maxlat": 43.5370719,
+    "maxlon": -5.6382935
+  },
+  "nodes": [
+    25671842,
+    6652412813,
+    3666408297,
+    3666408298,
+    3666408301,
+    3666408304
+  ],
+  "geometry": [
+    { "lat": 43.5366631, "lon": -5.6385088 },
+    { "lat": 43.5367153, "lon": -5.6384605 },
+    { "lat": 43.5368194, "lon": -5.6384176 },
+    { "lat": 43.5368578, "lon": -5.6384010 },
+    { "lat": 43.5369759, "lon": -5.6383322 },
+    { "lat": 43.5370719, "lon": -5.6382935 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "name": "Calle Luis Adaro Ruiz-Falcó",
+    "name:ast": "Cai Luis Adaro Ruiz-Falcó",
+    "name:es": "Calle Luis Adaro Ruiz-Falcó",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 84657146,
+  "bounds": {
+    "minlat": 43.5374255,
+    "minlon": -5.6749085,
+    "maxlat": 43.5380425,
+    "maxlon": -5.6737844
+  },
+  "nodes": [
+    2568700090,
+    1119775103,
+    3009467981,
+    28976292,
+    31046689,
+    262431211
+  ],
+  "geometry": [
+    { "lat": 43.5374255, "lon": -5.6737844 },
+    { "lat": 43.5375360, "lon": -5.6738358 },
+    { "lat": 43.5376898, "lon": -5.6740287 },
+    { "lat": 43.5377344, "lon": -5.6741066 },
+    { "lat": 43.5379242, "lon": -5.6746103 },
+    { "lat": 43.5380425, "lon": -5.6749085 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Carlos Marx",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 85240874,
+  "bounds": {
+    "minlat": 43.5403753,
+    "minlon": -5.6445041,
+    "maxlat": 43.5408932,
+    "maxlon": -5.6440877
+  },
+  "nodes": [
+    988419993,
+    988419996
+  ],
+  "geometry": [
+    { "lat": 43.5408932, "lon": -5.6440877 },
+    { "lat": 43.5403753, "lon": -5.6445041 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "foot": "designated",
+    "highway": "pedestrian",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "segregated": "no",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 85240876,
+  "bounds": {
+    "minlat": 43.5401983,
+    "minlon": -5.6454902,
+    "maxlat": 43.5403753,
+    "maxlon": -5.6445041
+  },
+  "nodes": [
+    988419996,
+    988419998,
+    1229990011,
+    1021526860,
+    11381909794,
+    1229990048,
+    143022078
+  ],
+  "geometry": [
+    { "lat": 43.5403753, "lon": -5.6445041 },
+    { "lat": 43.5403157, "lon": -5.6445711 },
+    { "lat": 43.5402626, "lon": -5.6446708 },
+    { "lat": 43.5402299, "lon": -5.6447754 },
+    { "lat": 43.5402075, "lon": -5.6448619 },
+    { "lat": 43.5401983, "lon": -5.6449440 },
+    { "lat": 43.5402265, "lon": -5.6454902 }
+  ],
+  "tags": {
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "name:ast": "Paséu del Muro de San Llorienzu",
+    "name:es": "Paseo del Muro de San Lorenzo",
+    "segregated": "no",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 85334288,
+  "bounds": {
+    "minlat": 43.5450831,
+    "minlon": -5.6615980,
+    "maxlat": 43.5454044,
+    "maxlon": -5.6609669
+  },
+  "nodes": [
+    143021998,
+    143021993,
+    3416939840,
+    3416939866,
+    1011260412
+  ],
+  "geometry": [
+    { "lat": 43.5450831, "lon": -5.6615980 },
+    { "lat": 43.5451420, "lon": -5.6614986 },
+    { "lat": 43.5452010, "lon": -5.6613779 },
+    { "lat": 43.5453256, "lon": -5.6611228 },
+    { "lat": 43.5454044, "lon": -5.6609669 }
+  ],
+  "tags": {
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "name:ast": "Paséu del Muro de San Llorienzu",
+    "name:es": "Paseo del Muro de San Lorenzo",
+    "segregated": "no",
+    "smoothness": "excellent",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 86567133,
+  "bounds": {
+    "minlat": 43.5359087,
+    "minlon": -5.6389326,
+    "maxlat": 43.5366631,
+    "maxlon": -5.6385088
+  },
+  "nodes": [
+    1006056087,
+    30358289,
+    30358299,
+    25671842
+  ],
+  "geometry": [
+    { "lat": 43.5359087, "lon": -5.6389326 },
+    { "lat": 43.5360660, "lon": -5.6388436 },
+    { "lat": 43.5365838, "lon": -5.6385661 },
+    { "lat": 43.5366631, "lon": -5.6385088 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "3",
+    "lanes:backward": "2",
+    "lanes:forward": "1",
+    "lit": "yes",
+    "name": "Calle Luis Adaro Ruiz-Falcó",
+    "name:ast": "Cai Luis Adaro Ruiz-Falcó",
+    "name:es": "Calle Luis Adaro Ruiz-Falcó",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 86928900,
+  "bounds": {
+    "minlat": 43.5454044,
+    "minlon": -5.6609669,
+    "maxlat": 43.5455435,
+    "maxlon": -5.6606805
+  },
+  "nodes": [
+    1011260412,
+    3416939888
+  ],
+  "geometry": [
+    { "lat": 43.5454044, "lon": -5.6609669 },
+    { "lat": 43.5455435, "lon": -5.6606805 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "name:ast": "Paséu del Muro de San Llorienzu",
+    "name:es": "Paseo del Muro de San Lorenzo",
+    "segregated": "no",
+    "smoothness": "excellent",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 86966518,
+  "bounds": {
+    "minlat": 43.5414248,
+    "minlon": -5.6464682,
+    "maxlat": 43.5481554,
+    "maxlon": -5.6412370
+  },
+  "nodes": [
+    1011678193,
+    4752655310,
+    1011678860,
+    1011678518,
+    1011678850,
+    8269361553,
+    1011678733,
+    8269361552,
+    1011678882,
+    1011678408,
+    1011678836,
+    1011678798,
+    1011679244,
+    10274310988,
+    10274314119,
+    1011678755,
+    12484726189,
+    10274310996,
+    1011679079,
+    1011679206,
+    1011678749,
+    13197378913,
+    10274311001,
+    1011679072,
+    1011678656,
+    1011678165,
+    1011678809,
+    10274311008,
+    1011679337,
+    1011678795,
+    1011678152,
+    1011678802,
+    1011679303,
+    10274314116,
+    1011678790,
+    1011678710,
+    6819116991,
+    1011678871,
+    1011678821
+  ],
+  "geometry": [
+    { "lat": 43.5414248, "lon": -5.6444462 },
+    { "lat": 43.5414367, "lon": -5.6444586 },
+    { "lat": 43.5429149, "lon": -5.6460020 },
+    { "lat": 43.5431933, "lon": -5.6462840 },
+    { "lat": 43.5433505, "lon": -5.6464047 },
+    { "lat": 43.5434364, "lon": -5.6464445 },
+    { "lat": 43.5435342, "lon": -5.6464679 },
+    { "lat": 43.5436486, "lon": -5.6464682 },
+    { "lat": 43.5437583, "lon": -5.6464359 },
+    { "lat": 43.5438977, "lon": -5.6463529 },
+    { "lat": 43.5440480, "lon": -5.6461644 },
+    { "lat": 43.5441396, "lon": -5.6459230 },
+    { "lat": 43.5441724, "lon": -5.6457382 },
+    { "lat": 43.5441608, "lon": -5.6454009 },
+    { "lat": 43.5441604, "lon": -5.6453888 },
+    { "lat": 43.5441341, "lon": -5.6446258 },
+    { "lat": 43.5441410, "lon": -5.6445566 },
+    { "lat": 43.5441491, "lon": -5.6445004 },
+    { "lat": 43.5441560, "lon": -5.6444750 },
+    { "lat": 43.5442448, "lon": -5.6441790 },
+    { "lat": 43.5444006, "lon": -5.6438603 },
+    { "lat": 43.5445289, "lon": -5.6436719 },
+    { "lat": 43.5447852, "lon": -5.6433378 },
+    { "lat": 43.5453860, "lon": -5.6425216 },
+    { "lat": 43.5454707, "lon": -5.6424726 },
+    { "lat": 43.5456088, "lon": -5.6424632 },
+    { "lat": 43.5456880, "lon": -5.6424952 },
+    { "lat": 43.5461820, "lon": -5.6428318 },
+    { "lat": 43.5463495, "lon": -5.6429459 },
+    { "lat": 43.5464520, "lon": -5.6429704 },
+    { "lat": 43.5470410, "lon": -5.6429628 },
+    { "lat": 43.5472493, "lon": -5.6428810 },
+    { "lat": 43.5473560, "lon": -5.6427306 },
+    { "lat": 43.5474424, "lon": -5.6425074 },
+    { "lat": 43.5474551, "lon": -5.6424745 },
+    { "lat": 43.5476765, "lon": -5.6417995 },
+    { "lat": 43.5477369, "lon": -5.6416877 },
+    { "lat": 43.5477448, "lon": -5.6416732 },
+    { "lat": 43.5481554, "lon": -5.6412370 }
+  ],
+  "tags": {
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "smoothness": "good",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 86966533,
+  "bounds": {
+    "minlat": 43.5473848,
+    "minlon": -5.6429329,
+    "maxlat": 43.5476209,
+    "maxlon": -5.6426088
+  },
+  "nodes": [
+    1011678812,
+    1011678786,
+    1011679121,
+    1011678742,
+    4576868210,
+    1011678812
+  ],
+  "geometry": [
+    { "lat": 43.5473848, "lon": -5.6427509 },
+    { "lat": 43.5475215, "lon": -5.6426088 },
+    { "lat": 43.5476209, "lon": -5.6427909 },
+    { "lat": 43.5474843, "lon": -5.6429329 },
+    { "lat": 43.5474434, "lon": -5.6428581 },
+    { "lat": 43.5473848, "lon": -5.6427509 }
+  ],
+  "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "smoothness": "good",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 86966549,
+  "bounds": {
+    "minlat": 43.5473560,
+    "minlon": -5.6427509,
+    "maxlat": 43.5473848,
+    "maxlon": -5.6427306
+  },
+  "nodes": [
+    1011679303,
+    1011678812
+  ],
+  "geometry": [
+    { "lat": 43.5473560, "lon": -5.6427306 },
+    { "lat": 43.5473848, "lon": -5.6427509 }
+  ],
+  "tags": {
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "smoothness": "good",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 86966561,
+  "bounds": {
+    "minlat": 43.5481716,
+    "minlon": -5.6412844,
+    "maxlat": 43.5484502,
+    "maxlon": -5.6409083
+  },
+  "nodes": [
+    1011678367,
+    1011678776,
+    1011679100,
+    1011678864,
+    1011678323,
+    1011678824,
+    1011678148,
+    1011678856,
+    1011678272,
+    1011678818,
+    1011679372,
+    1011678367
+  ],
+  "geometry": [
+    { "lat": 43.5481918, "lon": -5.6411986 },
+    { "lat": 43.5481716, "lon": -5.6410861 },
+    { "lat": 43.5482137, "lon": -5.6409602 },
+    { "lat": 43.5482892, "lon": -5.6409083 },
+    { "lat": 43.5483679, "lon": -5.6409229 },
+    { "lat": 43.5484299, "lon": -5.6409984 },
+    { "lat": 43.5484502, "lon": -5.6410988 },
+    { "lat": 43.5484239, "lon": -5.6412109 },
+    { "lat": 43.5483679, "lon": -5.6412739 },
+    { "lat": 43.5482753, "lon": -5.6412844 },
+    { "lat": 43.5482243, "lon": -5.6412492 },
+    { "lat": 43.5481918, "lon": -5.6411986 }
+  ],
+  "tags": {
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "smoothness": "good",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 86966563,
+  "bounds": {
+    "minlat": 43.5408932,
+    "minlon": -5.6444462,
+    "maxlat": 43.5414248,
+    "maxlon": -5.6440536
+  },
+  "nodes": [
+    1011678193,
+    11381658290,
+    988419991,
+    4752655296,
+    988419997,
+    988419994,
+    988419993
+  ],
+  "geometry": [
+    { "lat": 43.5414248, "lon": -5.6444462 },
+    { "lat": 43.5413149, "lon": -5.6443206 },
+    { "lat": 43.5411082, "lon": -5.6440927 },
+    { "lat": 43.5410549, "lon": -5.6440583 },
+    { "lat": 43.5410119, "lon": -5.6440536 },
+    { "lat": 43.5409305, "lon": -5.6440570 },
+    { "lat": 43.5408932, "lon": -5.6440877 }
+  ],
+  "tags": {
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "segregated": "no",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 87891561,
+  "bounds": {
+    "minlat": 43.5290693,
+    "minlon": -5.6420613,
+    "maxlat": 43.5295787,
+    "maxlon": -5.6414804
+  },
+  "nodes": [
+    125774474,
+    25694290,
+    34103882
+  ],
+  "geometry": [
+    { "lat": 43.5290693, "lon": -5.6414804 },
+    { "lat": 43.5294000, "lon": -5.6418712 },
+    { "lat": 43.5295787, "lon": -5.6420613 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 87891574,
+  "bounds": {
+    "minlat": 43.5290011,
+    "minlon": -5.6414804,
+    "maxlat": 43.5290693,
+    "maxlon": -5.6413898
+  },
+  "nodes": [
+    1021435504,
+    125774474
+  ],
+  "geometry": [
+    { "lat": 43.5290011, "lon": -5.6413898 },
+    { "lat": 43.5290693, "lon": -5.6414804 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 87891585,
+  "bounds": {
+    "minlat": 43.5289127,
+    "minlon": -5.6413898,
+    "maxlat": 43.5290011,
+    "maxlon": -5.6412671
+  },
+  "nodes": [
+    125774479,
+    3684511392,
+    1021435504
+  ],
+  "geometry": [
+    { "lat": 43.5289127, "lon": -5.6412671 },
+    { "lat": 43.5289497, "lon": -5.6413202 },
+    { "lat": 43.5290011, "lon": -5.6413898 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96682772,
+  "bounds": {
+    "minlat": 43.5391396,
+    "minlon": -5.6973958,
+    "maxlat": 43.5392209,
+    "maxlon": -5.6966930
+  },
+  "nodes": [
+    29892562,
+    29892588,
+    1224870546
+  ],
+  "geometry": [
+    { "lat": 43.5392209, "lon": -5.6966930 },
+    { "lat": 43.5392160, "lon": -5.6967351 },
+    { "lat": 43.5391396, "lon": -5.6973958 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96682795,
+  "bounds": {
+    "minlat": 43.5396098,
+    "minlon": -5.6933222,
+    "maxlat": 43.5398343,
+    "maxlon": -5.6931394
+  },
+  "nodes": [
+    1119709888,
+    1119709821,
+    11381412310,
+    1867582380,
+    1867582374
+  ],
+  "geometry": [
+    { "lat": 43.5398343, "lon": -5.6931394 },
+    { "lat": 43.5397405, "lon": -5.6931690 },
+    { "lat": 43.5397072, "lon": -5.6931837 },
+    { "lat": 43.5396625, "lon": -5.6932151 },
+    { "lat": 43.5396098, "lon": -5.6933222 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96690770,
+  "bounds": {
+    "minlat": 43.5385864,
+    "minlon": -5.7028562,
+    "maxlat": 43.5387732,
+    "maxlon": -5.7012597
+  },
+  "nodes": [
+    102911068,
+    1176148317,
+    102911080,
+    4815529796,
+    102911088
+  ],
+  "geometry": [
+    { "lat": 43.5387732, "lon": -5.7012597 },
+    { "lat": 43.5387225, "lon": -5.7016926 },
+    { "lat": 43.5387122, "lon": -5.7017778 },
+    { "lat": 43.5386489, "lon": -5.7023224 },
+    { "lat": 43.5385864, "lon": -5.7028562 }
+  ],
+  "tags": {
+    "highway": "service",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 96690784,
+  "bounds": {
+    "minlat": 43.5387581,
+    "minlon": -5.7011952,
+    "maxlat": 43.5387998,
+    "maxlon": -5.7011260
+  },
+  "nodes": [
+    1119775014,
+    1119774952
+  ],
+  "geometry": [
+    { "lat": 43.5387998, "lon": -5.7011260 },
+    { "lat": 43.5387581, "lon": -5.7011952 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96690790,
+  "bounds": {
+    "minlat": 43.5386079,
+    "minlon": -5.7014506,
+    "maxlat": 43.5386333,
+    "maxlon": -5.7010735
+  },
+  "nodes": [
+    4956386569,
+    1119774825,
+    1176148775,
+    1119774905
+  ],
+  "geometry": [
+    { "lat": 43.5386333, "lon": -5.7014506 },
+    { "lat": 43.5386277, "lon": -5.7012615 },
+    { "lat": 43.5386185, "lon": -5.7011745 },
+    { "lat": 43.5386079, "lon": -5.7010735 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96695338,
+  "bounds": {
+    "minlat": 43.5403839,
+    "minlon": -5.6534264,
+    "maxlat": 43.5405632,
+    "maxlon": -5.6508266
+  },
+  "nodes": [
+    25721948,
+    25721949,
+    4652736510,
+    1229979298,
+    25607448
+  ],
+  "geometry": [
+    { "lat": 43.5405632, "lon": -5.6534264 },
+    { "lat": 43.5405289, "lon": -5.6529519 },
+    { "lat": 43.5404643, "lon": -5.6520052 },
+    { "lat": 43.5404072, "lon": -5.6511684 },
+    { "lat": 43.5403839, "lon": -5.6508266 }
+  ],
+  "tags": {
+    "cycleway:right:oneway": "no",
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96904742,
+  "bounds": {
+    "minlat": 43.5355430,
+    "minlon": -5.6731479,
+    "maxlat": 43.5366818,
+    "maxlon": -5.6721427
+  },
+  "nodes": [
+    26519412,
+    1122938575,
+    978047628,
+    5547789932,
+    616117367
+  ],
+  "geometry": [
+    { "lat": 43.5355430, "lon": -5.6721427 },
+    { "lat": 43.5356252, "lon": -5.6722152 },
+    { "lat": 43.5365641, "lon": -5.6730426 },
+    { "lat": 43.5366299, "lon": -5.6731037 },
+    { "lat": 43.5366818, "lon": -5.6731479 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Calle Carlos Marx",
+    "name:ast": "Cai Carlos Marx",
+    "name:es": "Calle Carlos Marx",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 96904759,
+  "bounds": {
+    "minlat": 43.5348048,
+    "minlon": -5.6721427,
+    "maxlat": 43.5355430,
+    "maxlon": -5.6714967
+  },
+  "nodes": [
+    1122939249,
+    1122938865,
+    26519412
+  ],
+  "geometry": [
+    { "lat": 43.5348048, "lon": -5.6714967 },
+    { "lat": 43.5351695, "lon": -5.6718161 },
+    { "lat": 43.5355430, "lon": -5.6721427 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "50",
+    "maxspeed:type": "sign",
+    "name": "Calle Carlos Marx",
+    "name:ast": "Cai Carlos Marx",
+    "name:es": "Calle Carlos Marx",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 97454339,
+  "bounds": {
+    "minlat": 43.5374255,
+    "minlon": -5.6739411,
+    "maxlat": 43.5374736,
+    "maxlon": -5.6737844
+  },
+  "nodes": [
+    2568700090,
+    28976287
+  ],
+  "geometry": [
+    { "lat": 43.5374255, "lon": -5.6737844 },
+    { "lat": 43.5374736, "lon": -5.6739411 }
+  ],
+  "tags": {
+    "foot": "no",
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 97454390,
+  "bounds": {
+    "minlat": 43.5370937,
+    "minlon": -5.6739069,
+    "maxlat": 43.5373277,
+    "maxlon": -5.6737345
+  },
+  "nodes": [
+    28976280,
+    1122938892,
+    1272334905
+  ],
+  "geometry": [
+    { "lat": 43.5373277, "lon": -5.6739069 },
+    { "lat": 43.5372289, "lon": -5.6738422 },
+    { "lat": 43.5370937, "lon": -5.6737345 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106362031,
+  "bounds": {
+    "minlat": 43.5387909,
+    "minlon": -5.6776243,
+    "maxlat": 43.5390214,
+    "maxlon": -5.6773492
+  },
+  "nodes": [
+    28976288,
+    256763568,
+    256763574
+  ],
+  "geometry": [
+    { "lat": 43.5387909, "lon": -5.6773492 },
+    { "lat": 43.5389004, "lon": -5.6775063 },
+    { "lat": 43.5390214, "lon": -5.6776243 }
+  ],
+  "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "4",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "oneway": "no",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106362034,
+  "bounds": {
+    "minlat": 43.5390214,
+    "minlon": -5.6776555,
+    "maxlat": 43.5392898,
+    "maxlon": -5.6776243
+  },
+  "nodes": [
+    256763574,
+    28979063,
+    1278118517,
+    28979019
+  ],
+  "geometry": [
+    { "lat": 43.5390214, "lon": -5.6776243 },
+    { "lat": 43.5391316, "lon": -5.6776555 },
+    { "lat": 43.5391787, "lon": -5.6776525 },
+    { "lat": 43.5392898, "lon": -5.6776361 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106475403,
+  "bounds": {
+    "minlat": 43.5386953,
+    "minlon": -5.6663043,
+    "maxlat": 43.5389886,
+    "maxlon": -5.6662809
+  },
+  "nodes": [
+    28234599,
+    1273487789,
+    27879179
+  ],
+  "geometry": [
+    { "lat": 43.5389886, "lon": -5.6662809 },
+    { "lat": 43.5388376, "lon": -5.6662924 },
+    { "lat": 43.5386953, "lon": -5.6663043 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "turn:lanes": "left|through;left|through;slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 106475475,
+  "bounds": {
+    "minlat": 43.5390285,
+    "minlon": -5.6983568,
+    "maxlat": 43.5391396,
+    "maxlon": -5.6973958
+  },
+  "nodes": [
+    1224870546,
+    29892559,
+    4815529792,
+    6715358037,
+    29892558
+  ],
+  "geometry": [
+    { "lat": 43.5391396, "lon": -5.6973958 },
+    { "lat": 43.5391119, "lon": -5.6976354 },
+    { "lat": 43.5391027, "lon": -5.6977152 },
+    { "lat": 43.5390413, "lon": -5.6982467 },
+    { "lat": 43.5390285, "lon": -5.6983568 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106475499,
+  "bounds": {
+    "minlat": 43.5394791,
+    "minlon": -5.6660893,
+    "maxlat": 43.5399997,
+    "maxlon": -5.6660430
+  },
+  "nodes": [
+    28234604,
+    1273487746,
+    27879176,
+    1273487754
+  ],
+  "geometry": [
+    { "lat": 43.5394791, "lon": -5.6660893 },
+    { "lat": 43.5395518, "lon": -5.6660826 },
+    { "lat": 43.5398723, "lon": -5.6660520 },
+    { "lat": 43.5399997, "lon": -5.6660430 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106475537,
+  "bounds": {
+    "minlat": 43.5394010,
+    "minlon": -5.6951347,
+    "maxlat": 43.5394173,
+    "maxlon": -5.6949866
+  },
+  "nodes": [
+    1224870610,
+    29892566
+  ],
+  "geometry": [
+    { "lat": 43.5394173, "lon": -5.6949866 },
+    { "lat": 43.5394010, "lon": -5.6951347 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 106969265,
+  "bounds": {
+    "minlat": 43.5400643,
+    "minlon": -5.6481246,
+    "maxlat": 43.5401075,
+    "maxlon": -5.6471048
+  },
+  "nodes": [
+    1229979365,
+    13230721796,
+    13230721799,
+    9144043306,
+    6652405682,
+    1229992986,
+    1229992994,
+    5326882814,
+    6652405681,
+    5326882815,
+    3049823035
+  ],
+  "geometry": [
+    { "lat": 43.5401020, "lon": -5.6481246 },
+    { "lat": 43.5401011, "lon": -5.6480609 },
+    { "lat": 43.5401075, "lon": -5.6480197 },
+    { "lat": 43.5400981, "lon": -5.6479102 },
+    { "lat": 43.5400818, "lon": -5.6477017 },
+    { "lat": 43.5400795, "lon": -5.6476537 },
+    { "lat": 43.5400752, "lon": -5.6475643 },
+    { "lat": 43.5400643, "lon": -5.6473367 },
+    { "lat": 43.5400898, "lon": -5.6473086 },
+    { "lat": 43.5400679, "lon": -5.6471242 },
+    { "lat": 43.5400973, "lon": -5.6471048 }
+  ],
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "lit": "yes",
+    "name": "Avenida de Rufo García Rendueles",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 106969283,
+  "bounds": {
+    "minlat": 43.5400818,
+    "minlon": -5.6477017,
+    "maxlat": 43.5401047,
+    "maxlon": -5.6475703
+  },
+  "nodes": [
+    6652405682,
+    6652405680,
+    6652405679
+  ],
+  "geometry": [
+    { "lat": 43.5400818, "lon": -5.6477017 },
+    { "lat": 43.5401047, "lon": -5.6476996 },
+    { "lat": 43.5400985, "lon": -5.6475703 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "name": "Avenida de Rufo García Rendueles"
+  }
+},
+{
+  "type": "way",
+  "id": 106969295,
+  "bounds": {
+    "minlat": 43.5402857,
+    "minlon": -5.6476458,
+    "maxlat": 43.5403700,
+    "maxlon": -5.6475084
+  },
+  "nodes": [
+    1229979316,
+    1229979472,
+    1229979358
+  ],
+  "geometry": [
+    { "lat": 43.5402857, "lon": -5.6475084 },
+    { "lat": 43.5402941, "lon": -5.6476458 },
+    { "lat": 43.5403700, "lon": -5.6476191 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "name": "Avenida de Rufo García Rendueles",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 106971367,
+  "bounds": {
+    "minlat": 43.5399942,
+    "minlon": -5.6475643,
+    "maxlat": 43.5400752,
+    "maxlon": -5.6474016
+  },
+  "nodes": [
+    1229992994,
+    1229992985
+  ],
+  "geometry": [
+    { "lat": 43.5400752, "lon": -5.6475643 },
+    { "lat": 43.5399942, "lon": -5.6474016 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "name": "Avenida de Rufo García Rendueles",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 106971368,
+  "bounds": {
+    "minlat": 43.5397549,
+    "minlon": -5.6476000,
+    "maxlat": 43.5399942,
+    "maxlon": -5.6474016
+  },
+  "nodes": [
+    1229992990,
+    1229992985
+  ],
+  "geometry": [
+    { "lat": 43.5397549, "lon": -5.6476000 },
+    { "lat": 43.5399942, "lon": -5.6474016 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "lit": "yes",
+    "name": "Avenida de Rufo García Rendueles",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 106971369,
+  "bounds": {
+    "minlat": 43.5398538,
+    "minlon": -5.6478237,
+    "maxlat": 43.5399917,
+    "maxlon": -5.6477240
+  },
+  "nodes": [
+    1229992996,
+    9302335272
+  ],
+  "geometry": [
+    { "lat": 43.5398538, "lon": -5.6478237 },
+    { "lat": 43.5399917, "lon": -5.6477240 }
+  ],
+  "tags": {
+    "highway": "steps",
+    "lit": "yes",
+    "name": "Avenida de Rufo García Rendueles",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 107590135,
+  "bounds": {
+    "minlat": 43.5295787,
+    "minlon": -5.6430153,
+    "maxlat": 43.5306275,
+    "maxlon": -5.6420613
+  },
+  "nodes": [
+    34103882,
+    1236305561,
+    1236305693,
+    25694291,
+    1236305548,
+    1236305599
+  ],
+  "geometry": [
+    { "lat": 43.5295787, "lon": -5.6420613 },
+    { "lat": 43.5299286, "lon": -5.6424170 },
+    { "lat": 43.5300547, "lon": -5.6425349 },
+    { "lat": 43.5302577, "lon": -5.6427203 },
+    { "lat": 43.5305109, "lon": -5.6429279 },
+    { "lat": 43.5306275, "lon": -5.6430153 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 109300035,
+  "bounds": {
+    "minlat": 43.5378101,
+    "minlon": -5.7087952,
+    "maxlat": 43.5379642,
+    "maxlon": -5.7081617
+  },
+  "nodes": [
+    103191311,
+    6827077768,
+    1251652369,
+    11381128154,
+    11381128155,
+    13247445886,
+    11381128156
+  ],
+  "geometry": [
+    { "lat": 43.5379642, "lon": -5.7081617 },
+    { "lat": 43.5379525, "lon": -5.7082578 },
+    { "lat": 43.5378943, "lon": -5.7087712 },
+    { "lat": 43.5378769, "lon": -5.7087939 },
+    { "lat": 43.5378472, "lon": -5.7087952 },
+    { "lat": 43.5378406, "lon": -5.7087942 },
+    { "lat": 43.5378101, "lon": -5.7087896 }
+  ],
+  "tags": {
+    "highway": "service",
+    "name": "Avenida de la República Argentina",
+    "noexit": "yes",
+    "source": "PNOA",
+    "source:date": "2009"
+  }
+},
+{
+  "type": "way",
+  "id": 111733833,
+  "bounds": {
+    "minlat": 43.5392209,
+    "minlon": -5.6966930,
+    "maxlat": 43.5394010,
+    "maxlon": -5.6951347
+  },
+  "nodes": [
+    29892566,
+    29892591,
+    29892565,
+    29984376,
+    29892564,
+    2699342813,
+    29892562
+  ],
+  "geometry": [
+    { "lat": 43.5394010, "lon": -5.6951347 },
+    { "lat": 43.5393507, "lon": -5.6955694 },
+    { "lat": 43.5393290, "lon": -5.6957578 },
+    { "lat": 43.5393258, "lon": -5.6957850 },
+    { "lat": 43.5392567, "lon": -5.6963830 },
+    { "lat": 43.5392313, "lon": -5.6966029 },
+    { "lat": 43.5392209, "lon": -5.6966930 }
+  ],
+  "tags": {
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111741518,
+  "bounds": {
+    "minlat": 43.5368476,
+    "minlon": -5.6737345,
+    "maxlat": 43.5370937,
+    "maxlon": -5.6735284
+  },
+  "nodes": [
+    1272334905,
+    1122938939,
+    616117364
+  ],
+  "geometry": [
+    { "lat": 43.5370937, "lon": -5.6737345 },
+    { "lat": 43.5369569, "lon": -5.6736140 },
+    { "lat": 43.5368476, "lon": -5.6735284 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111741519,
+  "bounds": {
+    "minlat": 43.5371961,
+    "minlon": -5.6737844,
+    "maxlat": 43.5374255,
+    "maxlon": -5.6735981
+  },
+  "nodes": [
+    1272334965,
+    1122939219,
+    2568700090
+  ],
+  "geometry": [
+    { "lat": 43.5371961, "lon": -5.6735981 },
+    { "lat": 43.5373184, "lon": -5.6736945 },
+    { "lat": 43.5374255, "lon": -5.6737844 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111858715,
+  "bounds": {
+    "minlat": 43.5387725,
+    "minlon": -5.6661310,
+    "maxlat": 43.5391023,
+    "maxlon": -5.6661115
+  },
+  "nodes": [
+    1224870848,
+    4897030865
+  ],
+  "geometry": [
+    { "lat": 43.5387725, "lon": -5.6661310 },
+    { "lat": 43.5391023, "lon": -5.6661115 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111858716,
+  "bounds": {
+    "minlat": 43.5399997,
+    "minlon": -5.6660430,
+    "maxlat": 43.5404645,
+    "maxlon": -5.6660040
+  },
+  "nodes": [
+    1273487754,
+    25810198
+  ],
+  "geometry": [
+    { "lat": 43.5399997, "lon": -5.6660430 },
+    { "lat": 43.5404645, "lon": -5.6660040 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 111858718,
+  "bounds": {
+    "minlat": 43.5387035,
+    "minlon": -5.6661310,
+    "maxlat": 43.5387725,
+    "maxlon": -5.6661256
+  },
+  "nodes": [
+    1224870447,
+    1224870848
+  ],
+  "geometry": [
+    { "lat": 43.5387035, "lon": -5.6661256 },
+    { "lat": 43.5387725, "lon": -5.6661310 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 112396730,
+  "bounds": {
+    "minlat": 43.5390621,
+    "minlon": -5.6662760,
+    "maxlat": 43.5398227,
+    "maxlon": -5.6662133
+  },
+  "nodes": [
+    27879178,
+    1273487808,
+    4904601760,
+    4904601761
+  ],
+  "geometry": [
+    { "lat": 43.5398227, "lon": -5.6662133 },
+    { "lat": 43.5395709, "lon": -5.6662419 },
+    { "lat": 43.5392249, "lon": -5.6662651 },
+    { "lat": 43.5390621, "lon": -5.6662760 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "turn:lanes": "left|through;left|through;slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 163857565,
+  "bounds": {
+    "minlat": 43.5385303,
+    "minlon": -5.6661256,
+    "maxlat": 43.5387035,
+    "maxlon": -5.6659449
+  },
+  "nodes": [
+    1273487819,
+    11378538823,
+    1224870447
+  ],
+  "geometry": [
+    { "lat": 43.5385303, "lon": -5.6659449 },
+    { "lat": 43.5386498, "lon": -5.6660911 },
+    { "lat": 43.5387035, "lon": -5.6661256 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed:type": "ES:urban",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "smoothness": "good",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 165350338,
+  "bounds": {
+    "minlat": 43.5402265,
+    "minlon": -5.6546143,
+    "maxlat": 43.5409078,
+    "maxlon": -5.6454902
+  },
+  "nodes": [
+    143022078,
+    4651075193,
+    4651075190,
+    1229979358,
+    4651075189,
+    4651071788,
+    1229990007,
+    1229990014,
+    4651071787,
+    143022070
+  ],
+  "geometry": [
+    { "lat": 43.5402265, "lon": -5.6454902 },
+    { "lat": 43.5402435, "lon": -5.6457517 },
+    { "lat": 43.5403250, "lon": -5.6469618 },
+    { "lat": 43.5403700, "lon": -5.6476191 },
+    { "lat": 43.5404685, "lon": -5.6489739 },
+    { "lat": 43.5406257, "lon": -5.6510151 },
+    { "lat": 43.5406406, "lon": -5.6512137 },
+    { "lat": 43.5407845, "lon": -5.6532353 },
+    { "lat": 43.5408036, "lon": -5.6534488 },
+    { "lat": 43.5409078, "lon": -5.6546143 }
+  ],
+  "tags": {
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "name:ast": "Paséu del Muro de San Llorienzu",
+    "name:es": "Paseo del Muro de San Lorenzo",
+    "segregated": "no",
+    "smoothness": "excellent",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "paving_stones",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 244918840,
+  "bounds": {
+    "minlat": 43.5419998,
+    "minlon": -5.6616732,
+    "maxlat": 43.5450346,
+    "maxlon": -5.6584814
+  },
+  "nodes": [
+    4752641871,
+    143022056,
+    3678036807,
+    3678036809,
+    2922236644,
+    143022053,
+    3030707869,
+    143022044,
+    3030707874,
+    979241605,
+    2922236655,
+    3678037433,
+    2922236656,
+    979241881,
+    11405292800,
+    143022030,
+    3678037438,
+    143022018,
+    4763797124,
+    143022007,
+    3678037440,
+    13264779961,
+    4648754355
+  ],
+  "geometry": [
+    { "lat": 43.5419998, "lon": -5.6584814 },
+    { "lat": 43.5422731, "lon": -5.6591801 },
+    { "lat": 43.5422979, "lon": -5.6592365 },
+    { "lat": 43.5423240, "lon": -5.6592959 },
+    { "lat": 43.5423981, "lon": -5.6594643 },
+    { "lat": 43.5424626, "lon": -5.6596111 },
+    { "lat": 43.5426589, "lon": -5.6599674 },
+    { "lat": 43.5427762, "lon": -5.6601804 },
+    { "lat": 43.5429317, "lon": -5.6604186 },
+    { "lat": 43.5430726, "lon": -5.6606345 },
+    { "lat": 43.5432137, "lon": -5.6608459 },
+    { "lat": 43.5433804, "lon": -5.6610955 },
+    { "lat": 43.5435145, "lon": -5.6612965 },
+    { "lat": 43.5438228, "lon": -5.6615214 },
+    { "lat": 43.5438755, "lon": -5.6615466 },
+    { "lat": 43.5440969, "lon": -5.6616135 },
+    { "lat": 43.5442963, "lon": -5.6616483 },
+    { "lat": 43.5444233, "lon": -5.6616704 },
+    { "lat": 43.5445200, "lon": -5.6616705 },
+    { "lat": 43.5448151, "lon": -5.6616708 },
+    { "lat": 43.5449250, "lon": -5.6616732 },
+    { "lat": 43.5449744, "lon": -5.6616607 },
+    { "lat": 43.5450346, "lon": -5.6616296 }
+  ],
+  "tags": {
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "name:ast": "Paséu del Muro de San Llorienzu",
+    "segregated": "no",
+    "smoothness": "excellent",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "paving_stones",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 260186786,
+  "bounds": {
+    "minlat": 43.5362303,
+    "minlon": -5.6660680,
+    "maxlat": 43.5366943,
+    "maxlon": -5.6659659
+  },
+  "nodes": [
+    470674,
+    34679229,
+    6048427864,
+    30992516
+  ],
+  "geometry": [
+    { "lat": 43.5366943, "lon": -5.6660680 },
+    { "lat": 43.5365842, "lon": -5.6660438 },
+    { "lat": 43.5365150, "lon": -5.6660285 },
+    { "lat": 43.5362303, "lon": -5.6659659 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lane_markings": "yes",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Calle del Decano Prendes Pando",
+    "name:ast": "Cai del Decanu Priendes Pando",
+    "name:es": "Calle del Decano Prendes Pando",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 261125782,
+  "bounds": {
+    "minlat": 43.5398227,
+    "minlon": -5.6662133,
+    "maxlat": 43.5402741,
+    "maxlon": -5.6661281
+  },
+  "nodes": [
+    27607161,
+    1273487803,
+    27879178
+  ],
+  "geometry": [
+    { "lat": 43.5402741, "lon": -5.6661281 },
+    { "lat": 43.5400012, "lon": -5.6661839 },
+    { "lat": 43.5398227, "lon": -5.6662133 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "foot": "no",
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 261155781,
+  "bounds": {
+    "minlat": 43.5333010,
+    "minlon": -5.6706953,
+    "maxlat": 43.5336034,
+    "maxlon": -5.6704192
+  },
+  "nodes": [
+    27679336,
+    1122938336,
+    27878478
+  ],
+  "geometry": [
+    { "lat": 43.5336034, "lon": -5.6706953 },
+    { "lat": 43.5334042, "lon": -5.6705120 },
+    { "lat": 43.5333010, "lon": -5.6704192 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle de Carlos Marx",
+    "name:ast": "Cai de Carlos Marx",
+    "name:es": "Calle de Carlos Marx",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 262287561,
+  "bounds": {
+    "minlat": 43.5403732,
+    "minlon": -5.6505927,
+    "maxlat": 43.5404539,
+    "maxlon": -5.6494603
+  },
+  "nodes": [
+    28326921,
+    27612004
+  ],
+  "geometry": [
+    { "lat": 43.5403732, "lon": -5.6494603 },
+    { "lat": 43.5404539, "lon": -5.6505927 }
+  ],
+  "tags": {
+    "cycleway:right": "track",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 267226764,
+  "bounds": {
+    "minlat": 43.5312445,
+    "minlon": -5.6447334,
+    "maxlat": 43.5312870,
+    "maxlon": -5.6436738
+  },
+  "nodes": [
+    3665165526,
+    6247664976,
+    25694294,
+    1236305389,
+    25694295,
+    5141588229
+  ],
+  "geometry": [
+    { "lat": 43.5312466, "lon": -5.6436738 },
+    { "lat": 43.5312445, "lon": -5.6437510 },
+    { "lat": 43.5312481, "lon": -5.6438421 },
+    { "lat": 43.5312509, "lon": -5.6439043 },
+    { "lat": 43.5312841, "lon": -5.6446551 },
+    { "lat": 43.5312870, "lon": -5.6447334 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 289648317,
+  "bounds": {
+    "minlat": 43.5340368,
+    "minlon": -5.6714967,
+    "maxlat": 43.5348048,
+    "maxlon": -5.6708214
+  },
+  "nodes": [
+    1122938928,
+    3474723907,
+    34674813,
+    1122939249
+  ],
+  "geometry": [
+    { "lat": 43.5340368, "lon": -5.6708214 },
+    { "lat": 43.5340711, "lon": -5.6708514 },
+    { "lat": 43.5346012, "lon": -5.6713177 },
+    { "lat": 43.5348048, "lon": -5.6714967 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "maxspeed:type": "sign",
+    "name": "Calle Carlos Marx",
+    "name:ast": "Cai Carlos Marx",
+    "name:es": "Calle Carlos Marx",
+    "oneway": "yes",
+    "parking:right": "yes",
+    "parking:right:orientation": "parallel",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 292612812,
+  "bounds": {
+    "minlat": 43.5460476,
+    "minlon": -5.6605246,
+    "maxlat": 43.5461643,
+    "maxlon": -5.6604204
+  },
+  "nodes": [
+    2961496542,
+    2960366877
+  ],
+  "geometry": [
+    { "lat": 43.5460476, "lon": -5.6604204 },
+    { "lat": 43.5461643, "lon": -5.6605246 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "name:ast": "Paséu del Muro de San Llorienzu",
+    "name:es": "Paseo del Muro de San Lorenzo",
+    "segregated": "no",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 321676466,
+  "bounds": {
+    "minlat": 43.5387621,
+    "minlon": -5.7006617,
+    "maxlat": 43.5388483,
+    "maxlon": -5.6999159
+  },
+  "nodes": [
+    103191486,
+    13248760622,
+    3670656164,
+    1176147868,
+    1119774996
+  ],
+  "geometry": [
+    { "lat": 43.5388483, "lon": -5.6999159 },
+    { "lat": 43.5388456, "lon": -5.6999390 },
+    { "lat": 43.5388060, "lon": -5.7002819 },
+    { "lat": 43.5387756, "lon": -5.7005428 },
+    { "lat": 43.5387621, "lon": -5.7006617 }
+  ],
+  "tags": {
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 326669270,
+  "bounds": {
+    "minlat": 43.5333684,
+    "minlon": -5.6709260,
+    "maxlat": 43.5340366,
+    "maxlon": -5.6698194
+  },
+  "nodes": [
+    961425716,
+    3704512913,
+    978047638,
+    11393160995,
+    11393160994,
+    3704512914,
+    3474723906,
+    3704512915,
+    11393160996,
+    961425601,
+    4043016194,
+    4043016192,
+    13165320230,
+    961425555,
+    961425646,
+    961425621,
+    961425606,
+    961425661,
+    34679222
+  ],
+  "geometry": [
+    { "lat": 43.5340366, "lon": -5.6709260 },
+    { "lat": 43.5338219, "lon": -5.6707382 },
+    { "lat": 43.5338180, "lon": -5.6707060 },
+    { "lat": 43.5338624, "lon": -5.6706549 },
+    { "lat": 43.5338994, "lon": -5.6706237 },
+    { "lat": 43.5339052, "lon": -5.6706152 },
+    { "lat": 43.5339042, "lon": -5.6705993 },
+    { "lat": 43.5339011, "lon": -5.6705912 },
+    { "lat": 43.5338905, "lon": -5.6705781 },
+    { "lat": 43.5338463, "lon": -5.6705239 },
+    { "lat": 43.5337952, "lon": -5.6704826 },
+    { "lat": 43.5337142, "lon": -5.6704551 },
+    { "lat": 43.5335191, "lon": -5.6702620 },
+    { "lat": 43.5335046, "lon": -5.6702476 },
+    { "lat": 43.5334817, "lon": -5.6701872 },
+    { "lat": 43.5334703, "lon": -5.6700452 },
+    { "lat": 43.5334673, "lon": -5.6699790 },
+    { "lat": 43.5334231, "lon": -5.6699075 },
+    { "lat": 43.5333684, "lon": -5.6698194 }
+  ],
+  "tags": {
+    "highway": "cycleway",
+    "lit": "yes",
+    "name": "Carril Bici Av. de Carlos Marx",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 326669271,
+  "bounds": {
+    "minlat": 43.5340366,
+    "minlon": -5.6730025,
+    "maxlat": 43.5363875,
+    "maxlon": -5.6709260
+  },
+  "nodes": [
+    1272334974,
+    4940448103,
+    961425728,
+    4940448104,
+    961425716
+  ],
+  "geometry": [
+    { "lat": 43.5363875, "lon": -5.6730025 },
+    { "lat": 43.5355888, "lon": -5.6722956 },
+    { "lat": 43.5349430, "lon": -5.6717242 },
+    { "lat": 43.5347695, "lon": -5.6715690 },
+    { "lat": 43.5340366, "lon": -5.6709260 }
+  ],
+  "tags": {
+    "highway": "cycleway",
+    "lit": "yes",
+    "name": "Carril Bici Av. de Carlos Marx",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 330845044,
+  "bounds": {
+    "minlat": 43.5380425,
+    "minlon": -5.6752123,
+    "maxlat": 43.5380726,
+    "maxlon": -5.6749085
+  },
+  "nodes": [
+    262431211,
+    1122806750,
+    1122806755
+  ],
+  "geometry": [
+    { "lat": 43.5380425, "lon": -5.6749085 },
+    { "lat": 43.5380726, "lon": -5.6751016 },
+    { "lat": 43.5380704, "lon": -5.6752123 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Carlos Marx",
+    "oneway": "yes",
+    "sidewalk:both": "no",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 331464290,
+  "bounds": {
+    "minlat": 43.5373277,
+    "minlon": -5.6749254,
+    "maxlat": 43.5377977,
+    "maxlon": -5.6739069
+  },
+  "nodes": [
+    961014385,
+    257171073,
+    1122938433,
+    13277901506,
+    28976280
+  ],
+  "geometry": [
+    { "lat": 43.5377977, "lon": -5.6749254 },
+    { "lat": 43.5375538, "lon": -5.6742606 },
+    { "lat": 43.5373933, "lon": -5.6740433 },
+    { "lat": 43.5373483, "lon": -5.6739639 },
+    { "lat": 43.5373277, "lon": -5.6739069 }
+  ],
+  "tags": {
+    "highway": "primary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de Carlos Marx",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 334633253,
+  "bounds": {
+    "minlat": 43.5455435,
+    "minlon": -5.6606805,
+    "maxlat": 43.5460246,
+    "maxlon": -5.6601023
+  },
+  "nodes": [
+    3416939888,
+    143021990,
+    3678037472,
+    143021985,
+    30313003
+  ],
+  "geometry": [
+    { "lat": 43.5455435, "lon": -5.6606805 },
+    { "lat": 43.5458240, "lon": -5.6601023 },
+    { "lat": 43.5458627, "lon": -5.6601387 },
+    { "lat": 43.5460246, "lon": -5.6602909 },
+    { "lat": 43.5460034, "lon": -5.6603364 }
+  ],
+  "tags": {
+    "bicycle": "designated",
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "name:ast": "Paséu del Muro de San Llorienzu",
+    "name:es": "Paseo del Muro de San Lorenzo",
+    "segregated": "no",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 334634190,
+  "bounds": {
+    "minlat": 43.5306275,
+    "minlon": -5.6432407,
+    "maxlat": 43.5309357,
+    "maxlon": -5.6430153
+  },
+  "nodes": [
+    1236305599,
+    1236305857
+  ],
+  "geometry": [
+    { "lat": 43.5306275, "lon": -5.6430153 },
+    { "lat": 43.5309357, "lon": -5.6432407 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 361145600,
+  "bounds": {
+    "minlat": 43.5386668,
+    "minlon": -5.7015351,
+    "maxlat": 43.5387581,
+    "maxlon": -5.7011952
+  },
+  "nodes": [
+    1119774952,
+    1119774924,
+    4956386568
+  ],
+  "geometry": [
+    { "lat": 43.5387581, "lon": -5.7011952 },
+    { "lat": 43.5387156, "lon": -5.7012658 },
+    { "lat": 43.5386668, "lon": -5.7015351 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 361145603,
+  "bounds": {
+    "minlat": 43.5383123,
+    "minlon": -5.7044977,
+    "maxlat": 43.5383956,
+    "maxlon": -5.7037820
+  },
+  "nodes": [
+    102910967,
+    4605782808,
+    102910979,
+    236294430
+  ],
+  "geometry": [
+    { "lat": 43.5383123, "lon": -5.7044977 },
+    { "lat": 43.5383664, "lon": -5.7040337 },
+    { "lat": 43.5383804, "lon": -5.7039131 },
+    { "lat": 43.5383956, "lon": -5.7037820 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 362310445,
+  "bounds": {
+    "minlat": 43.5366631,
+    "minlon": -5.6385487,
+    "maxlat": 43.5370497,
+    "maxlon": -5.6385088
+  },
+  "nodes": [
+    6652412819,
+    4948331462,
+    6652412810,
+    25671842
+  ],
+  "geometry": [
+    { "lat": 43.5370497, "lon": -5.6385487 },
+    { "lat": 43.5368860, "lon": -5.6385096 },
+    { "lat": 43.5367204, "lon": -5.6385090 },
+    { "lat": 43.5366631, "lon": -5.6385088 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "lane_markings": "no",
+    "name": "Calle Luis Adaro Ruiz-Falcó",
+    "name:ast": "Cai Luis Adaro Ruiz-Falcó",
+    "name:es": "Calle Luis Adaro Ruiz-Falcó",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 362816517,
+  "bounds": {
+    "minlat": 43.5389701,
+    "minlon": -5.6988625,
+    "maxlat": 43.5390285,
+    "maxlon": -5.6983568
+  },
+  "nodes": [
+    29892558,
+    6715358038,
+    103191488
+  ],
+  "geometry": [
+    { "lat": 43.5390285, "lon": -5.6983568 },
+    { "lat": 43.5389821, "lon": -5.6987585 },
+    { "lat": 43.5389701, "lon": -5.6988625 }
+  ],
+  "tags": {
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 362816518,
+  "bounds": {
+    "minlat": 43.5388483,
+    "minlon": -5.6999159,
+    "maxlat": 43.5389701,
+    "maxlon": -5.6988625
+  },
+  "nodes": [
+    103191488,
+    64315278,
+    11381412351,
+    103191486
+  ],
+  "geometry": [
+    { "lat": 43.5389701, "lon": -5.6988625 },
+    { "lat": 43.5389403, "lon": -5.6991204 },
+    { "lat": 43.5388620, "lon": -5.6997977 },
+    { "lat": 43.5388483, "lon": -5.6999159 }
+  ],
+  "tags": {
+    "cycleway:right": "shared_lane",
+    "cycleway:right:lane": "pictogram",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 429371515,
+  "bounds": {
+    "minlat": 43.5378747,
+    "minlon": -5.7036653,
+    "maxlat": 43.5379285,
+    "maxlon": -5.7036519
+  },
+  "nodes": [
+    4284959477,
+    4284959472
+  ],
+  "geometry": [
+    { "lat": 43.5379285, "lon": -5.7036653 },
+    { "lat": 43.5378747, "lon": -5.7036519 }
+  ],
+  "tags": {
+    "highway": "service",
+    "layer": "-1",
+    "name": "E.S. El Cerillero",
+    "tunnel": "building_passage"
+  }
+},
+{
+  "type": "way",
+  "id": 436430882,
+  "bounds": {
+    "minlat": 43.5381282,
+    "minlon": -5.7060677,
+    "maxlat": 43.5381872,
+    "maxlon": -5.7055724
+  },
+  "nodes": [
+    25627143,
+    13260989196,
+    4526122881,
+    28599845
+  ],
+  "geometry": [
+    { "lat": 43.5381282, "lon": -5.7060677 },
+    { "lat": 43.5381376, "lon": -5.7059889 },
+    { "lat": 43.5381440, "lon": -5.7059353 },
+    { "lat": 43.5381872, "lon": -5.7055724 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 457979514,
+  "bounds": {
+    "minlat": 43.5421381,
+    "minlon": -5.6610284,
+    "maxlat": 43.5424912,
+    "maxlon": -5.6606737
+  },
+  "nodes": [
+    4540356409,
+    2922236633,
+    2922236641,
+    25627158
+  ],
+  "geometry": [
+    { "lat": 43.5421381, "lon": -5.6606737 },
+    { "lat": 43.5422021, "lon": -5.6607867 },
+    { "lat": 43.5423022, "lon": -5.6609177 },
+    { "lat": 43.5424912, "lon": -5.6610284 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "source:maxspeed": "ES:urban",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 457979515,
+  "bounds": {
+    "minlat": 43.5420834,
+    "minlon": -5.6606737,
+    "maxlat": 43.5421381,
+    "maxlon": -5.6603823
+  },
+  "nodes": [
+    2922236619,
+    2922236620,
+    2922236622,
+    4540356409
+  ],
+  "geometry": [
+    { "lat": 43.5420834, "lon": -5.6603823 },
+    { "lat": 43.5420913, "lon": -5.6604878 },
+    { "lat": 43.5421180, "lon": -5.6606003 },
+    { "lat": 43.5421381, "lon": -5.6606737 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2009",
+    "source:maxspeed": "ES:urban",
+    "surface": "asphalt",
+    "turn:lanes": "left|through"
+  }
+},
+{
+  "type": "way",
+  "id": 489299946,
+  "bounds": {
+    "minlat": 43.5385246,
+    "minlon": -5.7033843,
+    "maxlat": 43.5385864,
+    "maxlon": -5.7028562
+  },
+  "nodes": [
+    102911088,
+    4815529798,
+    102911091
+  ],
+  "geometry": [
+    { "lat": 43.5385864, "lon": -5.7028562 },
+    { "lat": 43.5385755, "lon": -5.7029496 },
+    { "lat": 43.5385246, "lon": -5.7033843 }
+  ],
+  "tags": {
+    "highway": "service",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 489299950,
+  "bounds": {
+    "minlat": 43.5384605,
+    "minlon": -5.7039347,
+    "maxlat": 43.5385246,
+    "maxlon": -5.7033843
+  },
+  "nodes": [
+    102911091,
+    102911095
+  ],
+  "geometry": [
+    { "lat": 43.5385246, "lon": -5.7033843 },
+    { "lat": 43.5384605, "lon": -5.7039347 }
+  ],
+  "tags": {
+    "highway": "service",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 489299953,
+  "bounds": {
+    "minlat": 43.5383923,
+    "minlon": -5.7045151,
+    "maxlat": 43.5384605,
+    "maxlon": -5.7039347
+  },
+  "nodes": [
+    102911095,
+    4815529799,
+    1119774898
+  ],
+  "geometry": [
+    { "lat": 43.5384605, "lon": -5.7039347 },
+    { "lat": 43.5384468, "lon": -5.7040496 },
+    { "lat": 43.5383923, "lon": -5.7045151 }
+  ],
+  "tags": {
+    "highway": "service",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 498246224,
+  "bounds": {
+    "minlat": 43.5391023,
+    "minlon": -5.6661115,
+    "maxlat": 43.5394791,
+    "maxlon": -5.6660893
+  },
+  "nodes": [
+    4897030865,
+    28234604
+  ],
+  "geometry": [
+    { "lat": 43.5391023, "lon": -5.6661115 },
+    { "lat": 43.5394791, "lon": -5.6660893 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "smoothness": "excellent",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 499148659,
+  "bounds": {
+    "minlat": 43.5389886,
+    "minlon": -5.6662809,
+    "maxlat": 43.5390621,
+    "maxlon": -5.6662760
+  },
+  "nodes": [
+    4904601761,
+    28234599
+  ],
+  "geometry": [
+    { "lat": 43.5390621, "lon": -5.6662760 },
+    { "lat": 43.5389886, "lon": -5.6662809 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "surface": "asphalt",
+    "turn:lanes": "left|through;left|through;slight_right"
+  }
+},
+{
+  "type": "way",
+  "id": 502769875,
+  "bounds": {
+    "minlat": 43.5283362,
+    "minlon": -5.6347791,
+    "maxlat": 43.5311365,
+    "maxlon": -5.6343570
+  },
+  "nodes": [
+    256928816,
+    8119735670,
+    34007245
+  ],
+  "geometry": [
+    { "lat": 43.5283362, "lon": -5.6347791 },
+    { "lat": 43.5310351, "lon": -5.6343721 },
+    { "lat": 43.5311365, "lon": -5.6343570 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "primary",
+    "lanes": "2",
+    "lit": "yes",
+    "maxspeed": "50",
+    "name": "Avenida Justo del Castillo y Quintana",
+    "oneway": "yes",
+    "parking:left": "no",
+    "parking:right": "street_side",
+    "parking:right:orientation": "parallel",
+    "ref": "N-632",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 511127028,
+  "bounds": {
+    "minlat": 43.5386402,
+    "minlon": -5.7016821,
+    "maxlat": 43.5386668,
+    "maxlon": -5.7015351
+  },
+  "nodes": [
+    4956386568,
+    1119775000
+  ],
+  "geometry": [
+    { "lat": 43.5386668, "lon": -5.7015351 },
+    { "lat": 43.5386402, "lon": -5.7016821 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 517801483,
+  "bounds": {
+    "minlat": 43.5384442,
+    "minlon": -5.7033646,
+    "maxlat": 43.5385677,
+    "maxlon": -5.7023044
+  },
+  "nodes": [
+    102910982,
+    4815529797,
+    102910994,
+    102911000
+  ],
+  "geometry": [
+    { "lat": 43.5384442, "lon": -5.7033646 },
+    { "lat": 43.5384943, "lon": -5.7029345 },
+    { "lat": 43.5385058, "lon": -5.7028356 },
+    { "lat": 43.5385677, "lon": -5.7023044 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 517801488,
+  "bounds": {
+    "minlat": 43.5385677,
+    "minlon": -5.7023044,
+    "maxlat": 43.5386308,
+    "maxlon": -5.7017598
+  },
+  "nodes": [
+    102911000,
+    102911015
+  ],
+  "geometry": [
+    { "lat": 43.5385677, "lon": -5.7023044 },
+    { "lat": 43.5386308, "lon": -5.7017598 }
+  ],
+  "tags": {
+    "cycleway:both": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 517801493,
+  "bounds": {
+    "minlat": 43.5386308,
+    "minlon": -5.7017598,
+    "maxlat": 43.5386402,
+    "maxlon": -5.7016821
+  },
+  "nodes": [
+    102911015,
+    1119775000
+  ],
+  "geometry": [
+    { "lat": 43.5386308, "lon": -5.7017598 },
+    { "lat": 43.5386402, "lon": -5.7016821 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 517801496,
+  "bounds": {
+    "minlat": 43.5383956,
+    "minlon": -5.7037820,
+    "maxlat": 43.5384442,
+    "maxlon": -5.7033646
+  },
+  "nodes": [
+    236294430,
+    102910982
+  ],
+  "geometry": [
+    { "lat": 43.5383956, "lon": -5.7037820 },
+    { "lat": 43.5384442, "lon": -5.7033646 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 517801497,
+  "bounds": {
+    "minlat": 43.5382707,
+    "minlon": -5.7048544,
+    "maxlat": 43.5382888,
+    "maxlon": -5.7046971
+  },
+  "nodes": [
+    4956386570,
+    4956386571
+  ],
+  "geometry": [
+    { "lat": 43.5382707, "lon": -5.7048544 },
+    { "lat": 43.5382888, "lon": -5.7046971 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 529242076,
+  "bounds": {
+    "minlat": 43.5311376,
+    "minlon": -5.6448827,
+    "maxlat": 43.5312870,
+    "maxlon": -5.6447334
+  },
+  "nodes": [
+    5141588227,
+    5141588230,
+    5141588232,
+    5141588228,
+    5141588231,
+    5141588229
+  ],
+  "geometry": [
+    { "lat": 43.5311376, "lon": -5.6448827 },
+    { "lat": 43.5311882, "lon": -5.6448523 },
+    { "lat": 43.5312248, "lon": -5.6448210 },
+    { "lat": 43.5312426, "lon": -5.6448058 },
+    { "lat": 43.5312648, "lon": -5.6447749 },
+    { "lat": 43.5312870, "lon": -5.6447334 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "tertiary",
+    "lane_markings": "no",
+    "lit": "yes",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 529242077,
+  "bounds": {
+    "minlat": 43.5312870,
+    "minlon": -5.6450171,
+    "maxlat": 43.5312973,
+    "maxlon": -5.6447334
+  },
+  "nodes": [
+    5141588229,
+    28326668
+  ],
+  "geometry": [
+    { "lat": 43.5312870, "lon": -5.6447334 },
+    { "lat": 43.5312973, "lon": -5.6450171 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:both": "no",
+    "foot": "no",
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 539906200,
+  "bounds": {
+    "minlat": 43.5450346,
+    "minlon": -5.6616296,
+    "maxlat": 43.5450831,
+    "maxlon": -5.6615980
+  },
+  "nodes": [
+    4648754355,
+    143021998
+  ],
+  "geometry": [
+    { "lat": 43.5450346, "lon": -5.6616296 },
+    { "lat": 43.5450831, "lon": -5.6615980 }
+  ],
+  "tags": {
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "name:ast": "Paséu del Muro de San Llorienzu",
+    "name:es": "Paseo del Muro de San Lorenzo",
+    "segregated": "no",
+    "smoothness": "excellent",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "paving_stones",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 550391684,
+  "bounds": {
+    "minlat": 43.5400139,
+    "minlon": -5.6508266,
+    "maxlat": 43.5403839,
+    "maxlon": -5.6457585
+  },
+  "nodes": [
+    25607448,
+    25721950,
+    4493880018,
+    1229979397,
+    25721959,
+    1229979460,
+    25607443,
+    1229992987,
+    3049823035,
+    25607444,
+    3049823033,
+    25607439
+  ],
+  "geometry": [
+    { "lat": 43.5403839, "lon": -5.6508266 },
+    { "lat": 43.5403398, "lon": -5.6503075 },
+    { "lat": 43.5403233, "lon": -5.6500806 },
+    { "lat": 43.5403029, "lon": -5.6497511 },
+    { "lat": 43.5402821, "lon": -5.6494363 },
+    { "lat": 43.5402570, "lon": -5.6490984 },
+    { "lat": 43.5401802, "lon": -5.6480687 },
+    { "lat": 43.5401215, "lon": -5.6474021 },
+    { "lat": 43.5400973, "lon": -5.6471048 },
+    { "lat": 43.5400825, "lon": -5.6468582 },
+    { "lat": 43.5400224, "lon": -5.6458703 },
+    { "lat": 43.5400139, "lon": -5.6457585 }
+  ],
+  "tags": {
+    "foot": "yes",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "sidewalk:right:surface": "paving_stones",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt",
+    "turn:lanes": "through|through"
+  }
+},
+{
+  "type": "way",
+  "id": 604260417,
+  "bounds": {
+    "minlat": 43.5382888,
+    "minlon": -5.7046971,
+    "maxlat": 43.5383123,
+    "maxlon": -5.7044977
+  },
+  "nodes": [
+    4956386571,
+    102910967
+  ],
+  "geometry": [
+    { "lat": 43.5382888, "lon": -5.7046971 },
+    { "lat": 43.5383123, "lon": -5.7044977 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 604260421,
+  "bounds": {
+    "minlat": 43.5382509,
+    "minlon": -5.7050247,
+    "maxlat": 43.5382707,
+    "maxlon": -5.7048544
+  },
+  "nodes": [
+    102910959,
+    4956386570
+  ],
+  "geometry": [
+    { "lat": 43.5382509, "lon": -5.7050247 },
+    { "lat": 43.5382707, "lon": -5.7048544 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Avenida de la República Argentina",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 604260427,
+  "bounds": {
+    "minlat": 43.5396098,
+    "minlon": -5.6933222,
+    "maxlat": 43.5396492,
+    "maxlon": -5.6929843
+  },
+  "nodes": [
+    28976412,
+    1867582376,
+    1867582374
+  ],
+  "geometry": [
+    { "lat": 43.5396492, "lon": -5.6929843 },
+    { "lat": 43.5396184, "lon": -5.6932487 },
+    { "lat": 43.5396098, "lon": -5.6933222 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "sidewalk": "both",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 604311479,
+  "bounds": {
+    "minlat": 43.5386333,
+    "minlon": -5.7016821,
+    "maxlat": 43.5386402,
+    "maxlon": -5.7014506
+  },
+  "nodes": [
+    1119775000,
+    4956386569
+  ],
+  "geometry": [
+    { "lat": 43.5386402, "lon": -5.7016821 },
+    { "lat": 43.5386333, "lon": -5.7014506 }
+  ],
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "1",
+    "name": "Avenida de la República Argentina",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2006",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 606389535,
+  "bounds": {
+    "minlat": 43.5385927,
+    "minlon": -5.6659359,
+    "maxlat": 43.5404904,
+    "maxlon": -5.6658083
+  },
+  "nodes": [
+    5749379887,
+    1273741437,
+    1273487832,
+    4750672013,
+    13165274691
+  ],
+  "geometry": [
+    { "lat": 43.5404904, "lon": -5.6658083 },
+    { "lat": 43.5398693, "lon": -5.6658592 },
+    { "lat": 43.5395390, "lon": -5.6658747 },
+    { "lat": 43.5387046, "lon": -5.6659243 },
+    { "lat": 43.5385927, "lon": -5.6659359 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "lit": "yes",
+    "name": "Calle Palacio Valdés",
+    "name:ast": "Cai Palacio Valdés",
+    "name:es": "Calle Palacio Valdés",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 647168350,
+  "bounds": {
+    "minlat": 43.5309357,
+    "minlon": -5.6434938,
+    "maxlat": 43.5312625,
+    "maxlon": -5.6432407
+  },
+  "nodes": [
+    1236305857,
+    6078416550,
+    6078416551
+  ],
+  "geometry": [
+    { "lat": 43.5309357, "lon": -5.6432407 },
+    { "lat": 43.5312011, "lon": -5.6434160 },
+    { "lat": 43.5312625, "lon": -5.6434938 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 647168351,
+  "bounds": {
+    "minlat": 43.5309357,
+    "minlon": -5.6435617,
+    "maxlat": 43.5311859,
+    "maxlon": -5.6432407
+  },
+  "nodes": [
+    4763600867,
+    6078416552,
+    1236305857
+  ],
+  "geometry": [
+    { "lat": 43.5311859, "lon": -5.6435617 },
+    { "lat": 43.5311117, "lon": -5.6434486 },
+    { "lat": 43.5309357, "lon": -5.6432407 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:right": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 707969826,
+  "bounds": {
+    "minlat": 43.5400973,
+    "minlon": -5.6475703,
+    "maxlat": 43.5402857,
+    "maxlon": -5.6474918
+  },
+  "nodes": [
+    6652405679,
+    1229979500,
+    6652405678,
+    1229979316
+  ],
+  "geometry": [
+    { "lat": 43.5400985, "lon": -5.6475703 },
+    { "lat": 43.5400973, "lon": -5.6475454 },
+    { "lat": 43.5402847, "lon": -5.6474918 },
+    { "lat": 43.5402857, "lon": -5.6475084 }
+  ],
+  "tags": {
+    "highway": "footway",
+    "layer": "-1",
+    "lit": "yes",
+    "name": "Avenida de Rufo García Rendueles",
+    "surface": "paving_stones",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 720016733,
+  "bounds": {
+    "minlat": 43.5481554,
+    "minlon": -5.6412370,
+    "maxlat": 43.5481918,
+    "maxlon": -5.6411986
+  },
+  "nodes": [
+    1011678821,
+    1011678367
+  ],
+  "geometry": [
+    { "lat": 43.5481554, "lon": -5.6412370 },
+    { "lat": 43.5481918, "lon": -5.6411986 }
+  ],
+  "tags": {
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "smoothness": "good",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 744321546,
+  "bounds": {
+    "minlat": 43.5312870,
+    "minlon": -5.6451103,
+    "maxlat": 43.5314023,
+    "maxlon": -5.6447334
+  },
+  "nodes": [
+    5141588229,
+    6966353894,
+    13200221687,
+    6966353895
+  ],
+  "geometry": [
+    { "lat": 43.5312870, "lon": -5.6447334 },
+    { "lat": 43.5313356, "lon": -5.6449493 },
+    { "lat": 43.5313597, "lon": -5.6450229 },
+    { "lat": 43.5314023, "lon": -5.6451103 }
+  ],
+  "tags": {
+    "cycleway:right": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 758670457,
+  "bounds": {
+    "minlat": 43.5409078,
+    "minlon": -5.6584814,
+    "maxlat": 43.5419998,
+    "maxlon": -5.6546143
+  },
+  "nodes": [
+    143022070,
+    4651071786,
+    143022086,
+    2523285515,
+    3678036803,
+    4752641871
+  ],
+  "geometry": [
+    { "lat": 43.5409078, "lon": -5.6546143 },
+    { "lat": 43.5410518, "lon": -5.6553615 },
+    { "lat": 43.5411217, "lon": -5.6557241 },
+    { "lat": 43.5415490, "lon": -5.6572754 },
+    { "lat": 43.5417839, "lon": -5.6579296 },
+    { "lat": 43.5419998, "lon": -5.6584814 }
+  ],
+  "tags": {
+    "foot": "designated",
+    "highway": "pedestrian",
+    "lit": "yes",
+    "name": "Paseo del Muro de San Lorenzo",
+    "name:ast": "Paséu del Muro de San Llorienzu",
+    "name:es": "Paseo del Muro de San Lorenzo",
+    "segregated": "no",
+    "source": "PNOA;survey",
+    "source:date": "2009",
+    "surface": "paving_stones",
+    "width": "4"
+  }
+},
+{
+  "type": "way",
+  "id": 758670458,
+  "bounds": {
+    "minlat": 43.5419368,
+    "minlon": -5.6586188,
+    "maxlat": 43.5419751,
+    "maxlon": -5.6585282
+  },
+  "nodes": [
+    3030707852,
+    1119810485
+  ],
+  "geometry": [
+    { "lat": 43.5419368, "lon": -5.6585282 },
+    { "lat": 43.5419751, "lon": -5.6586188 }
+  ],
+  "tags": {
+    "cycleway:right": "lane",
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "sidewalk:left": "no",
+    "sidewalk:right": "yes",
+    "smoothness": "excellent",
+    "source": "PNOA",
+    "source:date": "2009",
+    "source:maxspeed": "ES:urban",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 834673893,
+  "bounds": {
+    "minlat": 43.5401006,
+    "minlon": -5.6465516,
+    "maxlat": 43.5401511,
+    "maxlon": -5.6458136
+  },
+  "nodes": [
+    3049823034,
+    1262026086
+  ],
+  "geometry": [
+    { "lat": 43.5401006, "lon": -5.6458136 },
+    { "lat": 43.5401511, "lon": -5.6465516 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "source": "PNOA",
+    "source:date": "2009",
+    "surface": "asphalt",
+    "turn:lanes": "slight_left|through"
+  }
+},
+{
+  "type": "way",
+  "id": 834673894,
+  "bounds": {
+    "minlat": 43.5399175,
+    "minlon": -5.6457585,
+    "maxlat": 43.5400139,
+    "maxlon": -5.6448262
+  },
+  "nodes": [
+    25607439,
+    7791618186,
+    7791618187,
+    7791618188,
+    7791618192,
+    7791618189,
+    1262026089
+  ],
+  "geometry": [
+    { "lat": 43.5400139, "lon": -5.6457585 },
+    { "lat": 43.5399874, "lon": -5.6453338 },
+    { "lat": 43.5399682, "lon": -5.6450277 },
+    { "lat": 43.5399643, "lon": -5.6449604 },
+    { "lat": 43.5399554, "lon": -5.6449122 },
+    { "lat": 43.5399515, "lon": -5.6448914 },
+    { "lat": 43.5399175, "lon": -5.6448262 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "maxspeed": "30",
+    "maxspeed:type": "sign",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "sidewalk:both": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 834673895,
+  "bounds": {
+    "minlat": 43.5400451,
+    "minlon": -5.6458136,
+    "maxlat": 43.5401006,
+    "maxlon": -5.6448235
+  },
+  "nodes": [
+    1251322535,
+    7791618190,
+    7791618191,
+    3049823034
+  ],
+  "geometry": [
+    { "lat": 43.5400746, "lon": -5.6448235 },
+    { "lat": 43.5400541, "lon": -5.6448790 },
+    { "lat": 43.5400451, "lon": -5.6449233 },
+    { "lat": 43.5401006, "lon": -5.6458136 }
+  ],
+  "tags": {
+    "highway": "secondary",
+    "lanes": "1",
+    "maxspeed": "30",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 978253158,
+  "bounds": {
+    "minlat": 43.5286417,
+    "minlon": -5.6410211,
+    "maxlat": 43.5287232,
+    "maxlon": -5.6408779
+  },
+  "nodes": [
+    5319788284,
+    1236305535
+  ],
+  "geometry": [
+    { "lat": 43.5286417, "lon": -5.6408779 },
+    { "lat": 43.5287232, "lon": -5.6410211 }
+  ],
+  "tags": {
+    "check_date:cycleway": "2025-03-06",
+    "cycleway:right": "no",
+    "highway": "tertiary",
+    "lanes": "1",
+    "lit": "yes",
+    "name": "Calle Poeta Angel González Muñíz",
+    "name:ast": "Cai Poeta Angel González Muñíz",
+    "name:es": "Calle Poeta Angel González Muñíz",
+    "oneway": "yes",
+    "sidewalk": "right",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1058836032,
+  "bounds": {
+    "minlat": 43.5272258,
+    "minlon": -5.6725697,
+    "maxlat": 43.5405760,
+    "maxlon": -5.6345232
+  },
+  "nodes": [
+    9729258664,
+    9729258665,
+    9729258666,
+    9729258667,
+    12222074715,
+    9729258668,
+    9729258669,
+    12222074716,
+    9729258670,
+    9729258671,
+    9729258672,
+    9729258673,
+    9729258674,
+    9729258675,
+    9729258676,
+    9729258677,
+    11381415762,
+    11378516316,
+    9729258678,
+    11378516308,
+    11378516307,
+    9729258679,
+    9729258680,
+    9729258681,
+    9729331593,
+    9729258684,
+    9729258685,
+    9729258686,
+    9729258687,
+    9729258688,
+    9729258689,
+    9729258690,
+    9729258691,
+    9729258692,
+    9729258693,
+    9729258694,
+    9729258695,
+    9729258696,
+    9729258697,
+    9729258698,
+    9729258699,
+    9729258700,
+    9729258701,
+    9729258702,
+    9729258703,
+    9729258704,
+    9729258705,
+    9729258706,
+    13183507314,
+    9729258707,
+    9729258708,
+    11375561321,
+    9729258709,
+    9729258710,
+    9729258711,
+    9729258712,
+    9729258713,
+    11380037998,
+    9729331592,
+    9729258714,
+    9729258715,
+    9729258716,
+    9729331517,
+    9729331518,
+    9729331519,
+    9729331520,
+    9729331521,
+    9729331522,
+    9729331523,
+    9729331524,
+    9729331525,
+    9729331526,
+    9729331527,
+    9729331528,
+    9729331529,
+    9729331530,
+    9729331531,
+    9729331532,
+    9729331533,
+    9729331534,
+    9729331535,
+    9729331536,
+    9729331537,
+    9729331538,
+    9729331539,
+    9729331540,
+    9729331541,
+    9729331542,
+    13180381000,
+    9729331543,
+    9729331544
+  ],
+  "geometry": [
+    { "lat": 43.5403726, "lon": -5.6725697 },
+    { "lat": 43.5404718, "lon": -5.6719581 },
+    { "lat": 43.5405733, "lon": -5.6708373 },
+    { "lat": 43.5405760, "lon": -5.6704915 },
+    { "lat": 43.5405678, "lon": -5.6702837 },
+    { "lat": 43.5405433, "lon": -5.6700519 },
+    { "lat": 43.5404837, "lon": -5.6696699 },
+    { "lat": 43.5404342, "lon": -5.6694020 },
+    { "lat": 43.5403795, "lon": -5.6691769 },
+    { "lat": 43.5402723, "lon": -5.6688565 },
+    { "lat": 43.5401345, "lon": -5.6684868 },
+    { "lat": 43.5399700, "lon": -5.6681398 },
+    { "lat": 43.5397772, "lon": -5.6677871 },
+    { "lat": 43.5395506, "lon": -5.6674569 },
+    { "lat": 43.5393063, "lon": -5.6671544 },
+    { "lat": 43.5391610, "lon": -5.6669457 },
+    { "lat": 43.5390371, "lon": -5.6667668 },
+    { "lat": 43.5390304, "lon": -5.6667572 },
+    { "lat": 43.5389339, "lon": -5.6666183 },
+    { "lat": 43.5388054, "lon": -5.6663958 },
+    { "lat": 43.5387990, "lon": -5.6663846 },
+    { "lat": 43.5387667, "lon": -5.6663287 },
+    { "lat": 43.5386383, "lon": -5.6661034 },
+    { "lat": 43.5384828, "lon": -5.6658065 },
+    { "lat": 43.5383480, "lon": -5.6654972 },
+    { "lat": 43.5369949, "lon": -5.6624649 },
+    { "lat": 43.5368833, "lon": -5.6622514 },
+    { "lat": 43.5367969, "lon": -5.6619973 },
+    { "lat": 43.5367401, "lon": -5.6617910 },
+    { "lat": 43.5366306, "lon": -5.6613248 },
+    { "lat": 43.5365453, "lon": -5.6608411 },
+    { "lat": 43.5365074, "lon": -5.6606058 },
+    { "lat": 43.5364526, "lon": -5.6601716 },
+    { "lat": 43.5363789, "lon": -5.6596225 },
+    { "lat": 43.5362978, "lon": -5.6589588 },
+    { "lat": 43.5362031, "lon": -5.6582442 },
+    { "lat": 43.5361346, "lon": -5.6577446 },
+    { "lat": 43.5360736, "lon": -5.6572914 },
+    { "lat": 43.5359841, "lon": -5.6566306 },
+    { "lat": 43.5359125, "lon": -5.6560844 },
+    { "lat": 43.5358146, "lon": -5.6553394 },
+    { "lat": 43.5357219, "lon": -5.6545376 },
+    { "lat": 43.5356587, "lon": -5.6539044 },
+    { "lat": 43.5356177, "lon": -5.6533539 },
+    { "lat": 43.5356008, "lon": -5.6528848 },
+    { "lat": 43.5355724, "lon": -5.6524418 },
+    { "lat": 43.5355545, "lon": -5.6516981 },
+    { "lat": 43.5355345, "lon": -5.6510736 },
+    { "lat": 43.5355184, "lon": -5.6507249 },
+    { "lat": 43.5355134, "lon": -5.6506168 },
+    { "lat": 43.5354561, "lon": -5.6488126 },
+    { "lat": 43.5354347, "lon": -5.6484168 },
+    { "lat": 43.5354228, "lon": -5.6481956 },
+    { "lat": 43.5353353, "lon": -5.6470892 },
+    { "lat": 43.5352888, "lon": -5.6467366 },
+    { "lat": 43.5352262, "lon": -5.6464654 },
+    { "lat": 43.5351412, "lon": -5.6461655 },
+    { "lat": 43.5351190, "lon": -5.6460962 },
+    { "lat": 43.5349072, "lon": -5.6454335 },
+    { "lat": 43.5346822, "lon": -5.6446579 },
+    { "lat": 43.5344645, "lon": -5.6439338 },
+    { "lat": 43.5343025, "lon": -5.6432465 },
+    { "lat": 43.5341912, "lon": -5.6427393 },
+    { "lat": 43.5341196, "lon": -5.6423142 },
+    { "lat": 43.5340602, "lon": -5.6416956 },
+    { "lat": 43.5340522, "lon": -5.6412774 },
+    { "lat": 43.5340463, "lon": -5.6404280 },
+    { "lat": 43.5340841, "lon": -5.6394165 },
+    { "lat": 43.5340953, "lon": -5.6386943 },
+    { "lat": 43.5341004, "lon": -5.6384997 },
+    { "lat": 43.5340825, "lon": -5.6381953 },
+    { "lat": 43.5340440, "lon": -5.6379865 },
+    { "lat": 43.5339895, "lon": -5.6376075 },
+    { "lat": 43.5338889, "lon": -5.6371650 },
+    { "lat": 43.5337820, "lon": -5.6368436 },
+    { "lat": 43.5336272, "lon": -5.6364957 },
+    { "lat": 43.5334564, "lon": -5.6361479 },
+    { "lat": 43.5331213, "lon": -5.6356239 },
+    { "lat": 43.5327590, "lon": -5.6352299 },
+    { "lat": 43.5325243, "lon": -5.6350362 },
+    { "lat": 43.5321732, "lon": -5.6347918 },
+    { "lat": 43.5316976, "lon": -5.6346047 },
+    { "lat": 43.5313273, "lon": -5.6345496 },
+    { "lat": 43.5311438, "lon": -5.6345364 },
+    { "lat": 43.5307240, "lon": -5.6345232 },
+    { "lat": 43.5302837, "lon": -5.6345733 },
+    { "lat": 43.5290766, "lon": -5.6347401 },
+    { "lat": 43.5284379, "lon": -5.6348402 },
+    { "lat": 43.5280901, "lon": -5.6349214 },
+    { "lat": 43.5277943, "lon": -5.6349904 },
+    { "lat": 43.5272258, "lon": -5.6350438 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "gauge": "1668",
+    "layer": "-20",
+    "name": "Metro de Gijón",
+    "operator": "Adif",
+    "railway": "disused",
+    "railway:track_ref": "2",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1058836035,
+  "bounds": {
+    "minlat": 43.5232219,
+    "minlon": -5.6350438,
+    "maxlat": 43.5272258,
+    "maxlon": -5.6075280
+  },
+  "nodes": [
+    9729331544,
+    9729331545,
+    9729331546,
+    9729331547,
+    9729331548,
+    9729331549,
+    9729331550,
+    9729331551,
+    9729331552,
+    9729331553,
+    9729331554,
+    9729331555,
+    9729331556,
+    9729331557,
+    9729331558,
+    9729331594,
+    9729331559,
+    9729331560,
+    9729331561,
+    11375506360,
+    9729331562,
+    11375529092,
+    9729331563,
+    11375529104,
+    9729331564,
+    9729331565,
+    9729331566,
+    9729331567,
+    9729331568,
+    9729331569,
+    9729331570,
+    9729331571,
+    9729331572,
+    9729331573,
+    9729331574,
+    9729331575,
+    9729331576,
+    9729331577,
+    9729331578,
+    9729331579,
+    9729331580,
+    9729331581,
+    9729331582,
+    9729331583,
+    9729331584,
+    9729331585,
+    9729331586,
+    9729331587,
+    9729331588,
+    9729331589,
+    9729331590,
+    9729331597,
+    9729331596
+  ],
+  "geometry": [
+    { "lat": 43.5272258, "lon": -5.6350438 },
+    { "lat": 43.5265024, "lon": -5.6348636 },
+    { "lat": 43.5260645, "lon": -5.6346500 },
+    { "lat": 43.5256968, "lon": -5.6344365 },
+    { "lat": 43.5254161, "lon": -5.6341996 },
+    { "lat": 43.5251548, "lon": -5.6338959 },
+    { "lat": 43.5249492, "lon": -5.6336523 },
+    { "lat": 43.5247411, "lon": -5.6333720 },
+    { "lat": 43.5245306, "lon": -5.6329483 },
+    { "lat": 43.5243685, "lon": -5.6326146 },
+    { "lat": 43.5242233, "lon": -5.6321942 },
+    { "lat": 43.5241120, "lon": -5.6317804 },
+    { "lat": 43.5239993, "lon": -5.6312888 },
+    { "lat": 43.5239099, "lon": -5.6305205 },
+    { "lat": 43.5237423, "lon": -5.6288518 },
+    { "lat": 43.5236095, "lon": -5.6275319 },
+    { "lat": 43.5235667, "lon": -5.6271060 },
+    { "lat": 43.5234166, "lon": -5.6255914 },
+    { "lat": 43.5232889, "lon": -5.6243102 },
+    { "lat": 43.5232612, "lon": -5.6240064 },
+    { "lat": 43.5232522, "lon": -5.6239073 },
+    { "lat": 43.5232400, "lon": -5.6237637 },
+    { "lat": 43.5232235, "lon": -5.6235947 },
+    { "lat": 43.5232238, "lon": -5.6235002 },
+    { "lat": 43.5232219, "lon": -5.6232909 },
+    { "lat": 43.5232299, "lon": -5.6229343 },
+    { "lat": 43.5232953, "lon": -5.6223839 },
+    { "lat": 43.5234390, "lon": -5.6217389 },
+    { "lat": 43.5235140, "lon": -5.6214835 },
+    { "lat": 43.5236848, "lon": -5.6210432 },
+    { "lat": 43.5239083, "lon": -5.6206095 },
+    { "lat": 43.5241110, "lon": -5.6202705 },
+    { "lat": 43.5243600, "lon": -5.6199359 },
+    { "lat": 43.5245133, "lon": -5.6197135 },
+    { "lat": 43.5249043, "lon": -5.6192622 },
+    { "lat": 43.5251406, "lon": -5.6189452 },
+    { "lat": 43.5253848, "lon": -5.6185732 },
+    { "lat": 43.5256769, "lon": -5.6180470 },
+    { "lat": 43.5258605, "lon": -5.6176596 },
+    { "lat": 43.5260712, "lon": -5.6171466 },
+    { "lat": 43.5262196, "lon": -5.6166183 },
+    { "lat": 43.5263473, "lon": -5.6161208 },
+    { "lat": 43.5264447, "lon": -5.6156320 },
+    { "lat": 43.5264894, "lon": -5.6152049 },
+    { "lat": 43.5265389, "lon": -5.6147382 },
+    { "lat": 43.5265612, "lon": -5.6139567 },
+    { "lat": 43.5265229, "lon": -5.6134020 },
+    { "lat": 43.5264638, "lon": -5.6128450 },
+    { "lat": 43.5263489, "lon": -5.6119292 },
+    { "lat": 43.5262228, "lon": -5.6110706 },
+    { "lat": 43.5260249, "lon": -5.6095208 },
+    { "lat": 43.5259532, "lon": -5.6090037 },
+    { "lat": 43.5257488, "lon": -5.6075280 }
+  ],
+  "tags": {
+    "electrified": "contact_line",
+    "gauge": "1668",
+    "layer": "-1",
+    "maxspeed": "80",
+    "name": "Metrotrén (tramo en proyecto)",
+    "railway": "disused",
+    "railway:track_ref": "2",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1441925911,
+  "bounds": {
+    "minlat": 43.5400825,
+    "minlon": -5.6468582,
+    "maxlat": 43.5401511,
+    "maxlon": -5.6465516
+  },
+  "nodes": [
+    1262026086,
+    13230721836,
+    13230721837,
+    13230721838,
+    13230721839,
+    25607444
+  ],
+  "geometry": [
+    { "lat": 43.5401511, "lon": -5.6465516 },
+    { "lat": 43.5401475, "lon": -5.6466898 },
+    { "lat": 43.5401417, "lon": -5.6467274 },
+    { "lat": 43.5401324, "lon": -5.6467867 },
+    { "lat": 43.5401095, "lon": -5.6468262 },
+    { "lat": 43.5400825, "lon": -5.6468582 }
+  ],
+  "tags": {
+    "highway": "residential",
+    "name": "Avenida de Rufo García Rendueles",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1492552007,
+  "bounds": {
+    "minlat": 43.5363389,
+    "minlon": -5.6663031,
+    "maxlat": 43.5364735,
+    "maxlon": -5.6661971
+  },
+  "nodes": [
+    13677230578,
+    13677230581,
+    13677230579,
+    13677230580
+  ],
+  "geometry": [
+    { "lat": 43.5363389, "lon": -5.6662349 },
+    { "lat": 43.5363616, "lon": -5.6662749 },
+    { "lat": 43.5363775, "lon": -5.6663031 },
+    { "lat": 43.5364735, "lon": -5.6661971 }
+  ],
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "name": "Parada bus Prendes Pando"
+  }
+},
+{
+  "type": "way",
+  "id": 1499836454,
+  "bounds": {
+    "minlat": 43.5384675,
+    "minlon": -5.7040533,
+    "maxlat": 43.5386174,
+    "maxlon": -5.7029573
+  },
+  "nodes": [
+    13247432023,
+    13734223947,
+    13734223948,
+    5558972289,
+    13734223949,
+    13734223950,
+    13734227831,
+    13734223951,
+    5558972288,
+    13734223952,
+    13734223953,
+    13247432074
+  ],
+  "geometry": [
+    { "lat": 43.5386174, "lon": -5.7029573 },
+    { "lat": 43.5385674, "lon": -5.7033300 },
+    { "lat": 43.5385846, "lon": -5.7033538 },
+    { "lat": 43.5385775, "lon": -5.7033962 },
+    { "lat": 43.5385659, "lon": -5.7034605 },
+    { "lat": 43.5385473, "lon": -5.7034862 },
+    { "lat": 43.5385064, "lon": -5.7038604 },
+    { "lat": 43.5385231, "lon": -5.7038952 },
+    { "lat": 43.5385149, "lon": -5.7039462 },
+    { "lat": 43.5385043, "lon": -5.7040022 },
+    { "lat": 43.5384771, "lon": -5.7040041 },
+    { "lat": 43.5384675, "lon": -5.7040533 }
+  ],
+  "tags": {
+    "footway": "sidewalk",
+    "highway": "footway",
+    "name": "Avenida de la República Argentina"
+  }
+}
+
+  ]
+}

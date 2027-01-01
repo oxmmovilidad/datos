@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Servicio Gijón Bici - PMUS Gijón.kml</name>
+	<Style id="sn_120x194_v1_Aparbicimunicipal">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://movilidad.gijon.es/data/images/f0/f6/66055/120x194_v1_Aparbicimunicipal.JPG</href>
+			</Icon>
+		</IconStyle>
+	</Style>
+	<Style id="sn_120x194_v1_Aparbicimunicipal0">
+		<IconStyle>
+			<scale>1.2</scale>
+			<Icon>
+				<href>http://movilidad.gijon.es/data/images/f0/f6/66055/120x194_v1_Aparbicimunicipal.JPG</href>
+			</Icon>
+		</IconStyle>
+	</Style>
+	<Style id="sh_120x194_v1_Aparbicimunicipal0">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://movilidad.gijon.es/data/images/f0/f6/66055/120x194_v1_Aparbicimunicipal.JPG</href>
+			</Icon>
+		</IconStyle>
+	</Style>
+	<Style id="sh_120x194_v1_Aparbicimunicipal">
+		<IconStyle>
+			<scale>1.4</scale>
+			<Icon>
+				<href>http://movilidad.gijon.es/data/images/f0/f6/66055/120x194_v1_Aparbicimunicipal.JPG</href>
+			</Icon>
+		</IconStyle>
+	</Style>
+	<StyleMap id="msn_120x194_v1_Aparbicimunicipal0">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_120x194_v1_Aparbicimunicipal0</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_120x194_v1_Aparbicimunicipal0</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="msn_120x194_v1_Aparbicimunicipal">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#sn_120x194_v1_Aparbicimunicipal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#sh_120x194_v1_Aparbicimunicipal</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder>
+		<name>Servicio Gijón Bici - PMUS Gijón</name>
+		<Style>
+			<ListStyle>
+				<listItemType>checkHideChildren</listItemType>
+				<bgColor>00ffffff</bgColor>
+				<maxSnippetLines>2</maxSnippetLines>
+			</ListStyle>
+		</Style>
+		<ScreenOverlay>
+			<name>Cabecera estaciones Gijón Bici</name>
+			<open>1</open>
+			<Style>
+				<ListStyle>
+					<listItemType>checkHideChildren</listItemType>
+					<ItemIcon>
+						<state>open closed error fetching0 fetching1 fetching2</state>
+						<href>http://movilidad.gijon.es/data/images/f0/f6/66492/147x118_v1_LogoGijonpeq2.jpg</href>
+					</ItemIcon>
+					<bgColor>00ffffff</bgColor>
+					<maxSnippetLines>2</maxSnippetLines>
+				</ListStyle>
+			</Style>
+			<Icon>
+				<href>http://movilidad.gijon.es/data/images/f0/f6/66463/219x44_v1_EstacionesGB.gif</href>
+			</Icon>
+			<overlayXY x="0" y="-4.1" xunits="fraction" yunits="fraction"/>
+			<screenXY x="0" y="0" xunits="fraction" yunits="fraction"/>
+			<rotationXY x="0" y="0" xunits="fraction" yunits="fraction"/>
+			<size x="0" y="0" xunits="fraction" yunits="fraction"/>
+		</ScreenOverlay>
+		<ScreenOverlay>
+			<name>Logo PMUS</name>
+			<open>1</open>
+			<Style>
+				<ListStyle>
+					<listItemType>checkHideChildren</listItemType>
+					<ItemIcon>
+						<state>open closed error fetching0 fetching1 fetching2</state>
+						<href>http://movilidad.gijon.es/data/images/f0/f6/66492/147x118_v1_LogoGijonpeq2.jpg</href>
+					</ItemIcon>
+					<bgColor>00ffffff</bgColor>
+					<maxSnippetLines>2</maxSnippetLines>
+				</ListStyle>
+			</Style>
+			<Icon>
+				<href>http://movilidad.gijon.es/data/images/f0/f6/66560/420x335_v1_LogoGijon.JPG</href>
+			</Icon>
+			<overlayXY x="0" y="0" xunits="fraction" yunits="fraction"/>
+			<screenXY x="0" y="0" xunits="fraction" yunits="fraction"/>
+			<rotationXY x="0" y="0" xunits="fraction" yunits="fraction"/>
+			<size x="219" y="174" xunits="pixels" yunits="pixels"/>
+		</ScreenOverlay>
+		<ScreenOverlay>
+			<name>Nota estaciones Gijón Bici</name>
+			<open>1</open>
+			<Style>
+				<ListStyle>
+					<listItemType>checkHideChildren</listItemType>
+					<ItemIcon>
+						<state>open closed error fetching0 fetching1 fetching2</state>
+						<href>http://movilidad.gijon.es/data/images/f0/f6/66492/147x118_v1_LogoGijonpeq2.jpg</href>
+					</ItemIcon>
+					<bgColor>00ffffff</bgColor>
+					<maxSnippetLines>2</maxSnippetLines>
+				</ListStyle>
+			</Style>
+			<Icon>
+				<href>http://movilidad.gijon.es/data/images/f0/f6/66510/377x41_v1_NotaGB.png</href>
+			</Icon>
+			<overlayXY x="0" y="1" xunits="fraction" yunits="fraction"/>
+			<screenXY x="0.02" y="0.99" xunits="fraction" yunits="fraction"/>
+			<rotationXY x="0" y="0" xunits="fraction" yunits="fraction"/>
+			<size x="0" y="0" xunits="fraction" yunits="fraction"/>
+		</ScreenOverlay>
+		<Placemark>
+			<name>Gijón Bici Acerona</name>
+			<description><![CDATA[<img src="http://callejero.gijon.es/data/images/f6/6668/c130x108_v1_DirectoriogijonbicisGB-acerona.jpg"/>
+</br>
+</br>
+</br>
+<b>Dirección:</b> Calle Palacio Valdés</br>
+<b>Nº plazas:</b> 11 plazas</br>
+</br>
+<a href="http://tc.gijon.es/page/6164-bicicletas-gijon-bici">Más información</a>]]></description>
+			<LookAt>
+				<longitude>-5.66596819413199</longitude>
+				<latitude>43.54007861920881</latitude>
+				<altitude>0</altitude>
+				<heading>87.43988050009277</heading>
+				<tilt>45.24447930028223</tilt>
+				<range>102.7437360801138</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_120x194_v1_Aparbicimunicipal</styleUrl>
+			<Point>
+				<coordinates>-5.66596819413199,43.54007861920881,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gijón Bici Plaza del Instituto</name>
+			<description><![CDATA[<img src="http://callejero.gijon.es/data/images/f6/6671/c130x108_v1_DirectoriogijonbicisGijon-bici1.jpg"/>
+</br>
+</br>
+<b>Dirección:</b> Plaza Instituto</br>
+<b>Nº plazas:</b> 15 plazas</br>
+</br>
+<a href="http://tc.gijon.es/page/6164-bicicletas-gijon-bici">Más información</a>]]></description>
+			<Camera>
+				<longitude>-5.661142171609981</longitude>
+				<latitude>43.54061244999951</latitude>
+				<altitude>70.76837382016103</altitude>
+				<heading>-37.44575707039353</heading>
+				<tilt>45.75479912335655</tilt>
+				<roll>0.9726456740392097</roll>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</Camera>
+			<styleUrl>#msn_120x194_v1_Aparbicimunicipal</styleUrl>
+			<Point>
+				<coordinates>-5.661668647329641,43.54123226476181,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gijón Bici La Arena</name>
+			<description><![CDATA[<img src="http://callejero.gijon.es/data/images/f6/6669/c130x108_v1_DirectoriogijonbicisGB-arena.jpg"/></br>
+</br>
+</br>
+</br>
+<b>Dirección:</b> Parque de la Antigua Fábrica de Gas</br>
+<b>Nº plazas:</b> 25 plazas</br>
+</br>
+<a href="http://tc.gijon.es/page/6164-bicicletas-gijon-bici">Más información</a>]]></description>
+			<LookAt>
+				<longitude>-5.650333786431188</longitude>
+				<latitude>43.5393328631971</latitude>
+				<altitude>0</altitude>
+				<heading>175.6747995309828</heading>
+				<tilt>45.15789524959219</tilt>
+				<range>104.022759561796</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_120x194_v1_Aparbicimunicipal</styleUrl>
+			<Point>
+				<coordinates>-5.650327249304309,43.53927020812773,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gijón Bici El Coto</name>
+			<description><![CDATA[<img src="http://callejero.gijon.es/data/images/f6/6666/c130x108_v1_DirectoriogijonbicisGB-coto.jpg"/>
+</br>
+</br>
+<b>Dirección:</b> Calle Avelino González Mallada</br>
+<b>Nº plazas:</b> 15 plazas</br>
+</br>
+<a href="http://tc.gijon.es/page/6164-bicicletas-gijon-bici">Más información</a>]]></description>
+			<LookAt>
+				<longitude>-5.649036022192976</longitude>
+				<latitude>43.53268316953812</latitude>
+				<altitude>0</altitude>
+				<heading>3.169620714566857</heading>
+				<tilt>45.19513526866076</tilt>
+				<range>103.725259604019</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_120x194_v1_Aparbicimunicipal</styleUrl>
+			<Point>
+				<coordinates>-5.649038746715104,43.53270320651227,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gijón Bici Avda Schulz</name>
+			<description><![CDATA[<img src="http://callejero.gijon.es/data/images/f6/6667/c130x108_v1_DirectoriogijonbicisGB-schulz.jpg"/>
+</br>
+</br>
+<b>Dirección:</b> Avenida Schulz esquina Calle Valencia</br>
+<b>Nº plazas:</b> 10 plazas</br>
+</br>
+<a href="http://tc.gijon.es/page/6164-bicicletas-gijon-bici">Más información</a>]]></description>
+			<LookAt>
+				<longitude>-5.667073412568509</longitude>
+				<latitude>43.5277061419831</latitude>
+				<altitude>0</altitude>
+				<heading>-111.9877307375168</heading>
+				<tilt>46.12490147541744</tilt>
+				<range>102.7743404684878</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_120x194_v1_Aparbicimunicipal</styleUrl>
+			<Point>
+				<extrude>1</extrude>
+				<coordinates>-5.667169358691756,43.52764107696717,100</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gijón Bici Institutos</name>
+			<description><![CDATA[<img src="http://movilidad.gijon.es/data/images/f0/f6/66653/144x108_v1_Gijonbiciinstitutos.jpg"/></br>
+</br>
+<b>Dirección:</b> Avenida de la Constitución (IES Jovellanos)</br>
+<b>Nº plazas:</b> 15 plazas</br>
+</br>
+<a href="http://tc.gijon.es/page/6164-bicicletas-gijon-bici">Más información</a>]]></description>
+			<LookAt>
+				<longitude>-5.669605014941984</longitude>
+				<latitude>43.53354947539916</latitude>
+				<altitude>0</altitude>
+				<heading>4.129838541268447</heading>
+				<tilt>45.68071837096273</tilt>
+				<range>234.3339473578637</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_120x194_v1_Aparbicimunicipal0</styleUrl>
+			<Point>
+				<coordinates>-5.669802162020156,43.53316534514711,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gijón Bici Poniente</name>
+			<description><![CDATA[<img src="http://callejero.gijon.es/data/images/f6/6672/c130x108_v1_DirectoriogijonbicisGB-poniente.jpg"/>
+</br>
+</br>
+<b>Dirección:</b> Avenida de Juan Carlos I</br>
+<b>Nº plazas:</b> 15 plazas</br>
+</br>
+<a href="http://tc.gijon.es/page/6164-bicicletas-gijon-bici">Más información</a>]]></description>
+			<LookAt>
+				<longitude>-5.672461022632258</longitude>
+				<latitude>43.54187306767857</latitude>
+				<altitude>0</altitude>
+				<heading>2.294714135532844</heading>
+				<tilt>52.51258670561538</tilt>
+				<range>167.7717098902601</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_120x194_v1_Aparbicimunicipal</styleUrl>
+			<Point>
+				<coordinates>-5.672570834190765,43.54134135150427,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Gijón Bici La Calzada</name>
+			<description><![CDATA[<img src="http://callejero.gijon.es/data/images/f6/6670/c130x108_v1_DirectoriogijonbicisGB-4caminos.jpg"/>
+</br>
+</br>
+<b>Dirección:</b> Avenida del Príncipe de Asturias esquina Avenida de la Argentina</br>
+<b>Nº plazas:</b> 15 plazas</br>
+</br>
+<a href="http://tc.gijon.es/page/6164-bicicletas-gijon-bici">Más información</a>]]></description>
+			<LookAt>
+				<longitude>-5.693169672770819</longitude>
+				<latitude>43.5395607702815</latitude>
+				<altitude>0</altitude>
+				<heading>176.5077787191243</heading>
+				<tilt>45.19728940265786</tilt>
+				<range>103.581735891426</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#msn_120x194_v1_Aparbicimunicipal</styleUrl>
+			<Point>
+				<coordinates>-5.693118072332477,43.53953882758042,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

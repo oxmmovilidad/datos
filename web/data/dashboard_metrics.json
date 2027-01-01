@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-31",
-    "sources_count": 13,
-    "license": "CC BY 4.0 (OXM) · ODbL 1.0 (OSM) · SICA-MITECO / Ayto. Gijón · CC BY-NC 2.5 ES (mapas 2023–24)"
+    "generated_at": "2027-01-01",
+    "sources_count": 24,
+    "license": "CC BY 4.0 (OXM) · ODbL 1.0 (OSM) · DGT NAP / SICA-MITECO / Ayto. Gijón / EMTUSA / Renfe Data · CC BY-NC 2.5 ES (mapas 2023–24)"
   },
   "pulse_kpis": [
     {
@@ -67,20 +67,20 @@
       "transparency": "oficial_pdf",
       "target": "Umbrales OMS: ≤53 dB día / ≤45 dB noche",
       "short_note": "~90 % de vías urbanas superan límites acústicos",
-      "note": "Mapa Estratégico del Ruido 2022 (Ayto. Gijón / SICA): 6 de los 9 ejes críticos coinciden con Visión Cero.",
+      "note": "Mapa Estratégico del Ruido 2022 (Ayto. Gijón / SICA): 11 ejes oficiales + 7 arteriales Visión Cero con geometría OSM exacta.",
       "link_tab": "analisis"
     },
     {
       "id": "bici-gijonbici",
-      "label": "Red ciclista y GijónBici",
-      "value": "35 km",
-      "unit": "302.651 viajes/año",
-      "delta": "Solo 9 bicis/10k hab. · 636 m/año",
+      "label": "Red ciclista y GijónBici (2025)",
+      "value": "456.325",
+      "unit": "viajes/año · 35 km bici",
+      "delta": "+50,8 % vs 2024 · Solo 9 bicis/10k hab.",
       "status": "amber",
-      "transparency": "ciudadano_oxm",
+      "transparency": "oficial_abierto",
       "target": "Red mallada + ampliación ≥+100 bicis",
-      "short_note": "68 % suspende la red; flota pública saturada",
-      "note": "35 km segregados (Valladolid 152 km) y 302.651 viajes GijónBici en 2024 con solo 9 bicis/10k hab.",
+      "short_note": "Récord 456.325 usos (+50,8 %) · 47 estaciones GBFS vivo",
+      "note": "Memoria oficial GijónBici 2025: 456.325 viajes (+50,8 % vs 302.651 en 2024; 4,63 viajes/bici/día; pico 48.359 en jul) sobre 250 e-bikes, 47 estaciones GBFS 3.0 abiertas y solo 35 km de carril bici segregado.",
       "link_tab": "analisis"
     },
     {
@@ -101,11 +101,11 @@
       "label": "ZBE La Calzada y abandonados",
       "value": "Inactiva",
       "unit": "217 abandonados",
-      "delta": "Bus ×2 (0,75 €) · 97,2 % sin ORA",
+      "delta": "Bus ×2 (0,75 €) · 94,5 % sin ORA",
       "status": "red",
       "transparency": "sin_dato",
       "target": "ZBE operativa (Ley 7/2021) + gestión ORA",
-      "short_note": "ZBE sin ordenanza; 97,2 % abandonados fuera ORA",
+      "short_note": "ZBE sin ordenanza; 94,5 % abandonados fuera ORA",
       "note": "No activar la ZBE duplicó la tarifa del bus (jul 2025) y 217 vehículos abandonados ocupan calle gratis.",
       "link_tab": "politicas"
     }
@@ -128,8 +128,8 @@
     {
       "myth": "«En Gijón no hay demanda para la bici»",
       "reality": "La demanda desborda una flota y una red raquíticas",
-      "stat": "302.651 viajes/año",
-      "detail": "El 76 % de los desplazamientos urbanos son <5 km y GijónBici alcanzó 49.500 usos en julio 2025 con solo 9 bicis/10k hab. y 35 km de carril bici segregado.",
+      "stat": "456.325 viajes/año (+50,8 %)",
+      "detail": "El 76 % de los desplazamientos urbanos son <5 km y GijónBici batió récord oficial en 2025 con 456.325 usos (+50,8 % vs 2024; pico de 48.359 en julio) con solo 250 e-bikes (9/10k hab.) y 35 km segregados.",
       "action_tab": "analisis"
     },
     {
@@ -472,7 +472,7 @@
         "date": "2026-07-27",
         "year": 2026,
         "headline": "Muere un conductor que circulaba en sentido contrario al chocar frontalmente con otro coche en Gijón",
-        "barrio_name": "Porceyo / Cenero",
+        "barrio_name": "L'Abadía Cenero",
         "corridor": "Otros viales urbanos",
         "actors": [
           "coche"
@@ -488,7 +488,7 @@
         "date": "2026-02-20",
         "year": 2026,
         "headline": "Dos fallecidos tras un grave accidente con una grúa municipal en la avenida Constitución de Gijón",
-        "barrio_name": "Nuevo Gijón-La Peral",
+        "barrio_name": "Pumarín",
         "corridor": "Av. de la Constitución / Foro / Pumarín",
         "actors": [
           "peaton",
@@ -505,7 +505,7 @@
         "date": "2025-12-04",
         "year": 2025,
         "headline": "Nuevo drama en las carreteras asturianas: fallece un motorista al salirse de la A-8 a la altura de Viesques",
-        "barrio_name": "Contrueces",
+        "barrio_name": "Roces",
         "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
         "actors": [
           "moto"
@@ -538,7 +538,7 @@
         "date": "2025-09-07",
         "year": 2025,
         "headline": "Fallece un motorista de 71 años en la autovía minera a la altura de Granda",
-        "barrio_name": "Granda",
+        "barrio_name": "Leorio",
         "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
         "actors": [
           "moto"
@@ -554,7 +554,7 @@
         "date": "2025-05-04",
         "year": 2025,
         "headline": "Muere un joven de 18 años en un choque frontal en las fiestas de Cenero (Gijón) que deja cuatro heridos más",
-        "barrio_name": "Porceyo / Cenero",
+        "barrio_name": "L'Abadía Cenero",
         "corridor": "Otros viales urbanos",
         "actors": [
           "coche"
@@ -588,7 +588,7 @@
         "date": "2024-10-24",
         "year": 2024,
         "headline": "Trágico accidente en la autovía Minera: la víctima quedó atrapada entre su coche y el quitamiedos",
-        "barrio_name": "Porceyo / Cenero",
+        "barrio_name": "Leorio",
         "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
         "actors": [
           "coche",
@@ -622,7 +622,7 @@
         "date": "2024-08-13",
         "year": 2024,
         "headline": "Fallece un hostelero de 52 años al caer con su cuadriciclo por el puente de Sierra del Sueve",
-        "barrio_name": "Perchera-La Braña",
+        "barrio_name": "El Polígono",
         "corridor": "Otros viales urbanos",
         "actors": [
           "coche"
@@ -638,7 +638,7 @@
         "date": "2024-03-08",
         "year": 2024,
         "headline": "Fallece un conductor de 81 años tras sufrir una indisposición y un accidente en Tremañes",
-        "barrio_name": "Nuevo Gijón-La Peral",
+        "barrio_name": "Perchera-La Braña",
         "corridor": "Otros viales urbanos",
         "actors": [
           "coche"
@@ -654,7 +654,7 @@
         "date": "2023-11-18",
         "year": 2023,
         "headline": "Fallece una mujer de 53 años en un accidente entre una moto y un coche en Llantones, en Gijón",
-        "barrio_name": "Porceyo / Cenero",
+        "barrio_name": "Leorio",
         "corridor": "Otros viales urbanos",
         "actors": [
           "coche",
@@ -795,7 +795,7 @@
           "severity": "yellow",
           "severity_label": "Moderado-alto (sin leyenda verde)",
           "color": "#CA8A04",
-          "barrio_name": "Viesques",
+          "barrio_name": "El Coto",
           "streetview_url": "https://www.google.es/maps/@43.5283812,-5.6484891,3a,75y,326.58h,85.07t/data=!3m6!1e1!3m4!1s0SNM0ty3ds45lfdNA6e_Qw!2e0!7i16384!8i8192?entry=ttu"
         },
         {
@@ -808,7 +808,7 @@
           "severity": "yellow",
           "severity_label": "Moderado-alto (sin leyenda verde)",
           "color": "#CA8A04",
-          "barrio_name": "Ceares",
+          "barrio_name": "Viesques",
           "streetview_url": "https://www.google.es/maps/@43.527936,-5.6512492,3a,75y,130.25h,78.68t/data=!3m6!1e1!3m4!1sxnic1QXp5_aonUDgGxqz8g!2e0!7i16384!8i8192?entry=ttu"
         },
         {
@@ -873,7 +873,7 @@
           "severity": "orange",
           "severity_label": "Alto (>+10 km/h sobre límite)",
           "color": "#D97706",
-          "barrio_name": "El Polígono",
+          "barrio_name": "El Llano",
           "streetview_url": "https://www.google.es/maps/@43.5313425,-5.6722584,3a,75y,44.48h,76.59t/data=!3m6!1e1!3m4!1szjKZXeZkS-03DBWm6rqJpA!2e0!7i16384!8i8192?entry=ttu"
         },
         {
@@ -886,7 +886,7 @@
           "severity": "orange",
           "severity_label": "Alto (>+10 km/h sobre límite)",
           "color": "#D97706",
-          "barrio_name": "El Polígono",
+          "barrio_name": "Pumarín",
           "streetview_url": "https://www.google.es/maps/@43.5296939,-5.6742002,3a,75y,24.11h,72.15t/data=!3m6!1e1!3m4!1srWXWU7M2l4YXMhMI8E4ZyQ!2e0!7i16384!8i8192?entry=ttu"
         },
         {
@@ -1545,65 +1545,200 @@
       {
         "id": "noise-01",
         "name": "Av. Príncipe de Asturias",
+        "official_noise_2022_rank": 1,
+        "in_official_top11": true,
         "barrios": "La Calzada · El Natahoyo",
         "overlap_vision_cero": true,
-        "notes": "Eje arterial Oeste con tráfico pesado portuario y punto negro de siniestralidad en Cuatro Caminos (incl. atropello mortal en 2025)."
-      },
-      {
-        "id": "noise-02",
-        "name": "Av. de la Constitución",
-        "barrios": "Centro · Laviada · El Polígono · Pumarín · Montevil",
-        "overlap_vision_cero": true,
-        "notes": "Principal acceso sur: pico de 110 km/h medido por OXM, 0/4 radares en verde y siniestro mortal con 2 peatones en feb 2026."
+        "axis_length_m": 2382,
+        "vertices": 111,
+        "notes": "1.er eje por emisión acústica (Mapa del Ruido 2022). Tráfico pesado portuario y punto negro en Cuatro Caminos."
       },
       {
         "id": "noise-03",
         "name": "C/ Juan Alvargonzález",
+        "official_noise_2022_rank": 2,
+        "in_official_top11": true,
         "barrios": "El Llano",
         "overlap_vision_cero": false,
-        "notes": "Eje interior denso de El Llano con elevada exposición acústica residencial en fachada y tráfico continuo de paso."
+        "axis_length_m": 952,
+        "vertices": 41,
+        "notes": "2.º eje por potencia acústica emitida (2022). Vía interior densa de El Llano con tráfico continuo en fachada residencial."
+      },
+      {
+        "id": "noise-02",
+        "name": "Av. de la Constitución",
+        "official_noise_2022_rank": 3,
+        "in_official_top11": true,
+        "barrios": "Centro · Laviada · El Polígono · Pumarín · Montevil",
+        "overlap_vision_cero": true,
+        "axis_length_m": 2246,
+        "vertices": 165,
+        "notes": "3.er eje acústico (2022) y principal acceso sur: pico de 110 km/h medido por OXM, 0/4 radares en verde y siniestro mortal con 2 peatones en feb 2026."
       },
       {
         "id": "noise-04",
         "name": "Av. del Llano",
+        "official_noise_2022_rank": 4,
+        "in_official_top11": true,
         "barrios": "El Llano · Contrueces",
         "overlap_vision_cero": true,
-        "notes": "Gran avenida distribuidora con clúster recurrente de siniestralidad (incl. atropello mortal en ago 2024) y alta intensidad viaria."
+        "axis_length_m": 2122,
+        "vertices": 170,
+        "notes": "4.º eje acústico (2022). Gran distribuidora sur con clúster recurrente de siniestralidad (atropello mortal ago 2024)."
       },
       {
         "id": "noise-05",
         "name": "Av. de la Costa",
+        "official_noise_2022_rank": 5,
+        "in_official_top11": true,
         "barrios": "Centro · L'Arena · El Bibio",
         "overlap_vision_cero": true,
-        "notes": "Corredor central con mayor densidad de atropellos y colisiones en Begoña y Puerta de la Villa."
+        "axis_length_m": 2207,
+        "vertices": 102,
+        "notes": "5.º eje acústico (2022). Corredor central con mayor densidad de atropellos y colisiones en Begoña y Puerta de la Villa."
       },
       {
         "id": "noise-06",
         "name": "Av. de Manuel Llaneza",
+        "official_noise_2022_rank": 6,
+        "in_official_top11": true,
         "barrios": "Centro · El Llano",
         "overlap_vision_cero": false,
-        "notes": "Eje transversal entre Puerta de la Villa y El Llano/El Coto con tráfico intenso de acceso al centro urbano."
+        "axis_length_m": 872,
+        "vertices": 43,
+        "notes": "6.º eje acústico (2022). Eje transversal entre Puerta de la Villa y El Llano/El Coto con tráfico intenso de acceso al centro."
       },
       {
-        "id": "noise-07",
-        "name": "Av. de Argentina",
-        "barrios": "La Calzada · Jove",
+        "id": "noise-10",
+        "name": "GJ-81 (Acceso Sur / Sanz Crespo)",
+        "official_noise_2022_rank": 7,
+        "in_official_top11": true,
+        "barrios": "Laviada · El Polígono · Tremañes · Moreda",
         "overlap_vision_cero": true,
-        "notes": "Corredor viario e industrial junto a la ZBE inactiva de La Calzada y estación de aire con picos de PM10."
+        "axis_length_m": 4962,
+        "vertices": 124,
+        "notes": "7.º eje acústico (2022). Autovía urbana de penetración sur hasta Sanz Crespo con elevado tráfico de entrada/salida."
       },
       {
-        "id": "noise-08",
-        "name": "Av. de Pablo Iglesias",
-        "barrios": "El Coto · L'Arena · El Bibio",
-        "overlap_vision_cero": true,
-        "notes": "Avenida urbana de alto flujo en El Coto con siniestros frecuentes en cruces sin visibilidad despejada (daylighting)."
+        "id": "noise-11",
+        "name": "Ctra. AS-377 (Pola de Siero)",
+        "official_noise_2022_rank": 8,
+        "in_official_top11": true,
+        "barrios": "Contrueces · Granda · Ceares",
+        "overlap_vision_cero": false,
+        "axis_length_m": 5710,
+        "vertices": 235,
+        "notes": "8.º eje acústico (2022). Carretera autonómica de acceso sur-este desde Pola de Siero hacia el casco urbano."
       },
       {
         "id": "noise-09",
         "name": "C/ Severo Ochoa",
+        "official_noise_2022_rank": 9,
+        "in_official_top11": true,
         "barrios": "El Polígono · Pumarín",
         "overlap_vision_cero": false,
-        "notes": "Vía residencial densa paralela a Av. Constitución con niveles acústicos elevados por tráfico de agitación."
+        "axis_length_m": 1281,
+        "vertices": 88,
+        "notes": "9.º eje acústico (2022). Vía residencial densa paralela a Av. Constitución con elevada exposición acústica en fachada."
+      },
+      {
+        "id": "noise-07",
+        "name": "Av. de la República Argentina",
+        "official_noise_2022_rank": 10,
+        "in_official_top11": true,
+        "barrios": "La Calzada · Jove",
+        "overlap_vision_cero": true,
+        "axis_length_m": 1114,
+        "vertices": 67,
+        "notes": "10.º eje acústico (2022). Corredor viario e industrial junto a la ZBE inactiva de La Calzada y estación de aire con picos de PM10."
+      },
+      {
+        "id": "noise-08",
+        "name": "Av. de Pablo Iglesias",
+        "official_noise_2022_rank": 11,
+        "in_official_top11": true,
+        "barrios": "El Coto · L'Arena · El Bibio",
+        "overlap_vision_cero": true,
+        "axis_length_m": 1096,
+        "vertices": 41,
+        "notes": "11.º eje acústico (2022). Avenida urbana de alto flujo en El Coto con siniestros frecuentes en cruces sin visibilidad despejada (daylighting)."
+      },
+      {
+        "id": "noise-12",
+        "name": "Av. de Portugal",
+        "official_noise_2022_rank": null,
+        "in_official_top11": false,
+        "barrios": "Laviada · El Polígono · Poniente",
+        "overlap_vision_cero": true,
+        "axis_length_m": 1882,
+        "vertices": 71,
+        "notes": "Eje arterial oeste-centro con siniestralidad VRU en cruces con Carlos Marx y desvío de la Línea 18 de EMTUSA."
+      },
+      {
+        "id": "noise-13",
+        "name": "Av. de Schulz",
+        "official_noise_2022_rank": null,
+        "in_official_top11": false,
+        "barrios": "Centro · El Llano · Pumarín · Contrueces",
+        "overlap_vision_cero": true,
+        "axis_length_m": 1505,
+        "vertices": 70,
+        "notes": "Eje norte-sur estructurante de El Llano con carril bus-taxi en tramo central y alta intensidad de tráfico urbano."
+      },
+      {
+        "id": "noise-14",
+        "name": "Av. de Galicia",
+        "official_noise_2022_rank": null,
+        "in_official_top11": false,
+        "barrios": "El Natahoyo · La Calzada",
+        "overlap_vision_cero": false,
+        "axis_length_m": 865,
+        "vertices": 39,
+        "notes": "Arteria oeste que une Poniente/Natahoyo con Cuatro Caminos con tráfico pesado portuario y paso de EMTUSA."
+      },
+      {
+        "id": "noise-15",
+        "name": "Av. de Castilla",
+        "official_noise_2022_rank": null,
+        "in_official_top11": false,
+        "barrios": "L'Arena · El Bibio · Les Mestes",
+        "overlap_vision_cero": true,
+        "axis_length_m": 513,
+        "vertices": 19,
+        "notes": "Continuación este de Av. de la Costa hacia El Bibio, El Molinón y Somió; alta siniestralidad en cruces."
+      },
+      {
+        "id": "noise-16",
+        "name": "Av. de Oviedo y Ctra. Carbonera",
+        "official_noise_2022_rank": null,
+        "in_official_top11": false,
+        "barrios": "Ceares · Contrueces · Montevil · Roces",
+        "overlap_vision_cero": true,
+        "axis_length_m": 2714,
+        "vertices": 202,
+        "notes": "Corredor de acceso sur-este y conexión AS-II/Roces con clúster recurrente de siniestralidad."
+      },
+      {
+        "id": "noise-17",
+        "name": "Av. Gaspar García Laviana",
+        "official_noise_2022_rank": null,
+        "in_official_top11": false,
+        "barrios": "El Llano · Pumarín · El Polígono · Ceares",
+        "overlap_vision_cero": true,
+        "axis_length_m": 1424,
+        "vertices": 132,
+        "notes": "Gran ronda interior este-oeste con múltiples carriles, velocidad elevada y siniestralidad recurrente."
+      },
+      {
+        "id": "noise-18",
+        "name": "Av. José Manuel Palacio / C/ Sanz Crespo",
+        "official_noise_2022_rank": null,
+        "in_official_top11": false,
+        "barrios": "Laviada · Moreda · El Natahoyo · La Calzada",
+        "overlap_vision_cero": true,
+        "axis_length_m": 2658,
+        "vertices": 179,
+        "notes": "Eje de conexión oeste (antigua Av. Juan Carlos I / Esclavistas) y borde sur de la ZBE de La Calzada."
       }
     ],
     "sources_evaluated": [
@@ -1630,6 +1765,2558 @@
         "name": "Ocio nocturno",
         "share_note": "Zonas céntricas y casco histórico",
         "detail": "Focos estacionales y de fin de semana en Centro, Cimavilla y Fomento que agravan el indicador nocturno Lnoche."
+      }
+    ]
+  },
+  "public_transport": {
+    "meta": {
+      "generated_at": "2027-01-01",
+      "policy": "100 % datos reales verificados en fuentes oficiales (Memorias EMTUSA 2019–2025, Open Data Gijón, GBFS 3.0 Fifteen/Inurba, Renfe Data CKAN, GTFS y GTFS-RT).",
+      "bus_stops_geojson": "data/bus_stops.geojson",
+      "aparcabicis_geojson": "data/aparcabicis.geojson",
+      "guppy_points_geojson": "data/guppy_points.geojson"
+    },
+    "emtusa": {
+      "summary": {
+        "year": 2025,
+        "viajeros_2025": 23526491,
+        "viajeros_2024": 22276766,
+        "viajeros_2019": 18913049,
+        "crecimiento_vs_2024_pct": 5.61,
+        "crecimiento_vs_2019_pct": 24.4,
+        "km_2025": 5002417,
+        "trips_2025": 461442,
+        "velocidad_comercial_kmh": 14.75,
+        "ocupacion_pct": 47.02,
+        "lineas_total": 23,
+        "lineas_diurnas": 18,
+        "lineas_nocturnas": 5,
+        "nota_nocturnas_2025": "En 2025 se incorporan además Búho 5 (Tremañes–Humedal, 7.079 usos) y Búho 6 (Somió–Humedal, 4.128 usos) junto a Búhos 1–4.",
+        "paradas_oficiales": 672,
+        "paradas_osm_mapeadas": 537,
+        "red_km": 224.6,
+        "carriles_bus_osm_count": 5,
+        "carriles_bus_osm_km": 1.63,
+        "flota_memoria_2025": 90,
+        "flota_electricos_2025": 10,
+        "flota_hibridos_2025": 23,
+        "flota_diesel_2025": 57,
+        "flota_edad_media_2025": 7.86,
+        "flota_opendata_2026": 93,
+        "flota_plazas_2026": 7862,
+        "satisfaccion": 8.1,
+        "satisfaccion_muestra_n": 1300,
+        "quejas_2025": 734,
+        "quejas_2024": 935,
+        "quejas_variacion_pct": -21.5,
+        "ingresos_m_eur": 30.65,
+        "recaudacion_m_eur": 11.66,
+        "subvenciones_m_eur": 17.57,
+        "beneficio_neto_m_eur": 2.55,
+        "cobertura_tarifaria_pct": 41.8,
+        "cobertura_tarifaria_2024_pct": 29.2,
+        "plantilla_2025": 376,
+        "conductores_2025": 320
+      },
+      "annual_series": [
+        {
+          "year": 2018,
+          "viajeros": 18622600,
+          "km": 4899380,
+          "velocidad_kmh": 14.07,
+          "ocupacion_pct": 38.33,
+          "trips": 456572,
+          "single_tickets": 3412814,
+          "pass_validations": 15209786,
+          "municipal_contribution_eur": 8950400
+        },
+        {
+          "year": 2019,
+          "viajeros": 18913049,
+          "km": 4885147,
+          "velocidad_kmh": 14.08,
+          "ocupacion_pct": 39.2,
+          "trips": 455514,
+          "single_tickets": 3405791,
+          "pass_validations": 15507258,
+          "municipal_contribution_eur": 9250400
+        },
+        {
+          "year": 2020,
+          "viajeros": 10902551,
+          "km": 4109533,
+          "velocidad_kmh": 14.11,
+          "ocupacion_pct": 27.28,
+          "trips": 374767,
+          "single_tickets": 2266367,
+          "pass_validations": 8636184,
+          "municipal_contribution_eur": 10750400
+        },
+        {
+          "year": 2021,
+          "viajeros": 12822798,
+          "km": 4616152,
+          "velocidad_kmh": 14.04,
+          "ocupacion_pct": 28.6,
+          "trips": 423847,
+          "single_tickets": 2036801,
+          "pass_validations": 10785997,
+          "municipal_contribution_eur": 10750400
+        },
+        {
+          "year": 2022,
+          "viajeros": 15589899,
+          "km": 4888521,
+          "velocidad_kmh": 14.17,
+          "ocupacion_pct": 32.57,
+          "trips": 453725,
+          "single_tickets": 1857692,
+          "pass_validations": 13732207,
+          "municipal_contribution_eur": 11211400
+        },
+        {
+          "year": 2023,
+          "viajeros": 19770876,
+          "km": 4937629,
+          "velocidad_kmh": 14.45,
+          "ocupacion_pct": 40.83,
+          "trips": 458914,
+          "single_tickets": 1549232,
+          "pass_validations": 18215982,
+          "municipal_contribution_eur": 12491100
+        },
+        {
+          "year": 2024,
+          "viajeros": 22276766,
+          "km": 5011116,
+          "velocidad_kmh": 14.73,
+          "ocupacion_pct": 45.25,
+          "trips": 465927,
+          "single_tickets": 1495487,
+          "pass_validations": 20781279,
+          "municipal_contribution_eur": 14666666.66
+        },
+        {
+          "year": 2025,
+          "viajeros": 23526491,
+          "km": 5002417,
+          "velocidad_kmh": 14.75,
+          "ocupacion_pct": 47.02,
+          "trips": 461442,
+          "single_tickets": 1650057,
+          "pass_validations": 21876434,
+          "municipal_contribution_eur": 15062666.66
+        }
+      ],
+      "lines_2025": [
+        {
+          "code": "L1",
+          "official_id": "EL01",
+          "nombre": "Cerillero – Hospital de Cabueñes",
+          "viajeros_2025": 3970498,
+          "viajeros_2024": 3854124,
+          "viajeros_2023": 3389285,
+          "variacion_pct": 3.02,
+          "share_pct": 16.88,
+          "note": ""
+        },
+        {
+          "code": "L12",
+          "official_id": "EL12",
+          "nombre": "Cerillero – Contrueces",
+          "viajeros_2025": 3757792,
+          "viajeros_2024": 3657241,
+          "viajeros_2023": 3186417,
+          "variacion_pct": 2.75,
+          "share_pct": 15.97,
+          "note": ""
+        },
+        {
+          "code": "L15",
+          "official_id": "EL15",
+          "nombre": "Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 3484894,
+          "viajeros_2024": 3119863,
+          "viajeros_2023": 2722842,
+          "variacion_pct": 11.7,
+          "share_pct": 14.81,
+          "note": ""
+        },
+        {
+          "code": "L10",
+          "official_id": "EL10",
+          "nombre": "Pumarín – Hospital de Cabueñes",
+          "viajeros_2025": 2968124,
+          "viajeros_2024": 2827137,
+          "viajeros_2023": 2538531,
+          "variacion_pct": 4.99,
+          "share_pct": 12.62,
+          "note": ""
+        },
+        {
+          "code": "L4",
+          "official_id": "EL04",
+          "nombre": "El Lauredal – Campus Universitario (100 % eléctrica)",
+          "viajeros_2025": 1542359,
+          "viajeros_2024": 1465332,
+          "viajeros_2023": 1350225,
+          "variacion_pct": 5.26,
+          "share_pct": 6.56,
+          "note": "Primera línea 100 % eléctrica de Asturias"
+        },
+        {
+          "code": "L6",
+          "official_id": "EL06",
+          "nombre": "El Musel – Polígono de Porceyo",
+          "viajeros_2025": 1460001,
+          "viajeros_2024": 1311185,
+          "viajeros_2023": 1176096,
+          "variacion_pct": 11.35,
+          "share_pct": 6.21,
+          "note": ""
+        },
+        {
+          "code": "L18",
+          "official_id": "EL18",
+          "nombre": "Nuevo Gijón – Hospital de Cabueñes",
+          "viajeros_2025": 1429996,
+          "viajeros_2024": 1388372,
+          "viajeros_2023": 1229913,
+          "variacion_pct": 3.0,
+          "share_pct": 6.08,
+          "note": ""
+        },
+        {
+          "code": "L20",
+          "official_id": "EL20",
+          "nombre": "Nuevo Roces – Somió (La Pipa)",
+          "viajeros_2025": 1094610,
+          "viajeros_2024": 1068352,
+          "viajeros_2023": 953498,
+          "variacion_pct": 2.46,
+          "share_pct": 4.65,
+          "note": ""
+        },
+        {
+          "code": "L16",
+          "official_id": "EL16",
+          "nombre": "Estación Ferrocarril – Vega",
+          "viajeros_2025": 910967,
+          "viajeros_2024": 870355,
+          "viajeros_2023": 781687,
+          "variacion_pct": 4.67,
+          "share_pct": 3.87,
+          "note": ""
+        },
+        {
+          "code": "L2",
+          "official_id": "EL02",
+          "nombre": "El Corte Inglés – Hospital de Cabueñes",
+          "viajeros_2025": 771455,
+          "viajeros_2024": 734181,
+          "viajeros_2023": 661831,
+          "variacion_pct": 5.08,
+          "share_pct": 3.28,
+          "note": ""
+        },
+        {
+          "code": "L14",
+          "official_id": "EL14",
+          "nombre": "Sotiello/P. Somonte – Infanzón",
+          "viajeros_2025": 502583,
+          "viajeros_2024": 458452,
+          "viajeros_2023": 420769,
+          "variacion_pct": 9.63,
+          "share_pct": 2.14,
+          "note": ""
+        },
+        {
+          "code": "L24",
+          "official_id": "EL24",
+          "nombre": "San Andrés/Monteana – La Pedrera/Mareo",
+          "viajeros_2025": 459577,
+          "viajeros_2024": 416654,
+          "viajeros_2023": 385511,
+          "variacion_pct": 10.3,
+          "share_pct": 1.95,
+          "note": ""
+        },
+        {
+          "code": "L25",
+          "official_id": "EL25",
+          "nombre": "Tremañes – Infanzón",
+          "viajeros_2025": 415594,
+          "viajeros_2024": 379025,
+          "viajeros_2023": 343676,
+          "variacion_pct": 9.65,
+          "share_pct": 1.77,
+          "note": ""
+        },
+        {
+          "code": "E71",
+          "official_id": "EL71",
+          "nombre": "Gran Capitán – Hospital de Cabueñes (Exprés)",
+          "viajeros_2025": 414179,
+          "viajeros_2024": 412947,
+          "viajeros_2023": 366151,
+          "variacion_pct": 0.3,
+          "share_pct": 1.76,
+          "note": "Servicio exprés al Hospital de Cabueñes"
+        },
+        {
+          "code": "B1",
+          "official_id": "EL41",
+          "nombre": "Búho 1 (Cerillero – Humedal)",
+          "viajeros_2025": 49581,
+          "viajeros_2024": 46484,
+          "viajeros_2023": 39171,
+          "variacion_pct": 6.66,
+          "share_pct": 0.21,
+          "note": "Servicio nocturno Búho"
+        },
+        {
+          "code": "B2",
+          "official_id": "EL42",
+          "nombre": "Búho 2 (Nuevo Roces/Pumarín – Humedal)",
+          "viajeros_2025": 44577,
+          "viajeros_2024": 38091,
+          "viajeros_2023": 32997,
+          "variacion_pct": 17.03,
+          "share_pct": 0.19,
+          "note": "Servicio nocturno Búho"
+        },
+        {
+          "code": "L34",
+          "official_id": "EL34",
+          "nombre": "Humedal/Fátima – Musel",
+          "viajeros_2025": 36320,
+          "viajeros_2024": 33291,
+          "viajeros_2023": 26766,
+          "variacion_pct": 9.1,
+          "share_pct": 0.15,
+          "note": ""
+        },
+        {
+          "code": "B3",
+          "official_id": "EL43",
+          "nombre": "Búho 3 (Contrueces/Llano/Coto – Humedal)",
+          "viajeros_2025": 33671,
+          "viajeros_2024": 31263,
+          "viajeros_2023": 23758,
+          "variacion_pct": 7.7,
+          "share_pct": 0.14,
+          "note": "Servicio nocturno Búho"
+        },
+        {
+          "code": "B4",
+          "official_id": "EL44",
+          "nombre": "Búho 4 (Vega/Viesques/Arena – Humedal)",
+          "viajeros_2025": 32244,
+          "viajeros_2024": 28622,
+          "viajeros_2023": 23452,
+          "variacion_pct": 12.65,
+          "share_pct": 0.14,
+          "note": "Servicio nocturno Búho"
+        },
+        {
+          "code": "L28",
+          "official_id": "EL28",
+          "nombre": "Humedal – El Molinón",
+          "viajeros_2025": 22397,
+          "viajeros_2024": 22160,
+          "viajeros_2023": 17949,
+          "variacion_pct": 1.07,
+          "share_pct": 0.1,
+          "note": ""
+        },
+        {
+          "code": "L40",
+          "official_id": "EL40",
+          "nombre": "Servicios Especiales",
+          "viajeros_2025": 15228,
+          "viajeros_2024": 13227,
+          "viajeros_2023": 9481,
+          "variacion_pct": 15.13,
+          "share_pct": 0.06,
+          "note": ""
+        },
+        {
+          "code": "L35",
+          "official_id": "EL35",
+          "nombre": "DRT Nuevo Roces – Hospital de Cabueñes",
+          "viajeros_2025": 11634,
+          "viajeros_2024": 10270,
+          "viajeros_2023": 9184,
+          "variacion_pct": 13.28,
+          "share_pct": 0.05,
+          "note": "Transporte a la demanda (DRT)"
+        },
+        {
+          "code": "L26",
+          "official_id": "EL26",
+          "nombre": "Gijón – Deva",
+          "viajeros_2025": 9984,
+          "viajeros_2024": 9418,
+          "viajeros_2023": 5877,
+          "variacion_pct": 6.01,
+          "share_pct": 0.04,
+          "note": ""
+        },
+        {
+          "code": "B5",
+          "official_id": "EL45",
+          "nombre": "Búho 5 (Tremañes – Humedal)",
+          "viajeros_2025": 7079,
+          "viajeros_2024": 0,
+          "viajeros_2023": 0,
+          "variacion_pct": null,
+          "share_pct": 0.03,
+          "note": "Nueva línea nocturna incorporada en 2025"
+        },
+        {
+          "code": "B6",
+          "official_id": "EL46",
+          "nombre": "Búho 6 (Somió – Humedal)",
+          "viajeros_2025": 4128,
+          "viajeros_2024": 0,
+          "viajeros_2023": 0,
+          "variacion_pct": null,
+          "share_pct": 0.02,
+          "note": "Nueva línea nocturna incorporada en 2025"
+        },
+        {
+          "code": "L21",
+          "official_id": "EL21",
+          "nombre": "Centro de Empresas – Campa Torres",
+          "viajeros_2025": 3237,
+          "viajeros_2024": 2702,
+          "viajeros_2023": 4882,
+          "variacion_pct": 19.78,
+          "share_pct": 0.01,
+          "note": ""
+        },
+        {
+          "code": "L36",
+          "official_id": "EL36",
+          "nombre": "Juvería – Casa del Mar",
+          "viajeros_2025": 3060,
+          "viajeros_2024": 3401,
+          "viajeros_2023": 3671,
+          "variacion_pct": -10.02,
+          "share_pct": 0.01,
+          "note": ""
+        }
+      ],
+      "fleet_breakdown": {
+        "memoria_2025": [
+          {
+            "type": "Eléctricos 100 %",
+            "count": 10,
+            "pct": 11.1,
+            "detail": "Línea 4 primera línea 100 % eléctrica de Asturias; electrificación de cocheras finalizada en 2025."
+          },
+          {
+            "type": "Híbridos Euro VI",
+            "count": 23,
+            "pct": 25.6,
+            "detail": "Autobuses híbridos diésel-eléctricos Euro VI."
+          },
+          {
+            "type": "Diésel",
+            "count": 57,
+            "pct": 63.3,
+            "detail": "34 Euro VI · 15 EEV · 8 Euro IV."
+          }
+        ],
+        "composition_2025": {
+          "total": 90,
+          "standard": 62,
+          "articulated": 28,
+          "low_floor_pct": 100,
+          "ramp_pct": 100,
+          "mean_age_years": 7.86,
+          "mean_age_2024": 8.8
+        },
+        "opendata_2026_update": {
+          "as_of": "2026-12-21",
+          "source_url": "https://opendata.gijon.es/descargar.php?id=939&tipo=JSON",
+          "total": 93,
+          "standard": 62,
+          "articulated": 28,
+          "microbus": 3,
+          "electric_100pct": 10,
+          "hybrid": 23,
+          "diesel": 60,
+          "total_places": 7862,
+          "mean_age_years": 8.49,
+          "note": "Incorpora 3 microbuses Indcar-Iveco Euro VI E matriculados el 31/08/2026."
+        }
+      },
+      "conecta_shift": {
+        "trigger_date": "2025-07-01",
+        "jun_2025_pct": 12.17,
+        "nov_2025_pct": 54.13,
+        "dec_2025_pct": 53.29,
+        "annual_uses_2025": 6671722,
+        "yoy_pct": 234.4,
+        "context": "Hasta el 30 jun 2025 rigió rebaja del 50 % (30 % MITMA + 20 % Ayto. Gijón, RDL 8/2023 y RDL 1/2025). El 1 jul 2025 EMTUSA volvió a tarifas oficiales sin bonificación al no activar la ZBE exigida por el Estado; la tarjeta ConeCTA del CTA quedó como único título con descuento estatal, disparándose del 12,17 % de viajes en junio 2025 al 54,13 % en noviembre 2025 (6.671.722 usos anuales, +234,4 % vs 2024).",
+        "monthly_2025": [
+          {
+            "month": "Ene",
+            "total_pax": 1869751,
+            "cta_pax": 205023,
+            "cta_pct": 10.97
+          },
+          {
+            "month": "Feb",
+            "total_pax": 1822018,
+            "cta_pax": 214066,
+            "cta_pct": 11.75
+          },
+          {
+            "month": "Mar",
+            "total_pax": 1945507,
+            "cta_pax": 227806,
+            "cta_pct": 11.71
+          },
+          {
+            "month": "Abr",
+            "total_pax": 1913942,
+            "cta_pax": 220912,
+            "cta_pct": 11.54
+          },
+          {
+            "month": "May",
+            "total_pax": 2002938,
+            "cta_pax": 230615,
+            "cta_pct": 11.51
+          },
+          {
+            "month": "Jun",
+            "total_pax": 1938291,
+            "cta_pax": 235858,
+            "cta_pct": 12.17
+          },
+          {
+            "month": "Jul",
+            "total_pax": 2095747,
+            "cta_pax": 560377,
+            "cta_pct": 26.74
+          },
+          {
+            "month": "Ago",
+            "total_pax": 2102796,
+            "cta_pax": 778229,
+            "cta_pct": 37.01
+          },
+          {
+            "month": "Sep",
+            "total_pax": 1932178,
+            "cta_pax": 886429,
+            "cta_pct": 45.88
+          },
+          {
+            "month": "Oct",
+            "total_pax": 2062334,
+            "cta_pax": 1049223,
+            "cta_pct": 50.88
+          },
+          {
+            "month": "Nov",
+            "total_pax": 1927770,
+            "cta_pax": 1043538,
+            "cta_pct": 54.13
+          },
+          {
+            "month": "Dic",
+            "total_pax": 1913219,
+            "cta_pax": 1019646,
+            "cta_pct": 53.29
+          }
+        ],
+        "fare_titles": [
+          {
+            "title": "Billete Ordinario",
+            "until_2025_06_30_eur": 1.5,
+            "from_2025_07_01_eur": 1.5,
+            "delta_pct": 0.0
+          },
+          {
+            "title": "Bono Bus (Normal)",
+            "until_2025_06_30_eur": 0.38,
+            "from_2025_07_01_eur": 0.75,
+            "delta_pct": 97.4
+          },
+          {
+            "title": "Bono Menor 26 años",
+            "until_2025_06_30_eur": 0.35,
+            "from_2025_07_01_eur": 0.7,
+            "delta_pct": 100.0
+          },
+          {
+            "title": "Bono Mayor 65 años",
+            "until_2025_06_30_eur": 0.35,
+            "from_2025_07_01_eur": 0.7,
+            "delta_pct": 100.0
+          },
+          {
+            "title": "Bono Social Reducido",
+            "until_2025_06_30_eur": 0.16,
+            "from_2025_07_01_eur": 0.32,
+            "delta_pct": 100.0
+          },
+          {
+            "title": "Bono Social Gratuito",
+            "until_2025_06_30_eur": 0.0,
+            "from_2025_07_01_eur": 0.0,
+            "delta_pct": 0.0
+          },
+          {
+            "title": "Abono Mensual",
+            "until_2025_06_30_eur": 19.85,
+            "from_2025_07_01_eur": 39.7,
+            "delta_pct": 100.0
+          },
+          {
+            "title": "Abono Mensual <26 / >65 años",
+            "until_2025_06_30_eur": 15.25,
+            "from_2025_07_01_eur": 30.5,
+            "delta_pct": 100.0
+          },
+          {
+            "title": "Abono Semestral",
+            "until_2025_06_30_eur": 93.25,
+            "from_2025_07_01_eur": 186.5,
+            "delta_pct": 100.0
+          },
+          {
+            "title": "Abono Anual",
+            "until_2025_06_30_eur": 155.4,
+            "from_2025_07_01_eur": 310.8,
+            "delta_pct": 100.0
+          },
+          {
+            "title": "Menores de 17 años (Tarjeta Ciudadana)",
+            "until_2025_06_30_eur": 0.0,
+            "from_2025_07_01_eur": 0.0,
+            "delta_pct": 0.0
+          },
+          {
+            "title": "Tarjeta ConeCTA (CTA, tope 30 €/mes)",
+            "until_2025_06_30_eur": 0.45,
+            "from_2025_07_01_eur": 0.45,
+            "delta_pct": 0.0
+          }
+        ]
+      },
+      "antibunching_2026": {
+        "opendata_id": 934,
+        "source_url": "https://opendata.gijon.es/descargar.php?id=934&tipo=JSON",
+        "period": "2026-07-29 a 2026-12-31",
+        "total_alarms": 86348,
+        "top_lines": [
+          {
+            "line": 1,
+            "code": "L1",
+            "alarms": 24441,
+            "share_pct": 28.3
+          },
+          {
+            "line": 15,
+            "code": "L15",
+            "alarms": 19638,
+            "share_pct": 22.7
+          },
+          {
+            "line": 12,
+            "code": "L12",
+            "alarms": 17306,
+            "share_pct": 20.0
+          },
+          {
+            "line": 10,
+            "code": "L10",
+            "alarms": 11492,
+            "share_pct": 13.3
+          },
+          {
+            "line": 18,
+            "code": "L18",
+            "alarms": 4194,
+            "share_pct": 4.9
+          },
+          {
+            "line": 4,
+            "code": "L4",
+            "alarms": 2652,
+            "share_pct": 3.1
+          },
+          {
+            "line": 16,
+            "code": "L16",
+            "alarms": 2298,
+            "share_pct": 2.7
+          },
+          {
+            "line": 2,
+            "code": "L2",
+            "alarms": 1844,
+            "share_pct": 2.1
+          },
+          {
+            "line": 6,
+            "code": "L6",
+            "alarms": 1308,
+            "share_pct": 1.5
+          },
+          {
+            "line": 30,
+            "code": "L30",
+            "alarms": 769,
+            "share_pct": 0.9
+          }
+        ],
+        "note": "Las Memorias no publican un % numérico de puntualidad, pero EMTUSA publica en OpenData (id=934) las alarmas horarias de antisolapamiento (bus bunching): 86.348 alarmas entre jul y dic 2026, concentradas en L1 (24.441), L15 (19.638), L12 (17.306) y L10 (11.492)."
+      },
+      "realtime_transparency": {
+        "probe_date": "2027-01-01T19:25Z",
+        "legacy_busgijontr": {
+          "url": "https://datos.gijon.es/doc/transporte/busgijontr.json",
+          "http_status": 502,
+          "status": "caido_retirado",
+          "in_official_catalog": false,
+          "note": "El servidor antiguo datos.gijon.es/doc/transporte/* devuelve 502 Bad Gateway y ha sido retirado del catálogo oficial de datos abiertos (784 datasets en opendata.gijon.es/descargar.php?id=721&tipo=JSON)."
+        },
+        "siri_api": {
+          "url": "https://emtusasiri.pub.gijon.es/emtusasiri/",
+          "http_status": 401,
+          "status": "cerrado_oauth2",
+          "cors_acao": "*",
+          "note": "OAuth2 privado (clientId:clientSecret + usuario/contraseña); NO accesible públicamente desde navegador ni sin credenciales.",
+          "google_maps_note": "La Memoria EMTUSA 2025 (p. 74) confirma integración GTFS-RT con Google Maps y la Memoria 2024 (p. 55) despliegue de SIRI, pero no hay URL pública sin autenticación de posiciones GPS en tiempo real en datos abiertos municipales."
+        },
+        "open_cors_endpoints": [
+          {
+            "id": 939,
+            "name": "Flota EMTUSA",
+            "url": "https://opendata.gijon.es/descargar.php?id=939&tipo=JSON",
+            "frequency": "Anual (actualizado 2026-12-21)",
+            "cors_open": true,
+            "detail": "93 vehículos, 7862 plazas."
+          },
+          {
+            "id": 935,
+            "name": "Ocupación por parada EMTUSA",
+            "url": "https://opendata.gijon.es/descargar.php?id=935&tipo=JSON",
+            "frequency": "Cada hora",
+            "cors_open": true,
+            "detail": "35009 registros/snapshot, 80 buses activos y 555 paradas."
+          },
+          {
+            "id": 934,
+            "name": "Alarmas antisolapamiento (bus bunching)",
+            "url": "https://opendata.gijon.es/descargar.php?id=934&tipo=JSON",
+            "frequency": "Cada hora",
+            "cors_open": true,
+            "detail": "86348 alarmas registradas (jul–dic 2026)."
+          },
+          {
+            "id": 733,
+            "name": "Avisos e incidencias de movilidad",
+            "url": "https://opendata.gijon.es/descargar.php?id=733&tipo=JSON",
+            "frequency": "Cada hora",
+            "cors_open": true,
+            "detail": "Cortes de tráfico, obras y afecciones al transporte público actualizados cada hora."
+          }
+        ]
+      }
+    },
+    "gijonbici_2025": {
+      "summary": {
+        "trips_2025": 456325,
+        "trips_2024": 302651,
+        "yoy_24_25_pct": 50.8,
+        "monthly_avg_2025": 38027,
+        "monthly_avg_2024": 25221,
+        "peak_month": "Jul 2025",
+        "peak_month_trips": 48359,
+        "avg_trips_per_bike_day": 4.63,
+        "peak_trips_per_bike_day": 5.8,
+        "fleet_ebikes": 250,
+        "stations_total": 47,
+        "stations_with_charging": 31,
+        "total_docks_gbfs": 593,
+        "memoria_2025_pdf": "https://drupal.gijon.es/sites/default/files/2026-04/GIJ%C3%93N%20BICI_MEMORIA%202025-REVISADA.pdf",
+        "memoria_2024_pdf": "https://drupal.gijon.es/sites/default/files/2025-04/Memoria%20anual%20Gij%C3%B3n%20Bici%202024.pdf"
+      },
+      "monthly_trips_2025": [
+        {
+          "month": "Ene",
+          "trips": 30106
+        },
+        {
+          "month": "Feb",
+          "trips": 29139
+        },
+        {
+          "month": "Mar",
+          "trips": 33743
+        },
+        {
+          "month": "Abr",
+          "trips": 35388
+        },
+        {
+          "month": "May",
+          "trips": 39701
+        },
+        {
+          "month": "Jun",
+          "trips": 46632
+        },
+        {
+          "month": "Jul",
+          "trips": 48359
+        },
+        {
+          "month": "Ago",
+          "trips": 46188
+        },
+        {
+          "month": "Sep",
+          "trips": 40375
+        },
+        {
+          "month": "Oct",
+          "trips": 42188
+        },
+        {
+          "month": "Nov",
+          "trips": 32984
+        },
+        {
+          "month": "Dic",
+          "trips": 31522
+        }
+      ],
+      "top_3_stations_2025": [
+        "Plaza Mayor",
+        "Playa de Poniente",
+        "Plaza Humedal"
+      ],
+      "top_15_stations_2025": [
+        "Plaza Mayor",
+        "Playa de Poniente",
+        "Plaza Humedal",
+        "Fábrica del Gas",
+        "Cuatro Caminos",
+        "Las Mestas",
+        "Los Fresnos",
+        "Gloria Fuertes",
+        "Codema",
+        "Juan Botas",
+        "Carretera del Obispo",
+        "Estación Sanz Crespo",
+        "La Escalerona",
+        "Cristasa",
+        "Velázquez"
+      ],
+      "gbfs_live": {
+        "version": "3.0",
+        "provider": "Fifteen / Inurba (GijónBici)",
+        "cors_open": true,
+        "browser_direct_fetch_ok": true,
+        "station_information_url": "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/station_information.json",
+        "station_status_url": "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/station_status.json",
+        "system_information_url": "https://gbfs.omega.fifteen.eu/gbfs/3.0/gijon/en/system_information.json",
+        "caveat": "El manifiesto gbfs.json lista URLs en api.omega.fifteen.eu (devuelven HTTP 401); sustituyendo el host por gbfs.omega.fifteen.eu todas las rutas devuelven HTTP 200 sin autenticación y con Access-Control-Allow-Origin: *.",
+        "snapshot_totals": {
+          "stations_count": 47,
+          "total_capacity": 593,
+          "vehicles_available": 95,
+          "docks_available": 402,
+          "empty_stations_zero_bikes": 12,
+          "full_stations_zero_docks": 0
+        }
+      }
+    },
+    "aparcabicis": {
+      "official_pmus_count": 189,
+      "osm_count": 130,
+      "osm_with_capacity": 97,
+      "osm_known_places": 829,
+      "dedup_threshold_m": 20,
+      "matched_both_count": 41,
+      "only_official_count": 148,
+      "only_osm_count": 89,
+      "total_unique_locations": 278,
+      "geojson_file": "data/aparcabicis.geojson",
+      "official_source": "Ayuntamiento de Gijón — Open Data id=828 (PMUS KML, 2019-03-14)",
+      "official_url": "https://opendata.gijon.es/descargar.php?id=828&tipo=KML",
+      "osm_source": "OpenStreetMap (Overpass API)",
+      "note": "El dataset municipal oficial contiene 189 puntos geolocalizados del PMUS sin nombres ni número de horquillas/plazas (última actualización en catálogo: marzo 2019). Complementa los 130 nodos OSM (97 con capacidad = 829 plazas)."
+    },
+    "rail": {
+      "summary": {
+        "stations_concejo_count": 11,
+        "daily_weekday_movements_gijon": 6595,
+        "gijon_share_asturias_pct": 13.2,
+        "sanz_crespo_daily_pax": 4429,
+        "calzada_daily_pax": 1672,
+        "asturias_weekday_iberian_boardings": 17623,
+        "asturias_weekday_metric_boardings": 7408,
+        "asturias_cercanias_2023": ">9.000.000 viajeros (+36 % interanual tras abonos gratuitos e integración FEVE en jul 2023)",
+        "asturias_cercanias_2024": "~8.400.000 viajeros (ligero descenso por obras integrales de vía en Gijón–El Berrón–Laviana e incidencias de puntualidad)",
+        "asturias_av_ld_pajares": ">1.000.000 viajeros anuales tras la apertura de la Variante de Pajares",
+        "reliability_note": "Incidencias recurrentes en infraestructura Adif, material rodante limitado y obras de renovación integral en ancho métrico (Gijón–El Berrón–Laviana) penalizan la puntualidad y generan supresiones en hora punta."
+      },
+      "lines": [
+        {
+          "line": "C1",
+          "gauge": "Ancho Ibérico (1.668 mm)",
+          "corridor": "Gijón-Sanz Crespo – Oviedo – Mieres – Pola de Lena – Puente de los Fierros",
+          "weekday_trains_per_dir_from_gijon": 41,
+          "sunday_trains_per_dir": 20,
+          "duration_gijon_oviedo_min": "25–33 (med 32)",
+          "headway_weekday_min": "~27 (30–60 valle / 60 dom)",
+          "duration_gijon_pola_lena_min": "57–73 (med 71; 33 trenes/sentido)",
+          "duration_gijon_fierros_min": "78–93 (med 85; 9 trenes/sentido)"
+        },
+        {
+          "line": "C4",
+          "gauge": "Ancho Métrico / FEVE (1.000 mm)",
+          "corridor": "Gijón-Sanz Crespo – Candás – Avilés – Pravia – Cudillero",
+          "weekday_trains_per_dir_from_gijon": 32,
+          "sunday_trains_per_dir": 31,
+          "duration_gijon_aviles_min": "44–49 (med 47; 30 trenes/sentido)",
+          "headway_weekday_min": "~33 (Avilés) / ~60 (Cudillero)",
+          "duration_gijon_cudillero_min": "106–110 (10 trenes lab / 3 dom)"
+        },
+        {
+          "line": "C5",
+          "gauge": "Ancho Métrico / FEVE (1.000 mm)",
+          "corridor": "Gijón-Sanz Crespo – El Berrón – Langreo – Pola de Laviana",
+          "weekday_trains_per_dir_from_gijon": 17,
+          "sunday_trains_per_dir": 16,
+          "duration_gijon_berron_min": "25–32 (med 32)",
+          "duration_gijon_laviana_min": "68–83 (med 83)",
+          "headway_weekday_min": "60"
+        },
+        {
+          "line": "C5a",
+          "gauge": "Ancho Métrico / FEVE (1.000 mm)",
+          "corridor": "Gijón-Sanz Crespo – El Berrón – Oviedo (semidirecto AM)",
+          "weekday_trains_per_dir_from_gijon": 14,
+          "sunday_trains_per_dir": 0,
+          "duration_gijon_oviedo_min": "53",
+          "headway_weekday_min": "60 (solo laborables)"
+        },
+        {
+          "line": "AVE / AVLO / Intercity",
+          "gauge": "Alta Velocidad / Ibérico (Variante de Pajares)",
+          "corridor": "Gijón-Sanz Crespo – Oviedo – León – Madrid-Chamartín (1 prolongado a Alicante)",
+          "weekday_trains_per_dir_from_gijon": 6,
+          "duration_gijon_madrid_min": "219–242 (3h39m–4h02m)",
+          "breakdown_weekday": "3 AVE + 1 AVLO + 2 Intercity (+ 4 Regional/IC a León/Valladolid)"
+        },
+        {
+          "line": "MD (Media Distancia / Regional)",
+          "gauge": "Ancho Ibérico (1.668 mm)",
+          "corridor": "Gijón-Sanz Crespo – Oviedo – León – Valladolid",
+          "weekday_trains_per_dir_from_gijon": 4,
+          "sunday_trains_per_dir": 4,
+          "headway_weekday_min": "Servicios regionales / Intercity coordinados",
+          "breakdown_weekday": "4 servicios Regional / Intercity por sentido hacia León y Valladolid."
+        }
+      ],
+      "stations": [
+        {
+          "code": "15410",
+          "name": "Gijón-Sanz Crespo",
+          "gauge": "ibérico + métrico",
+          "lines": [
+            "C1",
+            "C4",
+            "C5",
+            "C5a",
+            "AVE/AVLO/IC",
+            "MD"
+          ],
+          "lat": 43.537743,
+          "lon": -5.675904,
+          "trenes_dia": 210,
+          "viajeros_dia_iberico": 2784,
+          "viajeros_dia_metrico": 1645,
+          "viajeros_dia_laborable": 4429,
+          "share_gijon_pct": 67.2
+        },
+        {
+          "code": "15401",
+          "name": "Calzada de Asturias",
+          "gauge": "ibérico",
+          "lines": [
+            "C1"
+          ],
+          "lat": 43.53542,
+          "lon": -5.702095,
+          "trenes_dia": 82,
+          "viajeros_dia_iberico": 1672,
+          "viajeros_dia_metrico": 0,
+          "viajeros_dia_laborable": 1672,
+          "share_gijon_pct": 25.4
+        },
+        {
+          "code": "15303",
+          "name": "Monteana",
+          "gauge": "ibérico",
+          "lines": [
+            "C1"
+          ],
+          "lat": 43.520827,
+          "lon": -5.746368,
+          "trenes_dia": 67,
+          "viajeros_dia_iberico": 111,
+          "viajeros_dia_metrico": 0,
+          "viajeros_dia_laborable": 111,
+          "share_gijon_pct": 1.7
+        },
+        {
+          "code": "15302",
+          "name": "Serín",
+          "gauge": "ibérico",
+          "lines": [
+            "C1"
+          ],
+          "lat": 43.504836,
+          "lon": -5.781918,
+          "trenes_dia": 67,
+          "viajeros_dia_iberico": 106,
+          "viajeros_dia_metrico": 0,
+          "viajeros_dia_laborable": 106,
+          "share_gijon_pct": 1.6
+        },
+        {
+          "code": "15400",
+          "name": "Veriña",
+          "gauge": "ibérico + métrico",
+          "lines": [
+            "C1",
+            "C4"
+          ],
+          "lat": 43.541561,
+          "lon": -5.722783,
+          "trenes_dia": 132,
+          "viajeros_dia_iberico": 61,
+          "viajeros_dia_metrico": 28,
+          "viajeros_dia_laborable": 89,
+          "share_gijon_pct": 1.3
+        },
+        {
+          "code": "05403",
+          "name": "Tremañes-Langreo",
+          "gauge": "métrico",
+          "lines": [
+            "C5"
+          ],
+          "lat": 43.5305,
+          "lon": -5.7082,
+          "trenes_dia": 22,
+          "viajeros_dia_iberico": 0,
+          "viajeros_dia_metrico": 67,
+          "viajeros_dia_laborable": 67,
+          "share_gijon_pct": 1.0
+        },
+        {
+          "code": "05203",
+          "name": "Tremañes-Carreño",
+          "gauge": "métrico",
+          "lines": [
+            "C4"
+          ],
+          "lat": 43.5349,
+          "lon": -5.7135,
+          "trenes_dia": 65,
+          "viajeros_dia_iberico": 0,
+          "viajeros_dia_metrico": 50,
+          "viajeros_dia_laborable": 50,
+          "share_gijon_pct": 0.8
+        },
+        {
+          "code": "05407",
+          "name": "Pinzales",
+          "gauge": "métrico",
+          "lines": [
+            "C5"
+          ],
+          "lat": 43.5024,
+          "lon": -5.7145,
+          "trenes_dia": 22,
+          "viajeros_dia_iberico": 0,
+          "viajeros_dia_metrico": 49,
+          "viajeros_dia_laborable": 49,
+          "share_gijon_pct": 0.7
+        },
+        {
+          "code": "05409",
+          "name": "Aguda",
+          "gauge": "métrico",
+          "lines": [
+            "C5"
+          ],
+          "lat": 43.4892,
+          "lon": -5.7136,
+          "trenes_dia": 22,
+          "viajeros_dia_iberico": 0,
+          "viajeros_dia_metrico": 11,
+          "viajeros_dia_laborable": 11,
+          "share_gijon_pct": 0.2
+        },
+        {
+          "code": "05405",
+          "name": "Sotiello",
+          "gauge": "métrico",
+          "lines": [
+            "C5"
+          ],
+          "lat": 43.5162,
+          "lon": -5.7136,
+          "trenes_dia": 22,
+          "viajeros_dia_iberico": 0,
+          "viajeros_dia_metrico": 6,
+          "viajeros_dia_laborable": 6,
+          "share_gijon_pct": 0.1
+        },
+        {
+          "code": "05204",
+          "name": "Centro de Transportes",
+          "gauge": "métrico",
+          "lines": [
+            "C4"
+          ],
+          "lat": 43.5378,
+          "lon": -5.7204,
+          "trenes_dia": 16,
+          "viajeros_dia_iberico": 0,
+          "viajeros_dia_metrico": 5,
+          "viajeros_dia_laborable": 5,
+          "share_gijon_pct": 0.1
+        }
+      ],
+      "metrotren_intermodal": {
+        "current_terminal": "Estación provisional Gijón-Sanz Crespo (en servicio desde 2011; alejada del centro histórico).",
+        "tunnel_excavated_km": 3.86,
+        "tunnel_excavated_years": "2003–2006",
+        "tunnel_extension_km": 2.57,
+        "stations_planned": 7,
+        "tunnel_note": "Túnel ferroviario excavado entre 2003 y 2006 (3,86 km hasta El Bibio/Viesques, sin servicio comercial tras >20 años); ampliación proyectada de 2,57 km hasta Campus y Hospital de Cabueñes.",
+        "intermodal_moreda_phase1": "Convenio tripartito (MITMA/Adif, Principado de Asturias y Ayto. de Gijón) formalizado y publicado en BOE (primavera 2026) para la Fase 1 (>50 M€): demolición del viaducto de Carlos Marx, reordenación de viales/colectores y pozo de cruce subterráneo para enlazar el túnel del Metrotrén con la futura Estación Intermodal de Moreda. Puesta en servicio completa proyectada para la próxima década.",
+        "phase1_budget_note": ">50 M€ · Convenio tripartito BOE 2026 (derribo viaducto Carlos Marx + pozo de cruce)",
+        "nodes": [
+          {
+            "id": "mt-01-calzada",
+            "name": "Metrotrén · La Calzada",
+            "stage": "existing_station",
+            "status": "En servicio (C1 Calzada de Asturias · acceso Oeste)",
+            "osm_ref": "way/272210254"
+          },
+          {
+            "id": "mt-02-intermodal",
+            "name": "Metrotrén · Estación Intermodal (Moreda / Sanz Crespo)",
+            "stage": "intermodal_planned",
+            "status": "Estación provisional Sanz Crespo / Proyecto Intermodal Moreda",
+            "osm_ref": "way/84658593"
+          },
+          {
+            "id": "mt-03-plaza-europa",
+            "name": "Metrotrén · Plaza de Europa / El Humedal",
+            "stage": "tunnel_no_station",
+            "status": "Estación subterránea prevista; Intercambiador El Humedal descartado en 2024 (-2,5 M€ EU)",
+            "osm_ref": "node/9729331593"
+          },
+          {
+            "id": "mt-04-el-bibio",
+            "name": "Metrotrén · El Bibio",
+            "stage": "structure_built_closed",
+            "status": "Obra civil estructural ejecutada frente a Plaza de Toros, estación sin abrir (~33.500 hab.)",
+            "osm_ref": "node/9729331592"
+          },
+          {
+            "id": "mt-05-viesques",
+            "name": "Metrotrén · Viesques / Bernueces",
+            "stage": "tunnel_terminus_planned",
+            "status": "Extremo este del túnel excavado (prevista con disuasorio 750 plazas)",
+            "osm_ref": "way/1058836032:end"
+          },
+          {
+            "id": "mt-06-campus",
+            "name": "Metrotrén · Universidad / Campus de Gijón",
+            "stage": "projected",
+            "status": "Parada proyectada en la ampliación este hacia Campus Universitario / Laboral",
+            "osm_ref": "node/9729331594"
+          },
+          {
+            "id": "mt-07-cabuenes",
+            "name": "Metrotrén · Hospital de Cabueñes",
+            "stage": "projected",
+            "status": "Terminal oriental proyectada junto al Hospital Universitario de Cabueñes",
+            "osm_ref": "node/9729331597"
+          }
+        ]
+      },
+      "realtime_gtfs_rt": {
+        "http_status": 200,
+        "cors_open": false,
+        "browser_direct_fetch_ok": false,
+        "vehicle_positions_url": "https://gtfsrt.renfe.com/vehicle_positions.json",
+        "trip_updates_url": "https://gtfsrt.renfe.com/trip_updates.json",
+        "alerts_url": "https://gtfsrt.renfe.com/alerts.json",
+        "live_trains_spain_sample": 345,
+        "live_trains_asturias_sample": 26,
+        "note": "Los feeds GTFS-RT oficiales de Renfe son abiertos sin API key (HTTP 200), pero NO envían Access-Control-Allow-Origin, por lo que no pueden consultarse directamente desde el navegador (requieren snapshot en GitHub Actions o proxy)."
+      }
+    },
+    "shared_mobility": {
+      "meta": {
+        "generated_at": "2027-01-01",
+        "guppy_points_geojson": "data/guppy_points.geojson",
+        "opendata_gijon_datasets": 0
+      },
+      "guppy": {
+        "operator": "Guppy (Guppy Mobility S.L.)",
+        "service_type": "Carsharing 100% eléctrico (free-floating en Zona Guppy + puntos exclusivos + interprovincial)",
+        "website": "https://www.guppy.es/carsharing/asturias/gijon/",
+        "summary": {
+          "total_points": 34,
+          "total_spaces": 108,
+          "available_snapshot": 54,
+          "geolocated_points": 29,
+          "geolocated_spaces": 94,
+          "osm_car_sharing_nodes": 12,
+          "public_realtime_api": false
+        },
+        "coverage_asturias": [
+          "Gijón",
+          "Oviedo",
+          "Avilés",
+          "Aeropuerto de Asturias (Hotel Arias)",
+          "Parque Principado"
+        ],
+        "coverage_interprovincial": [
+          "Cantabria (Santander, Torrelavega, Aeropuerto)",
+          "País Vasco (Bilbao, San Sebastián)",
+          "Madrid (ciudad, Atocha, Chamartín, Aeropuerto)"
+        ],
+        "fleet_models": [
+          "Renault Zoe",
+          "Nissan Leaf",
+          "Dacia Spring",
+          "Tesla Model 3 (flota interprovincial/premium)"
+        ],
+        "key_zones_included": [
+          "Casco urbano de Gijón",
+          "Hospital de Cabueñes",
+          "Parque Tecnológico de Gijón",
+          "Universidad Laboral / Milla del Conocimiento"
+        ],
+        "ora_parking_rule": "Aparcamiento gratuito en zona azul (ORA) dentro de la Zona Guppy de Gijón sin tique (salvo normativa específica en vehículos Tesla o trayectos interprovinciales).",
+        "tariffs_2026": {
+          "source_url": "https://www.guppy.es/tarifas/",
+          "pay_per_use": {
+            "first_10_km_eur_km": 1.0,
+            "remaining_km_eur_km": 0.3,
+            "standby_eur_min": 0.05,
+            "free_reservation_min": 20,
+            "night_standby_00_06_eur_min": 0.0,
+            "night_standby_condition": "Importe final del alquiler >= 20 €",
+            "daily_cap_eur": 60.0,
+            "interprovincial_surcharge_eur": 25.0
+          },
+          "bono_ahorro_100": {
+            "first_10_km_eur_km": 0.66,
+            "remaining_km_eur_km": 0.19,
+            "standby_eur_min": 0.03,
+            "daily_cap_eur": 40.0,
+            "interprovincial_surcharge_eur": 15.0
+          }
+        },
+        "points_table": [
+          {
+            "name": "Acuario - Gijón",
+            "plazas_totales": 2,
+            "plazas_disponibles_snapshot": 1
+          },
+          {
+            "name": "Ateneo de La Calzada - Gijón",
+            "plazas_totales": 1,
+            "plazas_disponibles_snapshot": 1
+          },
+          {
+            "name": "Bellavista - Gijón",
+            "plazas_totales": 5,
+            "plazas_disponibles_snapshot": 4
+          },
+          {
+            "name": "Campo de Golf La Llorea - Gijón",
+            "plazas_totales": 1,
+            "plazas_disponibles_snapshot": 1
+          },
+          {
+            "name": "Casa Rosada Calle Alesón - Gijón",
+            "plazas_totales": 5,
+            "plazas_disponibles_snapshot": 4
+          },
+          {
+            "name": "Casa Rosada Calle Maternidad - Gijón",
+            "plazas_totales": 5,
+            "plazas_disponibles_snapshot": 2
+          },
+          {
+            "name": "CC Los Fresnos - 1ª Planta - Abierto de 9h a 24h - Gijón",
+            "plazas_totales": 6,
+            "plazas_disponibles_snapshot": 3
+          },
+          {
+            "name": "Cimadevilla Iglesia de San Pedro - Gijón",
+            "plazas_totales": 7,
+            "plazas_disponibles_snapshot": 0
+          },
+          {
+            "name": "CMI El Coto - Gijón",
+            "plazas_totales": 4,
+            "plazas_disponibles_snapshot": 4
+          },
+          {
+            "name": "CMI El Llano - Gijón",
+            "plazas_totales": 1,
+            "plazas_disponibles_snapshot": 1
+          },
+          {
+            "name": "CMI La Arena - Gijón",
+            "plazas_totales": 1,
+            "plazas_disponibles_snapshot": 1
+          },
+          {
+            "name": "CMI Pumarín Gijón Sur - Gijón",
+            "plazas_totales": 1,
+            "plazas_disponibles_snapshot": 0
+          },
+          {
+            "name": "Complejo Deportivo Moreda Natahoyo - Gijón",
+            "plazas_totales": 1,
+            "plazas_disponibles_snapshot": 0
+          },
+          {
+            "name": "Cámara de Comercio - Abierto Lunes - Viernes: 7-22h, Sábado: 7-15h - Gijón",
+            "plazas_totales": 2,
+            "plazas_disponibles_snapshot": 2
+          },
+          {
+            "name": "El Corte Inglés - 1ª Planta - Abierto de 10h a 22h de Lunes a Sábado - Gijón",
+            "plazas_totales": 3,
+            "plazas_disponibles_snapshot": 1
+          },
+          {
+            "name": "EPI Aulario Norte - Gijón",
+            "plazas_totales": 5,
+            "plazas_disponibles_snapshot": 2
+          },
+          {
+            "name": "EPI Ed.Polivalente - Gijón",
+            "plazas_totales": 5,
+            "plazas_disponibles_snapshot": 1
+          },
+          {
+            "name": "Escalera 12 Playa San Lorenzo - Gijón",
+            "plazas_totales": 1,
+            "plazas_disponibles_snapshot": 1
+          },
+          {
+            "name": "Estación de tren Sanz Crespo - Gijón",
+            "plazas_totales": 4,
+            "plazas_disponibles_snapshot": 4
+          },
+          {
+            "name": "Fundación Municipal de la Cultura Antiguo Instituto Jovellanos - Gijón",
+            "plazas_totales": 2,
+            "plazas_disponibles_snapshot": 1
+          },
+          {
+            "name": "Instalaciones Municipales Piti - Gijón",
+            "plazas_totales": 4,
+            "plazas_disponibles_snapshot": 0
+          },
+          {
+            "name": "Las Mestas RGCC CHAS Viesques - Gijón",
+            "plazas_totales": 5,
+            "plazas_disponibles_snapshot": 2
+          },
+          {
+            "name": "Milla del Conocimiento - Gijón",
+            "plazas_totales": 4,
+            "plazas_disponibles_snapshot": 1
+          },
+          {
+            "name": "Palacio de Deportes de La Guía - Gijón",
+            "plazas_totales": 5,
+            "plazas_disponibles_snapshot": 2
+          },
+          {
+            "name": "Parking Fábrica del gas – 1ª Planta – Gijón",
+            "plazas_totales": 4,
+            "plazas_disponibles_snapshot": 3
+          },
+          {
+            "name": "Parking Jovellanos (Plaza 6 Agosto) - 1ª Planta - Abierto 24h - Gijón",
+            "plazas_totales": 5,
+            "plazas_disponibles_snapshot": 5
+          },
+          {
+            "name": "Parking Público El Molinón - Gijón",
+            "plazas_totales": 1,
+            "plazas_disponibles_snapshot": 1
+          },
+          {
+            "name": "Parque Infantil de Tráfico - Gijón",
+            "plazas_totales": 1,
+            "plazas_disponibles_snapshot": 1
+          },
+          {
+            "name": "Piscinas de El Llano - Gijón",
+            "plazas_totales": 2,
+            "plazas_disponibles_snapshot": 0
+          },
+          {
+            "name": "Plaza de La Serena - Gijón",
+            "plazas_totales": 3,
+            "plazas_disponibles_snapshot": 0
+          },
+          {
+            "name": "Policía Local de Gijón - Gijón",
+            "plazas_totales": 1,
+            "plazas_disponibles_snapshot": 0
+          },
+          {
+            "name": "Puerto Deportivo 1 - Playa Poniente - Gijón",
+            "plazas_totales": 4,
+            "plazas_disponibles_snapshot": 3
+          },
+          {
+            "name": "Puerto Deportivo 2 - Playa Poniente - Gijón",
+            "plazas_totales": 3,
+            "plazas_disponibles_snapshot": 2
+          },
+          {
+            "name": "Puerto Deportivo 3 - Playa Poniente - Gijón",
+            "plazas_totales": 4,
+            "plazas_disponibles_snapshot": 0
+          }
+        ],
+        "api_audit": {
+          "public_vehicle_realtime_api": false,
+          "endpoints_tested": [
+            {
+              "url": "https://api.guppy.es/",
+              "http_status": 403,
+              "cors": null,
+              "note": "Backend privado de la app móvil (acceso denegado sin credenciales; no publica feed GBFS)."
+            },
+            {
+              "url": "https://www.guppy.es/wp-json/wp/v2/pages/5202",
+              "http_status": 200,
+              "cors": "dynamic (Access-Control-Allow-Origin: https://oxm.es)",
+              "bytes": 72052,
+              "note": "WordPress REST API de la página de Gijón: incluye en content.rendered la tabla HTML con los 34 puntos exclusivos, 108 plazas totales y disponibilidad por punto (actualizada en servidor)."
+            },
+            {
+              "url": "https://www.guppy.es/carsharing/asturias/gijon/",
+              "http_status": 200,
+              "cors": null,
+              "bytes": 415274,
+              "note": "Página oficial con tabla de 34 puntos exclusivos (108 plazas)."
+            }
+          ],
+          "opendata_gijon_datasets": 0
+        }
+      },
+      "vmp_movivia_hoppy": {
+        "local_operator": "Movivia Ops.",
+        "local_operator_web": "https://www.movivia.es/ (HTTP 200, 97 KB; foco corporativo/consultoría/venta micromovilidad)",
+        "transition_dec_2026": {
+          "previous_partner": "Bird Rides, Inc.",
+          "new_partner": "Hoppy (compañía belga · https://behoppy.eu)",
+          "status": "Transición operativa iniciada en diciembre de 2026 tras el cese de actividad de Bird en España; despliegue progresivo previsto de ~300 patinetes eléctricos Hoppy (verde/blanco con intermitentes y batería intercambiable) operados localmente por Movivia Ops.",
+          "planned_fleet_size": 300,
+          "sources": [
+            "El Comercio (dic 2026)",
+            "miGijón (dic 2026)",
+            "ScootRadar (dic 2026)",
+            "behoppy.eu"
+          ]
+        },
+        "tariffs_reference": {
+          "status": "Tarifas exactas de Gijón gestionadas exclusivamente dentro de la app Hoppy (no publicadas en web ni en pricing_plans GBFS).",
+          "hoppy_spain_reference": "Desbloqueo ~1,00 € + 0,25–0,37 €/min según ciudad/modelo y pases temporales en app."
+        },
+        "municipal_regulation_gijon": {
+          "max_speed_kmh": 25,
+          "min_age_shared_app": 18,
+          "min_age_general_vmp": 15,
+          "helmet_mandatory": true,
+          "sidewalks_and_pedestrian_zones": "Prohibida circulación y estacionamiento en aceras, Muro de San Lorenzo y Cimadevilla.",
+          "centro_ban_june_2026": {
+            "signal": "R-118 (prohibición acceso VMP)",
+            "streets_affected": "Ejes centrales de alta densidad peatonal y bus (entorno C/ Uría, Capuchinos, Begoña, Plaza del Carmen).",
+            "oxm_critique": "OXM denunció el 29/05/2026 (https://oxm.es/2026/05/29/vmp-en-el-centro-una-restriccin-arbitraria-que-no-mejora-la-seguridad-vial/) que la ordenanza vigente es de 2002 (no contempla VMP), que se aplicó sin estadísticas oficiales ni paso por el Consejo Sectorial de Movilidad y que penaliza a repartidores precarios mientras el 90%+ de atropellos en el centro corresponden a coches y motos."
+          }
+        },
+        "api_and_gbfs_audit": {
+          "opendata_gijon_vmp_datasets": 0,
+          "osm_vmp_parking_nodes": 0,
+          "hoppy_gbfs_status": {
+            "platform": "ATOM Mobility (*.rideatom.com)",
+            "listed_in_mobilitydata_systems_csv": false,
+            "behoppy_cities_sitemap_spain": [
+              "almeria (única ciudad española publicada en behoppy.eu/related_city-sitemap.xml; Gijón aún no aparece)"
+            ],
+            "endpoints_tested": [
+              {
+                "url": "https://hoppy.rideatom.com/gbfs/gijon/v3.0/gbfs",
+                "http_status": 400,
+                "cors": "dynamic (https://oxm.es)",
+                "note": "El servidor ATOM Mobility existe y refleja CORS, pero exige system_id numérico (aún no publicado para Gijón)."
+              },
+              {
+                "url": "https://hoppy.rideatom.com/gbfs/gijon/v2.3/gbfs",
+                "http_status": 404,
+                "cors": "dynamic (https://oxm.es)",
+                "note": "No existe."
+              }
+            ]
+          },
+          "bird_legacy_gbfs_forensic_audit": {
+            "auto_discovery_url": "https://mds.bird.co/gbfs/v2/public/gijon/gbfs.json",
+            "listed_in_mobilitydata_systems_csv": true,
+            "http_status": 200,
+            "cors": "dynamic (Access-Control-Allow-Origin: https://oxm.es)",
+            "gbfs_version": "2.3",
+            "live_snapshot_findings": {
+              "vehicles_in_free_bike_status": 36,
+              "e_bikes": 20,
+              "e_scooters": 16,
+              "spatial_cluster_lat": [
+                43.53204,
+                43.53351
+              ],
+              "spatial_cluster_lon": [
+                -5.68731,
+                -5.68619
+              ],
+              "forensic_interpretation": "Los 36 vehículos remanentes (100%) están concentrados en una manzana de ~100 m en el Polígono Industrial de Mora Garay (nave/base logística de Movivia), confirmando empíricamente la retirada de la flota Bird de las calles de Gijón durante el relevo a Hoppy.",
+              "stations_in_station_information": 0,
+              "pricing_plans_count": 0,
+              "geofencing_zones_count": 4,
+              "geofencing_url": "https://mds.bird.co/gbfs/v2/public/gijon/geofencing_zones.json"
+            }
+          }
+        }
+      }
+    }
+  },
+  "private_vehicle": {
+    "meta": {
+      "generated_at": "2027-01-01",
+      "parkings_geojson": "data/parkings_gijon.geojson",
+      "total_parkings_geojson": 61,
+      "total_spaces_geojson": 14215,
+      "opendata_catalog_audited_datasets": 784,
+      "transporte_sector_datasets": 188,
+      "catalog_endpoint": "https://opendata.gijon.es/descargar.php?id=721&tipo=JSON"
+    },
+    "fleet_padron": {
+      "source": "Ayuntamiento de Gijón · Padrón Municipal de Vehículos (opendata.gijon.es ids 1010–1033, actualización abril 2025)",
+      "turismos_series": [
+        {
+          "year": 2023,
+          "turismos": 121299,
+          "dataset_id": 1010
+        },
+        {
+          "year": 2024,
+          "turismos": 121695,
+          "yoy_pct": 0.33,
+          "dataset_id": 1018
+        },
+        {
+          "year": 2025,
+          "turismos": 122971,
+          "yoy_pct": 1.05,
+          "dataset_id": 1026
+        }
+      ],
+      "turismos_growth_2023_2025": {
+        "delta": 1672,
+        "pct": 1.38
+      },
+      "breakdown_2025": {
+        "turismos": 122971,
+        "motocicletas": 21165,
+        "camiones_y_furgonetas": 9499,
+        "ciclomotores": 4495,
+        "tractores": 2824,
+        "remolques": 1457,
+        "semiremolques": 798,
+        "autobuses": 682,
+        "total_vehiculos": 163891,
+        "turismos_mas_camiones": 132470
+      },
+      "motorization_rates": {
+        "oxm_pmus_baseline_2020": {
+          "cars_and_vans": 120808,
+          "per_1000_inhabitants": 445,
+          "note": "Cifra de referencia del PMUS / estudios OXM (142.000 plazas para 120.808 turismos y furgonetas = 1,17 plazas/vehículo)."
+        },
+        "padron_2025_estimated": {
+          "turismos_2025": 122971,
+          "turismos_per_1000_hab_approx": 457.9,
+          "total_vehicles_2025": 163891,
+          "total_vehicles_per_1000_hab_approx": 610.3,
+          "pop_reference_note": "Referencia padrón municipal ~268.561 hab. (INE 2024)."
+        }
+      }
+    },
+    "parking_supply": {
+      "waffle_oxm": {
+        "total_spaces": 142000,
+        "cars_and_vans": 120808,
+        "spaces_per_vehicle": 1.17,
+        "private_spaces_pct": 74.2,
+        "private_spaces_approx": 105364,
+        "street_public_spaces_pct": 25.8,
+        "street_public_spaces_approx": 36636,
+        "pmus_2022_2032_removed_spaces": 1463,
+        "pmus_removed_pct_of_street": 4.0,
+        "pmus_removed_pct_of_total": 1.0,
+        "abandoned_vehicles_oxm": 217,
+        "abandoned_outside_ora_pct": 94.5,
+        "abandoned_inside_ora_pct": 5.5
+      },
+      "underground_rotation_id453": {
+        "facilities_count": 24,
+        "known_total_spaces_subset": 4466,
+        "known_rotation_spaces_subset": 2057,
+        "realtime_occupancy_api": false
+      },
+      "underground_residents_id451": {
+        "facilities_count": 7,
+        "total_spaces": 1647
+      },
+      "surface_lots_id452": {
+        "lots_count_2019": 59,
+        "total_spaces_2019": 9446,
+        "major_disuasorios_examples": [
+          {
+            "name": "El Molinón (Sur/Este)",
+            "spaces": 1050,
+            "free": true
+          },
+          {
+            "name": "Palacio de Deportes / Feria de Muestras",
+            "spaces": 990,
+            "free": true
+          },
+          {
+            "name": "La Calzada / Cuatro Caminos",
+            "spaces": 800,
+            "free": true
+          },
+          {
+            "name": "Av. de Portugal (reconstruido 2 niveles · 2026)",
+            "spaces": 486,
+            "previous_spaces": 278,
+            "net_new_spaces": 208,
+            "budget_eur": 4500000,
+            "cost_per_net_space_eur": 21635,
+            "free": true
+          },
+          {
+            "name": "Milla del Conocimiento / Campus–Cabueñes (bolsas superficie)",
+            "spaces": 2236,
+            "total_area_spaces_pmus": 6000,
+            "free": true
+          }
+        ]
+      },
+      "av_portugal_case": {
+        "name": "Av. de Portugal (reconstruido 2 niveles · 2026)",
+        "spaces": 486,
+        "previous_spaces": 278,
+        "net_new_spaces": 208,
+        "budget_eur": 4500000,
+        "cost_per_net_space_eur": 21635,
+        "free": true,
+        "funding": "Fondos NextGenerationEU",
+        "emtusa_l18_impact": "El desvío en bucle de la Línea 18 de EMTUSA (abril 2026) penaliza los tiempos de viaje de Nuevo Gijón y El Polígono para dar cobertura al parking.",
+        "oxm_url": "https://oxm.es/2026/04/29/cambio-a-peor-en-la-linea-18-de-emtusa/"
+      },
+      "geojson_summary": {
+        "total_features": 61,
+        "free_facilities_count": 35,
+        "total_spaces_declared": 14215,
+        "by_type": {
+          "subterraneo_rotacion": 19,
+          "centro_comercial": 5,
+          "subterraneo_residentes": 7,
+          "disuasorio": 4,
+          "superficie_gran_bolsa": 13,
+          "superficie_campus": 12,
+          "superficie_ora": 1
+        }
+      }
+    },
+    "ora_regulated_parking": {
+      "manager": "Empresa Mixta de Tráfico (C/ Ezcurdia, 56)",
+      "sectors_count": 13,
+      "sectors_list": [
+        "Zona 1",
+        "Zona 10",
+        "Zona 11",
+        "Zona 12",
+        "Zona 13",
+        "Zona 2",
+        "Zona 3",
+        "Zona 4",
+        "Zona 5",
+        "Zona 6",
+        "Zona 7",
+        "Zona 8",
+        "Zona 9"
+      ],
+      "estimated_spaces": {
+        "min": 5000,
+        "max": 6000,
+        "note": "Aproximadamente 5.000–6.000 plazas en superficie reguladas (13 sectores)."
+      },
+      "schedule": {
+        "weekdays": "Lunes a viernes: 09:00–14:00 y 16:00–20:00",
+        "saturday": "Sábados: 09:00–14:00",
+        "sunday_holidays": "Domingos y festivos: gratuito"
+      },
+      "tariffs_reference": {
+        "blue_zone_eur_hour": 0.95,
+        "max_stay_hours": 9,
+        "max_daily_eur": 8.55,
+        "fine_cancellation_approx_eur": 7.0,
+        "payment_apps": [
+          "Telpark",
+          "ElParking"
+        ],
+        "planned_color_reform": "Ordenanza proyecta esquema multizona (azul, verde, naranja, roja) para diferenciar rotación y residentes."
+      },
+      "oxm_policy_critique": {
+        "source": "https://oxm.es/2024/05/22/xixon-free-parking/",
+        "key_points": [
+          "Levantar la restricción por etiqueta ambiental en ORA supuso un retroceso para la calidad del aire.",
+          "Retirar el límite de 1 tarjeta ORA por familia devuelve coches de larga estancia a la calle, anulando la rotación y convirtiendo la ORA en un impuesto sin servicio.",
+          "La oferta gratuita en superficie desincentiva el uso de garajes subterráneos ya infrautilizados (ej. Parking Av. Castilla).",
+          "El 97,2 % de los 217 vehículos abandonados documentados por OXM ocupan calle gratuita fuera de zona ORA."
+        ]
+      }
+    },
+    "special_parking_and_ev": {
+      "pmr_spaces_id449": {
+        "count": 399,
+        "updated": "2019-03-14",
+        "cors": "*"
+      },
+      "moto_zones_id450": {
+        "count": 254,
+        "updated": "2019-03-14",
+        "cors": "*"
+      },
+      "loading_unloading_id826": {
+        "count": 227,
+        "updated": "2019-03-14",
+        "cors": "*"
+      },
+      "zonas_30_id842": {
+        "segments_count": 20,
+        "updated": "2019-03-27",
+        "cors": "*"
+      },
+      "ev_charging": {
+        "opendata_gijon_id795_2019": 9,
+        "osm_overpass_2027": 70,
+        "gap_factor": 7.8,
+        "top_operators_osm": [
+          {
+            "operator": "EDP",
+            "stations": 25
+          },
+          {
+            "operator": "Sin especificar",
+            "stations": 23
+          },
+          {
+            "operator": "Iberdrola",
+            "stations": 5
+          },
+          {
+            "operator": "Eranovum",
+            "stations": 5
+          },
+          {
+            "operator": "Zunder",
+            "stations": 4
+          },
+          {
+            "operator": "Endesa",
+            "stations": 3
+          },
+          {
+            "operator": "IBIL",
+            "stations": 1
+          },
+          {
+            "operator": "TotalEnergies",
+            "stations": 1
+          },
+          {
+            "operator": "Galp",
+            "stations": 1
+          },
+          {
+            "operator": "Repsol",
+            "stations": 1
+          }
+        ],
+        "note": "El catálogo abierto municipal (id=795) está congelado en 2019 con solo 9 puntos, frente a 70 estaciones de recarga mapeadas en OpenStreetMap."
+      },
+      "taxis_id539": {
+        "licenses": 306,
+        "cors": "*"
+      }
+    },
+    "oxm_externalities_crossref": {
+      "abandoned_vehicles": {
+        "total": 217,
+        "outside_ora_count": 205,
+        "outside_ora_pct": 94.5,
+        "inside_ora_count": 12,
+        "inside_ora_pct": 5.5,
+        "note": "205 de 217 vehículos abandonados (94.5 %) ocupan aparcamiento gratuito en superficie fuera de zona ORA."
+      },
+      "speed_campaigns": {
+        "total_points": 12,
+        "green_compliant_points": 0,
+        "critical_points": 4,
+        "sample_vehicles": 600,
+        "note": "0 de 12 puntos medidos con radar Bushnell cumplen el límite 20/30 (4 en nivel crítico/extremo)."
+      },
+      "noise_exposure_2022": {
+        "over_55_lden_pop": 170585,
+        "over_55_lden_pct": 62.6,
+        "over_50_lnight_pop": 113201,
+        "over_50_lnight_pct": 41.5,
+        "over_65_lden_pop": 3174,
+        "note": "El 62.6 % de la población (170.585 habitantes) supera los 55 dB Lden. con el tráfico rodado como fuente dominante."
+      },
+      "pedestrian_sidewalks_caminar_2026": {
+        "sidewalks_rating_mean": 2.61,
+        "sidewalks_fail_pct": 44.8,
+        "wider_free_sidewalks_demand_pct": 44.8,
+        "sidewalks_inventory_pieces": 35,
+        "sidewalks_inventory_pct": 34.7,
+        "excess_traffic_crossing_pct": 19.3,
+        "speed_crossing_pct": 16.0,
+        "cars_not_yielding_pct": 8.0,
+        "note": "Invasión y estrechez de aceras (<1,80 m), coches mal aparcados y tráfico/velocidad son las principales denuncias de Caminar Gijón/Xixón 2026."
+      },
+      "fixed_radars": {
+        "total_systems": 26,
+        "fijo": 23,
+        "tramo": 1,
+        "foto_rojo": 2,
+        "pedagogicos_informativos": 14
+      }
+    },
+    "transparency_gaps": {
+      "realtime_parking_occupancy": {
+        "exists": false,
+        "legacy_url": "https://datos.gijon.es/doc/transporte/aparcamientos.json",
+        "http_status": 502,
+        "note": "https://datos.gijon.es/doc/transporte/aparcamientos.json -> HTTP 502"
+      },
+      "traffic_counts_imd": {
+        "exists": false,
+        "legacy_url": "https://datos.gijon.es/doc/transporte/trafico.json",
+        "http_status": 502,
+        "note": "https://datos.gijon.es/doc/transporte/trafico.json -> HTTP 502"
+      },
+      "traffic_fines": {
+        "exists_post_2018": false,
+        "last_year_published": 2018,
+        "dataset_id": 661,
+        "note": "Último año publicado en catálogo: 2018."
+      },
+      "zbe_nap_dgt": {
+        "gijon_published": false,
+        "oviedo_published": true,
+        "spain_cities_published": 46,
+        "asturias_published": [
+          "Oviedo.xml"
+        ],
+        "url_checked": "https://nap.dgt.es/datex2/v3/dgt/zbe/ControledZonePublication/",
+        "note": "Gijón NO figura entre las 46 ciudades españolas con ZBE publicada en el Punto de Acceso Nacional (NAP) de la DGT; Oviedo sí está publicada."
+      },
+      "fixed_radars_municipal_dataset": {
+        "exists": false,
+        "opendata_datasets": 0
+      },
+      "ev_charging_catalog_stale": {
+        "opendata_gijon_id795_2019": 9,
+        "osm_overpass_2027": 70,
+        "gap_factor": 7.8,
+        "note": "El catálogo abierto municipal (id=795) está congelado en 2019 con solo 9 puntos, frente a 70 estaciones de recarga mapeadas en OpenStreetMap."
+      },
+      "shared_mobility_municipal_dataset": {
+        "exists": false,
+        "opendata_datasets": 0
+      }
+    },
+    "opendata_datasets_verified": [
+      {
+        "id": 453,
+        "title": "Aparcamientos Subterráneos en Rotación",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 24,
+        "url": "https://opendata.gijon.es/descargar.php?id=453&tipo=KML"
+      },
+      {
+        "id": 452,
+        "title": "Aparcamientos en Superficie",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 59,
+        "spaces": 9446,
+        "url": "https://opendata.gijon.es/descargar.php?id=452&tipo=KML"
+      },
+      {
+        "id": 451,
+        "title": "Aparcamientos para Residentes",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 7,
+        "spaces": 1647,
+        "url": "https://opendata.gijon.es/descargar.php?id=451&tipo=KML"
+      },
+      {
+        "id": 803,
+        "title": "Aparcamientos Zona ORA",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 13,
+        "url": "https://opendata.gijon.es/descargar.php?id=803&tipo=KML"
+      },
+      {
+        "id": 449,
+        "title": "Aparcamientos para personas con movilidad reducida (PMR)",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 399,
+        "url": "https://opendata.gijon.es/descargar.php?id=449&tipo=KML"
+      },
+      {
+        "id": 450,
+        "title": "Aparcamientos para motos",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 254,
+        "url": "https://opendata.gijon.es/descargar.php?id=450&tipo=KML"
+      },
+      {
+        "id": 826,
+        "title": "Aparcamientos carga y descarga",
+        "format": "KML",
+        "updated": "2019-03-14",
+        "http": 200,
+        "cors": "*",
+        "records": 227,
+        "url": "https://opendata.gijon.es/descargar.php?id=826&tipo=KML"
+      },
+      {
+        "id": 795,
+        "title": "Puntos de Recarga de Vehículos Eléctricos",
+        "format": "KML",
+        "updated": "2019-04-01",
+        "http": 200,
+        "cors": "*",
+        "records": 9,
+        "url": "https://opendata.gijon.es/descargar.php?id=795&tipo=KML"
+      },
+      {
+        "id": 842,
+        "title": "Zonas 30",
+        "format": "KML",
+        "updated": "2019-03-27",
+        "http": 200,
+        "cors": "*",
+        "records": 20,
+        "url": "https://opendata.gijon.es/descargar.php?id=842&tipo=KML"
+      },
+      {
+        "id": 539,
+        "title": "Licencias de Taxi",
+        "format": "JSON/CSV",
+        "updated": "2019-04-01",
+        "http": 200,
+        "cors": "*",
+        "records": 306,
+        "url": "https://opendata.gijon.es/descargar.php?id=539&tipo=JSON"
+      },
+      {
+        "id": 1026,
+        "title": "Padrón de Vehículos año 2025. Turismos (y 1027–1033 resto categorías)",
+        "format": "CSV/JSON",
+        "updated": "2025-04-09",
+        "http": 200,
+        "cors": "*",
+        "records": 122971,
+        "url": "https://opendata.gijon.es/descargar.php?id=1026&tipo=CSV"
+      },
+      {
+        "id": 661,
+        "title": "Multas de Tráfico (último año publicado: 2018)",
+        "format": "CSV/JSON",
+        "updated": "2019-04-01",
+        "http": 200,
+        "cors": "*",
+        "note": "Congelado desde 2018 (ids 658–661 para 2015–2018)."
+      }
+    ],
+    "oxm_studies": [
+      {
+        "title": "Xixón free parking",
+        "date": "2024-05-22",
+        "url": "https://oxm.es/2024/05/22/xixon-free-parking/",
+        "key_evidence": "140.000–142.000 plazas (74,2 % privadas) para ~120.808 turismos/furgonetas (1,17 plazas/coche). Retirar límites ORA y apostar por aparcamiento gratis empeora la rotación y vacía parkings subterráneos."
+      },
+      {
+        "title": "Aparcar en superficie: Ocupar mucho y aportar poco",
+        "date": "2024-04-17",
+        "url": "https://oxm.es/2024/04/17/aparcar-en-superficie-ocupar-mucho-y-aportar-poco/",
+        "key_evidence": "Desperdicio de suelo público por coche aparcado vs bici/bus. El PMUS 2022–2032 solo preveía suprimir 1.463 plazas en superficie (4 % de calle, 1 % del total) para ganar aceras, verde y carriles bici."
+      },
+      {
+        "title": "¿Milla del conocimiento o del aparcamiento?",
+        "date": "2025-11-05",
+        "url": "https://oxm.es/2025/11/05/milla-del-conocimiento-o-del-aparcamiento/",
+        "key_evidence": "La Milla del Conocimiento ya dispone de ~6.000 plazas según el propio PMUS; asfaltar una finca verde frente a Marina Civil (entorno BIC Laboral) carece de justificación técnica frente a la falta de bus rápido, aceras (<1 m) y conexión ciclista."
+      },
+      {
+        "title": "Cambio a peor en la línea 18 de EMTUSA (Parking Av. Portugal)",
+        "date": "2026-04-29",
+        "url": "https://oxm.es/2026/04/29/cambio-a-peor-en-la-linea-18-de-emtusa/",
+        "key_evidence": "Inversión de 4,5 M€ (NextGen) en 486 plazas (sobre un solar previo de 278 → +208 plazas netas a ~21.635 €/plaza neta) y desvío en bucle de la L18 que empeora los tiempos de viaje en Nuevo Gijón y El Polígono."
+      },
+      {
+        "title": "Abandonados (Mapa ciudadano OUM)",
+        "date": "2025-05-19",
+        "url": "https://oxm.es/2025/05/19/abandonados/",
+        "key_evidence": "217 vehículos abandonados geolocalizados ocupando espacio público gratuito (97,2 % fuera de zona ORA)."
+      },
+      {
+        "title": "¿Mejorar el tráfico o empeorar la ciudad? (Enlace de Roces AS-II / A-8)",
+        "date": "2025-11-17",
+        "url": "https://oxm.es/2025/11/17/mejorar-el-trafico-o-empeorar-la-ciudad/",
+        "key_evidence": "Ampliación de capacidad viaria para coche sin pasos de peatones ni aceras ni conexión ciclista entre Vía Verde de La Camocha y Av. Oviedo–Constitución."
+      }
+    ]
+  },
+  "fixed_radars_summary": {
+    "generated_at": "2027-01-01",
+    "scope": "Concejo de Gijón / Xixón (bbox 43.455,-5.795,43.575,-5.565)",
+    "total_systems": 26,
+    "point_radars_count": 25,
+    "section_radars_count": 1,
+    "layers": {
+      "points": "fixed_radar",
+      "sections": "fixed_radar_section"
+    },
+    "by_type": {
+      "fijo": 23,
+      "tramo": 1,
+      "foto_rojo": 2
+    },
+    "by_operator_summary": {
+      "fijos_dgt": 9,
+      "fijos_policia_local": 14,
+      "tramo_dgt": 1,
+      "foto_rojo_policia_local": 2,
+      "dgt_total": 10,
+      "municipal_total": 16
+    },
+    "by_operator_exact": {
+      "DGT": 9,
+      "DGT / Principado": 1,
+      "Ayto. Gijón / Policía Local": 15,
+      "Ayto. Gijón / Autoridad Portuaria": 1
+    },
+    "by_speed_limit": [
+      {
+        "limit_kmh": 40,
+        "count": 3
+      },
+      {
+        "limit_kmh": 50,
+        "count": 14
+      },
+      {
+        "limit_kmh": 80,
+        "count": 1
+      },
+      {
+        "limit_kmh": 90,
+        "count": 2
+      },
+      {
+        "limit_kmh": 100,
+        "count": 2
+      },
+      {
+        "limit_kmh": 120,
+        "count": 4
+      }
+    ],
+    "dgt_datex2_verified_count": 7,
+    "pedagogicos_informativos": 14,
+    "announced_pending_geolocation": [
+      "C/ Ramón y Cajal (alt. Avelino González Mallada)",
+      "C/ Anselmo Solar"
+    ],
+    "tramo_as19": {
+      "id": "radar-26-tramo-as19",
+      "layer": "fixed_radar_section",
+      "radar_type": "tramo",
+      "speed_limit": 90,
+      "road": "AS-19",
+      "name": "AS-19 · Carretera de L'Empalme a Avilés (PK 4,34–3,55)",
+      "operator": "DGT",
+      "direction": "Bidireccional (control velocidad media · REL 20197101 / 20197102)",
+      "source": "OpenStreetMap (way/1476151702 · REL 20197101/20197102) + DGT",
+      "length_m": 1059.2,
+      "dgt_datex2_id": null,
+      "barrio_id": "fresno",
+      "barrio_name": "Fresno"
+    },
+    "opendata_gijon_datasets": 0,
+    "sources": [
+      "DGT NAP DATEX2 PredefinedLocationsPublication/radares/content.xml (HTTP 200, sin CORS)",
+      "OpenStreetMap Overpass API (highway=speed_camera, enforcement=maxspeed/average_speed/traffic_signals)",
+      "Nota: opendata.gijon.es (catálogo id=721, 784 datasets) contiene 0 datasets de radares."
+    ],
+    "items": [
+      {
+        "id": "radar-01",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 120,
+        "road": "A-66",
+        "name": "Autovía Ruta de la Plata (PK 13,4 · Serín)",
+        "operator": "DGT",
+        "direction": "Sentido Gijón (decreciente)",
+        "source": "DGT DATEX2 + OpenStreetMap",
+        "length_m": null,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120429",
+        "barrio_id": "serin",
+        "barrio_name": "Serín"
+      },
+      {
+        "id": "radar-02",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 120,
+        "road": "A-66",
+        "name": "Autovía Ruta de la Plata (PK 14,31 · El Gallinal)",
+        "operator": "DGT",
+        "direction": "Sentido Oviedo / Benavente (creciente)",
+        "source": "DGT DATEX2 + OpenStreetMap",
+        "length_m": null,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120426",
+        "barrio_id": "serin",
+        "barrio_name": "Serín"
+      },
+      {
+        "id": "radar-03",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 100,
+        "road": "A-8",
+        "name": "Autovía del Cantábrico (Túnel del Infanzón · PK 378,2 / 371,2)",
+        "operator": "DGT",
+        "direction": "Sentido Galicia / Oeste",
+        "source": "DGT DATEX2 + OpenStreetMap",
+        "length_m": null,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120668",
+        "barrio_id": "deva",
+        "barrio_name": "Deva"
+      },
+      {
+        "id": "radar-04",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 100,
+        "road": "A-8",
+        "name": "Autovía del Cantábrico (Túnel del Infanzón · PK 379,7 / 372,65)",
+        "operator": "DGT",
+        "direction": "Sentido Cantabria / Este",
+        "source": "DGT DATEX2 + OpenStreetMap",
+        "length_m": null,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120669",
+        "barrio_id": "deva",
+        "barrio_name": "Deva"
+      },
+      {
+        "id": "radar-05",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 120,
+        "road": "A-8",
+        "name": "Autovía del Cantábrico (Viaducto de Somonte · PK 393,14 / 385,25)",
+        "operator": "DGT",
+        "direction": "Sentido Galicia / Oeste",
+        "source": "DGT DATEX2 + OpenStreetMap",
+        "length_m": null,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120400",
+        "barrio_id": "fresno",
+        "barrio_name": "Fresno"
+      },
+      {
+        "id": "radar-06",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 120,
+        "road": "A-8",
+        "name": "Autovía del Cantábrico (Viaducto de Somonte · PK 392,24 / 386,14)",
+        "operator": "DGT",
+        "direction": "Sentido Irún / Este",
+        "source": "DGT DATEX2 + OpenStreetMap",
+        "length_m": null,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120514",
+        "barrio_id": "tremanes",
+        "barrio_name": "Tremañes"
+      },
+      {
+        "id": "radar-07",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 80,
+        "road": "GJ-81",
+        "name": "Acceso Sur a Gijón (PK 2,025)",
+        "operator": "DGT",
+        "direction": "Entrada a Gijón (decreciente)",
+        "source": "DGT DATEX2 + OpenStreetMap",
+        "length_m": null,
+        "dgt_datex2_id": "GUID_CABINACINEMOMETRO_120544",
+        "barrio_id": "perchera-la-brana",
+        "barrio_name": "Perchera-La Braña"
+      },
+      {
+        "id": "radar-08",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 90,
+        "road": "GJ-10",
+        "name": "Ronda Oeste / Carretera Xixón–Avilés",
+        "operator": "DGT",
+        "direction": "Acceso Oeste / Tremañes",
+        "source": "OpenStreetMap + DGT",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "tremanes",
+        "barrio_name": "Tremañes"
+      },
+      {
+        "id": "radar-09",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 40,
+        "road": "AS-377",
+        "name": "Carretera de Gijón a Pola de Siero (Granda)",
+        "operator": "DGT / Principado",
+        "direction": "Travesía de Granda",
+        "source": "OpenStreetMap + DGT",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "granda",
+        "barrio_name": "Granda"
+      },
+      {
+        "id": "radar-10",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 50,
+        "road": "Urbana",
+        "name": "Av. de José Manuel Palacio (entorno Comisaría)",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Sentido La Calzada (Oeste)",
+        "source": "OpenStreetMap + Prensa local",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo"
+      },
+      {
+        "id": "radar-11",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 50,
+        "road": "Urbana",
+        "name": "Av. de José Manuel Palacio (n.º 13 / ant. Juan Carlos I)",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Sentido Centro / Este",
+        "source": "OpenStreetMap + Prensa local",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "moreda",
+        "barrio_name": "Moreda"
+      },
+      {
+        "id": "radar-12",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 50,
+        "road": "N-641",
+        "name": "Av. del Príncipe de Asturias (n.º 158)",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Sentido El Musel / Oeste",
+        "source": "OpenStreetMap + Prensa local",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo"
+      },
+      {
+        "id": "radar-13",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 50,
+        "road": "Urbana",
+        "name": "Av. de Oviedo",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Entrada urbana / Nuevo Gijón",
+        "source": "OpenStreetMap + Prensa local",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "nuevo-gijon",
+        "barrio_name": "Nuevo Gijón-La Peral"
+      },
+      {
+        "id": "radar-14",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 50,
+        "road": "AS-248",
+        "name": "Carretera de Ceares (entorno Ursulinas)",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Sentido Centro (Norte)",
+        "source": "OpenStreetMap + Prensa local",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "ceares",
+        "barrio_name": "Ceares"
+      },
+      {
+        "id": "radar-15",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 50,
+        "road": "AS-376",
+        "name": "Carretera de la Carbonera (n.º 71–73)",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Sentido Centro / Norte",
+        "source": "OpenStreetMap + Prensa local",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "montevil",
+        "barrio_name": "Montevil"
+      },
+      {
+        "id": "radar-16",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 50,
+        "road": "N-632",
+        "name": "Av. Justo del Castillo y Quintana",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Sentido Norte / El Bibio",
+        "source": "OpenStreetMap + Prensa local",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "somio",
+        "barrio_name": "Somió"
+      },
+      {
+        "id": "radar-17",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 50,
+        "road": "AS-356",
+        "name": "Carretera de Somió",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Sentido Centro / Oeste",
+        "source": "OpenStreetMap + Prensa local",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "somio",
+        "barrio_name": "Somió"
+      },
+      {
+        "id": "radar-18",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 50,
+        "road": "N-632",
+        "name": "Av. del Jardín Botánico",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Sentido Oeste / Centro",
+        "source": "OpenStreetMap + Prensa local",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "cabuenes",
+        "barrio_name": "Cabueñes"
+      },
+      {
+        "id": "radar-19",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 50,
+        "road": "Urbana",
+        "name": "Av. de Torcuato Fernández Miranda",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Sentido Este / El Bibio",
+        "source": "OpenStreetMap + Prensa local",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "el-bibio",
+        "barrio_name": "El Bibio"
+      },
+      {
+        "id": "radar-20",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 50,
+        "road": "Urbana",
+        "name": "Av. de El Llano (cruce C/ Río Nalón)",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Sentido Norte / Centro",
+        "source": "OpenStreetMap + Prensa local",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "contrueces",
+        "barrio_name": "Contrueces"
+      },
+      {
+        "id": "radar-21",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 40,
+        "road": "Urbana",
+        "name": "Av. de Roces",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Entorno Roces / Nuevo Roces",
+        "source": "OpenStreetMap",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "nuevo-roces",
+        "barrio_name": "Nuevo Roces"
+      },
+      {
+        "id": "radar-22",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 40,
+        "road": "Urbana",
+        "name": "C/ Benito Otero Martínez (Nuevo Roces)",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Acceso Nuevo Roces",
+        "source": "OpenStreetMap",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "nuevo-roces",
+        "barrio_name": "Nuevo Roces"
+      },
+      {
+        "id": "radar-23",
+        "layer": "fixed_radar",
+        "radar_type": "fijo",
+        "speed_limit": 50,
+        "road": "Urbana",
+        "name": "Ronda Interior de Gijón / Acceso El Musel",
+        "operator": "Ayto. Gijón / Autoridad Portuaria",
+        "direction": "Bidireccional",
+        "source": "OpenStreetMap",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "jove",
+        "barrio_name": "Jove"
+      },
+      {
+        "id": "radar-24",
+        "layer": "fixed_radar",
+        "radar_type": "foto_rojo",
+        "speed_limit": 50,
+        "road": "N-641",
+        "name": "Av. del Príncipe de Asturias (cruce C/ Toledo)",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Control semáforo en rojo · Sentido A-8",
+        "source": "OpenStreetMap (REL 20423001)",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "la-calzada",
+        "barrio_name": "La Calzada"
+      },
+      {
+        "id": "radar-25",
+        "layer": "fixed_radar",
+        "radar_type": "foto_rojo",
+        "speed_limit": 50,
+        "road": "Urbana",
+        "name": "Av. Gaspar García Laviana (cruce C/ Severo Ochoa)",
+        "operator": "Ayto. Gijón / Policía Local",
+        "direction": "Control semáforo en rojo · Sentido Sur",
+        "source": "OpenStreetMap (REL 20423003)",
+        "length_m": null,
+        "dgt_datex2_id": null,
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín"
+      },
+      {
+        "id": "radar-26-tramo-as19",
+        "layer": "fixed_radar_section",
+        "radar_type": "tramo",
+        "speed_limit": 90,
+        "road": "AS-19",
+        "name": "AS-19 · Carretera de L'Empalme a Avilés (PK 4,34–3,55)",
+        "operator": "DGT",
+        "direction": "Bidireccional (control velocidad media · REL 20197101 / 20197102)",
+        "source": "OpenStreetMap (way/1476151702 · REL 20197101/20197102) + DGT",
+        "length_m": 1059.2,
+        "dgt_datex2_id": null,
+        "barrio_id": "fresno",
+        "barrio_name": "Fresno"
       }
     ]
   },
@@ -2317,9 +5004,9 @@
         "fleet": 250
       },
       {
-        "label": "Jun–Jul 2025 (2 meses)",
-        "trips": 95500,
-        "fleet": 280
+        "label": "Total 2025 (oficial)",
+        "trips": 456325,
+        "fleet": 250
       }
     ],
     "peer_density": [
@@ -2396,8 +5083,8 @@
     "private_pct": 74.2,
     "street_pct": 25.8,
     "pmus_removed_pct": 1.0,
-    "abandoned_ora_pct": 2.8,
-    "abandoned_non_ora_pct": 97.2
+    "abandoned_ora_pct": 5.5,
+    "abandoned_non_ora_pct": 94.5
   },
   "policies": [
     {
@@ -2451,7 +5138,7 @@
       "status": "bloqueado",
       "date": "2025-10-18",
       "signatures_or_budget": "~770.000 € posibles (≥+100 bicis)",
-      "summary": "Pese a superar 302.000 viajes/año y picos de 49.500/mes, el Ayuntamiento bloquea la ampliación contractual alegando rigidez inexistente.",
+      "summary": "Pese a alcanzar 456.325 viajes oficiales en 2025 (+50,8 % vs 2024; pico de 48.359 en julio y 4,63 usos/bici/día), el Ayuntamiento bloquea la ampliación contractual de flota.",
       "oxm_url": "https://oxm.es/2025/10/18/mas-inversion-para-gijonbici/",
       "barrio": "Toda la ciudad"
     },
@@ -2608,11 +5295,53 @@
       "gap_note": "Disponible en CSV/JSON (última semana + histórico validado); falta integrar micro-sensores ZBE."
     },
     {
-      "dataset": "Padrón de habitantes y parque de vehículos",
+      "dataset": "GijónBici en tiempo real (GBFS 3.0 · 47 estaciones)",
+      "category": "Transporte público",
+      "status": "abierto",
+      "owner": "Ayto. Gijón / Fifteen–Inurba",
+      "gap_note": "Hallazgo positivo verificado: feed GBFS 3.0 abierto sin API key y con CORS (*) en gbfs.omega.fifteen.eu (47 estaciones, 593 anclajes en vivo)."
+    },
+    {
+      "dataset": "EMTUSA Open Data (flota, ocupación, antisolapamiento), avisos y aparcabicis",
+      "category": "Transporte público",
+      "status": "abierto",
+      "owner": "EMTUSA / Ayto. Gijón (opendata.gijon.es)",
+      "gap_note": "JSON/KML abiertos con CORS (*): flota (id=939), ocupación horaria (id=935), alarmas antisolapamiento (id=934), avisos movilidad (id=733) y 189 aparcabicis PMUS (id=828, sin actualizar desde 2019 ni nº plazas)."
+    },
+    {
+      "dataset": "Ferrocarril Renfe Cercanías Asturias (GTFS, demanda CKAN y GTFS-RT)",
+      "category": "Transporte público",
+      "status": "abierto",
+      "owner": "Renfe Data / Adif",
+      "gap_note": "GTFS estático, demanda por estación y GTFS-RT abiertos sin API key (HTTP 200), pero GTFS-RT carece de cabecera CORS para consulta directa desde navegador."
+    },
+    {
+      "dataset": "Padrón de habitantes y parque de vehículos (ids 1010–1033)",
       "category": "Demografía y motorización",
       "status": "abierto",
-      "owner": "Ayto. Gijón (datos.gijon.es)",
-      "gap_note": "CSV/JSON anual en datos.gob.es (DIR3 L01330242); portada web SPA dificulta descubrimiento."
+      "owner": "Ayto. Gijón (opendata.gijon.es)",
+      "gap_note": "CSV/JSON anual con CORS (*): serie turismos 2023–2025 (121.299 → 121.695 → 122.971) y 163.891 vehículos totales en 2025."
+    },
+    {
+      "dataset": "Aparcamientos, Zona ORA y recarga EV estáticos (ids 451–453, 803, 795)",
+      "category": "Vehículo privado",
+      "status": "abierto",
+      "owner": "Ayto. Gijón (opendata.gijon.es)",
+      "gap_note": "KML abiertos con CORS (*) pero congelados desde marzo–abril 2019: 24 parkings rotación, 7 residentes, 59 bolsas superficie, 13 sectores ORA y solo 9 puntos EV (frente a 70 en OSM)."
+    },
+    {
+      "dataset": "Radares fijos señalizados (DGT NAP DATEX2 vs catálogo municipal)",
+      "category": "Seguridad vial",
+      "status": "ciudadano",
+      "owner": "DGT NAP DATEX2 + OpenStreetMap",
+      "gap_note": "DGT publica XML DATEX2 estatal (sin CORS), pero opendata.gijon.es tiene 0 datasets de radares municipales; consolidados 26 sistemas (23 fijos, 1 tramo AS-19, 2 foto-rojo)."
+    },
+    {
+      "dataset": "Prensa y hemeroteca diaria de movilidad en Gijón (RSS)",
+      "category": "Prensa y debate",
+      "status": "ciudadano",
+      "owner": "OXM + Medios locales (fetch_press.py)",
+      "gap_note": "Agregador diario fail-safe en GitHub Actions (oxm.es, El Comercio, La Voz, miGijón, GNews + hemeroteca de siniestros) sin peticiones desde el navegador."
     },
     {
       "dataset": "Cartografía base de barrios y red viaria",
@@ -2622,11 +5351,11 @@
       "gap_note": "Servicios WFS/WMS activos, pero visores autonómicos arrastran retrasos (ej. CEIP Nuevo Roces)."
     },
     {
-      "dataset": "Memorias de uso de EMTUSA y GijónBici",
+      "dataset": "Memorias anuales de uso y finanzas de EMTUSA y GijónBici",
       "category": "Transporte público",
       "status": "pdf",
       "owner": "EMTUSA / Ayto. Gijón",
-      "gap_note": "Atrapadas en PDFs estáticos; GijónBici carece de feed GBFS abierto y omite desglose por sexo."
+      "gap_note": "Series anuales de viajeros, líneas y cuentas siguen atrapadas en PDFs; EMTUSA no publica % puntualidad y GijónBici omite desglose por sexo."
     },
     {
       "dataset": "Microdatos oficiales de siniestros DGT",
@@ -2671,18 +5400,39 @@
       "gap_note": "Sin registro municipal abierto de avisos/retiradas; OXM documenta 217 vehículos geolocalizados."
     },
     {
-      "dataset": "Telemetría, cámaras LPR y etiquetas ZBE La Calzada",
-      "category": "ZBE y Aire",
+      "dataset": "Posición GPS en tiempo real de autobuses EMTUSA (SIRI / busgijontr)",
+      "category": "Transporte público",
       "status": "cerrado",
-      "owner": "Ayto. Gijón (PRTR)",
-      "gap_note": "Cámaras y sensores pagados con fondos EU sin portal abierto, sin ordenanza y sin informe Sindicatura público."
+      "owner": "EMTUSA / Ayto. Gijón",
+      "gap_note": "Retroceso verificado: el antiguo feed abierto busgijontr.json devuelve HTTP 502 y fue retirado del catálogo; la API emtusasiri.pub.gijon.es exige OAuth2 privado (HTTP 401)."
     },
     {
-      "dataset": "Multas de tráfico geolocalizadas y actas del Consejo",
+      "dataset": "Telemetría, cámaras LPR y publicación ZBE en NAP DGT",
+      "category": "ZBE y Aire",
+      "status": "cerrado",
+      "owner": "Ayto. Gijón (PRTR) / NAP DGT",
+      "gap_note": "Cámaras y sensores sin portal abierto ni ordenanza; Gijón suma 0 ficheros en el NAP DGT de ZBE frente a 46 ciudades españolas publicadas (Oviedo SÍ figura con Oviedo.xml)."
+    },
+    {
+      "dataset": "Ocupación en tiempo real de parkings y aforos IMD de tráfico",
+      "category": "Vehículo privado",
+      "status": "cerrado",
+      "owner": "Ayto. Gijón (datos.gijon.es)",
+      "gap_note": "Brecha verificada: los antiguos endpoints abiertos aparcamientos.json y trafico.json devuelven HTTP 502 y no existe sustituto público para plazas libres ni intensidades medias diarias."
+    },
+    {
+      "dataset": "Flota compartida en tiempo real (Guppy carsharing / Movivia–Hoppy VMP)",
+      "category": "Movilidad compartida",
+      "status": "cerrado",
+      "owner": "Guppy / Movivia Ops.–Hoppy / Ayto. Gijón",
+      "gap_note": "0 datasets en opendata.gijon.es: api.guppy.es devuelve HTTP 403 (solo tabla WP de 34 puntos) y Hoppy GBFS aún no publica system_id de Gijón tras el relevo de Bird (dic 2026)."
+    },
+    {
+      "dataset": "Multas de tráfico geolocalizadas (id=661 congelado 2018) y actas del Consejo",
       "category": "Gobernanza",
       "status": "cerrado",
       "owner": "Seguridad Ciudadana / Movilidad",
-      "gap_note": "Retroceso respecto a 2016–2018 (antes abiertas en Opendatasoft); encuestas ORA/EMTUSA ocultas."
+      "gap_note": "Catálogo de multas congelado desde 2018 (ids 658–661 para 2015–2018); sin series 2019–2026 ni encuestas ORA/EMTUSA públicas."
     }
   ]
 }

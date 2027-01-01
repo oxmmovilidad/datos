@@ -1,0 +1,701 @@
+{
+  "schema_version": "1.0",
+  "audited_at": "2027-01-01T21:05:17Z",
+  "project": "OXM Dashboard Movilidad Gijón / Xixón (datos.oxm.es)",
+  "overall_score": {
+    "score_out_of_100": 74,
+    "grade": "B (Sólido en arquitectura estática y fail-safe ETL, con 3 cuellos de botella claros para producción y escalado a 9 pestañas)",
+    "subscores": {
+      "loading_and_payload": {
+        "score": 68,
+        "note": "Gzip total arranque ~900 KB es aceptable, pero 1.83 MB de JS vendor bloqueante sin defer + fetch no-store en 9 JSONs + 2 instancias MapLibre penalizan móviles."
+      },
+      "external_spof_resilience": {
+        "score": 66,
+        "note": "tile.openstreetmap.org en producción incumple la OSM Tile Usage Policy (y previewMap omite atribución ODbL); FTPS no es atómico; buen fallback en APIs live."
+      },
+      "etl_and_rgpd_hygiene": {
+        "score": 88,
+        "note": "Excelente aislamiento RGPD (0 matrículas en claro, 0 ficheros OUM crudos en Git), LKG rollback y validación estricta; riesgo puntual si oxm.es cae en runner CI limpio."
+      },
+      "frontend_runtime_stability": {
+        "score": 74,
+        "note": "safeInit y fallback WebGL muy bien resueltos, pero Promise.all all-or-nothing, 2 contextos WebGL vivos a la vez y resize ECharts sin debounce."
+      }
+    }
+  },
+  "analytics_check_oxm_es": {
+    "checked_urls": [
+      "https://oxm.es/",
+      "https://oxm.es/2025/05/19/abandonados/"
+    ],
+    "ga4_measurement_id": null,
+    "ua_id": null,
+    "gtm_id": null,
+    "third_party_analytics_found": [],
+    "wp_plugins_detected": [
+      "beautiful-and-responsive-cookie-consent",
+      "editorplus",
+      "official-mailerlite-sign-up-forms",
+      "open-user-map",
+      "posts-like-dislike",
+      "speakout",
+      "survey-maker",
+      "to-top"
+    ],
+    "conclusion": "oxm.es NO tiene actualmente ningún ID de Google Analytics (GA4/UA), ni GTM, ni Matomo/Plausible/Jetpack Stats. Solo incluye el plugin 'beautiful-and-responsive-cookie-consent' sin script de analítica conectado.",
+    "recommendation": "Si OXM quiere medir visitas en datos.oxm.es sin añadir banner intrusivo de cookies ni fricción RGPD/LSSI, usar Cloudflare Web Analytics (gratuito, sin cookies) o Umami/Plausible. Si prefiere GA4, crear propiedad nueva (G-XXXXXXXXXX) con carga condicional tras consentimiento (Consent Mode v2)."
+  },
+  "payload_and_performance": {
+    "totals": {
+      "total_web_files": 31,
+      "total_raw_bytes": 3832667,
+      "total_raw_kb": 3742.8,
+      "total_gzip_bytes": 1035370,
+      "total_gzip_kb": 1011.1
+    },
+    "by_load_phase": {
+      "server_only": {
+        "files": 1,
+        "raw_bytes": 903,
+        "gzip_bytes": 469,
+        "raw_kb": 0.9,
+        "gzip_kb": 0.5
+      },
+      "eager_boot": {
+        "files": 26,
+        "raw_bytes": 3403758,
+        "gzip_bytes": 941621,
+        "raw_kb": 3324.0,
+        "gzip_kb": 919.6
+      },
+      "lazy_below_fold": {
+        "files": 1,
+        "raw_bytes": 35683,
+        "gzip_bytes": 35678,
+        "raw_kb": 34.8,
+        "gzip_kb": 34.8
+      },
+      "lazy_on_demand": {
+        "files": 3,
+        "raw_bytes": 392323,
+        "gzip_bytes": 57602,
+        "raw_kb": 383.1,
+        "gzip_kb": 56.3
+      }
+    },
+    "by_group": {
+      "server_config": {
+        "files": 1,
+        "raw_bytes": 903,
+        "gzip_bytes": 469,
+        "raw_kb": 0.9,
+        "gzip_kb": 0.5
+      },
+      "fonts": {
+        "files": 4,
+        "raw_bytes": 106440,
+        "gzip_bytes": 106382,
+        "raw_kb": 103.9,
+        "gzip_kb": 103.9
+      },
+      "images": {
+        "files": 3,
+        "raw_bytes": 66720,
+        "gzip_bytes": 66014,
+        "raw_kb": 65.2,
+        "gzip_kb": 64.5
+      },
+      "css_app": {
+        "files": 1,
+        "raw_bytes": 72026,
+        "gzip_bytes": 12215,
+        "raw_kb": 70.3,
+        "gzip_kb": 11.9
+      },
+      "data_eager": {
+        "files": 9,
+        "raw_bytes": 902384,
+        "gzip_bytes": 150341,
+        "raw_kb": 881.2,
+        "gzip_kb": 146.8
+      },
+      "data_lazy": {
+        "files": 3,
+        "raw_bytes": 392323,
+        "gzip_bytes": 57602,
+        "raw_kb": 383.1,
+        "gzip_kb": 56.3
+      },
+      "html": {
+        "files": 1,
+        "raw_bytes": 64096,
+        "gzip_bytes": 11782,
+        "raw_kb": 62.6,
+        "gzip_kb": 11.5
+      },
+      "js_app": {
+        "files": 6,
+        "raw_bytes": 328300,
+        "gzip_bytes": 75315,
+        "raw_kb": 320.6,
+        "gzip_kb": 73.5
+      },
+      "js_vendor": {
+        "files": 2,
+        "raw_bytes": 1833941,
+        "gzip_bytes": 545957,
+        "raw_kb": 1791.0,
+        "gzip_kb": 533.2
+      },
+      "css_vendor": {
+        "files": 1,
+        "raw_bytes": 65534,
+        "gzip_bytes": 9293,
+        "raw_kb": 64.0,
+        "gzip_kb": 9.1
+      }
+    },
+    "boot_vs_lazy_analysis": {
+      "eager_boot_raw_kb": 3324.0,
+      "eager_boot_gzip_kb": 919.6,
+      "lazy_on_demand_raw_kb": 383.1,
+      "lazy_on_demand_gzip_kb": 56.3,
+      "estimated_osm_tiles_first_paint_kb": "150–300 KB (8–12 teselas PNG 256px en vista previa)",
+      "js_parse_compile_uncompressed_kb": 2111.6,
+      "blocking_scripts_note": "index.html carga 8 <script> síncronos al final de <body> (1,83 MB vendor + 328 KB app sin defer ni code-splitting por pestaña). ECharts (1,03 MB) y MapLibre (803 KB) representan el 62% del peso gzip de arranque.",
+      "no_store_cache_penalty": "app.js fetchJson() usa { cache: 'no-store' } en los 9 JSON/GeoJSON iniciales (902 KB raw / 150 KB gz), anulando el Header Cache-Control max-age=300 de web/.htaccess y forzando descarga completa en cada recarga."
+    },
+    "mobile_memory_estimate": {
+      "current_7_tabs": {
+        "dom_and_base_tab_mb": "25–35 MB (1.234 líneas HTML, 7 secciones en DOM simultáneas)",
+        "js_heap_and_geojson_mb": "40–65 MB (ECharts + MapLibre + App.datasets + copias en Web Worker MapLibre)",
+        "maplibre_webgl_instances": {
+          "count_simultaneous": 2,
+          "instances": [
+            "previewMap (#pulso, creado al arrancar)",
+            "mainMap (#mapa, creado al entrar en Mapa)"
+          ],
+          "critical_issue": "previewMap NUNCA se destruye ni se pausa al abrir #mapa; ambos cargan todas las fuentes GeoJSON (addAllSourcesAndLayers) y mantienen 2 contextos WebGL + texturas raster activas a la vez.",
+          "estimated_ram_mb": "130–220 MB en móvil (65–110 MB por instancia MapLibre + buffers GeoJSON)"
+        },
+        "echarts_instances": {
+          "mounted_on_boot": 2,
+          "max_if_all_tabs_visited": 26,
+          "breakdown": {
+            "charts.js": 16,
+            "vision-cero.js": 4,
+            "transporte.js": 5,
+            "barrios.js": 1
+          },
+          "disposal_policy": "Lazy-init por pestaña (bien), pero NUNCA se liberan al cambiar de pestaña y window resize llama a resizeAll() sin debounce sobre TODOS los canvas (incluidos ocultos).",
+          "estimated_ram_mb": "10–15 MB al arrancar; 75–105 MB tras recorrer las 7 pestañas en móvil DPR 2–3"
+        },
+        "total_estimated_mobile_ram_mb": "140–190 MB en #pulso inicial; 260–410 MB tras recorrer Mapa + todas las pestañas (cerca del umbral Jetsam de iOS Safari en dispositivos de 2–4 GB)."
+      },
+      "projected_9_tabs_with_vehiculo_and_prensa": {
+        "additional_data_kb_raw": "press_news.json (109 KB raw / ~22 KB gz, debe ser lazy) + parkings/radares/coche (~60–120 KB raw)",
+        "additional_js_kb_raw": "~50–80 KB (vehiculo.js + prensa.js)",
+        "additional_echarts_estimated": "3–5 gráficas nuevas (total ~29–31 instancias si el usuario recorre todo)",
+        "projected_peak_mobile_ram_mb": "300–450 MB si no se corrige el doble contexto WebGL y el resize/retención de ECharts; reducible a <200 MB aplicando P0/P1.",
+        "nav_overflow_risk": "La barra superior pasará de 7 a 9 pestañas: en pantallas 1024–1280px y móvil habrá riesgo de wrap o scroll horizontal si no se compactan etiquetas o se aplica scroll horizontal limpio con indicador."
+      }
+    },
+    "files_inventory": [
+      {
+        "path": "web/.htaccess",
+        "group": "server_config",
+        "load_phase": "server_only",
+        "raw_bytes": 903,
+        "raw_kb": 0.9,
+        "gzip_bytes": 469,
+        "gzip_kb": 0.5
+      },
+      {
+        "path": "web/assets/fonts/DMSans-Bold.woff2",
+        "group": "fonts",
+        "load_phase": "eager_boot",
+        "raw_bytes": 18212,
+        "raw_kb": 17.8,
+        "gzip_bytes": 18128,
+        "gzip_kb": 17.7
+      },
+      {
+        "path": "web/assets/fonts/DMSans-Regular.woff2",
+        "group": "fonts",
+        "load_phase": "eager_boot",
+        "raw_bytes": 18096,
+        "raw_kb": 17.7,
+        "gzip_bytes": 18056,
+        "gzip_kb": 17.6
+      },
+      {
+        "path": "web/assets/fonts/IBMPlexMono-Bold.woff2",
+        "group": "fonts",
+        "load_phase": "eager_boot",
+        "raw_bytes": 35652,
+        "raw_kb": 34.8,
+        "gzip_bytes": 35685,
+        "gzip_kb": 34.8
+      },
+      {
+        "path": "web/assets/fonts/IBMPlexMono-Regular.woff2",
+        "group": "fonts",
+        "load_phase": "eager_boot",
+        "raw_bytes": 34480,
+        "raw_kb": 33.7,
+        "gzip_bytes": 34513,
+        "gzip_kb": 33.7
+      },
+      {
+        "path": "web/assets/img/oxm-favicon.png",
+        "group": "images",
+        "load_phase": "eager_boot",
+        "raw_bytes": 22001,
+        "raw_kb": 21.5,
+        "gzip_bytes": 21716,
+        "gzip_kb": 21.2
+      },
+      {
+        "path": "web/assets/img/oxm-logo.png",
+        "group": "images",
+        "load_phase": "eager_boot",
+        "raw_bytes": 9036,
+        "raw_kb": 8.8,
+        "gzip_bytes": 8620,
+        "gzip_kb": 8.4
+      },
+      {
+        "path": "web/assets/img/principado-agenda2030.png",
+        "group": "images",
+        "load_phase": "lazy_below_fold",
+        "raw_bytes": 35683,
+        "raw_kb": 34.8,
+        "gzip_bytes": 35678,
+        "gzip_kb": 34.8
+      },
+      {
+        "path": "web/css/styles.css",
+        "group": "css_app",
+        "load_phase": "eager_boot",
+        "raw_bytes": 72026,
+        "raw_kb": 70.3,
+        "gzip_bytes": 12215,
+        "gzip_kb": 11.9
+      },
+      {
+        "path": "web/data/abandoned.geojson",
+        "group": "data_eager",
+        "load_phase": "eager_boot",
+        "raw_bytes": 170287,
+        "raw_kb": 166.3,
+        "gzip_bytes": 18725,
+        "gzip_kb": 18.3
+      },
+      {
+        "path": "web/data/aparcabicis.geojson",
+        "group": "data_lazy",
+        "load_phase": "lazy_on_demand",
+        "raw_bytes": 104901,
+        "raw_kb": 102.4,
+        "gzip_bytes": 7040,
+        "gzip_kb": 6.9
+      },
+      {
+        "path": "web/data/barrios_summary.json",
+        "group": "data_eager",
+        "load_phase": "eager_boot",
+        "raw_bytes": 29137,
+        "raw_kb": 28.5,
+        "gzip_bytes": 5339,
+        "gzip_kb": 5.2
+      },
+      {
+        "path": "web/data/bus_stops.geojson",
+        "group": "data_lazy",
+        "load_phase": "lazy_on_demand",
+        "raw_bytes": 175440,
+        "raw_kb": 171.3,
+        "gzip_bytes": 14232,
+        "gzip_kb": 13.9
+      },
+      {
+        "path": "web/data/crashes.geojson",
+        "group": "data_eager",
+        "load_phase": "eager_boot",
+        "raw_bytes": 309630,
+        "raw_kb": 302.4,
+        "gzip_bytes": 31550,
+        "gzip_kb": 30.8
+      },
+      {
+        "path": "web/data/dashboard_metrics.json",
+        "group": "data_eager",
+        "load_phase": "eager_boot",
+        "raw_bytes": 132541,
+        "raw_kb": 129.4,
+        "gzip_bytes": 31741,
+        "gzip_kb": 31.0
+      },
+      {
+        "path": "web/data/osm_layers.geojson",
+        "group": "data_eager",
+        "load_phase": "eager_boot",
+        "raw_bytes": 220172,
+        "raw_kb": 215.0,
+        "gzip_bytes": 50184,
+        "gzip_kb": 49.0
+      },
+      {
+        "path": "web/data/press_news.json",
+        "group": "data_lazy",
+        "load_phase": "lazy_on_demand",
+        "raw_bytes": 111982,
+        "raw_kb": 109.4,
+        "gzip_bytes": 36330,
+        "gzip_kb": 35.5
+      },
+      {
+        "path": "web/data/qa_report.json",
+        "group": "data_eager",
+        "load_phase": "eager_boot",
+        "raw_bytes": 3878,
+        "raw_kb": 3.8,
+        "gzip_bytes": 2001,
+        "gzip_kb": 2.0
+      },
+      {
+        "path": "web/data/sources.json",
+        "group": "data_eager",
+        "load_phase": "eager_boot",
+        "raw_bytes": 19347,
+        "raw_kb": 18.9,
+        "gzip_bytes": 5715,
+        "gzip_kb": 5.6
+      },
+      {
+        "path": "web/data/speed.geojson",
+        "group": "data_eager",
+        "load_phase": "eager_boot",
+        "raw_bytes": 13880,
+        "raw_kb": 13.6,
+        "gzip_bytes": 4069,
+        "gzip_kb": 4.0
+      },
+      {
+        "path": "web/data/sync_status.json",
+        "group": "data_eager",
+        "load_phase": "eager_boot",
+        "raw_bytes": 3512,
+        "raw_kb": 3.4,
+        "gzip_bytes": 1017,
+        "gzip_kb": 1.0
+      },
+      {
+        "path": "web/index.html",
+        "group": "html",
+        "load_phase": "eager_boot",
+        "raw_bytes": 64096,
+        "raw_kb": 62.6,
+        "gzip_bytes": 11782,
+        "gzip_kb": 11.5
+      },
+      {
+        "path": "web/js/app.js",
+        "group": "js_app",
+        "load_phase": "eager_boot",
+        "raw_bytes": 34479,
+        "raw_kb": 33.7,
+        "gzip_bytes": 8571,
+        "gzip_kb": 8.4
+      },
+      {
+        "path": "web/js/barrios.js",
+        "group": "js_app",
+        "load_phase": "eager_boot",
+        "raw_bytes": 15738,
+        "raw_kb": 15.4,
+        "gzip_bytes": 4402,
+        "gzip_kb": 4.3
+      },
+      {
+        "path": "web/js/charts.js",
+        "group": "js_app",
+        "load_phase": "eager_boot",
+        "raw_bytes": 85215,
+        "raw_kb": 83.2,
+        "gzip_bytes": 18408,
+        "gzip_kb": 18.0
+      },
+      {
+        "path": "web/js/map.js",
+        "group": "js_app",
+        "load_phase": "eager_boot",
+        "raw_bytes": 85396,
+        "raw_kb": 83.4,
+        "gzip_bytes": 17854,
+        "gzip_kb": 17.4
+      },
+      {
+        "path": "web/js/transporte.js",
+        "group": "js_app",
+        "load_phase": "eager_boot",
+        "raw_bytes": 65369,
+        "raw_kb": 63.8,
+        "gzip_bytes": 15026,
+        "gzip_kb": 14.7
+      },
+      {
+        "path": "web/js/vision-cero.js",
+        "group": "js_app",
+        "load_phase": "eager_boot",
+        "raw_bytes": 42103,
+        "raw_kb": 41.1,
+        "gzip_bytes": 11054,
+        "gzip_kb": 10.8
+      },
+      {
+        "path": "web/vendor/echarts.min.js",
+        "group": "js_vendor",
+        "load_phase": "eager_boot",
+        "raw_bytes": 1030855,
+        "raw_kb": 1006.7,
+        "gzip_bytes": 334457,
+        "gzip_kb": 326.6
+      },
+      {
+        "path": "web/vendor/maplibre-gl.css",
+        "group": "css_vendor",
+        "load_phase": "eager_boot",
+        "raw_bytes": 65534,
+        "raw_kb": 64.0,
+        "gzip_bytes": 9293,
+        "gzip_kb": 9.1
+      },
+      {
+        "path": "web/vendor/maplibre-gl.js",
+        "group": "js_vendor",
+        "load_phase": "eager_boot",
+        "raw_bytes": 803086,
+        "raw_kb": 784.3,
+        "gzip_bytes": 211500,
+        "gzip_kb": 206.5
+      }
+    ]
+  },
+  "external_dependencies_and_spofs": [
+    {
+      "id": "osm-raster-tiles",
+      "name": "OpenStreetMap Standard Tile Server (tile.openstreetmap.org)",
+      "where": "web/js/map.js:232",
+      "execution_side": "client_browser",
+      "severity": "critical",
+      "risk": "La OSM Tile Usage Policy prohíbe usar tile.openstreetmap.org como mapa base en producción con tráfico sostenido sin autorización; pueden bloquear el Referer datos.oxm.es (HTTP 429/403). Además, previewMap tiene attributionControl: false, incumpliendo el requisito ODbL de atribución visible.",
+      "current_mitigation": "Fallback silencioso a fondo #F6F6F6 + polígonos GeoJSON locales.",
+      "recommended_fix": "Migrar a OpenFreeMap (vector libre basado en OSM, sin API key, CDN global), Carto Positron raster/vector o PMTiles autohospedado de Asturias (~15 MB), y habilitar siempre atribución visible en ambos mapas."
+    },
+    {
+      "id": "dinahosting-ftps",
+      "name": "Dinahosting Explicit FTPS (oxm-es.espacioseguro.com:21)",
+      "where": "pipeline/deploy_ftps.py & .github/workflows/*",
+      "execution_side": "github_actions",
+      "severity": "high",
+      "risk": "Pure-FTPd exige reutilización de sesión TLS (ya requirió parche d58aa8b) y sube cada fichero con STOR directo in-place (NO atómico). Un corte de red a mitad de STOR puede dejar un JSON truncado en producción hasta el siguiente reintento.",
+      "current_mitigation": "4 reintentos de conexión y 3 por archivo con reconexión automática.",
+      "recommended_fix": "Subir a `<archivo>.tmp` y ejecutar `ftp.rename()` atómico (RNFR/RNTO) en deploy_ftps.py; valorar espejo secundario en Cloudflare Pages o GitHub Pages."
+    },
+    {
+      "id": "google-sheets-crashes",
+      "name": "Google Sheets CSV Export (Siniestros OXM 2023–2026)",
+      "where": "pipeline/sync_live.py & data/sources.json",
+      "execution_side": "github_actions",
+      "severity": "medium_high",
+      "risk": "Endpoint público no oficial de Google (el antiguo Sheet de velocidad ya devolvió HTTP 410 Gone). Además, hoy es 2027-01-01 y data/sources.json solo declara pestañas 2023–2026 (falta añadir la pestaña 2027 en cuanto OXM la cree).",
+      "current_mitigation": "sync_live.py valida min_bytes, UTF-8, >=20 filas y cabecera; mantiene last-known-good si falla.",
+      "recommended_fix": "Documentar/añadir pestaña 2027 en data/sources.json y comprobar en verify_generated_outputs() umbrales mínimos de features (>=200 siniestros)."
+    },
+    {
+      "id": "oxm-abandonados-oum",
+      "name": "WordPress Open User Map (oxm.es/2025/05/19/abandonados/ + WP REST API)",
+      "where": "pipeline/sync_live.py & pipeline/build_data.py:1172-1177",
+      "execution_side": "github_actions",
+      "severity": "high",
+      "risk": "FALLO CASCADA DETECTADO: data/raw/abandonados.html y oum_locations.json están en .gitignore por RGPD (correcto), por lo que NO existen en un runner limpio de GitHub Actions. Si oxm.es sufre una caída puntual durante el cron, sync_live.py marca unavailable pero build_data.py lanza FileNotFoundError y aborta TODO el job diario (impidiendo actualizar siniestros y prensa ese día).",
+      "current_mitigation": "sync_live.py hace rollback LKG de web/data/, así que no corrompe nada, pero cancela toda la actualización diaria.",
+      "recommended_fix": "Hacer que build_data.py reutilice web/data/abandoned.geojson existente (ya anonimizado RGPD) como fallback cuando falten los crudos OUM locales."
+    },
+    {
+      "id": "gbfs-fifteen-gijonbici",
+      "name": "GijónBici GBFS 3.0 (gbfs.omega.fifteen.eu)",
+      "where": "web/js/map.js & web/js/transporte.js",
+      "execution_side": "client_browser",
+      "severity": "medium",
+      "risk": "Dependencia de operador privado (Fifteen–Inurba); además actualmente se consulta por duplicado en map.js y transporte.js sin caché compartida en memoria.",
+      "current_mitigation": "Timeout 5s + fallback a las 47 estaciones estáticas de osm_layers.geojson.",
+      "recommended_fix": "Unificar en un único helper `window.OXM.fetchGbfsStatus()` con caché TTL de 60s compartida entre Mapa y Transporte."
+    },
+    {
+      "id": "opendata-gijon-portal",
+      "name": "Ayuntamiento de Gijón OpenData (id=733 avisos, id=1 aire)",
+      "where": "web/js/transporte.js (id=733), pipeline/sync_live.py (id=1)",
+      "execution_side": "both",
+      "severity": "medium",
+      "risk": "Portal municipal históricamente inestable (el endpoint busgijontr.json devuelve 502; SIRI EMTUSA exige OAuth2 401).",
+      "current_mitigation": "Timeout 5s en cliente y fallback a medias de referencia en ETL.",
+      "recommended_fix": "Mantener degradación elegante actual; opcionalmente cachear snapshot diario de id=733 si se detectan cortes frecuentes."
+    },
+    {
+      "id": "open-meteo-and-sensor-community",
+      "name": "Open-Meteo + Sensor.Community",
+      "where": "web/js/app.js:10-15",
+      "execution_side": "client_browser",
+      "severity": "low_medium",
+      "risk": "Peticiones en cada arranque en cliente; Sensor.Community puede devolver 0 sensores o latencia >5s; Open-Meteo gratuito es solo uso no comercial (~10k req/día).",
+      "current_mitigation": "No bloqueantes tras render inicial, timeouts 4.5s/5.5s, fallback offline limpio.",
+      "recommended_fix": "Cachear respuesta en sessionStorage (TTL 10 min) para evitar repetir peticiones en cada recarga."
+    },
+    {
+      "id": "rss-press-feeds",
+      "name": "RSS Prensa (oxm.es, El Comercio, La Voz, miGijón, Google News ES)",
+      "where": "pipeline/fetch_press.py",
+      "execution_side": "github_actions",
+      "severity": "low_medium",
+      "risk": "0 peticiones desde navegadores (se ejecuta 1x/día en Actions). Google News RSS usa URLs de redirección opacas y podría cambiar formato; LNE bloquea RSS directo con WAF 403.",
+      "current_mitigation": "8 fuentes independientes (4 directas + 4 consultas GNews), timeout 15s por fuente, preservación LKG si fallan todas y respaldo local permanente con hemeroteca de 343 siniestros.",
+      "recommended_fix": "Monitorizar `sources_status` en UI de Políticas/Calidad del dato."
+    },
+    {
+      "id": "github-actions-cron",
+      "name": "GitHub Actions Scheduled Cron (15 6 * * *)",
+      "where": ".github/workflows/update-data.yml & deploy-web.yml",
+      "execution_side": "github_actions",
+      "severity": "low_medium",
+      "risk": "Sin grupo `concurrency:` (posible colisión entre cron y workflow_dispatch); GitHub desactiva crons tras 60 días sin commits; sin alertas activas si falla un cron; además deploy-web.yml se dispararía en push del bot a web/data/ duplicando subida FTPS con update-data.yml si push usa PAT (con GITHUB_TOKEN por defecto no re-dispara, pero conviene documentar/asegurar).",
+      "current_mitigation": "GITHUB_TOKEN evita bucles infinitos de workflows; press_news.json diario mantiene actividad evitando desactivación a 60 días.",
+      "recommended_fix": "Añadir `concurrency: { group: oxm-data-sync, cancel-in-progress: false }` y `timeout-minutes: 15` a ambos workflows."
+    }
+  ],
+  "resilience_and_code_risks": [
+    {
+      "area": "Arranque de datos (all-or-nothing Promise.all)",
+      "status": "risk",
+      "detail": "En web/js/app.js:105-115, 7 de los 9 fetchJson() no tienen .catch(). Si falla un único fichero secundario (p. ej. speed.geojson o qa_report.json), se bloquea TODO el dashboard con el banner de error global.",
+      "impact": "Alto si hay un fallo parcial de red o despliegue."
+    },
+    {
+      "area": "WebGL fallback y safeInit",
+      "status": "good",
+      "detail": "app.js envuelve cada controlador en safeInit() (commit 2da6e7b) y map.js comprueba isWebGLSupported() con renderNoWebGLFallback() tanto en previewMap como en mainMap.",
+      "impact": "Bajo riesgo; bien cubierto."
+    },
+    {
+      "area": "Caché HTTP (.htaccess vs fetch no-store)",
+      "status": "warning",
+      "detail": "1) app.js usa { cache: 'no-store' } anulando max-age=300 de .htaccess. 2) index.html no tiene regla Cache-Control explícita en .htaccess (riesgo de servir HTML viejo tras deploy). 3) Faltan cabeceras de seguridad (X-Content-Type-Options, Referrer-Policy, X-Frame-Options). 4) Cache-busting ?v=20270101b es manual y propenso a olvidos.",
+      "impact": "Ancho de banda redundante y riesgo de caché desincronizada tras deploy."
+    },
+    {
+      "area": "RGPD en repositorio público",
+      "status": "good",
+      "detail": "Verificado en git ls-files y git log --all: data/raw/abandonados.html y data/raw/oum_locations.json nunca han sido versionados. web/data/abandoned.geojson tiene 0 matrículas en claro (32 anonimizadas) y 0 URLs http:// (212 convertidas a https://), con aserciones automáticas en sync_live.py.",
+      "impact": "Cumplimiento sólido."
+    },
+    {
+      "area": "Rendimiento y memoria con 9 pestañas (+Vehículo privado y +Prensa)",
+      "status": "warning",
+      "detail": "1) 2 instancias MapLibre vivas simultáneamente duplican memoria WebGL/GeoJSON. 2) 26 gráficas ECharts (→ ~30 con nuevas pestañas) nunca se destruyen y resizeAll() no tiene debounce (se dispara decenas de veces al hacer scroll en móvil). 3) Al añadir Vehículo privado y Prensa, sus JSONs (press_news.json 110 KB, parkings/radares) DEBEN cargarse en modo lazy al abrir cada pestaña, nunca en App.start().",
+      "impact": "Riesgo de tirones o recarga de pestaña en iOS Safari / móviles de gama media-baja."
+    },
+    {
+      "area": "Validación mínima en sync_live.py y ficheros sin commitear",
+      "status": "warning",
+      "detail": "1) verify_generated_outputs() comprueba stat().st_size >= 100 pero no exige mínimos de features para crashes.geojson (>=200) ni abandoned.geojson (>=100). 2) Las nuevas carpetas data/raw/geo_precision/ y data/raw/pt_research/ deben quedar versionadas en Git antes del siguiente cron para que build_data.py en Actions no las pierda.",
+      "impact": "Posible fallo del cron diario en GitHub Actions tras subir v6/v7."
+    }
+  ],
+  "prioritized_improvement_plan": {
+    "P0_critico": [
+      {
+        "id": "P0-1",
+        "title": "Reemplazar tile.openstreetmap.org por proveedor apto para producción + restaurar atribución ODbL",
+        "effort": "Bajo (30 min)",
+        "where": "web/js/map.js",
+        "action": "Sustituir `https://tile.openstreetmap.org/{z}/{x}/{y}.png` por OpenFreeMap (`https://tiles.openfreemap.org/styles/positron`) o Carto Positron CDN (respetando términos), y eliminar `attributionControl: false` en `previewMap` (usar `attributionControl: { compact: true }`)."
+      },
+      {
+        "id": "P0-2",
+        "title": "Evitar que una caída puntual de oxm.es/abandonados/ aborte todo el cron diario en GitHub Actions",
+        "effort": "Bajo (20 min)",
+        "where": "pipeline/build_data.py & pipeline/sync_live.py",
+        "action": "Si faltan `data/raw/oum_locations.json` o `abandonados.html`, reutilizar `web/data/abandoned.geojson` existente como LKG anonimizado en lugar de lanzar `FileNotFoundError`. Añadir aserciones `crashes >= 200` y `abandoned >= 100` en `verify_generated_outputs()`."
+      },
+      {
+        "id": "P0-3",
+        "title": "Carga estrictamente lazy para las 2 nuevas pestañas (Prensa y Vehículo privado) + blindar Promise.all",
+        "effort": "Bajo (30 min)",
+        "where": "web/js/app.js + nuevos controladores",
+        "action": "NO añadir `press_news.json` ni `parkings_gijon.geojson` / `fixed_radars.geojson` al `Promise.all` de arranque; cargarlos bajo demanda al abrir `#prensa` / `#vehiculo` / `#mapa`. En `App.start()`, añadir `.catch(() => emptyFallback)` a datasets no críticos (`speed`, `abandoned`, `qa`) para que un fallo parcial nunca tumbe todo el dashboard."
+      },
+      {
+        "id": "P0-4",
+        "title": "Subida FTPS atómica (.tmp + rename) en Dinahosting",
+        "effort": "Bajo (20 min)",
+        "where": "pipeline/deploy_ftps.py",
+        "action": "Subir cada JSON/JS como `<nombre>.tmp` y renombrar atómicamente con `ftp.rename()` para impedir ficheros JSON truncados en producción ante microcortes de Pure-FTPd."
+      }
+    ],
+    "P1_recomendado": [
+      {
+        "id": "P1-1",
+        "title": "Reducir memoria móvil: destruir/pausar previewMap al entrar en #mapa + debounce en resize de ECharts",
+        "effort": "Medio (1 h)",
+        "where": "web/js/map.js, web/js/charts.js, web/js/barrios.js",
+        "action": "1) Destruir `previewMap` (`.remove()`) al crear `mainMap` (y recrearlo solo si se vuelve a `#pulso`) o usar una única instancia MapLibre re-parentada → ahorra ~80–110 MB de RAM/GPU en móvil. 2) Debounce de 180 ms en `window.resize` y redimensionar SOLO las gráficas visibles (`offsetParent !== null`)."
+      },
+      {
+        "id": "P1-2",
+        "title": "Optimizar caché HTTP y cabeceras de seguridad en .htaccess + quitar cache:'no-store' en JSONs",
+        "effort": "Bajo (20 min)",
+        "where": "web/.htaccess & web/js/app.js",
+        "action": "Cambiar `cache: 'no-store'` a `cache: 'default'` en `fetchJson()` (respetando `max-age=300` de `.htaccess` con cache-buster diario opcional), añadir `Cache-Control: no-cache, must-revalidate` para `index.html`, y sumar `X-Content-Type-Options: nosniff` + `Referrer-Policy: strict-origin-when-cross-origin`."
+      },
+      {
+        "id": "P1-3",
+        "title": "Unificar fetch GBFS 3.0 y cachear Open-Meteo/Sensor.Community en sessionStorage",
+        "effort": "Bajo (30 min)",
+        "where": "web/js/app.js, web/js/map.js, web/js/transporte.js",
+        "action": "Eliminar la doble descarga de `station_status.json` entre Mapa y Transporte mediante un helper compartido con TTL 60s, y cachear clima/aire 10 min en `sessionStorage`."
+      },
+      {
+        "id": "P1-4",
+        "title": "Hardening de GitHub Actions y preparación pestaña Siniestros 2027",
+        "effort": "Bajo (20 min)",
+        "where": ".github/workflows/update-data.yml, deploy-web.yml, data/sources.json",
+        "action": "Añadir `concurrency:` y `timeout-minutes: 15` en ambos workflows; asegurar que `data/raw/geo_precision/` y `data/raw/pt_research/` se versionen en Git; añadir la pestaña `2027` a `data/sources.json` en cuanto OXM la abra."
+      }
+    ],
+    "P2_futuro": [
+      {
+        "id": "P2-1",
+        "title": "Analítica ligera sin cookies para datos.oxm.es",
+        "effort": "Bajo (15 min)",
+        "where": "web/index.html",
+        "action": "Activar Cloudflare Web Analytics (gratis, cookieless, RGPD-friendly sin banner) o Umami/Plausible; si OXM exige GA4, añadir Consent Mode v2 con banner opt-in."
+      },
+      {
+        "id": "P2-2",
+        "title": "Build ligero / carga diferida de ECharts y MapLibre + minificación de JS propio",
+        "effort": "Medio (2–3 h)",
+        "where": "web/index.html & pipeline",
+        "action": "Añadir `defer` a los scripts, compilar bundle a medida de ECharts (solo bar/line/pie/heatmap/scatter → reduce 1,03 MB a ~450 KB raw) y minificar los 328 KB de JS propio."
+      },
+      {
+        "id": "P2-3",
+        "title": "Espejo estático de alta disponibilidad (Cloudflare Pages / GitHub Pages) + monitorización sintética",
+        "effort": "Bajo (30 min)",
+        "where": "Infraestructura / DNS",
+        "action": "Publicar espejo automático en GitHub Pages o Cloudflare Pages y añadir un healthcheck diario gratuito (p. ej. UptimeRobot / workflow curl) sobre `https://datos.oxm.es/data/dashboard_metrics.json` y `press_news.json`."
+      }
+    ]
+  }
+}

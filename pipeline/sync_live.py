@@ -511,6 +511,10 @@ def verify_generated_outputs():
         "abandoned.geojson",
         "speed.geojson",
         "osm_layers.geojson",
+        "aparcabicis.geojson",
+        "bus_stops.geojson",
+        "guppy_points.geojson",
+        "parkings_gijon.geojson",
         "barrios_summary.json",
         "dashboard_metrics.json",
         "qa_report.json",
@@ -522,6 +526,31 @@ def verify_generated_outputs():
         if not p.exists() or p.stat().st_size < 100:
             raise AssertionError(f"Fichero ausente o vacío: {name}")
         checked[name] = json.loads(p.read_text(encoding="utf-8"))
+
+    # Umbrales mínimos de sanidad (P0-2) para impedir salidas vacías o truncadas
+    crashes_n = len(checked["crashes.geojson"].get("features", []))
+    abandoned_n = len(checked["abandoned.geojson"].get("features", []))
+    osm_total_n = len(checked["osm_layers.geojson"].get("features", []))
+    guppy_n = len(checked["guppy_points.geojson"].get("features", []))
+    parkings_n = len(checked["parkings_gijon.geojson"].get("features", []))
+    if crashes_n < 300:
+        raise AssertionError(f"Umbral mínimo de sanidad fallido: crashes.geojson tiene {crashes_n} (< 300)")
+    if abandoned_n < 150:
+        raise AssertionError(f"Umbral mínimo de sanidad fallido: abandoned.geojson tiene {abandoned_n} (< 150)")
+    if osm_total_n < 250:
+        raise AssertionError(f"Umbral mínimo de sanidad fallido: osm_layers.geojson tiene {osm_total_n} (< 250)")
+    if guppy_n < 25:
+        raise AssertionError(f"Umbral mínimo de sanidad fallido: guppy_points.geojson tiene {guppy_n} (< 25)")
+    if parkings_n < 50:
+        raise AssertionError(f"Umbral mínimo de sanidad fallido: parkings_gijon.geojson tiene {parkings_n} (< 50)")
+
+    press_news_n = None
+    press_path = OUT_DIR / "press_news.json"
+    if press_path.exists():
+        press_doc = json.loads(press_path.read_text(encoding="utf-8"))
+        press_news_n = len(press_doc.get("items", []))
+        if press_news_n < 10:
+            raise AssertionError(f"Umbral mínimo de sanidad fallido: press_news.json tiene {press_news_n} noticias (< 10)")
 
     # Validar bloque vision_cero en dashboard_metrics.json
     metrics = checked["dashboard_metrics.json"]
@@ -568,15 +597,106 @@ def verify_generated_outputs():
     for k in ("meta", "summary", "lden_bands", "lnight_bands", "critical_corridors", "sources_evaluated"):
         if k not in nm22:
             raise AssertionError(f"Falta clave `{k}` en noise_map_2022")
+    # Validar bloque public_transport (incl. shared_mobility v7)
+    if "public_transport" not in metrics:
+        raise AssertionError("dashboard_metrics.json no contiene el bloque `public_transport`")
+    pt = metrics["public_transport"]
+    for k in ("meta", "emtusa", "gijonbici_2025", "aparcabicis", "rail", "shared_mobility"):
+        if k not in pt:
+            raise AssertionError(f"Falta clave `{k}` en public_transport")
+    if pt["emtusa"]["summary"].get("viajeros_2025") != 23526491:
+        raise AssertionError("`public_transport.emtusa.summary.viajeros_2025` debe ser 23526491")
+    if pt["gijonbici_2025"]["summary"].get("trips_2025") != 456325:
+        raise AssertionError("`public_transport.gijonbici_2025.summary.trips_2025` debe ser 456325")
+    if len(pt["rail"].get("stations", [])) != 11:
+        raise AssertionError("`public_transport.rail.stations` debe contener las 11 estaciones/apeaderos de Gijón")
+    sm = pt["shared_mobility"]
+    if "guppy" not in sm or "vmp_movivia_hoppy" not in sm:
+        raise AssertionError("`public_transport.shared_mobility` debe contener `guppy` y `vmp_movivia_hoppy`")
+
+    # Validar bloques v7: private_vehicle y fixed_radars_summary
+    if "private_vehicle" not in metrics:
+        raise AssertionError("dashboard_metrics.json no contiene el bloque `private_vehicle`")
+    pv = metrics["private_vehicle"]
+    for k in ("meta", "fleet_padron", "parking_supply", "ora_regulated_parking", "special_parking_and_ev", "oxm_externalities_crossref", "transparency_gaps"):
+        if k not in pv:
+            raise AssertionError(f"Falta clave `{k}` en private_vehicle")
+    if pv["fleet_padron"]["breakdown_2025"].get("turismos") != 122971:
+        raise AssertionError("`private_vehicle.fleet_padron.breakdown_2025.turismos` debe ser 122971")
+
+    if "fixed_radars_summary" not in metrics:
+        raise AssertionError("dashboard_metrics.json no contiene el bloque `fixed_radars_summary`")
+    fr = metrics["fixed_radars_summary"]
+    if fr.get("total_systems") != 26:
+        raise AssertionError(f"`fixed_radars_summary.total_systems` debe ser 26, encontrado {fr.get('total_systems')}")
+
     for kpi in metrics.get("pulse_kpis", []):
         if not kpi.get("short_note"):
             raise AssertionError(f"KPI `{kpi.get('id')}` sin `short_note`")
-    noise_feats = [
-        f for f in checked["osm_layers.geojson"]["features"]
-        if f.get("properties", {}).get("layer") == "noise_corridor"
+
+    osm_feats = checked["osm_layers.geojson"]["features"]
+    layer_counts = {}
+    for f in osm_feats:
+        lname = f.get("properties", {}).get("layer")
+        layer_counts[lname] = layer_counts.get(lname, 0) + 1
+    expected_layers = {
+        "noise_corridor": 18,
+        "bike_gap": 4,
+        "zbe": 1,
+        "metrotren": 7,
+        "metrotren_tunnel": 2,
+        "rail_line": 2,
+        "rail_station": 11,
+        "bus_lane": 5,
+        "gijonbici": 47,
+        "fixed_radar": 25,
+        "fixed_radar_section": 1,
+        "barrio_zone": 46,
+        "greenway": 6,
+        "place_marker": 1,
+    }
+    for lname, exp_n in expected_layers.items():
+        if layer_counts.get(lname, 0) != exp_n:
+            raise AssertionError(f"Esperados {exp_n} `{lname}` en osm_layers.geojson, encontrados {layer_counts.get(lname, 0)}")
+
+    # Validar 46 zonas reales (24 urbanas + Somió + 21 parroquias), población y asignación espacial periurbana
+    bs = checked["barrios_summary.json"]
+    zones = {z["id"]: z for z in bs.get("barrios", [])}
+    sc = bs.get("summary_counts") or {}
+    if len(zones) != 46 or sc.get("total_zones") != 46 or sc.get("urban_count") != 24 or sc.get("periurban_rural_count") != 22:
+        raise AssertionError(f"barrios_summary.json debe tener 46 zonas (24 urbanas + 22 periurbanas/rurales): {len(zones)}")
+    if sum(1 for z in zones.values() if z["zone_type"] == "urbano") != 24:
+        raise AssertionError("Deben existir 24 zonas `urbano`")
+    for z in zones.values():
+        if z["zone_type"] == "urbano" and not isinstance(z["atlas_score"], int):
+            raise AssertionError(f"Zona urbana {z['id']} sin atlas_score entero")
+        if z["zone_type"] != "urbano" and z["atlas_score"] is not None:
+            raise AssertionError(f"Zona {z['id']} no urbana con atlas_score inventado")
+    vega = zones.get("vega-la-camocha")
+    if not vega or vega["population"] != 3466 or vega["atlas_score"] is not None:
+        raise AssertionError("vega-la-camocha debe tener population=3466 y atlas_score=null")
+    if zones["somio"]["population"] != 6216:
+        raise AssertionError("somio debe tener population=6216 (Padrón municipal id=153)")
+    if not {"L16", "B4"} <= {l["code"] for l in vega["emtusa_lines"]}:
+        raise AssertionError("vega-la-camocha debe tener las líneas EMTUSA L16 y B4")
+    if vega["aparcabicis_count"] < 4:
+        raise AssertionError("vega-la-camocha debe tener >=4 aparcabicis")
+    gw_total = sum(f["properties"]["length_km"] for f in osm_feats if f.get("properties", {}).get("layer") == "greenway")
+    if abs(gw_total - sc.get("greenways_total_km", -1)) > 0.01:
+        raise AssertionError("greenways_total_km no coincide con la suma de length_km de las sendas")
+    gijonbici_cab = [
+        f["properties"]["name"] for f in osm_feats
+        if f.get("properties", {}).get("layer") == "gijonbici" and f["properties"].get("barrio_id") == "cabuenes"
     ]
-    if len(noise_feats) != 9:
-        raise AssertionError(f"Esperados 9 noise_corridor en osm_layers.geojson, encontrados {len(noise_feats)}")
+    if "Hospital de Cabueñes" not in gijonbici_cab:
+        raise AssertionError("La estación GijónBici «Hospital de Cabueñes» debe asignarse a `cabuenes`")
+
+    aparcabicis_n = len(checked["aparcabicis.geojson"]["features"])
+    bus_stops_n = len(checked["bus_stops.geojson"]["features"])
+    if aparcabicis_n < 200:
+        raise AssertionError(f"Pocos aparcabicis en aparcabicis.geojson ({aparcabicis_n})")
+    if bus_stops_n != 537:
+        raise AssertionError(f"Esperadas 537 paradas en bus_stops.geojson, encontradas {bus_stops_n}")
 
     # Validar RGPD + HTTPS en abandoned.geojson
     ab_txt = (OUT_DIR / "abandoned.geojson").read_text(encoding="utf-8")
@@ -590,14 +710,26 @@ def verify_generated_outputs():
     return {
         "ok": True,
         "files_verified": len(required_files),
-        "crashes_features": len(checked["crashes.geojson"]["features"]),
-        "abandoned_features": len(checked["abandoned.geojson"]["features"]),
+        "crashes_features": crashes_n,
+        "abandoned_features": abandoned_n,
         "speed_features": len(checked["speed.geojson"]["features"]),
+        "osm_layers_features": osm_total_n,
         "vision_cero_fatal_events": len(vc["fatal_events"]),
         "vision_cero_fatalities": sum(x["count"] for x in vc["fatalities_by_year"]),
         "caminar_2026_survey": c26["meta"]["n_survey"],
         "caminar_2026_inventory": c26["meta"]["n_inventory"],
-        "noise_corridors_features": len(noise_feats),
+        "noise_corridors_features": layer_counts["noise_corridor"],
+        "gijonbici_official_stations": layer_counts["gijonbici"],
+        "rail_stations_features": layer_counts["rail_station"],
+        "fixed_radar_points": layer_counts["fixed_radar"],
+        "fixed_radar_sections": layer_counts["fixed_radar_section"],
+        "aparcabicis_features": aparcabicis_n,
+        "bus_stops_features": bus_stops_n,
+        "guppy_points_features": guppy_n,
+        "parkings_gijon_features": parkings_n,
+        "press_news_items": press_news_n,
+        "zones_real_polygons": len(zones),
+        "greenways_km": round(gw_total, 2),
         "rgpd_plates_in_clear": 0,
         "http_photos_remaining": 0,
     }

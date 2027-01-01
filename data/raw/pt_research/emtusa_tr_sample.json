@@ -1,0 +1,468 @@
+{
+  "probe_date": "2027-01-01T19:25Z",
+  "legacy_open_realtime": {
+    "busgijontr_json": {
+      "url": "https://datos.gijon.es/doc/transporte/busgijontr.json",
+      "http_status": 502,
+      "error": "502 Bad Gateway (nginx)",
+      "cors_acao": null,
+      "in_official_catalog_id721": false
+    },
+    "busgijontr_xml": {
+      "url": "https://datos.gijon.es/doc/transporte/busgijontr.xml",
+      "http_status": 502,
+      "cors_acao": null
+    },
+    "static_files_legacy": {
+      "urls_tested": [
+        "https://datos.gijon.es/doc/transporte/lineas.json",
+        "https://datos.gijon.es/doc/transporte/paradas.json",
+        "https://datos.gijon.es/doc/transporte/trayectos.json",
+        "https://datos.gijon.es/doc/transporte/salidas.json",
+        "https://datos.gijon.es/doc/transporte/gtfs.zip"
+      ],
+      "http_status": 502,
+      "documentos_gijon_es_status": 404,
+      "note": "El servidor antiguo datos.gijon.es/doc/transporte/* devuelve 502 Bad Gateway y ha sido retirado del catálogo oficial de datos abiertos (784 datasets en opendata.gijon.es/descargar.php?id=721&tipo=JSON)."
+    }
+  },
+  "current_siri_realtime_api": {
+    "base_url": "https://emtusasiri.pub.gijon.es/emtusasiri/",
+    "tested_routes": [
+      "/",
+      "/vehicle-monitoring",
+      "/lines",
+      "/stops"
+    ],
+    "http_status": 401,
+    "response_body": {
+      "error": "unauthorized",
+      "error_description": "Full authentication is required to access this resource"
+    },
+    "cors_acao": "*",
+    "auth_required": "OAuth2 privado (clientId:clientSecret + usuario/contraseña); NO accesible públicamente desde navegador ni sin credenciales.",
+    "google_maps_gtfs_rt_note": "La Memoria EMTUSA 2025 (p. 74) confirma integración GTFS-RT con Google Maps y la Memoria 2024 (p. 55) despliegue de SIRI, pero no hay URL pública sin autenticación de posiciones GPS en tiempo real en datos abiertos municipales."
+  },
+  "open_cors_enabled_emtusa_datasets": {
+    "flota_id939": {
+      "url": "https://opendata.gijon.es/descargar.php?id=939&tipo=JSON",
+      "http_status": 200,
+      "cors_acao": "*",
+      "frequency": "Anual (actualizado 2026-12-21)",
+      "buses_count": 93,
+      "mean_age_years": 8.49,
+      "total_capacity_seats_standing": 7862
+    },
+    "ocupacion_id935": {
+      "url": "https://opendata.gijon.es/descargar.php?id=935&tipo=JSON",
+      "http_status": 200,
+      "cors_acao": "*",
+      "frequency": "Cada hora",
+      "records_in_snapshot": 35009,
+      "unique_buses_active": 80,
+      "unique_stops_observed": 555,
+      "time_range": [
+        "2026-12-31T00:01:47",
+        "2026-12-31T20:52:43"
+      ],
+      "top_lines_records": [
+        {
+          "line": 15,
+          "records": 4336
+        },
+        {
+          "line": 1,
+          "records": 4160
+        },
+        {
+          "line": 10,
+          "records": 3823
+        },
+        {
+          "line": 12,
+          "records": 3803
+        },
+        {
+          "line": 18,
+          "records": 3110
+        },
+        {
+          "line": 6,
+          "records": 3062
+        },
+        {
+          "line": 4,
+          "records": 2121
+        },
+        {
+          "line": 16,
+          "records": 2038
+        },
+        {
+          "line": 20,
+          "records": 1858
+        },
+        {
+          "line": 2,
+          "records": 1419
+        }
+      ],
+      "sample_records": [
+        {
+          "idlinea": 2,
+          "idtrayecto": 42,
+          "trayecto": "L-2. HOSPITAL DE CABUEÑES - EL CORTE INGLES",
+          "idparada": 597,
+          "parada": "VIÑAO",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 375,
+          "horadepaso": "2026-12-31T19:51:32+01:00",
+          "pasajerossubidos": 3,
+          "pasajerosbajados": 0,
+          "pasajerosalsalir": 3
+        },
+        {
+          "idlinea": 2,
+          "idtrayecto": 31,
+          "trayecto": "L-2. EL CORTE INGLES - HOSPITAL DE CABUEÑES",
+          "idparada": 221,
+          "parada": "RIO NALÓN",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 375,
+          "horadepaso": "2026-12-31T13:14:03+01:00",
+          "pasajerossubidos": 1,
+          "pasajerosbajados": 3,
+          "pasajerosalsalir": 14
+        },
+        {
+          "idlinea": 2,
+          "idtrayecto": 31,
+          "trayecto": "L-2. EL CORTE INGLES - HOSPITAL DE CABUEÑES",
+          "idparada": 221,
+          "parada": "RIO NALÓN",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 375,
+          "horadepaso": "2026-12-31T14:43:41+01:00",
+          "pasajerossubidos": 2,
+          "pasajerosbajados": 0,
+          "pasajerosalsalir": 17
+        },
+        {
+          "idlinea": 2,
+          "idtrayecto": 42,
+          "trayecto": "L-2. HOSPITAL DE CABUEÑES - EL CORTE INGLES",
+          "idparada": 43,
+          "parada": "VIESQUES",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 375,
+          "horadepaso": "2026-12-31T18:23:53+01:00",
+          "pasajerossubidos": 4,
+          "pasajerosbajados": 0,
+          "pasajerosalsalir": 9
+        },
+        {
+          "idlinea": 2,
+          "idtrayecto": 31,
+          "trayecto": "L-2. EL CORTE INGLES - HOSPITAL DE CABUEÑES",
+          "idparada": 222,
+          "parada": "DOLORES",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 375,
+          "horadepaso": "2026-12-31T19:15:48+01:00",
+          "pasajerossubidos": 10,
+          "pasajerosbajados": 3,
+          "pasajerosalsalir": 20
+        },
+        {
+          "idlinea": 2,
+          "idtrayecto": 42,
+          "trayecto": "L-2. HOSPITAL DE CABUEÑES - EL CORTE INGLES",
+          "idparada": 532,
+          "parada": "MARIA CRISTINA",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 375,
+          "horadepaso": "2026-12-31T16:59:14+01:00",
+          "pasajerossubidos": 2,
+          "pasajerosbajados": 0,
+          "pasajerosalsalir": 13
+        },
+        {
+          "idlinea": 2,
+          "idtrayecto": 31,
+          "trayecto": "L-2. EL CORTE INGLES - HOSPITAL DE CABUEÑES",
+          "idparada": 127,
+          "parada": "VALENCIA",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 375,
+          "horadepaso": "2026-12-31T08:47:30+01:00",
+          "pasajerossubidos": 4,
+          "pasajerosbajados": 0,
+          "pasajerosalsalir": 17
+        },
+        {
+          "idlinea": 2,
+          "idtrayecto": 42,
+          "trayecto": "L-2. HOSPITAL DE CABUEÑES - EL CORTE INGLES",
+          "idparada": 533,
+          "parada": "LEOPOLDO ALAS",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 375,
+          "horadepaso": "2026-12-31T15:28:02+01:00",
+          "pasajerossubidos": 1,
+          "pasajerosbajados": 0,
+          "pasajerosalsalir": 21
+        },
+        {
+          "idlinea": 2,
+          "idtrayecto": 31,
+          "trayecto": "L-2. EL CORTE INGLES - HOSPITAL DE CABUEÑES",
+          "idparada": 128,
+          "parada": "MARCELINO",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 375,
+          "horadepaso": "2026-12-31T13:20:20+01:00",
+          "pasajerossubidos": 2,
+          "pasajerosbajados": 1,
+          "pasajerosalsalir": 21
+        },
+        {
+          "idlinea": 2,
+          "idtrayecto": 42,
+          "trayecto": "L-2. HOSPITAL DE CABUEÑES - EL CORTE INGLES",
+          "idparada": 186,
+          "parada": "HNOS. FELGUEROSO",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 375,
+          "horadepaso": "2026-12-31T13:57:42+01:00",
+          "pasajerossubidos": 2,
+          "pasajerosbajados": 0,
+          "pasajerosalsalir": 9
+        },
+        {
+          "idlinea": 71,
+          "idtrayecto": 152,
+          "trayecto": "L-71. EXPRÉS HOSPITAL DE CABUEÑES - GRAN CAPITÁN",
+          "idparada": 134,
+          "parada": "FÁTIMA",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 383,
+          "horadepaso": "2026-12-31T08:42:43+01:00",
+          "pasajerossubidos": 0,
+          "pasajerosbajados": 6,
+          "pasajerosalsalir": 1
+        },
+        {
+          "idlinea": 71,
+          "idtrayecto": 152,
+          "trayecto": "L-71. EXPRÉS HOSPITAL DE CABUEÑES - GRAN CAPITÁN",
+          "idparada": 494,
+          "parada": "CENTRO DE EMPRESAS",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 383,
+          "horadepaso": "2026-12-31T14:47:48+01:00",
+          "pasajerossubidos": 0,
+          "pasajerosbajados": 2,
+          "pasajerosalsalir": 0
+        },
+        {
+          "idlinea": 71,
+          "idtrayecto": 141,
+          "trayecto": "L-71. EXPRÉS GRAN CAPITÁN - HOSPITAL DE CABUEÑES ",
+          "idparada": 34,
+          "parada": "HOSPITAL DE CABUEÑES",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 383,
+          "horadepaso": "2026-12-31T16:56:42+01:00",
+          "pasajerossubidos": 0,
+          "pasajerosbajados": 2,
+          "pasajerosalsalir": 0
+        },
+        {
+          "idlinea": 71,
+          "idtrayecto": 152,
+          "trayecto": "L-71. EXPRÉS HOSPITAL DE CABUEÑES - GRAN CAPITÁN",
+          "idparada": 181,
+          "parada": "INEM",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 383,
+          "horadepaso": "2026-12-31T17:47:48+01:00",
+          "pasajerossubidos": 0,
+          "pasajerosbajados": 0,
+          "pasajerosalsalir": 0
+        },
+        {
+          "idlinea": 1,
+          "idtrayecto": 11,
+          "trayecto": "L-1. CERILLERO - HOSPITAL DE CABUEÑES",
+          "idparada": 180,
+          "parada": "CAMÍN DE RUBÍN",
+          "fecha": "2026-12-31T00:00:00+01:00",
+          "autobus": 330,
+          "horadepaso": "2026-12-31T17:19:34+01:00",
+          "pasajerossubidos": 2,
+          "pasajerosbajados": 0,
+          "pasajerosalsalir": 2
+        }
+      ]
+    },
+    "antisolapamiento_id934": {
+      "url": "https://opendata.gijon.es/descargar.php?id=934&tipo=JSON",
+      "http_status": 200,
+      "cors_acao": "*",
+      "frequency": "Cada hora",
+      "alarms_in_snapshot": 86348,
+      "time_range": [
+        "2026-07-29T06:30:39",
+        "2026-12-31T20:02:56"
+      ],
+      "top_lines_bunching_alarms": [
+        {
+          "line": 1,
+          "alarms": 24441
+        },
+        {
+          "line": 15,
+          "alarms": 19638
+        },
+        {
+          "line": 12,
+          "alarms": 17306
+        },
+        {
+          "line": 10,
+          "alarms": 11492
+        },
+        {
+          "line": 18,
+          "alarms": 4194
+        },
+        {
+          "line": 4,
+          "alarms": 2652
+        },
+        {
+          "line": 16,
+          "alarms": 2298
+        },
+        {
+          "line": 2,
+          "alarms": 1844
+        },
+        {
+          "line": 6,
+          "alarms": 1308
+        },
+        {
+          "line": 30,
+          "alarms": 769
+        }
+      ],
+      "sample_records": [
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 353,
+          "timestampalarma": "2026-08-21T18:25:06+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 353,
+          "timestampalarma": "2026-08-21T18:25:17+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 353,
+          "timestampalarma": "2026-08-21T18:25:28+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 353,
+          "timestampalarma": "2026-08-21T18:25:38+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 353,
+          "timestampalarma": "2026-08-21T18:25:48+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 353,
+          "timestampalarma": "2026-08-21T18:26:03+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 353,
+          "timestampalarma": "2026-08-21T08:00:20+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 352,
+          "timestampalarma": "2026-08-21T16:33:10+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 349,
+          "timestampalarma": "2026-08-21T18:40:43+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 348,
+          "timestampalarma": "2026-08-21T09:55:19+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 349,
+          "timestampalarma": "2026-08-21T12:37:50+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 349,
+          "timestampalarma": "2026-08-21T14:03:05+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 349,
+          "timestampalarma": "2026-08-21T16:56:09+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 347,
+          "timestampalarma": "2026-08-21T07:57:47+02:00"
+        },
+        {
+          "linea": 12,
+          "trayecto": "L-12. CONTRUECES - CERILLERO",
+          "autobus": 347,
+          "timestampalarma": "2026-08-21T07:57:56+02:00"
+        }
+      ]
+    },
+    "equipos_ubicaciones_id941": {
+      "url": "https://opendata.gijon.es/descargar.php?id=941&tipo=JSON",
+      "http_status": 200,
+      "cors_acao": "*",
+      "frequency": "Cada hora",
+      "records_count": 104
+    },
+    "avisos_movilidad_id733": {
+      "url": "https://opendata.gijon.es/descargar.php?id=733&tipo=JSON",
+      "http_status": 200,
+      "cors_acao": "*",
+      "frequency": "Cada hora"
+    },
+    "line_pdfs_base": "https://documentos.gijon.es/doc/LineasBus/l1.pdf"
+  }
+}

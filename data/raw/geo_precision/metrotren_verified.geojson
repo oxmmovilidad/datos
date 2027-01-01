@@ -1,0 +1,779 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.67257,
+            43.540373
+          ],
+          [
+            -5.671958,
+            43.540472
+          ],
+          [
+            -5.670837,
+            43.540573
+          ],
+          [
+            -5.670491,
+            43.540576
+          ],
+          [
+            -5.670284,
+            43.540568
+          ],
+          [
+            -5.670052,
+            43.540543
+          ],
+          [
+            -5.66967,
+            43.540484
+          ],
+          [
+            -5.669402,
+            43.540434
+          ],
+          [
+            -5.669177,
+            43.54038
+          ],
+          [
+            -5.668857,
+            43.540272
+          ],
+          [
+            -5.668487,
+            43.540135
+          ],
+          [
+            -5.66814,
+            43.53997
+          ],
+          [
+            -5.667787,
+            43.539777
+          ],
+          [
+            -5.667457,
+            43.539551
+          ],
+          [
+            -5.667154,
+            43.539306
+          ],
+          [
+            -5.666946,
+            43.539161
+          ],
+          [
+            -5.666767,
+            43.539037
+          ],
+          [
+            -5.666757,
+            43.53903
+          ],
+          [
+            -5.666618,
+            43.538934
+          ],
+          [
+            -5.666396,
+            43.538805
+          ],
+          [
+            -5.666385,
+            43.538799
+          ],
+          [
+            -5.666329,
+            43.538767
+          ],
+          [
+            -5.666103,
+            43.538638
+          ],
+          [
+            -5.665807,
+            43.538483
+          ],
+          [
+            -5.665497,
+            43.538348
+          ],
+          [
+            -5.662465,
+            43.536995
+          ],
+          [
+            -5.662251,
+            43.536883
+          ],
+          [
+            -5.661997,
+            43.536797
+          ],
+          [
+            -5.661791,
+            43.53674
+          ],
+          [
+            -5.661325,
+            43.536631
+          ],
+          [
+            -5.660841,
+            43.536545
+          ],
+          [
+            -5.660606,
+            43.536507
+          ],
+          [
+            -5.660172,
+            43.536453
+          ],
+          [
+            -5.659623,
+            43.536379
+          ],
+          [
+            -5.658959,
+            43.536298
+          ],
+          [
+            -5.658244,
+            43.536203
+          ],
+          [
+            -5.657745,
+            43.536135
+          ],
+          [
+            -5.657291,
+            43.536074
+          ],
+          [
+            -5.656631,
+            43.535984
+          ],
+          [
+            -5.656084,
+            43.535913
+          ],
+          [
+            -5.655339,
+            43.535815
+          ],
+          [
+            -5.654538,
+            43.535722
+          ],
+          [
+            -5.653904,
+            43.535659
+          ],
+          [
+            -5.653354,
+            43.535618
+          ],
+          [
+            -5.652885,
+            43.535601
+          ],
+          [
+            -5.652442,
+            43.535572
+          ],
+          [
+            -5.651698,
+            43.535555
+          ],
+          [
+            -5.651074,
+            43.535534
+          ],
+          [
+            -5.650725,
+            43.535518
+          ],
+          [
+            -5.650617,
+            43.535513
+          ],
+          [
+            -5.648813,
+            43.535456
+          ],
+          [
+            -5.648417,
+            43.535435
+          ],
+          [
+            -5.648196,
+            43.535423
+          ],
+          [
+            -5.647089,
+            43.535335
+          ],
+          [
+            -5.646737,
+            43.535289
+          ],
+          [
+            -5.646465,
+            43.535226
+          ],
+          [
+            -5.646166,
+            43.535141
+          ],
+          [
+            -5.646096,
+            43.535119
+          ],
+          [
+            -5.645434,
+            43.534907
+          ],
+          [
+            -5.644658,
+            43.534682
+          ],
+          [
+            -5.643934,
+            43.534464
+          ],
+          [
+            -5.643247,
+            43.534303
+          ],
+          [
+            -5.642739,
+            43.534191
+          ],
+          [
+            -5.642314,
+            43.53412
+          ],
+          [
+            -5.641696,
+            43.53406
+          ],
+          [
+            -5.641277,
+            43.534052
+          ],
+          [
+            -5.640428,
+            43.534046
+          ],
+          [
+            -5.639417,
+            43.534084
+          ],
+          [
+            -5.638694,
+            43.534095
+          ],
+          [
+            -5.6385,
+            43.5341
+          ],
+          [
+            -5.638195,
+            43.534082
+          ],
+          [
+            -5.637987,
+            43.534044
+          ],
+          [
+            -5.637607,
+            43.533989
+          ],
+          [
+            -5.637165,
+            43.533889
+          ],
+          [
+            -5.636844,
+            43.533782
+          ],
+          [
+            -5.636496,
+            43.533627
+          ],
+          [
+            -5.636148,
+            43.533456
+          ],
+          [
+            -5.635624,
+            43.533121
+          ],
+          [
+            -5.63523,
+            43.532759
+          ],
+          [
+            -5.635036,
+            43.532524
+          ],
+          [
+            -5.634792,
+            43.532173
+          ],
+          [
+            -5.634605,
+            43.531698
+          ],
+          [
+            -5.63455,
+            43.531327
+          ],
+          [
+            -5.634536,
+            43.531144
+          ],
+          [
+            -5.634523,
+            43.530724
+          ],
+          [
+            -5.634573,
+            43.530284
+          ],
+          [
+            -5.63474,
+            43.529077
+          ],
+          [
+            -5.63484,
+            43.528438
+          ],
+          [
+            -5.634921,
+            43.52809
+          ],
+          [
+            -5.63499,
+            43.527794
+          ],
+          [
+            -5.635044,
+            43.527226
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "metrotren_tunnel",
+        "id": "metrotren-tunnel-executed",
+        "name": "Túnel del Metrotrén (tramo excavado 2003–2006)",
+        "segment_status": "tunnel_executed",
+        "status": "Obra civil del túnel ejecutada (~3,5 km) desde Museo del Ferrocarril/Moreda hasta Viesques/Castiello; sin vías, electrificación ni servicio",
+        "osm_way_ids": [
+          1058836032
+        ],
+        "vertices": 91,
+        "length_m": 3860,
+        "source": "OpenStreetMap (way/1058836032)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.635044,
+            43.527226
+          ],
+          [
+            -5.634864,
+            43.526502
+          ],
+          [
+            -5.63465,
+            43.526064
+          ],
+          [
+            -5.634436,
+            43.525697
+          ],
+          [
+            -5.6342,
+            43.525416
+          ],
+          [
+            -5.633896,
+            43.525155
+          ],
+          [
+            -5.633652,
+            43.524949
+          ],
+          [
+            -5.633372,
+            43.524741
+          ],
+          [
+            -5.632948,
+            43.524531
+          ],
+          [
+            -5.632615,
+            43.524369
+          ],
+          [
+            -5.632194,
+            43.524223
+          ],
+          [
+            -5.63178,
+            43.524112
+          ],
+          [
+            -5.631289,
+            43.523999
+          ],
+          [
+            -5.630521,
+            43.52391
+          ],
+          [
+            -5.628852,
+            43.523742
+          ],
+          [
+            -5.627532,
+            43.523609
+          ],
+          [
+            -5.627106,
+            43.523567
+          ],
+          [
+            -5.625591,
+            43.523417
+          ],
+          [
+            -5.62431,
+            43.523289
+          ],
+          [
+            -5.624006,
+            43.523261
+          ],
+          [
+            -5.623907,
+            43.523252
+          ],
+          [
+            -5.623764,
+            43.52324
+          ],
+          [
+            -5.623595,
+            43.523224
+          ],
+          [
+            -5.6235,
+            43.523224
+          ],
+          [
+            -5.623291,
+            43.523222
+          ],
+          [
+            -5.622934,
+            43.52323
+          ],
+          [
+            -5.622384,
+            43.523295
+          ],
+          [
+            -5.621739,
+            43.523439
+          ],
+          [
+            -5.621484,
+            43.523514
+          ],
+          [
+            -5.621043,
+            43.523685
+          ],
+          [
+            -5.620609,
+            43.523908
+          ],
+          [
+            -5.620271,
+            43.524111
+          ],
+          [
+            -5.619936,
+            43.52436
+          ],
+          [
+            -5.619713,
+            43.524513
+          ],
+          [
+            -5.619262,
+            43.524904
+          ],
+          [
+            -5.618945,
+            43.525141
+          ],
+          [
+            -5.618573,
+            43.525385
+          ],
+          [
+            -5.618047,
+            43.525677
+          ],
+          [
+            -5.61766,
+            43.525861
+          ],
+          [
+            -5.617147,
+            43.526071
+          ],
+          [
+            -5.616618,
+            43.52622
+          ],
+          [
+            -5.616121,
+            43.526347
+          ],
+          [
+            -5.615632,
+            43.526445
+          ],
+          [
+            -5.615205,
+            43.526489
+          ],
+          [
+            -5.614738,
+            43.526539
+          ],
+          [
+            -5.613957,
+            43.526561
+          ],
+          [
+            -5.613402,
+            43.526523
+          ],
+          [
+            -5.612845,
+            43.526464
+          ],
+          [
+            -5.611929,
+            43.526349
+          ],
+          [
+            -5.611071,
+            43.526223
+          ],
+          [
+            -5.609521,
+            43.526025
+          ],
+          [
+            -5.609004,
+            43.525953
+          ],
+          [
+            -5.607528,
+            43.525749
+          ],
+          [
+            -5.607353,
+            43.525725
+          ],
+          [
+            -5.607297,
+            43.525717
+          ]
+        ]
+      },
+      "properties": {
+        "layer": "metrotren_tunnel",
+        "id": "metrotren-tunnel-projected",
+        "name": "Ampliación del Metrotrén (Viesques – Campus – Hospital de Cabueñes)",
+        "segment_status": "projected_extension",
+        "status": "Prolongación soterrada proyectada (~2,5 km) hacia Campus Universitario y Hospital de Cabueñes",
+        "osm_way_ids": [
+          1058836035,
+          1058836034,
+          1058836033
+        ],
+        "vertices": 55,
+        "length_m": 2569,
+        "source": "OpenStreetMap (ways 1058836035/34/33)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.697199,
+          43.535359
+        ]
+      },
+      "properties": {
+        "layer": "metrotren",
+        "id": "mt-01-calzada",
+        "name": "Metrotrén · La Calzada",
+        "status": "En servicio (C1 Calzada de Asturias · acceso Oeste)",
+        "stage": "existing_station",
+        "osm_ref": "way/272210254",
+        "corrected_offset_from_old_m": 471.9,
+        "source": "OpenStreetMap + Plan de Vías / OXM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.675518,
+          43.537702
+        ]
+      },
+      "properties": {
+        "layer": "metrotren",
+        "id": "mt-02-intermodal",
+        "name": "Metrotrén · Estación Intermodal (Moreda / Sanz Crespo)",
+        "status": "Estación provisional Sanz Crespo / Proyecto Intermodal Moreda",
+        "stage": "intermodal_planned",
+        "osm_ref": "way/84658593",
+        "corrected_offset_from_old_m": 71.4,
+        "source": "OpenStreetMap + Plan de Vías / OXM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.665497,
+          43.538348
+        ]
+      },
+      "properties": {
+        "layer": "metrotren",
+        "id": "mt-03-plaza-europa",
+        "name": "Metrotrén · Plaza de Europa / El Humedal",
+        "status": "Estación subterránea prevista; Intercambiador El Humedal descartado en 2024 (-2,5 M€ EU)",
+        "stage": "tunnel_no_station",
+        "osm_ref": "node/9729331593",
+        "corrected_offset_from_old_m": 134.4,
+        "source": "OpenStreetMap + Plan de Vías / OXM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.645434,
+          43.534907
+        ]
+      },
+      "properties": {
+        "layer": "metrotren",
+        "id": "mt-04-el-bibio",
+        "name": "Metrotrén · El Bibio",
+        "status": "Obra civil estructural ejecutada frente a Plaza de Toros, estación sin abrir (~33.500 hab.)",
+        "stage": "structure_built_closed",
+        "osm_ref": "node/9729331592",
+        "corrected_offset_from_old_m": 227.7,
+        "source": "OpenStreetMap + Plan de Vías / OXM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.635044,
+          43.527226
+        ]
+      },
+      "properties": {
+        "layer": "metrotren",
+        "id": "mt-05-viesques",
+        "name": "Metrotrén · Viesques / Bernueces",
+        "status": "Extremo este del túnel excavado (prevista con disuasorio 750 plazas)",
+        "stage": "tunnel_terminus_planned",
+        "osm_ref": "way/1058836032:end",
+        "corrected_offset_from_old_m": 632.6,
+        "source": "OpenStreetMap + Plan de Vías / OXM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.627532,
+          43.523609
+        ]
+      },
+      "properties": {
+        "layer": "metrotren",
+        "id": "mt-06-campus",
+        "name": "Metrotrén · Universidad / Campus de Gijón",
+        "status": "Parada proyectada en la ampliación este hacia Campus Universitario / Laboral",
+        "stage": "projected",
+        "osm_ref": "node/9729331594",
+        "corrected_offset_from_old_m": 382.9,
+        "source": "OpenStreetMap + Plan de Vías / OXM"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.609004,
+          43.525953
+        ]
+      },
+      "properties": {
+        "layer": "metrotren",
+        "id": "mt-07-cabuenes",
+        "name": "Metrotrén · Hospital de Cabueñes",
+        "status": "Terminal oriental proyectada junto al Hospital Universitario de Cabueñes",
+        "stage": "projected",
+        "osm_ref": "node/9729331597",
+        "corrected_offset_from_old_m": 352.9,
+        "source": "OpenStreetMap + Plan de Vías / OXM"
+      }
+    }
+  ],
+  "metadata": {
+    "generated_at": "2027-01-01T19:27:56Z",
+    "layer_file": "metrotren_verified.geojson",
+    "feature_count": 9,
+    "source": "OpenStreetMap (Overpass API) · ODbL 1.0"
+  }
+}
