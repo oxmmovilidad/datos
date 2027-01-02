@@ -8,7 +8,7 @@
   <link rel="icon" href="./assets/img/oxm-favicon.png?v=2" type="image/png" sizes="350x350" />
   <link rel="apple-touch-icon" href="./assets/img/oxm-favicon.png?v=2" />
   <link rel="stylesheet" href="./vendor/maplibre-gl.css" />
-  <link rel="stylesheet" href="./css/styles.css?v=20270101f" />
+  <link rel="stylesheet" href="./css/styles.css?v=20270102" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
@@ -16,12 +16,19 @@
   <!-- Single Minimalist Sticky Header -->
   <header class="site-header" role="banner">
     <div class="container site-header__inner">
-      <a href="#pulso" class="brand" aria-label="OXM — Ir a Pulso de Xixón">
-        <img src="./assets/img/oxm-logo.png" alt="OXM" class="brand__logo" width="96" height="37" />
-        <span class="brand__motto">Porque cómo nos movemos es cultural</span>
-      </a>
+      <div class="site-header__bar">
+        <a href="#pulso" class="brand" aria-label="OXM — Ir a Pulso de Xixón">
+          <img src="./assets/img/oxm-logo.png" alt="OXM" class="brand__logo" width="96" height="37" />
+          <span class="brand__motto">Porque cómo nos movemos es cultural</span>
+        </a>
 
-      <nav class="main-nav" aria-label="Secciones principales" role="tablist">
+        <button type="button" class="mobile-nav-toggle" id="btn-mobile-nav" aria-expanded="false" aria-controls="main-nav">
+          <span class="mobile-nav-toggle__current" id="mobile-nav-current">Pulso</span>
+          <span class="mobile-nav-toggle__label mono">Menú ☰</span>
+        </button>
+      </div>
+
+      <nav class="main-nav" id="main-nav" aria-label="Secciones principales" role="tablist">
         <button class="nav-tab is-active" role="tab" aria-selected="true" data-tab="pulso" id="tab-pulso" aria-controls="view-pulso">Pulso</button>
         <button class="nav-tab" role="tab" aria-selected="false" data-tab="vision-cero" id="tab-vision-cero" aria-controls="view-vision-cero">Visión cero</button>
         <button class="nav-tab" role="tab" aria-selected="false" data-tab="transporte" id="tab-transporte" aria-controls="view-transporte">Transporte público</button>
@@ -31,6 +38,7 @@
         <button class="nav-tab" role="tab" aria-selected="false" data-tab="analisis" id="tab-analisis" aria-controls="view-analisis">Análisis</button>
         <button class="nav-tab" role="tab" aria-selected="false" data-tab="politicas" id="tab-politicas" aria-controls="view-politicas">Política</button>
         <button class="nav-tab" role="tab" aria-selected="false" data-tab="prensa" id="tab-prensa" aria-controls="view-prensa">Prensa</button>
+        <a href="https://oxm.es/" target="_blank" rel="noopener noreferrer" class="nav-tab nav-tab--ext-mobile mono">oxm.es ↗</a>
       </nav>
 
       <a href="https://oxm.es/" target="_blank" rel="noopener noreferrer" class="header-ext-link mono">oxm.es ↗</a>
@@ -869,13 +877,19 @@
               <button class="btn btn--outline-black btn--xs" id="btn-toggle-layers" aria-expanded="false" aria-controls="map-layers-popover">Capas ▾</button>
               <button class="btn btn--outline-black btn--xs" id="btn-fit-concejo" title="Encuadrar todo el concejo (46 barrios y parroquias)">Concejo</button>
               <button class="btn btn--outline-black btn--xs" id="btn-reset-map">Centrar</button>
+              <button class="btn btn--black btn--xs" id="btn-fullscreen-map" aria-pressed="false" title="Abrir mapa a pantalla completa">⛶ Pantalla completa</button>
             </div>
           </div>
         </div>
       </div>
 
-      <div class="map-workspace">
+      <div class="map-workspace" id="map-workspace">
         <div id="main-map-canvas" class="map-canvas map-canvas--full" aria-label="Mapa interactivo de Gijón"></div>
+
+        <div class="map-fs-controls" id="map-fs-controls" hidden>
+          <button type="button" class="btn btn--white btn--xs" id="btn-fs-layers">Capas ▾</button>
+          <button type="button" class="btn btn--black btn--xs" id="btn-exit-fullscreen" aria-label="Salir de pantalla completa">✕ Salir</button>
+        </div>
 
         <div id="map-layers-popover" class="map-popover" hidden>
           <div class="map-popover__head">
@@ -885,14 +899,21 @@
           <div id="map-layer-toggles" class="layer-toggle-list"></div>
         </div>
 
-        <aside class="map-legend" aria-label="Leyenda del mapa">
+        <aside class="map-legend" id="map-legend" aria-label="Leyenda del mapa">
           <div class="map-legend__head">
-            <span id="map-legend-title" class="mono">SEGURIDAD Y VELOCIDAD</span>
-            <span id="map-feature-count" class="mono map-legend__count">—</span>
+            <button type="button" class="map-legend__toggle" id="btn-toggle-legend" aria-expanded="true" aria-controls="map-legend-content">
+              <span class="map-legend__title-wrap">
+                <span id="map-legend-title" class="mono">SEGURIDAD Y VELOCIDAD</span>
+                <span id="map-feature-count" class="mono map-legend__count">—</span>
+              </span>
+              <span class="map-legend__toggle-icon mono" id="map-legend-toggle-label" aria-hidden="true">Ocultar −</span>
+            </button>
           </div>
-          <div id="map-legend-body" class="map-legend__body"></div>
-          <div class="map-legend__foot mono">
-            <span id="map-basemap-status">OpenStreetMap + OXM</span>
+          <div id="map-legend-content" class="map-legend__content">
+            <div id="map-legend-body" class="map-legend__body"></div>
+            <div class="map-legend__foot mono">
+              <span id="map-basemap-status">OpenStreetMap + OXM</span>
+            </div>
           </div>
         </aside>
 
@@ -1444,14 +1465,14 @@
 
   <script src="./vendor/maplibre-gl.js"></script>
   <script src="./vendor/echarts.min.js"></script>
-  <script src="./js/analytics.js?v=20270101f"></script>
-  <script src="./js/map.js?v=20270101f"></script>
-  <script src="./js/charts.js?v=20270101f"></script>
-  <script src="./js/vision-cero.js?v=20270101f"></script>
-  <script src="./js/transporte.js?v=20270101f"></script>
-  <script src="./js/coche.js?v=20270101f"></script>
-  <script src="./js/barrios.js?v=20270101f"></script>
-  <script src="./js/prensa.js?v=20270101f"></script>
-  <script src="./js/app.js?v=20270101f"></script>
+  <script src="./js/analytics.js?v=20270102"></script>
+  <script src="./js/map.js?v=20270102"></script>
+  <script src="./js/charts.js?v=20270102"></script>
+  <script src="./js/vision-cero.js?v=20270102"></script>
+  <script src="./js/transporte.js?v=20270102"></script>
+  <script src="./js/coche.js?v=20270102"></script>
+  <script src="./js/barrios.js?v=20270102"></script>
+  <script src="./js/prensa.js?v=20270102"></script>
+  <script src="./js/app.js?v=20270102"></script>
 </body>
 </html>

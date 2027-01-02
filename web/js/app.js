@@ -281,8 +281,41 @@ window.OXM = window.OXM || {};
        Hash Router & Tab Switching
        ---------------------------------------------------------------------- */
     bindNavigation() {
+      const mobileBtn = document.getElementById("btn-mobile-nav");
+      const mainNav = document.getElementById("main-nav");
+      const closeMobileNav = () => {
+        if (mainNav) mainNav.classList.remove("is-open");
+        if (mobileBtn) {
+          mobileBtn.setAttribute("aria-expanded", "false");
+          const lbl = mobileBtn.querySelector(".mobile-nav-toggle__label");
+          if (lbl) lbl.textContent = "Menú ☰";
+        }
+      };
+      this.closeMobileNav = closeMobileNav;
+
+      if (mobileBtn && mainNav) {
+        mobileBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const willOpen = !mainNav.classList.contains("is-open");
+          mainNav.classList.toggle("is-open", willOpen);
+          mobileBtn.setAttribute("aria-expanded", String(willOpen));
+          const lbl = mobileBtn.querySelector(".mobile-nav-toggle__label");
+          if (lbl) lbl.textContent = willOpen ? "Cerrar ✕" : "Menú ☰";
+        });
+        document.addEventListener("click", (e) => {
+          if (!mainNav.classList.contains("is-open")) return;
+          if (!e.target.closest(".site-header")) closeMobileNav();
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && mainNav.classList.contains("is-open")) {
+            closeMobileNav();
+          }
+        });
+      }
+
       document.querySelectorAll(".nav-tab[data-tab]").forEach((btn) => {
         btn.addEventListener("click", () => {
+          closeMobileNav();
           this.navigateTo(btn.dataset.tab);
         });
       });
@@ -290,6 +323,7 @@ window.OXM = window.OXM || {};
       document.addEventListener("click", (e) => {
         const jump = e.target.closest("[data-goto-tab]");
         if (!jump) return;
+        closeMobileNav();
         this.navigateTo(jump.dataset.gotoTab, jump.dataset.gotoParam || null);
       });
 
@@ -326,12 +360,20 @@ window.OXM = window.OXM || {};
 
     activateTab(tab, param) {
       this.activeTab = tab;
+      if (this.closeMobileNav) this.closeMobileNav();
+      if (tab !== "mapa" && window.OXM.MapController && typeof window.OXM.MapController.setFullscreen === "function") {
+        window.OXM.MapController.setFullscreen(false);
+      }
 
+      let activeLabel = "";
       document.querySelectorAll(".nav-tab[data-tab]").forEach((btn) => {
         const isCurrent = btn.dataset.tab === tab;
         btn.classList.toggle("is-active", isCurrent);
         btn.setAttribute("aria-selected", String(isCurrent));
+        if (isCurrent) activeLabel = btn.textContent.trim();
       });
+      const mobileCur = document.getElementById("mobile-nav-current");
+      if (mobileCur && activeLabel) mobileCur.textContent = activeLabel;
 
       VALID_TABS.forEach((t) => {
         const sec = document.getElementById(`view-${t}`);

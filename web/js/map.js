@@ -1667,6 +1667,80 @@ window.OXM = window.OXM || {};
       if (btnCloseDrawer) {
         btnCloseDrawer.addEventListener("click", () => this.closeDrawer());
       }
+
+      // Collapsible map legend (starts collapsed on mobile <= 768px so map is wide open)
+      const btnLegend = document.getElementById("btn-toggle-legend");
+      if (btnLegend) {
+        const isMobileInit = window.innerWidth <= 768;
+        this.setLegendCollapsed(isMobileInit);
+        btnLegend.addEventListener("click", () => {
+          const legendEl = document.getElementById("map-legend");
+          const collapsed = legendEl ? legendEl.classList.contains("is-collapsed") : false;
+          this.setLegendCollapsed(!collapsed);
+        });
+      }
+
+      // Fullscreen map mode (CSS viewport fullscreen works identically on iOS Safari, Android & Desktop)
+      const btnFs = document.getElementById("btn-fullscreen-map");
+      const btnExitFs = document.getElementById("btn-exit-fullscreen");
+      const btnFsLayers = document.getElementById("btn-fs-layers");
+      if (btnFs) {
+        btnFs.addEventListener("click", () => {
+          const ws = document.getElementById("map-workspace");
+          const isFs = ws ? ws.classList.contains("is-fullscreen") : false;
+          this.setFullscreen(!isFs);
+        });
+      }
+      if (btnExitFs) {
+        btnExitFs.addEventListener("click", () => this.setFullscreen(false));
+      }
+      if (btnFsLayers && popover && btnLayers) {
+        btnFsLayers.addEventListener("click", () => {
+          const isHidden = popover.hidden;
+          popover.hidden = !isHidden;
+          btnLayers.setAttribute("aria-expanded", String(isHidden));
+        });
+      }
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          const ws = document.getElementById("map-workspace");
+          if (ws && ws.classList.contains("is-fullscreen")) {
+            this.setFullscreen(false);
+          }
+        }
+      });
+    },
+
+    setLegendCollapsed(collapsed) {
+      const legendEl = document.getElementById("map-legend");
+      const btnLegend = document.getElementById("btn-toggle-legend");
+      const lbl = document.getElementById("map-legend-toggle-label");
+      const content = document.getElementById("map-legend-content");
+      if (!legendEl) return;
+      legendEl.classList.toggle("is-collapsed", !!collapsed);
+      if (content) content.hidden = !!collapsed;
+      if (btnLegend) btnLegend.setAttribute("aria-expanded", String(!collapsed));
+      if (lbl) lbl.textContent = collapsed ? "Leyenda +" : "Ocultar −";
+    },
+
+    setFullscreen(enable) {
+      const ws = document.getElementById("map-workspace");
+      const fsBar = document.getElementById("map-fs-controls");
+      const btnFs = document.getElementById("btn-fullscreen-map");
+      if (!ws) return;
+      const active = !!enable;
+      ws.classList.toggle("is-fullscreen", active);
+      document.body.classList.toggle("is-map-fullscreen", active);
+      if (fsBar) fsBar.hidden = !active;
+      if (btnFs) {
+        btnFs.setAttribute("aria-pressed", String(active));
+        btnFs.textContent = active ? "✕ Salir pantalla completa" : "⛶ Pantalla completa";
+      }
+      if (active && window.innerWidth <= 768) {
+        this.setLegendCollapsed(true);
+      }
+      setTimeout(() => this.resize(), 60);
+      setTimeout(() => this.resize(), 240);
     },
 
     setPreviewPreset(presetKey) {
@@ -2611,6 +2685,9 @@ window.OXM = window.OXM || {};
 
       body.innerHTML = html;
       drawer.hidden = false;
+      if (window.innerWidth <= 768) {
+        this.setLegendCollapsed(true);
+      }
 
       // Bind DGT camera refresh + fallback inside drawer
       const dgtImg = body.querySelector("#drawer-dgt-cam-img");
