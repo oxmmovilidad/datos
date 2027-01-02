@@ -9,7 +9,7 @@
     "Deduplicado 1 registro duplicado en 2026 (furgoneta contra muro de El Corte Inglés, r20–r21) y normalizados 99 vocabularios libres de vehículos.",
     "Separados 2 incidentes con fauna/animales (jabalí 2023 y perro 2025) para preservar exactitud en mortalidad humana (15 siniestros / 16 fallecidos).",
     "Saneadas 2 URLs malformadas (esquema https:// faltante o titular pegado en Enlace).",
-    "Cruzados 217 vehículos de oum_locations.json con var oum_all_locations (abandonados.html) para rescatar 100 % de coordenadas y galerías.",
+    "Cruzados 218 vehículos de oum_locations.json con var oum_all_locations (abandonados.html) para rescatar 100 % de coordenadas y galerías.",
     "Enmascaradas por RGPD matrículas en 32 vehículos (0 matrículas en claro verificadas en salida).",
     "Convertidas 212 URLs de fotografías de http:// a https:// para eliminar contenido mixto.",
     "Rescatados los 12 puntos de radar Bushnell (600 vehículos muestreados) desde velocidad_map.kml con flujo implícito y Street View.",
@@ -19,17 +19,17 @@
     "Generado `guppy_points.geojson` bajo demanda con 29 puntos exclusivos Guppy geolocalizados (94 plazas; total oficial Gijón: 34 puntos / 108 plazas).",
     "Generado `parkings_gijon.geojson` bajo demanda con 61 aparcamientos/bolsas (14215 plazas declaradas; 35 gratuitos; ocupación en tiempo real: no disponible).",
     "Generado `dgt_cameras.geojson` bajo demanda con 14 cámaras de tráfico DGT (NAP DATEX2 v3.7; 0 cámaras urbanas municipales en opendata.gijon.es).",
-    "Sustituidas las 24 celdas Voronoi por 46 polígonos administrativos reales OSM (rel/345576: 24 barrios urbanos + Somió + 21 parroquias rurales) con asignación point-in-polygon exacta: 1561 puntos exactos, 8 por hueco de simplificación (<=100 m), 6 fuera del término municipal (vecino más cercano). Población: Padrón municipal opendata.gijon.es id=153/154 (266530 hab.)."
+    "Sustituidas las 24 celdas Voronoi por 46 polígonos administrativos reales OSM (rel/345576: 24 barrios urbanos + Somió + 21 parroquias rurales) con asignación point-in-polygon exacta: 1562 puntos exactos, 8 por hueco de simplificación (<=100 m), 6 fuera del término municipal (vecino más cercano). Población: Padrón municipal opendata.gijon.es id=153/154 (266530 hab.)."
   ],
   "warnings": [
     "36 filas presentan contradicción Victimas=0 con Estado='heridos' (reclasificadas según evidencia del titular).",
     "1 siniestro sin coordenadas en CSV (2025 r17) incluido en series temporales pero excluido del mapa puntual.",
     "El Google My Maps de siniestros (siniestros_map.kml) está congelado en 2025 (0/113 registros de 2026); el dashboard usa directamente el Google Sheet validado.",
-    "43 vehículos (19.8 %) siguen marcados como [Pendiente de confirmación visual].",
+    "43 vehículos (19.7 %) siguen marcados como [Pendiente de confirmación visual].",
     "Detectados 2 duplicados por matrícula idéntica y 31 pares de marcadores a <15 m (posibles reenvíos ciudadanos sin cierre de retirada).",
     "El Google Sheet asociado al estudio de velocidad (1-kJvlig...) devolvió HTTP 410 Gone: microdatos V50/V85 pendientes de recuperación desde respaldo local."
   ],
-  "abandoned_total": 217,
+  "abandoned_total": 218,
   "plates_redacted": 32,
   "http_photos_upgraded": 212,
   "speed_points_rescued": 12,

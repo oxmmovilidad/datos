@@ -2684,7 +2684,7 @@
       "crashes_2026": 6,
       "crashes_vru": 9,
       "crashes_fatal": 1,
-      "abandoned_total": 3,
+      "abandoned_total": 4,
       "gijonbici_stations": 3,
       "bus_stops_count": 77,
       "bus_stops_per_1k": 12.39,
@@ -2799,7 +2799,7 @@
         "18 siniestros geolocalizados (prensa/OXM), 1 mortal(es)",
         "77 paradas OSM (12.4 por 1.000 hab.)",
         "Senda verde: Paseo Fluvial del Río Piles, Senda de Peñafrancia, Sendero Litoral Costa Este (Cervigón–La Ñora)",
-        "3 vehículo(s) abandonado(s) denunciados en OXM"
+        "4 vehículo(s) abandonado(s) denunciados en OXM"
       ],
       "cta_interurban_note": null
     },

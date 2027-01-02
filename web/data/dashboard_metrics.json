@@ -100,13 +100,13 @@
       "id": "zbe-abandonados",
       "label": "ZBE La Calzada y abandonados",
       "value": "Inactiva",
-      "unit": "217 abandonados",
+      "unit": "218 abandonados",
       "delta": "Bus ×2 (0,75 €) · 94,5 % sin ORA",
       "status": "red",
       "transparency": "sin_dato",
       "target": "ZBE operativa (Ley 7/2021) + gestión ORA",
       "short_note": "ZBE sin ordenanza; 94,5 % abandonados fuera ORA",
-      "note": "No activar la ZBE duplicó la tarifa del bus (jul 2025) y 217 vehículos abandonados ocupan calle gratis.",
+      "note": "No activar la ZBE duplicó la tarifa del bus (jul 2025) y 218 vehículos abandonados ocupan calle gratis.",
       "link_tab": "politicas"
     }
   ],
@@ -3396,7 +3396,7 @@
         "pmus_2022_2032_removed_spaces": 1463,
         "pmus_removed_pct_of_street": 4.0,
         "pmus_removed_pct_of_total": 1.0,
-        "abandoned_vehicles_oxm": 217,
+        "abandoned_vehicles_oxm": 218,
         "abandoned_outside_ora_pct": 94.5,
         "abandoned_inside_ora_pct": 5.5
       },
@@ -3598,12 +3598,12 @@
     },
     "oxm_externalities_crossref": {
       "abandoned_vehicles": {
-        "total": 217,
-        "outside_ora_count": 205,
+        "total": 218,
+        "outside_ora_count": 206,
         "outside_ora_pct": 94.5,
         "inside_ora_count": 12,
         "inside_ora_pct": 5.5,
-        "note": "205 de 217 vehículos abandonados (94.5 %) ocupan aparcamiento gratuito en superficie fuera de zona ORA."
+        "note": "206 de 218 vehículos abandonados (94.5 %) ocupan aparcamiento gratuito en superficie fuera de zona ORA."
       },
       "speed_campaigns": {
         "total_points": 12,

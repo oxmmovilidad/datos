@@ -6,6 +6,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -5.642375,
+          43.539921
+        ]
+      },
+      "properties": {
+        "id": "oum-4082",
+        "date": "2027-01-01",
+        "year": 2027,
+        "title": "Mercedes Benz 300 abandonado",
+        "description": "Mercedes Benz 300 color beige, lleva meses abandonado. · Ruedas pinchadas · Sin ITV",
+        "vehicle_type": "coche",
+        "barrio_id": "somio",
+        "barrio_name": "Somió",
+        "in_ora": false,
+        "itv_expired": true,
+        "pending_visual": false,
+        "plate_redacted": false,
+        "photos": [
+          "https://oxm.es/wp-content/uploads/oum-useruploads/6b37f358ca012.jpg"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -5.658046,
           43.532057
         ]

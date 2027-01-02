@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T21:03:40Z",
-  "generated_date": "2027-01-01",
+  "generated_at": "2027-01-02T07:00:25Z",
+  "generated_date": "2027-01-02",
   "schedule": "Diario 06:15 UTC",
   "schedule_detail": "Actualización automática 1 vez al día vía GitHub Actions (sin consultas RSS desde el navegador).",
   "sources_status": [
@@ -57,7 +57,7 @@
       "status": "ok",
       "http_status": 200,
       "raw_items": 100,
-      "kept_items": 51,
+      "kept_items": 53,
       "error": null
     },
     {
@@ -79,7 +79,7 @@
       "status": "ok",
       "http_status": 200,
       "raw_items": 100,
-      "kept_items": 64,
+      "kept_items": 62,
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "status": "ok",
       "http_status": 200,
       "raw_items": 100,
-      "kept_items": 79,
+      "kept_items": 77,
       "error": null
     }
   ],
@@ -98,12 +98,12 @@
     {
       "id": "seguridad",
       "label": "Seguridad vial y siniestros",
-      "count": 17
+      "count": 18
     },
     {
       "id": "transporte",
       "label": "Transporte público y tren",
-      "count": 24
+      "count": 23
     },
     {
       "id": "bici_peaton",
@@ -126,8 +126,8 @@
     "rss_sources_ok": 8,
     "rss_sources_total": 8,
     "by_category": {
-      "seguridad": 17,
-      "transporte": 24,
+      "seguridad": 18,
+      "transporte": 23,
       "bici_peaton": 13,
       "coche_zbe": 26,
       "oxm": 10
@@ -139,7 +139,7 @@
       },
       {
         "outlet": "El Comercio",
-        "count": 22
+        "count": 21
       },
       {
         "outlet": "OXM",
@@ -151,7 +151,7 @@
       },
       {
         "outlet": "miGijón",
-        "count": 8
+        "count": 7
       },
       {
         "outlet": "Europa Press",
@@ -159,7 +159,7 @@
       },
       {
         "outlet": "Gijón Radio TV",
-        "count": 3
+        "count": 4
       },
       {
         "outlet": "RTPA",
@@ -170,15 +170,15 @@
         "count": 2
       },
       {
+        "outlet": "El Búscolu",
+        "count": 1
+      },
+      {
         "outlet": "COPE",
         "count": 1
       },
       {
         "outlet": "Servicios Emergencia",
-        "count": 1
-      },
-      {
-        "outlet": "Diario de León",
         "count": 1
       }
     ],
@@ -191,18 +191,32 @@
   },
   "items": [
     {
-      "title": "Un accidente en la autopista 'Y' a la altura de Serín, en Gijón, deja tres heridos graves y cinco leves",
-      "summary": "Tres vehículos se vieron implicados en el suceso, que obligó incluso a cortar la carretera. Guardia Civil, sanitarios y bomberos acudieron a la zona para excarcelar a dos personas atrapadas",
+      "title": "Un accidente en la autopista 'Y' a la altura de Serín, en Gijón, deja tres heridos graves, entre ellos un menor, y cinco leves",
+      "summary": "Tres vehículos se vieron implicados en el suceso, que obligó incluso a cortar la carretera. Guardia Civil, sanitarios y bomberos acudieron a la zona para excarcelar a tres personas atrapadas",
       "url": "https://www.elcomercio.es/gijon/cortada-autopista-accidente-trafico-tres-vehiculos-implicados-20270101203754-nt.html",
       "outlet": "El Comercio",
       "category": "seguridad",
       "secondary_categories": [],
-      "published_at": "2027-01-01T20:49:02Z",
+      "published_at": "2027-01-01T22:10:51Z",
       "date": "2027-01-01",
       "source_feed": "elcomercio_gijon",
       "is_direct_link": true,
       "is_oxm": false,
-      "id": "press-0691437158f8"
+      "id": "press-58b2e3a4756b"
+    },
+    {
+      "title": "Ocho personas heridas en un accidente de tráfico en la A-66 en Gijón",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWVFPdEhEMzJ0dVpGbVhvcnE3akt4dkE3VkxCMkF1OVU4aGhtRXBxZm9DNTVJNERFTUpvODJnaVA0RVMtV05UYWNlRVJDQ3Jod214WHYyWVIzZ1FNdnNUdkdkR1Q4Z01WT1VTbFJ4TGRHTk12ODdPMEpETy04NU9Rektkakluc0xqNGVEdi1fR3ZTQUg4cHoxZU11TVNTYWNpc3R2dWNYeGczbjEwX3BPaEtJcFF4QXc?oc=5",
+      "outlet": "El Búscolu",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2027-01-01T21:40:53Z",
+      "date": "2027-01-01",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-51d635059778"
     },
     {
       "title": "Un accidente múltiple en Gijón deja ocho heridos, tres de ellos graves, y obliga a cortar la A-66, la principal autopista de Asturias",
@@ -233,6 +247,20 @@
       "id": "press-c1c20be4eb5b"
     },
     {
+      "title": "Cortada la A-66 en Gijón por un accidente con tres vehículos, dos personas atrapadas y varios heridos",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaFl2QjI4ODJ6NkRCdkpQeDQwQVFuM1dycVRQS2hjMUpheExCZ2VVcWlCTkJmTXNrblpFc2Q5cG84TTdwZXdLSV9vWEpxN1BxeGJvb2Q0NlpvV3ZHUktudElKWEdXQjhackRRVmdMZ09YUDRjMUFKeFN6WGh0dVhaZUdYUEd1c2JmUGh3ejlqQ19IQmdPNzNFQkxJZmloYjYycW1QTlJzN1UwZ1JoUkxFRUVyUkNTVnUxNm0tYUs3Yk1pREs5emtlUVIxek5JNUdmcnRjLVNSREI?oc=5",
+      "outlet": "Gijón Radio TV",
+      "category": "seguridad",
+      "secondary_categories": [],
+      "published_at": "2027-01-01T20:17:03Z",
+      "date": "2027-01-01",
+      "source_feed": "gnews_seguridad",
+      "is_direct_link": false,
+      "is_oxm": false,
+      "id": "press-16105644cc0d"
+    },
+    {
       "title": "Un accidente múltiple en Gijón obliga a cortar la A-66 y deja dos personas atrapadas",
       "summary": "Tres vehículos se han visto implicados en el siniestro, que ha movilizado a los bomberos y a los servicios sanitarios en plena jornada de Año Nuevo Accidentado comienzo de año en las carreteras asturianas. Un accidente de tráfico…",
       "url": "https://migijon.com/accidente-a66-gijon-heridos-atrapados/",
@@ -245,20 +273,6 @@
       "is_direct_link": true,
       "is_oxm": false,
       "id": "press-32ee24b4bbf3"
-    },
-    {
-      "title": "Cortada la autopista 'Y' por un accidente de tráfico con tres vehículos implicados a la altura de El Gallinal, en Gijón",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdjRQWTVLNEpOMlBRbkN2cGxRazc2VEthUnh0SjhudG5tTE1nUXNqbXFLTmFUVldaTlY3YXdiRW52OHFvSjVEeUVHLVF6TTktM3FaSmZFTWtycVdDTmI2WEc3TEU5OVFMV0ZId0NZZTdkeFU3c1hpY3UxZGNudHNvUmYwWmpRRFRoUl9EbzQ3ZEsyRmpfR21rNElNZTcyQ1VRekN6R2Z0N1J1dkZHbWp6QWI4VnpveXPSAbwBQVVfeXFMTlNVcE90eXpId3BvNUFKV1dtYkMyUk1IVUZ1Mk5KNHpkMlF6YXBScGNBUnVpdEdQZTFkS2ZRa1JtQ2V6c2oyd2lYTVpTZEE5NW10bnRNU0tpeHh4d2RBWGFVaTJ0Tnk4WnJFcnJSUGdhZHVBV3NnazNOWFJ0SFVzRjlNTE9vOV80bmUxWjZ3Mm9HTFRXYzlEcTFGR1ZRUy10TUhTYWNWbGFPX1VseGFwdy1tTFdBRGhpcVZFNVc?oc=5",
-      "outlet": "El Comercio",
-      "category": "seguridad",
-      "secondary_categories": [],
-      "published_at": "2027-01-01T19:38:12Z",
-      "date": "2027-01-01",
-      "source_feed": "gnews_seguridad",
-      "is_direct_link": false,
-      "is_oxm": false,
-      "id": "press-628ca7eba3b1"
     },
     {
       "title": "¿Qué costará más a partir del 1 de enero en Gijón? De los impuestos congelados al autobús con descuento pasando por los parkings algo más caros",
@@ -1369,20 +1383,6 @@
       "id": "press-3a66650a308f"
     },
     {
-      "title": "Gijón conecta ciencia y empresa para convertir la investigación en nuevos tratamientos y tecnología sanitaria",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSTNQVEtSbVVHZi1nOC10U0Nac0pSWjY5OGNodVp2OUxOMHdPcU8tVFRVX2NUN21yblpTUDNzRlV0b0RaTzRUeDZYckZIMmFleWNhX1FWenF1YU9oZFpQNm9wVUxxekZ2MHpuanpldm5UQXdmQTdDYlY1NVRCZnhIRkNLVExzUEttZk1IN2NPelZUeWl1Z01hYzE4NlNwU3RaYzd5SkowUDVQMmY2NGdGYXZ0NUljM3RqMzQ5b1E1QWRNazRlSm9UaDJB?oc=5",
-      "outlet": "miGijón",
-      "category": "transporte",
-      "secondary_categories": [],
-      "published_at": "2026-10-30T07:00:00Z",
-      "date": "2026-10-30",
-      "source_feed": "gnews_transporte",
-      "is_direct_link": false,
-      "is_oxm": false,
-      "id": "press-3cec6bd2073b"
-    },
-    {
       "title": "Semana Alternativa de la Movilidad #MOVILIZATE 2026",
       "summary": "De nuevo, volvemos a la carga con la Semana Alternativa de la Movilidad, #MOVILIZATE. Una semana con todo tipo de propuestas de debate, culturales y sobre el terreno. Para ello junto a organizaciones y entidades colaboradoras, vamos a…",
       "url": "https://oxm.es/2026/10/18/movilizate2026/",
@@ -1638,8 +1638,8 @@
         "title": "Un conductor se da a la fuga en Gijón tras arrollar a un joven menor de edad en moto que acaba herido grave",
         "outlet": "La Nueva España",
         "url": "https://www.lne.es/gijon/2026/11/29/conductor-da-fuga-gijon-arrollar-136988004.html",
-        "barrio_id": "santurio",
-        "barrio_name": "Santurio",
+        "barrio_id": "caldones",
+        "barrio_name": "Caldones",
         "corridor": "Otros viales urbanos",
         "victims": 1,
         "fatal": false,
@@ -1657,8 +1657,8 @@
         "title": "Cinco heridos por el frenazo de un autobús en Gijón",
         "outlet": "El Comercio",
         "url": "https://www.elcomercio.es/gijon/cinco-heridos-frenazo-autobus-gijon-20261128203916-nt.html",
-        "barrio_id": "nuevo-gijon",
-        "barrio_name": "Nuevo Gijón-La Peral",
+        "barrio_id": "pumarin",
+        "barrio_name": "Pumarín",
         "corridor": "Otros viales urbanos",
         "victims": 5,
         "fatal": false,
@@ -1674,8 +1674,8 @@
         "title": "Trasladan al Hospital de Jove a un motorista tras colisionar con un turismo en la carretera de Gijón en sentido Luanco",
         "outlet": "La Nueva España",
         "url": "https://www.lne.es/gijon/2026/11/27/trasladan-hospital-jove-motorista-colisionar-136932414.html",
-        "barrio_id": "jove",
-        "barrio_name": "Jove",
+        "barrio_id": "verina",
+        "barrio_name": "Veriña",
         "corridor": "Otros viales urbanos",
         "victims": 1,
         "fatal": false,
@@ -1727,8 +1727,8 @@
         "title": "Susto en la carretera de Fontaciera, en Gijón: vuelca una furgoneta de grandes dimensiones y casi tira una farola",
         "outlet": "El Comercio",
         "url": "https://www.elcomercio.es/gijon/susto-carretera-fontaciera-gijon-vuelca-furgoneta-farola-20261117231246-nt.html",
-        "barrio_id": "porceyo",
-        "barrio_name": "Porceyo / Cenero",
+        "barrio_id": "la-pedrera",
+        "barrio_name": "La Pedrera",
         "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
         "victims": 0,
         "fatal": false,
@@ -1764,8 +1764,8 @@
         "title": "Herido el conductor de un patinete en Gijón que chocó de madrugada contra otro vehículo",
         "outlet": "El Comercio",
         "url": "https://www.elcomercio.es/gijon/herido-leve-conductor-patinete-gijon-choco-madrugada-20261114194643-nt.html",
-        "barrio_id": "la-calzada",
-        "barrio_name": "La Calzada",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
         "corridor": "Av. Príncipe de Asturias / Cuatro Caminos",
         "victims": 1,
         "fatal": false,
@@ -1782,8 +1782,8 @@
         "title": "Un conductor se da a la fuga en Gijón después de provocar un accidente contra un taxi",
         "outlet": "La Nueva España",
         "url": "https://www.lne.es/gijon/gijon-oeste/2026/11/15/conductor-da-fuga-gijon-despues-136472651.html",
-        "barrio_id": "la-calzada",
-        "barrio_name": "La Calzada",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
         "corridor": "Av. Príncipe de Asturias / Cuatro Caminos",
         "victims": 0,
         "fatal": false,
@@ -1817,8 +1817,8 @@
         "title": "Tercer atasco kilométrico en la autopista \"Y\", a la altura del nudo de Serín, en tan solo 24 horas por dos accidentes entre camiones",
         "outlet": "La Nueva España",
         "url": "https://www.lne.es/gijon/gijon-oeste/2026/10/29/enesimo-atasco-accidente-camiones-nudo-135874940.html",
-        "barrio_id": "verina",
-        "barrio_name": "Veriña / Serín",
+        "barrio_id": "serin",
+        "barrio_name": "Serín",
         "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
         "victims": 0,
         "fatal": false,
@@ -1834,8 +1834,8 @@
         "title": "Tercer atasco kilométrico en la autopista \"Y\", a la altura del nudo de Serín, en tan solo 24 horas por dos accidentes entre camiones",
         "outlet": "La Nueva España",
         "url": "https://www.lne.es/gijon/gijon-oeste/2026/10/29/enesimo-atasco-accidente-camiones-nudo-135874940.html",
-        "barrio_id": "verina",
-        "barrio_name": "Veriña / Serín",
+        "barrio_id": "serin",
+        "barrio_name": "Serín",
         "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
         "victims": 0,
         "fatal": false,
@@ -1851,8 +1851,8 @@
         "title": "Un accidente con seis vehículos implicados provoca retenciones kilométricas en la \"Y\" y colapsa la zona oeste de Gijón durante dos horas",
         "outlet": "La Nueva España",
         "url": "https://www.lne.es/gijon/gijon-oeste/2026/10/28/nuevo-accidente-carreteras-asturianas-provoca-135830439.html",
-        "barrio_id": "verina",
-        "barrio_name": "Veriña / Serín",
+        "barrio_id": "san-andres-tacones",
+        "barrio_name": "San Andrés de los Tacones",
         "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
         "victims": 0,
         "fatal": false,
@@ -1868,8 +1868,8 @@
         "title": "Un nuevo accidente con dos vehículos implicados en Gijón deja un herido leve y provoca cuatro kilómetros de retenciones",
         "outlet": "La Nueva España",
         "url": "https://www.lne.es/gijon/2026/10/28/nuevo-accidente-vehiculos-implicados-gijon-135859475.html",
-        "barrio_id": "verina",
-        "barrio_name": "Veriña / Serín",
+        "barrio_id": "san-andres-tacones",
+        "barrio_name": "San Andrés de los Tacones",
         "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
         "victims": 0,
         "fatal": false,
@@ -1885,8 +1885,8 @@
         "title": "Una furgoneta colisiona contra el muro de El Corte Inglés de Gijón",
         "outlet": "El Comercio",
         "url": "https://www.elcomercio.es/gijon/furgoneta-colisiona-muro-corte-ingles-gijon-20261026201134-nt.html",
-        "barrio_id": "el-poligono",
-        "barrio_name": "El Polígono",
+        "barrio_id": "perchera-la-brana",
+        "barrio_name": "Perchera-La Braña",
         "corridor": "Otros viales urbanos",
         "victims": 1,
         "fatal": false,
@@ -1903,8 +1903,8 @@
         "title": "Corte parcial de la autopista desde Gijón por un accidente a la altura del viaducto de Somonte",
         "outlet": "RTPA",
         "url": "https://www.rtpa.es/noticias-sucesos/2026-10-19/Corte-parcial-de-la-autopista-desde-Gijon-por-un-accidente-a-la-altura-del-viaducto-de-Somonte_111792394315.html",
-        "barrio_id": "verina",
-        "barrio_name": "Veriña / Serín",
+        "barrio_id": "fresno",
+        "barrio_name": "Fresno",
         "corridor": "Ronda Sur (A-8) / AS-I / AS-II / Accesos",
         "victims": 2,
         "fatal": false,
@@ -1920,8 +1920,8 @@
         "title": "Susto en Gijón por un choque entre un coche y el autobús urbano",
         "outlet": "La Nueva España",
         "url": "https://www.lne.es/gijon/gijon-oeste/2026/10/17/susto-gijon-choque-coche-autobus-135449459.html",
-        "barrio_id": "laviada",
-        "barrio_name": "Laviada",
+        "barrio_id": "el-natahoyo",
+        "barrio_name": "El Natahoyo",
         "corridor": "Marqués de San Esteban / Fomento / El Carmen",
         "victims": 0,
         "fatal": false,
@@ -1938,8 +1938,8 @@
         "title": "Atascos y desvíos por una furgoneta que quedó anclada al pretil de una rotonda en Gijón",
         "outlet": "El Comercio",
         "url": "https://www.elcomercio.es/gijon/atascos-desvios-furgoneta-anclada-pretil-rotonda-gijon-20261013193011-nt.html",
-        "barrio_id": "pumarin",
-        "barrio_name": "Pumarín",
+        "barrio_id": "el-poligono",
+        "barrio_name": "El Polígono",
         "corridor": "Av. de la Constitución / Foro / Pumarín",
         "victims": 0,
         "fatal": false,
@@ -1955,8 +1955,8 @@
         "title": "Herido grave un motorista en Gijón tras chocar con un coche en la avenida de la Constitución",
         "outlet": "El Comercio",
         "url": "https://www.elcomercio.es/gijon/motorista-herido-grave-accidente-coche-constitucion-20261009134900-nt.html",
-        "barrio_id": "laviada",
-        "barrio_name": "Laviada",
+        "barrio_id": "centro",
+        "barrio_name": "Centro",
         "corridor": "Av. de la Constitución / Foro / Pumarín",
         "victims": 1,
         "fatal": false,
@@ -1990,8 +1990,8 @@
         "title": "Un coche invade la acera en la avenida de la Costa, en Gijón, y acaba chocando contra un mupi",
         "outlet": "El Comercio",
         "url": "https://www.elcomercio.es/gijon/coche-invade-acera-avenida-costa-gijon-choca-mupi-20260930215220-nt.html",
-        "barrio_id": "la-arena",
-        "barrio_name": "L'Arena",
+        "barrio_id": "centro",
+        "barrio_name": "Centro",
         "corridor": "Av. de la Costa / Begoña / Puerta de la Villa",
         "victims": 1,
         "fatal": false,
@@ -2044,8 +2044,8 @@
         "title": "Una colisión ciclista en el Muro de Gijón deja a dos personas heridas",
         "outlet": "La Nueva España",
         "url": "https://www.lne.es/gijon/2026/09/24/colision-ciclista-muro-gijon-deja-134655631.html",
-        "barrio_id": "cimavilla",
-        "barrio_name": "Cimavilla",
+        "barrio_id": "centro",
+        "barrio_name": "Centro",
         "corridor": "Otros viales urbanos",
         "victims": 2,
         "fatal": false,
@@ -2062,8 +2062,8 @@
         "title": "Un motorista atropella a una mujer en Gijón, agrede a un testigo y se da a la fuga",
         "outlet": "La Nueva España",
         "url": "https://www.lne.es/gijon/el-llano/2026/09/24/motorista-atropella-mujer-gijon-agrede-134624338.html",
-        "barrio_id": "pumarin",
-        "barrio_name": "Pumarín",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
         "corridor": "Otros viales urbanos",
         "victims": 1,
         "fatal": false,
@@ -2186,8 +2186,8 @@
         "title": "Herida muy grave una mujer de 61 años al ser atropellada por un patinete en el barrio de El Llano, en Gijón",
         "outlet": "El Comercio",
         "url": "https://www.elcomercio.es/gijon/herida-grave-mujer-anos-atropellada-patinete-barrio-20260901201152-nt.html",
-        "barrio_id": "centro",
-        "barrio_name": "Centro",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
         "corridor": "Av. del Llano",
         "victims": 1,
         "fatal": false,
@@ -2221,8 +2221,8 @@
         "title": "Un accidente entre dos coches en Gijón provoca tres heridos",
         "outlet": "La Nueva España",
         "url": "https://www.lne.es/gijon/2026/08/27/accidente-coches-gijon-provoca-tres-133719782.html",
-        "barrio_id": "centro",
-        "barrio_name": "Centro",
+        "barrio_id": "el-llano",
+        "barrio_name": "El Llano",
         "corridor": "Otros viales urbanos",
         "victims": 3,
         "fatal": false,
